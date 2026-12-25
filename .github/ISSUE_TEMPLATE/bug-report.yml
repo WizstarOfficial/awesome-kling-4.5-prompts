@@ -1,0 +1,33 @@
+name: ⚠️ Bug Report / Copyright Takedown
+description: Report a broken link, media error, attribution fix, or copyright removal request
+title: "[Report] <Brief Summary>"
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Request Type
+      options:
+        - "Copyright / Attribution Fix or Removal (Priority)"
+        - "Broken Video / Cover Link"
+        - "Prompt Text / Translation Correction"
+        - "Other Bug"
+    validations:
+      required: true
+
+  - type: input
+    id: entry_id
+    attributes:
+      label: Prompt Title or Record ID
+      placeholder: "e.g., Twilight Exorcist Kunoichi (ID: 2131720079981310390)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Please include the link or exact details so we can resolve it quickly
+      placeholder: "Describe the issue or removal request..."
+    validations:
+      required: true

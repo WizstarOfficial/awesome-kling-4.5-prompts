@@ -1,0 +1,39 @@
+- name: prompt-submission
+  color: '#3f74ea'
+  description: 'Community submission for a new Kling 4.5 video prompt'
+
+- name: approved
+  color: '#22c55e'
+  description: 'Reviewed and approved for inclusion in data/prompts.json'
+
+- name: featured
+  color: '#f59e0b'
+  description: 'Selected for the Featured Showcase section'
+
+- name: copyright-takedown
+  color: '#dc2626'
+  description: 'Priority copyright attribution fix or content removal request'
+
+- name: bug
+  color: '#d73a4a'
+  description: 'Broken link, media issue, or formatting problem'
+
+- name: enhancement
+  color: '#06b6d4'
+  description: 'New feature, category, or workflow improvement'
+
+- name: documentation
+  color: '#0075ca'
+  description: 'Prompting guide or documentation updates'
+
+- name: duplicate
+  color: '#cfd3d7'
+  description: 'This prompt or issue already exists'
+
+- name: invalid
+  color: '#e99695'
+  description: 'Incomplete submission or missing verifiable prompt'
+
+- name: keep-open
+  color: '#8b5cf6'
+  description: 'Exempt from automatic stale issue closure'

@@ -1,0 +1,145 @@
+name: 🎬 Submit a Kling 4.5 Prompt
+description: Share a verified Kling 4.5 video prompt with video preview and attribution
+title: "[Prompt] <Short Title>"
+labels: ["prompt-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🎬 Submit Your Kling 4.5 Prompt
+
+        Thank you for contributing to **Awesome Kling 4.5 Prompts**!
+        Please share **complete, verified prompts** (no reverse-engineered or partial prompts).
+
+        ### ⚠️ Rights & Attribution
+        By submitting, you confirm that you have the right to share this content, agree to CC BY 4.0 licensing for the curated entry, and properly attribute the original creator.
+        Need a removal instead? Use the **Copyright / Takedown & Bug Report** template.
+
+  - type: input
+    id: title
+    attributes:
+      label: Prompt Title
+      description: Short, descriptive title in English (max 80 chars)
+      placeholder: "e.g., Twilight Exorcist Kunoichi — 18-Cut Rooftop Sakuga"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: style
+    attributes:
+      label: Primary Art Style
+      description: Select the closest primary visual style
+      options:
+        - "2D Anime / Cel Animation"
+        - "Stylized 3D / CGI"
+        - "Painterly / Illustrated"
+        - "Retro Cel / Vintage Anime"
+        - "2.5D / Hybrid"
+        - "Pencil / Sketch"
+        - "Chinese Ink Wash"
+        - "Manga / Graphic Novel"
+        - "Cartoon / Flat Animation"
+        - "Stop-Motion / Puppets"
+        - "Motion Graphics"
+        - "Pixel / Voxel"
+        - "Semi-Realistic Animation"
+        - "Other / Live-Action Cinematic"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Generation Mode
+      description: Did this clip use a start/end keyframe image or pure Text-to-Video?
+      options:
+        - "Image-to-Video (Start Frame)"
+        - "Text-to-Video"
+        - "Start + End Keyframes"
+        - "Multi-Reference / Video-to-Video"
+    validations:
+      required: true
+
+  - type: input
+    id: duration
+    attributes:
+      label: Duration & Aspect Ratio
+      description: Kling 4.5 supports up to 45s single-pass generation
+      placeholder: "e.g., 45s · 16:9 · 24fps"
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: One-Line Summary
+      description: Briefly describe the narrative arc, camera movement, and visual highlights
+      placeholder: "45-second rooftop martial arts sequence with 18 rapid match-on-action cuts..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Complete Prompt (Verbatim)
+      description: Paste the full original prompt (timed shot beats, audio/dialogue cues, and style locks)
+      placeholder: "Paste the complete Kling 4.5 prompt here..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Video Preview / MP4 Upload
+      description: Drag and drop your MP4 clip here (recommended < 10MB) OR paste a direct video/cover URL
+      placeholder: "Drag & drop MP4 here or paste URL..."
+    validations:
+      required: true
+
+  - type: input
+    id: author_name
+    attributes:
+      label: Original Creator Handle / Name
+      placeholder: "e.g., @towya_aillust"
+    validations:
+      required: true
+
+  - type: input
+    id: author_url
+    attributes:
+      label: Creator Profile URL
+      placeholder: "https://x.com/username"
+    validations:
+      required: true
+
+  - type: input
+    id: source_url
+    attributes:
+      label: Original Post URL
+      description: Link to the original X/Twitter, YouTube, or community post
+      placeholder: "https://x.com/username/status/..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: language
+    attributes:
+      label: Prompt Language
+      options:
+        - "EN (English)"
+        - "ZH (中文)"
+        - "JA (日本語)"
+        - "KO (한국어)"
+        - "Other"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Confirmation
+      options:
+        - label: This is the complete, authentic prompt (not reverse-engineered)
+          required: true
+        - label: I have attributed the original creator and agree to CC BY 4.0
+          required: true

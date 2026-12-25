@@ -1,0 +1,47 @@
+name: Auto Close Stale Issues
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  close-stale:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Close inactive issues after 7 days
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const DAYS_INACTIVE = 7;
+            const EXCLUDE = new Set(['keep-open', 'copyright-takedown', 'approved']);
+            const { data: issues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              per_page: 100,
+            });
+            const now = Date.now();
+            for (const issue of issues) {
+              if (issue.pull_request) continue;
+              const labels = issue.labels.map((l) => (typeof l === 'string' ? l : l.name));
+              if (labels.some((l) => EXCLUDE.has(l))) continue;
+              const days = (now - new Date(issue.updated_at).getTime()) / 86400000;
+              if (days >= DAYS_INACTIVE) {
+                await github.rest.issues.createComment({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: issue.number,
+                  body: `This issue has been automatically closed after ${DAYS_INACTIVE} days of inactivity. Feel free to reopen with additional details.`,
+                });
+                await github.rest.issues.update({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  issue_number: issue.number,
+                  state: 'closed',
+                });
+              }
+            }

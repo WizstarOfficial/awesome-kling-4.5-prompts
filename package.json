@@ -1,0 +1,27 @@
+{
+  "name": "awesome-kling-4.5-prompts",
+  "version": "1.0.0",
+  "description": "A curated collection of 200+ verified Kling 4.5 animation video prompts across 13 art styles — featuring 45s multi-shot scripts, camera choreography, and native audio cues.",
+  "type": "module",
+  "scripts": {
+    "import": "node scripts/import-local-dataset.mjs",
+    "previews": "node scripts/make-animated-previews.mjs",
+    "build": "node scripts/build-readme.mjs",
+    "verify": "node scripts/verify-output.mjs",
+    "all": "npm run build && npm run verify"
+  },
+  "keywords": [
+    "kling-4.5",
+    "kling-ai",
+    "ai-video",
+    "prompt-gallery",
+    "awesome-list",
+    "animation-prompts",
+    "text-to-video",
+    "image-to-video"
+  ],
+  "license": "CC-BY-4.0",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
