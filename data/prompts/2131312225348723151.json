@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2131312225348723151",
+  "title": "The Pear Tree Miracle",
+  "style": "Stylized 3D / CGI",
+  "styleSlug": "stylized-3d-cgi",
+  "lang": "zh",
+  "model": "Kling 4.5",
+  "seoSlug": "the-pear-tree-miracle-kling-4-5-prompt",
+  "tags": [
+    "stylized-3d-cgi",
+    "long-form-45s"
+  ],
+  "prompt": "用富有特色的中式梦核3D动画风格，根据你的创意演绎这个故事：“卖梨人不肯施舍。一位路人买梨送给道士，道士吃完把核种下，一浇水，街心就长出一棵挂满梨的大树。他把梨分给围观的人。卖梨人回头一看，自己那车梨一颗不剩。”",
+  "summaries": {
+    "en": "45s Stylized 3D / CGI Kling 4.5 prompt.",
+    "zh": "用富有特色的中式梦核3D动画风格，根据你的创意演绎这个故事：“卖梨人不肯施舍。一位路人买梨送给道士，道士吃完把核种下，一浇水，街心就长出一棵挂满梨的大树。他把梨分给围观的人。卖梨人回头一看，自己那车梨一颗不剩。”",
+    "ja": "45s・スタイライズド3D・CGI の Kling 4.5 プロンプト。",
+    "ko": "45s · 스타일라이즈드 3D · CGI Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "1:1",
+    "resolution": "640x640",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@derek_wall90176",
+    "url": "https://x.com/derek_wall90176"
+  },
+  "sourceUrl": "https://x.com/derek_wall90176/status/2131312225348723151",
+  "promptSourceUrl": "https://x.com/derek_wall90176/status/2131312225348723151",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-11T08:56:47Z",
+  "metrics": {
+    "likes": 5,
+    "views": 736,
+    "retweets": 0,
+    "comments": 3,
+    "engagementScore": 32,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2131312225348723151.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2131312225348723151.webp",
+    "videoBytes": 3291792,
+    "coverBytes": 71286,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 106
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/derek_wall90176/status/2131312225348723151"
+  }
+}

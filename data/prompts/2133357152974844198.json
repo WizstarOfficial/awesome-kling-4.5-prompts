@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133357152974844198",
+  "title": "Living Song Dynasty Landscape",
+  "style": "Chinese Ink Wash",
+  "styleSlug": "chinese-ink-wash",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "living-song-dynasty-landscape-kling-4-5-prompt",
+  "tags": [
+    "chinese-ink-wash",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues"
+  ],
+  "prompt": "A single unbroken 30-second continuous surrealist Chinese ink-wash (shuimohua) animated film, shot with museum-grade Song Dynasty landscape aesthetics. Strictly monochrome jet-black, charcoal, and misty gray sumi ink floating inside an expanse of pristine, crisp, unbleached off-white raw Xuan rice paper negative space (liubai). Strictly ONE isolated color accent in the entire film: a deep cinnabar vermilion red oiled-paper umbrella. Authentic fibrous ink-on-paper texture, dry-brush feibai strokes, and wet ink bleed — strictly NO yellow-sepia filter, NO neon colors, NO glossy 3D CGI plastic rendering, NO Westernized kung-fu clichés.\n[0:00–0:06] Overhead macro shot of a blank, textured raw white Xuan paper surface. The tip of a traditional wolf-hair calligraphy brush enters from the top edge and releases one heavy drop of jet-black liquid ink. The drop strikes the dry paper and blooms organically along raw paper fibers into five subtle shades of ink, while the surrounding white paper stays immaculate and clean.\n[0:06–0:13] Defying gravity, the wet ink bloom rises vertically off the flat paper in crisp calligraphic brush strokes, sculpting itself into a monumental floating Song Dynasty cliff peak and a narrow, graceful arched stone bridge suspended in pure white void. Thick black liquid ink pours down the cliff face as a silent suspended waterfall, shattering into drifting ink mist below.\n[0:13–0:22] The camera glides smoothly down to eye level beside the arched ink bridge. A solitary traditional ink-wash figure — a slender robed scholar wearing a bamboo rain hat and flowing wide-sleeved black-and-ash robes — walks calmly from left to right across the stone arch with steady, natural human gait. As the wind blows, the trailing hem of the scholar's dark sleeves continuously frays and dissolves into wispy dry-brush calligraphic ink trails without breaking human anatomy. In one hand, the scholar holds open the film's sole burst of color: a vivid cinnabar vermilion oiled-paper umbrella. Halfway across the bridge, the scholar pauses and tilts the umbrella slightly upward as a massive translucent liquid-ink koi fish glides cleanly through the open arch beneath the bridge, arcs gracefully overhead through the mist, and sheds floating beads of black liquid ink that bounce crisply off the red umbrella canopy without staining the red color.\n[0:22–0:30] The camera sweeps 180 degrees behind the umbrella-holding figure and pulls smoothly far back and upward in one unbroken motion — revealing that the entire floating ink mountain, arched bridge, waterfall, and miniature red-umbrella walker are suspended just inches above the dark wet pool of a black stone inkstone resting on a minimalist wooden scholar's desk. The wolf-hair brush and the stained Xuan paper corner from the opening second remain untouched beside the inkstone in quiet daylight.\nNative Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:06] Near-silence, one crisp soft wet drop hitting dry paper and faint paper-fiber rustle. [0:06–0:13] Soft hollow wind through open void and gentle liquid ink trickle. [0:13–0:22] Delicate quiet footsteps on stone, soft rustle of silk sleeves, tiny crisp pat-pat taps of ink droplets striking the taut oiled-paper umbrella, followed by ONE single, clear, resonant guqin harmonic note echoing into stillness. [0:22–0:30] Sound softly recedes into calm quiet room tone. Strictly NO orchestral music, NO electronic synth, NO narration.",
+  "summaries": {
+    "en": "Song Dynasty Chinese ink-wash (shuimohua) continuous shot on raw Xuan paper — monochrome sumi ink and liubai negative space accented by a single cinnabar vermilion umbrella.",
+    "zh": "宋画水墨一镜到底：严控生宣纸留白与黑白墨色层次，全片仅保留一抹朱砂红油纸伞作为视觉焦点，明确排除 3D 塑料感。",
+    "ja": "宋代山水画の美学を再現した水墨画ワンカット短編。生宣紙の余白と墨の濃淡のみで構成し、朱色の油紙傘一点だけを際立たせた構成。",
+    "ko": "송대 산수화 미학을 구현한 수묵화 원테이크 단편. 선지 여백과 먹의 농담만으로 화면을 채우고 단 하나의 주홍색 기름종이 우산을 강조."
+  },
+  "featured": true,
+  "featuredRank": 4,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "1:1",
+    "resolution": "786x888",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@vastxie",
+    "url": "https://x.com/vastxie"
+  },
+  "sourceUrl": "https://x.com/vastxie/status/2133357152974844198",
+  "promptSourceUrl": "https://x.com/vastxie/status/2133357705024942120",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-17T00:22:35Z",
+  "metrics": {
+    "likes": 428,
+    "views": 58470,
+    "retweets": 41,
+    "comments": 37,
+    "engagementScore": 3135,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133357152974844198.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133357152974844198.webp",
+    "videoBytes": 4731847,
+    "coverBytes": 101348,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 4,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3485
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/vastxie/status/2133357152974844198"
+  }
+}

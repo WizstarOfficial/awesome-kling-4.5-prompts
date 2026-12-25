@@ -5,6 +5,8 @@ import { fileURLToPath } from 'node:url';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '..');
 const dataDir = path.join(repoRoot, 'data');
+const perPromptJsonDir = path.join(dataDir, 'prompts');
+const perPromptTxtDir = path.join(repoRoot, 'prompts');
 
 const DEFAULT_SOURCE_JSON =
   '/Users/dongchenguang/.gemini/antigravity/brain/97a4bdd2-76b7-467d-ba8e-da1d575e3a69/scratch/source-data/Kling-4.5-Animation-Prompts-Original-Posts.json';
@@ -14,19 +16,27 @@ const DEFAULT_MANIFEST_JSON =
 const sourcePath = process.argv[2] || DEFAULT_SOURCE_JSON;
 const manifestPath = process.argv[3] || DEFAULT_MANIFEST_JSON;
 
+const SCHEMA_VERSION = '1.0.0';
+
+const SOURCE_TYPE_MAP = {
+  作者回复: 'author_reply',
+  原帖正文: 'original_post',
+  原帖及作者回复: 'post_and_reply',
+};
+
 const CATEGORY_META = {
   '2D Anime / Cel Animation': {
     slug: '2d-anime-cel',
     emoji: '⚔️',
     names: {
       en: '2D Anime / Cel Animation',
-      zh: '日系二维动画',
+      zh: '二维动画 / 赛璐璐',
       ja: '2Dアニメ・セル作画',
       ko: '2D 애니메이션 · 셀 작화',
     },
     descriptions: {
-      en: 'High-energy sakuga action, theatrical anime scenes, and hand-drawn cel animation.',
-      zh: '高燃作画打斗、剧场版动画质感与传统手绘赛璐璐分镜。',
+      en: 'High-energy sakuga action, theatrical 2D scenes, and hand-drawn cel animation.',
+      zh: '高燃作画打斗、剧场版二维动画质感与传统手绘赛璐璐分镜。',
       ja: '激しい作画バトル、劇場版クオリティの2Dセルアニメ表現。',
       ko: '역동적인 사쿠가 액션, 극장판 2D 셀 애니메이션 연출.',
     },
@@ -41,8 +51,8 @@ const CATEGORY_META = {
       ko: '스타일라이즈드 3D · CGI',
     },
     descriptions: {
-      en: 'Feature-film 3D animation, Pixar/Spider-Verse-inspired shaders, and expressive character rigging.',
-      zh: '动画电影级风格化 3D 渲染、高表现力角色表演与光影材质。',
+      en: 'Feature-style 3D animation, stylized shaders, and expressive character performance.',
+      zh: '动画电影级风格化 3D 渲染、角色表演与光影材质控制。',
       ja: '劇場版スタイライズド3D、豊かな質感とキャラクター演技。',
       ko: '극장판 스타일라이즈드 3D 렌더링과 입체적인 캐릭터 연기.',
     },
@@ -73,7 +83,7 @@ const CATEGORY_META = {
       ko: '레트로 셀 · 빈티지 애니',
     },
     descriptions: {
-      en: '80s/90s OVA cel halation, warm film grain, vintage space operas, and nostalgic VHS palettes.',
+      en: '80s/90s OVA cel halation, warm film grain, vintage space operas, and retro palettes.',
       zh: '80/90 年代 OVA 胶片颗粒、赛璐璐晕光与复古科幻质感。',
       ja: '80〜90年代OVAのセル質感、フィルム粒子と懐古的SF表現。',
       ko: '80~90년대 OVA 셀 질감, 필름 그레인과 레트로 감성.',
@@ -89,8 +99,8 @@ const CATEGORY_META = {
       ko: '2.5D · 하이브리드 스타일',
     },
     descriptions: {
-      en: '3D painterly backgrounds blended with crisp 2D character linework and modern donghua/anime aesthetics.',
-      zh: '三维厚涂场景与二维手绘线条融合的新中式国漫与先锋混搭质感。',
+      en: 'Painterly 3D backgrounds blended with crisp 2D character linework and hybrid animation.',
+      zh: '三维厚涂场景与二维手绘线条融合的混合画风与国漫质感。',
       ja: '3D背景と繊細な2Dキャラクター作画を融合したハイブリッド映像。',
       ko: '3D 회화 배경과 2D 선화가 결합된 하이브리드 애니메이션.',
     },
@@ -105,7 +115,7 @@ const CATEGORY_META = {
       ko: '연필 · 스케치 애니메이션',
     },
     descriptions: {
-      en: 'Raw graphite linework, genga key-animation roughs, charcoal cross-hatching, and colored-pencil motion.',
+      en: 'Raw graphite linework, genga key-animation roughs, cross-hatching, and colored-pencil motion.',
       zh: '铅笔原画稿、炭笔排线、纸面肌理与限色手绘动态表现。',
       ja: '生々しい鉛筆の原画タッチ、ハッチングと紙の質感を活かした表現。',
       ko: '연필 원화 스케치, 크로스 해칭과 종이 질감의 핸드드로운 모션.',
@@ -121,10 +131,10 @@ const CATEGORY_META = {
       ko: '동양 수묵화 애니메이션',
     },
     descriptions: {
-      en: 'Song Dynasty landscapes, Xuan rice-paper liubai negative space, flying-white brushwork, and ink dragons.',
-      zh: '宋画山水留白、宣纸晕染、飞白笔触与东方水墨奇幻叙事。',
+      en: 'Song Dynasty landscapes, raw Xuan paper negative space (liubai), flying-white brushwork, and ink dragons.',
+      zh: '宋画山水留白、生宣晕染、飞白笔触与东方水墨奇幻叙事。',
       ja: '宋代山水画の余白美、宣紙のにじみと躍動する水墨表現。',
-      ko: '송대 산수화의 여백미, 화선지 번짐과 먹선의 동양적 미학.',
+      ko: '송대 산수화의 여백미, 선지 번짐과 먹선의 동양적 미학.',
     },
   },
   'Manga / Graphic Novel': {
@@ -170,7 +180,7 @@ const CATEGORY_META = {
     },
     descriptions: {
       en: 'Tactile brickfilms, claymation textures, miniature diorama lighting, and handcrafted stop-motion cadence.',
-      zh: '积木定格、黏土指痕、微缩布景布光与手工逐帧抽帧节奏。',
+      zh: '积木定格、黏土质感、微缩布景布光与手工逐帧抽帧节奏。',
       ja: 'ブロック・クレイ・ミニチュア照明が際立つ立体ストップモーション。',
       ko: '브릭필름·클레이·미니어처 조명이 돋보이는 스톱모션 질감.',
     },
@@ -217,8 +227,8 @@ const CATEGORY_META = {
       ko: '세미 리얼리스틱 애니메이션',
     },
     descriptions: {
-      en: 'Neo-noir gun-fu, grounded lighting physics, and adult cinematic animation sitting between CGI and painting.',
-      zh: '黑色电影枪斗术、写实光影物理与兼具油画肌理的成人向动画电影感。',
+      en: 'Neo-noir gun-fu, grounded lighting physics, and adult animated cinema sitting between CGI and painting.',
+      zh: '黑色电影枪斗术、写实光影物理与兼具油画肌理的半写实动画。',
       ja: 'ネオノワールな銃撃戦や映画的ライティングの写実寄りアニメーション。',
       ko: '네오 누아르 액션과 영화적 라이팅의 세미 리얼리스틱 연출.',
     },
@@ -229,69 +239,76 @@ const FEATURED_CONFIG = [
   {
     id: '2133264283098362262',
     rank: 1,
+    animatedPreview: true,
     summaries: {
-      en: '48-second theatrical hand-drawn sakuga fight built from a character reference-sheet first frame — zero music, pure visceral SFX, elastic squash-and-stretch, and relentless aerial combat.',
-      zh: '48 秒剧场版手绘高燃打斗作画：直接用角色设定表作为首帧定调，零配乐纯音效冲击，极致挤压拉伸与高速追逐格斗。',
-      ja: 'キャラクター設定表を第1フレームに使った48秒の劇場版手描きアクション作画。音楽なし・SEのみの圧倒的打撃感と高速戦闘。',
-      ko: '캐릭터 설정 시트를 첫 프레임으로 활용한 48초 극장판 핸드드로운 사쿠가 배틀. 음악 없이 순수 SFX와 극강의 타격감으로 밀어붙이는 액션.',
+      en: 'Theatrical hand-drawn fight sakuga using a character reference sheet as frame one — zero music, pure SFX impact, elastic squash-and-stretch, and relentless aerial combat (48s extended cut).',
+      zh: '剧场版手绘打斗作画：直接用角色设定表作为首帧定调，零配乐纯音效冲击，极致挤压拉伸与高速追逐格斗（原帖成片 48s）。',
+      ja: 'キャラクター設定表を第1フレームに使った劇場版手描きアクション作画。音楽なし・SEのみの打撃感と高速戦闘（48秒）。',
+      ko: '캐릭터 설정 시트를 첫 프레임으로 활용한 극장판 핸드드로운 사쿠가 배틀. 음악 없이 순수 SFX와 타격감 중심 연출(48초).',
     },
   },
   {
     id: '2132943787391615367',
     rank: 2,
+    animatedPreview: true,
     summaries: {
-      en: 'Heartwarming 45-second wordless winter storybook film animated strictly on threes (8 unique brush-painted frames/sec) with dry-brush gouache texture and delicate lighting shifts from dusk to midnight.',
-      zh: '45 秒无对白冬日治愈绘本短片：严控“一拍三”传统手绘节奏（每秒 8 张独立笔触画），干笔厚涂肌理与黄昏到雪夜的细腻光影过渡。',
+      en: '45-second wordless winter storybook short animated strictly on threes (8 unique brush-painted frames/sec) with dry-brush gouache texture and dusk-to-midnight lighting shifts.',
+      zh: '45 秒无对白冬日绘本短片：严控“一拍三”手绘节奏（每秒 8 张独立笔触画），干笔厚涂肌理与黄昏到雪夜的细腻光影过渡。',
       ja: '三コマ打ち（毎秒8枚の独立作画）を厳密に指定した45秒の無声・冬絵本アニメ。乾いた平筆の質感と夕暮れから雪夜への光の変化が秀逸。',
-      ko: '초당 8장의 독립 작화(3프레임 홀드)를 정밀하게 지정한 45초 무성 겨울 동화 애니메이션. 드라이 브러시 질감과 황혼에서 설야로의 빛 변화가 압권.',
+      ko: '초당 8장의 독립 작화(3프레임 홀드)를 정밀하게 지정한 45초 무성 겨울 동화 애니메이션. 드라이 브러시 질감과 황혼에서 설야로의 빛 변화.',
     },
   },
   {
     id: '2132268398503772345',
     rank: 3,
+    animatedPreview: true,
     summaries: {
-      en: 'JSON-structured 45-second indie cartoon prompt pairing loose black ink outlines and 100% flat solid fills with extreme fisheye distortion and stark black-and-white sumi-e impact frames.',
-      zh: '罕见的 JSON 结构化 45 秒独立卡通脚本：粗犷黑墨勾线 + 100% 纯色平涂，融合极端鱼眼透视畸变与黑白水墨冲击帧。',
-      ja: 'JSON構造で記述された45秒インディーカートゥーン。ラフな黒線＋完全フラット塗り、極端な魚眼パースと白黒のインパクトフレームが炸裂。',
-      ko: 'JSON 구조로 작성된 45초 인디 카툰 프롬프트. 거친 흑선과 100% 플랫 컬러, 극단적인 어안 렌즈 왜곡과 흑백 임팩트 프레임의 조화.',
+      en: 'JSON-structured 45-second indie cartoon script pairing loose black ink outlines and 100% flat solid fills with extreme fisheye distortion and stark monochrome impact frames.',
+      zh: 'JSON 结构化 45 秒独立卡通脚本：粗犷黑墨勾线 + 100% 纯色平涂，融合极端鱼眼透视畸变与黑白水墨冲击帧。',
+      ja: 'JSON構造で記述された45秒インディーカートゥーン。ラフな黒線＋完全フラット塗り、極端な魚眼パースと白黒のインパクトフレーム。',
+      ko: 'JSON 구조로 작성된 45초 인디 카툰 프롬프트. 거친 흑선과 100% 플랫 컬러, 극단적인 어안 렌즈 왜곡과 흑백 임팩트 프레임.',
     },
   },
   {
     id: '2133357152974844198',
     rank: 4,
+    animatedPreview: true,
     summaries: {
-      en: 'Museum-grade Song Dynasty Chinese ink-wash (shuimohua) continuous shot on raw Xuan rice paper — strictly monochrome sumi ink and liubai negative space with one isolated cinnabar vermilion umbrella.',
-      zh: '博物馆级宋画水墨一镜到底：严控生宣纸留白与黑白墨色层次，全片仅保留一抹朱砂红油纸伞作为视觉焦点，彻底摒弃廉价 3D 感。',
-      ja: '宋代山水画の美学を再現した水墨画ワンカット短編。生宣紙の余白と墨の濃淡のみで構成し、朱色の油紙傘一点だけを際立たせた傑作。',
-      ko: '송대 산수화 미학을 구현한 수묵화 원테이크 단편. 화선지 여백과 먹의 농담만으로 화면을 채우고 단 하나의 주홍색 기름종이 우산을 강조.',
+      en: 'Song Dynasty Chinese ink-wash (shuimohua) continuous shot on raw Xuan paper — monochrome sumi ink and liubai negative space accented by a single cinnabar vermilion umbrella.',
+      zh: '宋画水墨一镜到底：严控生宣纸留白与黑白墨色层次，全片仅保留一抹朱砂红油纸伞作为视觉焦点，明确排除 3D 塑料感。',
+      ja: '宋代山水画の美学を再現した水墨画ワンカット短編。生宣紙の余白と墨の濃淡のみで構成し、朱色の油紙傘一点だけを際立たせた構成。',
+      ko: '송대 산수화 미학을 구현한 수묵화 원테이크 단편. 선지 여백과 먹의 농담만으로 화면을 채우고 단 하나의 주홍색 기름종이 우산을 강조.',
     },
   },
   {
     id: '2131720079981310390',
     rank: 5,
+    animatedPreview: false,
     summaries: {
-      en: 'Textbook 18-cut timecoded Kling 4.5 script (CUT01–CUT18 across 45s): 2.5D painterly rooftop kunoichi battle with match-on-action pacing, whip pans, spark VFX, and a giant horned yokai climax.',
-      zh: '教科书级 18 镜精确时间轴脚本（CUT01–CUT18 覆盖 45 秒）：2.5D 夜幕天台女忍除魔战，动作接剪、甩镜运镜与巨型妖怪高潮一气呵成。',
-      ja: 'CUT01〜CUT18まで秒単位で組まれた教科書的な45秒タイムコード脚本。2.5D夜の屋上で繰り広げられるくノ一と巨大妖怪の高速バトル。',
-      ko: 'CUT01~CUT18까지 초 단위로 정교하게 설계된 45초 타임코드 교과서 스크립트. 2.5D 밤 옥상에서 펼쳐지는 쿠노이치와 거대 요괴의 고속 액션.',
+      en: 'Structured 18-cut timecoded Kling 4.5 script (CUT01–CUT18 across 45s): 2.5D painterly rooftop kunoichi battle with match-on-action pacing, whip pans, spark VFX, and a giant yokai climax.',
+      zh: '18 镜精确时间轴脚本（CUT01–CUT18 覆盖 45 秒）：2.5D 夜幕天台女忍除魔战，动作接剪、甩镜运镜与巨型妖怪高潮一气呵成。',
+      ja: 'CUT01〜CUT18まで秒単位で組まれた45秒タイムコード脚本。2.5D夜の屋上で繰り広げられるくノ一と巨大妖怪の高速バトル。',
+      ko: 'CUT01~CUT18까지 초 단위로 정교하게 설계된 45초 타임코드 스크립트. 2.5D 밤 옥상에서 펼쳐지는 쿠노이치와 거대 요괴의 고속 액션.',
     },
   },
   {
     id: '2134064397677219878',
     rank: 6,
+    animatedPreview: false,
     summaries: {
-      en: '48-second Matrix-graded brickfilm stop-motion horror-action ("BRICK PROTOCOL") locking glossy ABS plastic minifigure proportions, translucent red brick VFX, and mechanical stop-motion cadence.',
-      zh: '48 秒《黑客帝国》绿黑色调乐高定格恐怖动作片：死锁亮面 ABS 塑料人仔比例、半透红砖特效与真实逐帧定格机械感。',
-      ja: 'マトリックス風の緑黒グレーディングで描く48秒ブロック・ストップモーション。ABS樹脂の光沢やミニフィグ比率まで厳密に固定。',
-      ko: '매트릭스풍 녹흑 색보정의 48초 브릭필름 스톱모션 액션. 유광 ABS 플라스틱 미니피규어 비율과 반투명 브릭 VFX를 정밀하게 고정.',
+      en: 'Green-black graded brickfilm stop-motion horror-action ("BRICK PROTOCOL") locking glossy ABS plastic minifigure proportions, translucent red brick VFX, and mechanical stop-motion cadence (48s).',
+      zh: '绿黑色调积木定格恐怖动作短片（BRICK PROTOCOL）：死锁亮面 ABS 塑料人仔比例、半透红砖特效与逐帧定格机械感（原帖成片 48s）。',
+      ja: '緑黒グレーディングで描く48秒ブロック・ストップモーション。ABS樹脂の光沢やミニフィグ比率まで厳密に固定。',
+      ko: '녹흑 색보정의 48초 브릭필름 스톱모션 액션. 유광 ABS 플라스틱 미니피규어 비율과 반투명 브릭 VFX를 정밀하게 고정.',
     },
   },
   {
     id: '2132508645753803132',
     rank: 7,
+    animatedPreview: false,
     summaries: {
-      en: '50-second hand-drawn graphite & colored-pencil Japanese high school basketball clash on textured paper — visible construction lines, manga speed lines, and a strict 4-color accent palette.',
-      zh: '50 秒纸面铅笔 + 彩铅高中篮球巅峰对决：保留手绘草稿结构线、漫画速度线与炭笔排线，仅用亮橙篮球与红球鞋点睛。',
+      en: 'Hand-drawn graphite & colored-pencil high school basketball clash on textured paper — visible construction lines, manga speed lines, and a strict 4-color accent palette (50s).',
+      zh: '纸面铅笔 + 彩铅高中篮球对决：保留手绘草稿结构线、漫画速度线与炭笔排线，仅用亮橙篮球与红球鞋点睛（原帖成片 50s）。',
       ja: '紙の質感と鉛筆のラフ線を生かした50秒の高校バスケ作画。黒鉛の陰影にオレンジのボールと赤いバッシュだけが映える限定配色。',
       ko: '종이 질감과 연필 스케치 선을 살린 50초 고교 농구 애니메이션. 흑연 음영 속에 선명한 오렌지 농구공과 붉은 농구화만 강조한 제한 팔레트.',
     },
@@ -299,11 +316,12 @@ const FEATURED_CONFIG = [
   {
     id: '2133161774132101134',
     rank: 8,
+    animatedPreview: false,
     summaries: {
-      en: '50 hard cuts in 45 seconds! Stylized 3D gothic comedy following a regal fluffy bat racing the sunrise back to her valley castle without ever looking like she is hurrying.',
-      zh: '45 秒狂切 50 个硬切镜头！风格化 3D 哥特喜剧：毛绒绒的蝙蝠公爵夫人必须在日出前赶回山谷城堡，却还要全程端着优雅架子假装毫不匆忙。',
-      ja: '45秒で50カットの超高速モンタージュ！夜明け前に城へ戻らなければならないのに、決して急いで見えないように振る舞うモフモフ吸血コウモリ貴婦人の3Dコメディ。',
-      ko: '45초 안에 50개의 하드 컷! 해가 뜨기 전 성으로 돌아가야 하지만 절대 서두르는 티를 내지 않으려는 복슬복슬한 박쥐 공작부인의 3D 고딕 코미디.',
+      en: '50 hard cuts in 45 seconds: stylized 3D gothic comedy following a regal fluffy bat racing the sunrise back to her valley castle without ever looking hurried.',
+      zh: '45 秒切出 50 个硬切镜头：风格化 3D 哥特喜剧，毛绒绒的蝙蝠公爵夫人必须在日出前赶回山谷城堡，却还要全程保持从容优雅。',
+      ja: '45秒で50カットの高速モンタージュ。夜明け前に城へ戻らなければならないのに、決して急いで見えないように振る舞うモフモフ吸血コウモリ貴婦人の3Dコメディ。',
+      ko: '45초 안에 50개의 하드 컷. 해가 뜨기 전 성으로 돌아가야 하지만 절대 서두르는 티를 내지 않으려는 복슬복슬한 박쥐 공작부인의 3D 고딕 코미디.',
     },
   },
 ];
@@ -329,11 +347,13 @@ function computeAspectRatio(res) {
   if (Math.abs(ratio - 4 / 3) < 0.12) return '4:3';
   if (Math.abs(ratio - 3 / 4) < 0.12) return '3:4';
   if (ratio > 1.9) return '21:9';
-  return ratio > 1 ? `${w}:${h}` : `${w}:${h}`;
+  return `${w}:${h}`;
 }
 
-function detectFeatures(prompt, durationSeconds) {
-  const cutMatches = prompt.match(/\b(?:CUT\s*\d+|SHOT\s*\d+|SCENE\s*\d+|\[?\d{1,2}:\d{2}\s*[-–—~]\s*\d{1,2}:\d{2}\]?|\b\d{1,2}\s*[-–—~]\s*\d{1,2}\s*(?:s|sec|seconds|秒)|【\s*\d{1,2}\s*[-–—~]\s*\d{1,2}\s*秒|分镜\s*\d+|镜头\s*\d+)/gi);
+function detectFeatures(prompt, durationSec) {
+  const cutMatches = prompt.match(
+    /\b(?:CUT\s*\d+|SHOT\s*\d+|SCENE\s*\d+|\[?\d{1,2}:\d{2}\s*[-–—~]\s*\d{1,2}:\d{2}\]?|\b\d{1,2}\s*[-–—~]\s*\d{1,2}\s*(?:s|sec|seconds|秒)|【\s*\d{1,2}\s*[-–—~]\s*\d{1,2}\s*秒|分镜\s*\d+|镜头\s*\d+)/gi,
+  );
   const cutCount = cutMatches ? new Set(cutMatches.map((m) => m.toLowerCase().trim())).size : 0;
   const isMultiShot = cutCount >= 2 || /\bmulti-?shot\b|fast-?cut|hard cuts|分镜|カット/i.test(prompt);
   const isStartFrameI2V =
@@ -345,10 +365,12 @@ function detectFeatures(prompt, durationSeconds) {
     /\b(audio|sfx|sound effects?|foley|dialogue|voiceover|bgm|music|whisper|spoken)\b|音效|对白|配乐|台詞|音声|BGM/i.test(
       prompt,
     );
-  const isLongForm = (durationSeconds || 0) >= 40;
+  const isLongForm = (durationSec || 0) >= 40;
+  const isExtendedOver45s = (durationSec || 0) > 45;
 
   return {
     isLongForm,
+    isExtendedOver45s,
     isMultiShot,
     cutCount,
     isStartFrameI2V,
@@ -358,7 +380,41 @@ function detectFeatures(prompt, durationSeconds) {
   };
 }
 
-function extractAutoSummary(record, features, durationSeconds) {
+function extractRichTags(prompt, styleSlug, features) {
+  const tags = new Set([styleSlug]);
+  // Strip negative constraints ("NO neon colors", "Negative: ...", "Avoid: ...") to prevent false-positive tags!
+  const positiveText = prompt
+    .replace(/(?:^|\n)\s*(?:negative|avoid|do not include|exclude)\s*:.*$/gim, '')
+    .replace(/\b(?:strictly\s+)?no\s+[a-z0-9-]+(?:\s+[a-z0-9-]+){0,3}/gi, '');
+
+  if (features.isLongForm) tags.add('long-form-45s');
+  if (features.isMultiShot) tags.add('multi-shot');
+  if (features.isStartFrameI2V) tags.add('i2v-start-frame');
+  if (features.isJsonPrompt) tags.add('json-prompt');
+  if (features.hasAudioCue) tags.add('audio-cues');
+
+  const rules = [
+    ['combat-action', /\b(fight|battle|duel|sword|katana|martial arts|combat|blade|knife)\b|打斗|战斗|格斗|決闘/i],
+    ['sakuga', /\b(sakuga|smear frames?|impact frames?|squash and stretch)\b|作画|残影|三コマ/i],
+    ['camera-choreography', /\b(whip pan|360-?degree|orbit|crash zoom|tracking shot|handheld|dutch|crane|push-in)\b|甩镜|环绕|推镜|跟拍/i],
+    ['dialogue', /\b(dialogue|whisper|spoken|lip-?sync)\b|对白|台词|台詞/i],
+    ['no-music-sfx-only', /\bno music\b|sfx only|无配乐|音楽なし/i],
+    ['fantasy-magic', /\b(magic|yokai|dragon|spirit|witch|demon|spell|temple|castle|myth)\b|妖怪|龙|仙侠|兰若寺|魔法/i],
+    ['sci-fi-cyberpunk', /\b(cyberpunk|mecha|robot|spaceship|sci-fi|space opera|futuristic|matrix)\b|科幻|机甲|赛博|宇宙/i],
+    ['sports', /\b(basketball|skateboard|soccer|football|boxing|octagon|street racing)\b|篮球|滑板|拳击/i],
+    ['comedy-cute', /\b(comedy|funny|cute|cozy|storybook|christmas)\b|喜剧|治愈|可爱|圣诞/i],
+    ['noir-horror', /\b(noir|horror|thriller|gothic|gun-fu|eerie)\b|恐怖|哥特|惊悚/i],
+  ];
+
+  for (const [tag, regex] of rules) {
+    // Allow no-music-sfx-only to inspect full prompt, all others inspect positiveText
+    const target = tag === 'no-music-sfx-only' ? prompt : positiveText;
+    if (regex.test(target)) tags.add(tag);
+  }
+  return [...tags];
+}
+
+function extractAutoSummary(record, features, durationSec, lang) {
   const prompt = cleanPromptText(record['完整的Prompt']);
   const firstLines = prompt
     .replace(/^\{[\s\S]*?"(?:visual_style|style|description|summary|concept|scene)"\s*:\s*"([^"]+)"[\s\S]*$/i, '$1')
@@ -367,21 +423,21 @@ function extractAutoSummary(record, features, durationSeconds) {
     .filter((l) => l && !/^(\[|\{|"|title:|duration:|aspect|【全局|===|---)/i.test(l));
 
   let excerpt = (firstLines[0] || prompt.replace(/\s+/g, ' ')).replace(/\s+/g, ' ').trim();
-  if (excerpt.length > 165) {
-    excerpt = `${excerpt.slice(0, 162).replace(/[\s,.;:]+$/, '')}…`;
+  if (excerpt.length > 155) {
+    excerpt = `${excerpt.slice(0, 152).replace(/[\s,.;:]+$/, '')}…`;
   }
 
-  const durLabel = durationSeconds ? `${Math.round(durationSeconds)}s` : 'Kling 4.5';
+  const durLabel = durationSec ? `${durationSec}s` : 'Kling 4.5';
   const styleEn = record['主分类'];
-  const styleZh = record['画风中文'];
-  const cutEn = features.cutCount >= 2 ? ` · ${features.cutCount}+ timed beats` : features.isMultiShot ? ' · multi-shot sequence' : '';
-  const cutZh = features.cutCount >= 2 ? ` · ${features.cutCount}+ 段分镜脚本` : features.isMultiShot ? ' · 多镜头编排' : '';
+  const styleZh = CATEGORY_META[styleEn]?.names.zh || record['画风中文'];
+  const cutEn = features.cutCount >= 2 ? ` · ${features.cutCount} timed cuts` : features.isMultiShot ? ' · multi-shot' : '';
+  const cutZh = features.cutCount >= 2 ? ` · ${features.cutCount} 段分镜` : features.isMultiShot ? ' · 多镜头' : '';
 
   return {
-    en: excerpt && record['Prompt语言'] === 'EN' ? excerpt : `${durLabel} ${styleEn} Kling 4.5 video prompt${cutEn}.`,
-    zh: excerpt && record['Prompt语言'] === 'ZH' ? excerpt : `${durLabel} ${styleZh} Kling 4.5 视频脚本${cutZh}。`,
-    ja: excerpt && record['Prompt语言'] === 'JA' ? excerpt : `${durLabel}・${CATEGORY_META[styleEn]?.names.ja || styleEn} の Kling 4.5 動画プロンプト。`,
-    ko: `${durLabel} · ${CATEGORY_META[styleEn]?.names.ko || styleEn} Kling 4.5 비디오 프롬프트.`,
+    en: excerpt && lang === 'en' ? excerpt : `${durLabel} ${styleEn} Kling 4.5 prompt${cutEn}.`,
+    zh: excerpt && lang === 'zh' ? excerpt : `${durLabel} ${styleZh} Kling 4.5 脚本${cutZh}。`,
+    ja: excerpt && lang === 'ja' ? excerpt : `${durLabel}・${CATEGORY_META[styleEn]?.names.ja || styleEn} の Kling 4.5 プロンプト。`,
+    ko: `${durLabel} · ${CATEGORY_META[styleEn]?.names.ko || styleEn} Kling 4.5 프롬프트.`,
   };
 }
 
@@ -395,6 +451,7 @@ function main() {
 
   const source = JSON.parse(fs.readFileSync(sourcePath, 'utf8'));
   const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+  const collectedAt = source.collectedAt || '2026-12-24';
 
   const mainAssetByPost = new Map();
   const extraAssetsByPost = new Map();
@@ -415,11 +472,12 @@ function main() {
     const asset = mainAssetByPost.get(id);
     const extras = extraAssetsByPost.get(id) || [];
     const prompt = cleanPromptText(record['完整的Prompt']);
-    const durationSeconds = asset ? Math.round(asset.durationSeconds) : null;
+    const durationSec = asset ? Math.round(asset.durationSeconds) : null;
     const resolution = asset?.outputResolution || (record['视频输出画幅'] || '').split(' ')[0] || null;
     const fps = asset?.frameRate ? Number(asset.frameRate.split('/')[0]) || 24 : 24;
     const aspectRatio = computeAspectRatio(resolution);
-    const features = detectFeatures(prompt, durationSeconds);
+    const lang = String(record['Prompt语言'] || 'EN').toLowerCase();
+    const features = detectFeatures(prompt, durationSec);
     const featuredMeta = featuredMap.get(id);
     const style = record['主分类'];
     const styleInfo = CATEGORY_META[style];
@@ -432,31 +490,41 @@ function main() {
     const retweets = Number(record['转发'] || 0);
     const comments = Number(record['评论'] || 0);
     const engagementScore = likes * 5 + retweets * 10 + Math.round(views / 100);
+    const tags = extractRichTags(prompt, styleInfo.slug, features);
+    const promptSourceType = SOURCE_TYPE_MAP[record['Prompt来源类型']] || 'original_post';
 
     return {
+      schemaVersion: SCHEMA_VERSION,
       id,
       title: record['作品标题'],
       style,
       styleSlug: styleInfo.slug,
-      styleZh: record['画风中文'],
-      tags: String(record['辅助标签'] || '')
-        .split(',')
-        .map((t) => t.trim())
-        .filter(Boolean),
-      language: record['Prompt语言'] || 'EN',
+      lang,
       model: record['模型'] || 'Kling 4.5',
       seoSlug: record['SEO 长尾词'] || `${id}-kling-4-5-prompt`,
+      tags,
       prompt,
-      summaries: featuredMeta ? featuredMeta.summaries : extractAutoSummary(record, features, durationSeconds),
+      summaries: featuredMeta ? featuredMeta.summaries : extractAutoSummary(record, features, durationSec, lang),
       featured: Boolean(featuredMeta),
       featuredRank: featuredMeta ? featuredMeta.rank : null,
+      generation: {
+        mode: features.isStartFrameI2V ? 'image-to-video' : 'text-to-video',
+        durationSec,
+        aspectRatio,
+        resolution,
+        fps,
+        startFrameUrl: null,
+        startFrameNote: features.isStartFrameI2V
+          ? 'Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference.'
+          : 'Pure text-to-video prompt (no start frame reference detected).',
+      },
       author: {
         name: record['作者X账号名字'],
         url: record['作者URL'],
       },
       sourceUrl: record['原帖 URL'],
       promptSourceUrl: record['Prompt来源URL'],
-      promptSourceType: record['Prompt来源类型'],
+      promptSourceType,
       publishedAt: record['原帖发布时间'],
       metrics: {
         likes,
@@ -464,33 +532,32 @@ function main() {
         retweets,
         comments,
         engagementScore,
+        capturedAt: collectedAt,
       },
       media: {
         videoCdnUrl: record['视频CDN地址'] || asset?.videoCdnUrl,
         coverCdnUrl: record['首帧封面CDN地址'] || asset?.coverCdnUrl,
-        durationSeconds,
-        resolution,
-        fps,
-        aspectRatio,
         videoBytes: record['视频压缩后字节'] || asset?.videoBytes || null,
         coverBytes: record['封面压缩后字节'] || asset?.coverBytes || null,
-        localVideoFile: record['视频文件名'],
-        localCoverFile: record['首帧封面文件名'],
         mutedPreview: true,
         extraVideos: extras.map((e) => ({
           item: e.item,
           videoCdnUrl: e.videoCdnUrl,
           coverCdnUrl: e.coverCdnUrl,
-          durationSeconds: Math.round(e.durationSeconds),
+          durationSec: Math.round(e.durationSeconds),
           resolution: e.outputResolution,
           videoBytes: e.videoBytes,
         })),
       },
       features,
+      rights: {
+        promptOwner: 'original_creator',
+        attributionRequired: true,
+        sourceUrl: record['原帖 URL'],
+      },
     };
   });
 
-  // Sort deterministically: featured rank first, then engagement score desc, then newest
   prompts.sort((a, b) => {
     if (a.featured && b.featured) return a.featuredRank - b.featuredRank;
     if (a.featured) return -1;
@@ -501,7 +568,6 @@ function main() {
     return String(b.publishedAt).localeCompare(String(a.publishedAt));
   });
 
-  // Build categories.json ordered by prompt count descending
   const categories = Object.entries(CATEGORY_META)
     .map(([style, meta]) => {
       const items = prompts.filter((p) => p.style === style);
@@ -523,14 +589,16 @@ function main() {
 
   const langCounts = {};
   let longFormCount = 0;
+  let extendedOver45sCount = 0;
   let multiShotCount = 0;
   let startFrameCount = 0;
   let totalVideos = 0;
   const promptLens = [];
 
   for (const p of prompts) {
-    langCounts[p.language] = (langCounts[p.language] || 0) + 1;
+    langCounts[p.lang] = (langCounts[p.lang] || 0) + 1;
     if (p.features.isLongForm) longFormCount++;
+    if (p.features.isExtendedOver45s) extendedOver45sCount++;
     if (p.features.isMultiShot) multiShotCount++;
     if (p.features.isStartFrameI2V) startFrameCount++;
     totalVideos += 1 + (p.media.extraVideos?.length || 0);
@@ -538,65 +606,102 @@ function main() {
   }
   promptLens.sort((a, b) => a - b);
   const medianPromptChars = promptLens[Math.floor(promptLens.length / 2)] || 0;
+  const longFormPct = Number(((longFormCount / prompts.length) * 100).toFixed(1));
 
-  const dataset = {
-    meta: {
-      title: 'Awesome Kling 4.5 Prompts',
-      collectedAt: source.collectedAt || '2026-12-24',
-      generatedAt: new Date().toISOString(),
-      cdnDomain: source.mediaDelivery?.cdnDomain || manifest.delivery?.cdnDomain || 'd13xwf8k0c9y00.cloudfront.net',
-      totalPrompts: prompts.length,
-      featuredCount: prompts.filter((p) => p.featured).length,
-      totalVideos,
-      categoryCount: categories.length,
-      languageCounts: langCounts,
-      longForm40sPlusCount: longFormCount,
-      multiShotCount,
-      startFrameI2VCount: startFrameCount,
-      medianPromptChars,
-    },
-    prompts,
+  const meta = {
+    schemaVersion: SCHEMA_VERSION,
+    title: 'Awesome Kling 4.5 Prompts',
+    collectedAt,
+    cdnDomain: source.mediaDelivery?.cdnDomain || manifest.delivery?.cdnDomain || 'd13xwf8k0c9y00.cloudfront.net',
+    totalPrompts: prompts.length,
+    featuredCount: prompts.filter((p) => p.featured).length,
+    totalVideos,
+    categoryCount: categories.length,
+    languageCounts: langCounts,
+    longForm40sPlusCount: longFormCount,
+    longForm40sPlusPct: longFormPct,
+    extendedOver45sCount,
+    multiShotCount,
+    startFrameI2VCount: startFrameCount,
+    medianPromptChars,
+    engagementFormula: 'likes * 5 + retweets * 10 + round(views / 100)',
   };
 
   fs.mkdirSync(dataDir, { recursive: true });
-  fs.writeFileSync(path.join(dataDir, 'prompts.json'), `${JSON.stringify(dataset, null, 2)}\n`, 'utf8');
+  fs.mkdirSync(perPromptJsonDir, { recursive: true });
+  fs.mkdirSync(perPromptTxtDir, { recursive: true });
+
+  // Clean old split files
+  for (const f of fs.readdirSync(perPromptJsonDir)) {
+    if (f.endsWith('.json')) fs.unlinkSync(path.join(perPromptJsonDir, f));
+  }
+  for (const f of fs.readdirSync(perPromptTxtDir)) {
+    if (f.endsWith('.txt')) fs.unlinkSync(path.join(perPromptTxtDir, f));
+  }
+
+  // 1. Write full master dataset (for batch pipelines & build script)
+  fs.writeFileSync(path.join(dataDir, 'prompts.json'), `${JSON.stringify({ meta, prompts }, null, 2)}\n`, 'utf8');
+
+  // 2. Write categories.json
   fs.writeFileSync(path.join(dataDir, 'categories.json'), `${JSON.stringify(categories, null, 2)}\n`, 'utf8');
 
-  // Create data/featured-videos.json only if it doesn't already exist (preserves user's GitHub attachment URLs!)
-  const featuredVideosPath = path.join(dataDir, 'featured-videos.json');
-  if (!fs.existsSync(featuredVideosPath)) {
-    const featuredVideoSlots = {
-      _instructions:
-        'After pushing this repo to GitHub, drag the 8 local Featured MP4s into any GitHub Issue box to obtain https://github.com/user-attachments/assets/... links, paste them into `githubVideoUrl` below, and run `npm run all` to enable inline GitHub native video players. Alternatively, set `animatedPreviewUrl` to a looping WebP/GIF for scroll autoplay.',
-      entries: Object.fromEntries(
-        FEATURED_CONFIG.map((f) => {
-          const item = prompts.find((p) => p.id === f.id);
-          return [
-            f.id,
-            {
-              title: item?.title || '',
-              style: item?.style || '',
-              localMp4: item?.media.localVideoFile || '',
-              githubVideoUrl: '',
-              animatedPreviewUrl: '',
-            },
-          ];
-        }),
-      ),
-    };
-    fs.writeFileSync(featuredVideosPath, `${JSON.stringify(featuredVideoSlots, null, 2)}\n`, 'utf8');
+  // 3. Write NDJSON streamable dataset (data/prompts.jsonl)
+  const jsonl = prompts.map((p) => JSON.stringify(p)).join('\n') + '\n';
+  fs.writeFileSync(path.join(dataDir, 'prompts.jsonl'), jsonl, 'utf8');
+
+  // 4. Write per-ID JSON & pure verbatim TXT files (zero-truncation single-prompt fetch!)
+  for (const p of prompts) {
+    fs.writeFileSync(path.join(perPromptJsonDir, `${p.id}.json`), `${JSON.stringify(p, null, 2)}\n`, 'utf8');
+    fs.writeFileSync(path.join(perPromptTxtDir, `${p.id}.txt`), `${p.prompt}\n`, 'utf8');
   }
+
+  // 5. Update featured-videos.json cleanly (top 4 auto-playing Animated WebP for fast page load; #5-#8 crisp covers)
+  const featuredVideosPath = path.join(dataDir, 'featured-videos.json');
+  const existingFv = fs.existsSync(featuredVideosPath)
+    ? JSON.parse(fs.readFileSync(featuredVideosPath, 'utf8')).entries || {}
+    : {};
+
+  const featuredEntries = Object.fromEntries(
+    FEATURED_CONFIG.map((f) => {
+      const item = prompts.find((p) => p.id === f.id);
+      const prev = existingFv[f.id] || {};
+      return [
+        f.id,
+        {
+          title: item?.title || '',
+          style: item?.style || '',
+          githubVideoUrl: prev.githubVideoUrl || '',
+          animatedPreviewUrl: f.animatedPreview ? `assets/previews/${f.id}.webp` : '',
+        },
+      ];
+    }),
+  );
+
+  fs.writeFileSync(
+    featuredVideosPath,
+    `${JSON.stringify(
+      {
+        schemaVersion: SCHEMA_VERSION,
+        _note:
+          'Top 4 featured works use lightweight (<500 KB) looping Animated WebP previews for instant auto-play without bloating page weight. Set githubVideoUrl to any GitHub user-attachments MP4 URL to switch an entry to an inline HTML5 player.',
+        entries: featuredEntries,
+      },
+      null,
+      2,
+    )}\n`,
+    'utf8',
+  );
 
   console.log(
     JSON.stringify(
       {
         status: 'ok',
-        totalPrompts: dataset.meta.totalPrompts,
-        featuredCount: dataset.meta.featuredCount,
-        categories: categories.length,
-        totalVideos: dataset.meta.totalVideos,
-        languageCounts: dataset.meta.languageCounts,
-        medianPromptChars,
+        schemaVersion: SCHEMA_VERSION,
+        totalPrompts: meta.totalPrompts,
+        perPromptFilesWritten: prompts.length,
+        longForm40sPlusPct: meta.longForm40sPlusPct,
+        extendedOver45sCount: meta.extendedOver45sCount,
+        languageCounts: meta.languageCounts,
       },
       null,
       2,

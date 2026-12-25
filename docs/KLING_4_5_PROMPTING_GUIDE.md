@@ -1,65 +1,61 @@
 # 🎬 Kling 4.5 Video Prompting Guide
 
-Distilled from **200 verified creator prompts** in this repository (median prompt length: **4,102 characters**, median output duration: **45 seconds**).
+Distilled from **200 source-verified animation prompts** in this repository (median prompt length: **4,102 characters**; **58.5%** run 40–45s+).
 
 ---
 
-## 1. What Makes Kling 4.5 Prompting Different?
+## 1. Key Shifts When Prompting Kling 4.5
 
-Unlike older 5–10 second video models that relied on short keyword salads, **Kling 4.5** behaves like a **virtual animation director**:
+Compared with earlier 5–10 second video models that relied on short tag lists, **Kling 4.5** responds best to **structured director's scripts**:
 
-- **Up to 45s Single-Pass Narrative**: Over **58%** of the verified clips in this gallery run 40–45+ seconds in one generation, holding character identity and spatial continuity across 6–20 cuts.
-- **Up to 16,000-Token Script Comprehension**: You can write structured shot lists (`CUT01 [00:00-00:03]`, `CUT02 [00:03-00:06]`) with explicit framing, camera moves, VFX, and audio beats.
-- **Native Multi-Language Dialogue & SFX**: Spoken dialogue in quotes (`"..."`), ambient atmosphere, foley impacts, and musical shifts can be scripted inline.
-- **480p Draft → 1080p Render Workflow**: Iterate pacing and choreography cheaply at 480p first, then render the final master at 1080p.
-- **Let the UI Handle Format Specs**: Always configure **Duration, Aspect Ratio, and Resolution** in the platform UI (e.g. [Wizstar AI Video Generator](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)) rather than relying solely on text.
+- **Long-Form Narrative Structure**: 117 of 200 archived works (58.5%) run 40–45 seconds or longer, sustaining character identity across 6–20 cuts. *(A small subset of creator clips exceeding 45s reflect extended/multi-clip author edits.)*
+- **Timecoded Shot Lists**: Creators routinely write explicit beat blocks (`CUT01 [00:00-00:03]`, `CUT02 [00:03-00:06]`) specifying framing, camera path, VFX, and transitions.
+- **Native Audio & Dialogue Cues**: Spoken lines in quotes (`"..."`), ambient foley, and musical shifts can be directed inline.
+- **480p Draft → 1080p Render Workflow**: Validate pacing and motion at 480p first, then render the final take at 1080p.
+- **Configure Format in UI**: Set **Duration, Aspect Ratio, and Resolution** in the studio UI (such as [Wizstar AI Video Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)) rather than relying solely on text declarations.
 
 ---
 
-## 2. The Proven 5-Block Script Architecture
-
-Top-performing creator prompts in this gallery follow a remarkably consistent 5-part blueprint:
+## 2. The 5-Block Script Blueprint
 
 ```text
 [1. GLOBAL LOOK & PACING]
-45-second 2D anime sakuga sequence, 24fps, 16:9. Crisp hand-drawn cel linework,
-dramatic warm-vs-cool rim lighting, smear frames on high-speed impacts, no subtitles.
+45-second 2D anime sakuga sequence, 24fps, 16:9. Hand-drawn cel linework,
+warm-vs-cool rim lighting, smear frames on rapid impacts, no subtitles.
 
 [2. CHARACTER & SETTING LOCKS]
-Start frame: preserve the opening character design, outfit, and lighting exactly.
+Start frame: preserve the opening character design, outfit, and lighting.
 Heroine: tied black hair, red scarf, weathered navy coat — identical across every cut.
-Setting: rain-slicked Tokyo shrine rooftop at twilight, swaying paper lanterns.
+Setting: rain-slicked shrine rooftop at dusk, swaying paper lanterns.
 
-[3. TIMECODED SHOT BEATS]
-CUT01 [00:00-00:04] Wide establishing -> rapid push-in to her eyes as rain freezes mid-air.
-CUT02 [00:04-00:10] Low-angle tracking shot as she dashes across tiles; whip pan on impact.
+[3. TIMECODED CUTS]
+CUT01 [00:00-00:04] Wide establishing -> fast push-in to her eyes as rain freezes mid-air.
+CUT02 [00:04-00:10] Low-angle tracking shot across wet tiles; whip pan on blade impact.
 ...
 CUT12 [00:40-00:45] Slow crane pull-back into calm silhouette as embers fade.
 
-[4. AUDIO & DIALOGUE CUES]
-Audio: heavy rain, wooden sandals striking wet stone, crisp blade ring, subtle shamisen swell.
+[4. AUDIO & DIALOGUE]
+Audio: heavy rain, footsteps on wet stone, crisp steel ring, subtle shamisen swell.
 Dialogue (soft whisper): "It ends tonight."
 
-[5. INVARIANTS & NEGATIVE CONSTRAINTS]
+[5. INVARIANTS & CONSTRAINTS]
 Keep exact face and costume across all cuts. No on-screen text, no subtitles, no watermarks.
 ```
 
 ---
 
-## 3. High-Impact Techniques Observed Across 13 Animation Styles
+## 3. High-Leverage Techniques Across 13 Animation Styles
 
-| Technique | Why It Works in Kling 4.5 | Best Example in Gallery |
+| Technique | Why It Works | Reference Entry in Gallery |
 | :--- | :--- | :--- |
-| **Start-Frame I2V Anchoring** | Locks face, line thickness, and color palette before motion begins | `Twilight Exorcist Kunoichi` (2.5D / Hybrid) |
-| **Explicit Cut Boundaries (`CUT01 [00:00-00:03]`)** | Prevents aimless drift during 45s takes and keeps editing snappy | `An Eye for a Hawk` (2D Anime) |
-| **Tactile Material Cues** | Mentioning *cel grain, watercolor bleed, clay fingerprints, woodblock ink* avoids "glossy AI CGI" look | `Flooded Server Cathedral` (Stop-Motion) & `Living Song Dynasty Landscape` (Chinese Ink Wash) |
-| **Camera Choreography Verbs** | Pair shot scale + motion (*whip pan, 360° orbit, rack focus, crash zoom, handheld micro-shake*) | `Fast Break` (Pencil / Sketch) |
-| **Physical Cause-and-Effect** | Specify recoil, dust shockwaves, cloth lag, and water spray after every strike | `Monster Rumble` (2D Anime) |
+| **Start-Frame I2V Anchoring** | Locks face, line thickness, and palette before motion begins | [`Twilight Exorcist Kunoichi`](../categories/2-5d-hybrid.md#p-2131720079981310390) |
+| **Explicit Cut Boundaries** | Prevents drift during 45s takes and keeps pacing crisp | [`An Eye for a Hawk`](../categories/2d-anime-cel.md#p-2133264283098362262) |
+| **Tactile Medium Cues** | Naming *cel grain, dry-brush gouache, raw Xuan paper, ABS plastic* avoids glossy default CGI | [`Living Song Dynasty Landscape`](../categories/chinese-ink-wash.md#p-2133357152974844198) & [`Flooded Server Cathedral`](../categories/stop-motion-puppets.md#p-2134064397677219878) |
+| **Camera Choreography Verbs** | Pair shot scale + motion (*whip pan, 360° orbit, rack focus, crash zoom, handheld shake*) | [`Fast Break`](../categories/pencil-sketch.md#p-2132508645753803132) |
+| **Physical Cause-and-Effect** | Specify recoil, dust rings, cloth lag, and splash trajectories after every impact | [`Duchess Fang Races the Sunrise`](../categories/stylized-3d-cgi.md#p-2133161774132101134) |
 
 ---
 
-## 4. Try These Prompts Directly
-
-Ready to run any prompt from this gallery with a start frame or pure text?
+## 4. Open in Wizstar Studio
 
 👉 **[Open Kling 4.5 in Wizstar AI Video Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**

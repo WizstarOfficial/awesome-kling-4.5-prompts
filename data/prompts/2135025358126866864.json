@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2135025358126866864",
+  "title": "White Robe Sword Cultivator",
+  "style": "Stylized 3D / CGI",
+  "styleSlug": "stylized-3d-cgi",
+  "lang": "zh",
+  "model": "Kling 4.5",
+  "seoSlug": "white-robe-sword-cultivator-kling-4-5-prompt",
+  "tags": [
+    "stylized-3d-cgi",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "dialogue"
+  ],
+  "prompt": "首帧为角色、兵器及场景参考图，立即硬切进入正片。\n\n左上为白衣剑修的面部及三视图，均为同一人。\n右上从左至右分别为铁链魔修、赤袖魔修、巨斧魔修。\n左下为对应兵器，右下为战斗场景。\n\n顶级国漫3DCG电影质感，东方玄幻，雨夜古殿，冷青色月光，写实物理反馈，凌厉的近身搏杀。\n\n0-3秒\n白衣剑修侧脸特写，雨水顺着下颌滴落，瞳孔突然收缩。一条铁链破雨横扫而来，剑修极限后仰，铁链擦着鼻尖掠过，击碎身后的石栏。\n\n3-6秒\n镜头贴地跟随，剑修借势旋身，左手剑鞘重击铁链魔修腹部，魔修身体弓起，双脚离地倒飞，撞碎石灯。\n\n6-9秒\n赤袖魔修从侧面突进，一掌裹挟黑焰轰向剑修。剑修侧身让过掌锋，拔剑出鞘，一道寒光斜掠而过，黑焰被生生劈开，赤袖魔修翻滚摔出。\n\n9-13秒\n巨斧魔修从石阶上凌空跃下，双手抡斧猛劈。剑修沉肩横剑格挡，剑斧相撞瞬间短暂停顿0.2秒，脚下石板呈蛛网状崩裂，积水向四周炸开。剑修拧腰发力，一剑挑飞巨斧。\n\n13-15秒\n长剑归鞘，清脆的金属扣合声响起。巨斧旋转着砸落在剑修身后，雨声重新清晰。\n\n动作快慢交替，发力前有蓄势，击中后有明确的受力反馈。保留兵器碰撞、衣袍破风、碎石落地和雨声。无对白，无字幕，无背景音乐。",
+  "summaries": {
+    "en": "15s Stylized 3D / CGI Kling 4.5 prompt · 5 timed cuts.",
+    "zh": "首帧为角色、兵器及场景参考图，立即硬切进入正片。",
+    "ja": "15s・スタイライズド3D・CGI の Kling 4.5 プロンプト。",
+    "ko": "15s · 스타일라이즈드 3D · CGI Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 15,
+    "aspectRatio": "16:9",
+    "resolution": "848x480",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@TheMeng123",
+    "url": "https://x.com/TheMeng123"
+  },
+  "sourceUrl": "https://x.com/TheMeng123/status/2135025358126866864",
+  "promptSourceUrl": "https://x.com/TheMeng123/status/2135025565250081094",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-21T14:51:26Z",
+  "metrics": {
+    "likes": 1,
+    "views": 190,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 7,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135025358126866864.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135025358126866864.webp",
+    "videoBytes": 1683951,
+    "coverBytes": 40190,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 5,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 515
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/TheMeng123/status/2135025358126866864"
+  }
+}

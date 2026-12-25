@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133532670135013536",
+  "title": "Elemental Duel",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "elemental-duel-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "fantasy-magic"
+  ],
+  "prompt": "A 45 second 2D anime elemental duel in premium sakuga style: sharp line art, cel shading, smooth fluid high frame rate animation, smear frames, speed lines, impact frames. Nonstop, high intensity combat from the first frame to the last, no pauses.\n\nThe camera lives inside the fight like a third fighter: always at eye level and close to them, chasing every move, orbiting the clashes, whipping between the two, rushing in with each strike and shaking with each impact. No aerial or distant shots.\n\nOn a crumbling stone bridge over a canyon in a night storm, a young swordsman wrapped in crackling yellow lightning fights a scarred veteran who commands water, his twin axes trailing spinning streams of water.\n\nIt opens mid clash, inches from their faces, as lightning blade meets water axe in a burst of steam and sparks. The camera whips to follow the swordsman as he flashes from spot to spot as lightning, striking from every angle, while the veteran blocks each hit with walls of water. Over the swordsman's shoulder, water whips slice toward the lens and split the stone railing. He gets trapped in a swirling water sphere, and the camera pushes in tight as he overloads it with lightning and it bursts into steam. \n\nThe veteran pulls a tidal wave up from the canyon, and the camera runs beside the swordsman as he cuts straight through it. They lock blade to axe while the camera circles them, electricity arcing through the water, both bleeding. The bridge breaks and the camera falls with them, tumbling as they keep fighting across falling rocks. For the finish, a low angle on each fighter in turn: the veteran raises a water dragon from the rain, the swordsman calls a lightning bolt down onto his blade. They charge, the camera racing between them, and collide in a blinding blue and gold explosion.\n\nSound: thunder, crackling electricity, rushing water, ringing steel, explosions, intense taiko drums. No dialogue, no text.",
+  "summaries": {
+    "en": "A 45 second 2D anime elemental duel in premium sakuga style: sharp line art, cel shading, smooth fluid high frame rate animation, smear frames, speed li…",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1114x626",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@dewisdom_",
+    "url": "https://x.com/dewisdom_"
+  },
+  "sourceUrl": "https://x.com/dewisdom_/status/2133532670135013536",
+  "promptSourceUrl": "https://x.com/dewisdom_/status/2133532670973948162",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-17T12:00:02Z",
+  "metrics": {
+    "likes": 25,
+    "views": 1343,
+    "retweets": 8,
+    "comments": 14,
+    "engagementScore": 218,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133532670135013536.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133532670135013536.webp",
+    "videoBytes": 4637546,
+    "coverBytes": 185456,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 1937
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/dewisdom_/status/2133532670135013536"
+  }
+}

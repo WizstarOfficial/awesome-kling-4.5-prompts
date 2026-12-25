@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134287326411161969",
+  "title": "Painted Knife Fight",
+  "style": "2.5D / Hybrid",
+  "styleSlug": "2-5d-hybrid",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "painted-knife-fight-kling-4-5-prompt",
+  "tags": [
+    "2-5d-hybrid",
+    "multi-shot",
+    "combat-action",
+    "camera-choreography"
+  ],
+  "prompt": "15-second intense, gritty close-quarters knife fight animation in a stylized 2.5D lineless digital painting aesthetic inspired by unfinished concept art: cartoon-stylized anatomy with angular planes, rough visible brushstrokes for shading, 2.5D cel-shaded lighting, and zero dark outlines along the edges. Raw, grounded physical martial arts action only—no supernatural powers, no glowing effects, no magic sparks.\n\nCHARACTERS:\n1. PROTAGONIST (MC): A tall, lean young East Asian man with sharp angular facial features, a slightly elongated neck, prominent ears, stoic focused dark eyes, and thick sharp eyebrows. He has messy, layered jet-black hair with a loose middle part. He wears an open matte-black denim trucker jacket with silver buttons and chest flap pockets over a plain white crew-neck t-shirt, loose straight-leg charcoal-black trousers, and glossy black leather lace-up shoes. He grips a matte tactical combat knife in a tight reverse grip.\n2. VILLAIN: A tall, athletic young man with warm tan skin, a sharp jawline, thick eyebrows, narrow sharp eyes, a small gold earring in his left ear, and a cocky smirk. He has a messy dark brown mullet—short shaggy bangs across his forehead, buzzed sides, and longer layered hair at the back of his neck. He wears an oversized, boxy muted slate-blue pullover hoodie with a kangaroo pocket (showing a black undershirt hem at the waist), very baggy pleated wide-leg black trousers, and chunky light-grey and white retro sneakers. He wields a utility folding knife with aggressive, fluid slashing motions.\n\nSETTING & LIGHTING:\nA sprawling industrial shipping container port in bright, harsh daytime sunlight. Narrow, dusty concrete corridors flanked by towering, weathered metal cargo containers in muted reds, blues, and rust, with distant cranes visible against a clear sky. Harsh natural shadows and kicked-up dust add grit and depth.\n\nCAMERA & CINEMATOGRAPHY:\nExtremely dynamic, visceral handheld camera work locked roughly 1 meter from the fighters. The camera NEVER stops moving—even when the fighters briefly pause to catch their breath or lock wrists, the camera drifts and circles restlessly. Frequent whip pans, fast 360-degree orbital tracking, sudden jarring close-ups as a blade narrowly misses a fighter's face, and sharp micro-shakes/jolts as if the camera operator is physically bumped and knocked back by elbows, shoulders, and flying dust during the struggle. The camera breathes and accelerates in exact rhythm with every parry, feint, and slash.\n\nACTION PACING (15s):\n- 0–4s: Immediate explosive clash between towering cargo containers. The villain lunges with rapid slashing arcs; the protagonist weaves back, deflecting wrist-to-wrist with brutal knife-control parries. Fast whip pans track the steel.\n- 4–9s: High-speed close-quarters grappling. The protagonist slips inside the villain's guard, trading rapid forearm checks, low kicks, and tight blade thrusts. The camera darts into an extreme close-up as the villain's blade slices inches past the protagonist's cheek, ruffling his black hair.\n- 9–13s: The struggle slams toward the camera—one fighter is shoved into a corrugated steel container with a metallic thud, violently jolting the camera lens as if struck by the impact. They immediately break apart and clash again in a tight orbital shot.\n- 13–15s: A breathless, explosive exchange of three rapid slashes and a sweeping leg feint. Both fighters lock blades inches from each other's chests, panting, eyes locked, while the handheld camera keeps circling tightly through drifting dust.",
+  "summaries": {
+    "en": "15-second intense, gritty close-quarters knife fight animation in a stylized 2.5D lineless digital painting aesthetic inspired by unfinished concept art…",
+    "zh": "15s 2.5D 与混合画风 Kling 4.5 脚本 · 4 段分镜。",
+    "ja": "15s・2.5D・ハイブリッド表現 の Kling 4.5 プロンプト。",
+    "ko": "15s · 2.5D · 하이브리드 스타일 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 15,
+    "aspectRatio": "16:9",
+    "resolution": "848x480",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@Andikur_x",
+    "url": "https://x.com/Andikur_x"
+  },
+  "sourceUrl": "https://x.com/Andikur_x/status/2134287326411161969",
+  "promptSourceUrl": "https://x.com/Andikur_x/status/2134287696222982178",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-19T13:58:46Z",
+  "metrics": {
+    "likes": 13,
+    "views": 800,
+    "retweets": 1,
+    "comments": 6,
+    "engagementScore": 83,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134287326411161969.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134287326411161969.webp",
+    "videoBytes": 1904618,
+    "coverBytes": 34572,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 4,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 3570
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Andikur_x/status/2134287326411161969"
+  }
+}

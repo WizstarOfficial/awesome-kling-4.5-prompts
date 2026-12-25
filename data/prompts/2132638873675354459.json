@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132638873675354459",
+  "title": "Magic Duel at the Flooded Temple",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "magic-duel-at-the-flooded-temple-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues",
+    "fantasy-magic"
+  ],
+  "prompt": "Transform the manga reference into a cinematic, full-color Japanese action anime with expressive frame-by-frame animation, dynamic camera movements, detailed cel shading, dramatic lighting and physically convincing water effects.\nMaintain identical characters throughout. Deep indigo nighttime atmosphere, warm temple lanterns, reflective rainwater and brilliant golden light magic.\n00–09s: Both mages face each other beneath the enormous bell. The white-haired mage adjusts his gloves and smirks. The water mage calmly raises her eyes.\n09–18s: Golden energy concentrates between his fingertips. He launches forward at incredible speed, splitting the flooded courtyard into two enormous walls of water.\n18–27s: The water mage rotates her wrist. A colossal dragon formed entirely from water emerges behind her. The light mage bursts through its jaws in an explosion of suspended droplets.\n27–36s: Extreme slow motion. His fingertips approach the bronze bell without touching it. He smiles confidently. She looks down and smiles.\n36–45s: She gently touches the bell's reflection in the water. A circular ripple expands. Match cut to the real bell vibrating before he can reach it. He falls to his knees in disbelief. She raises one wet finger and smiles.\nCinematic sound effects, rain, electricity, rushing water and one deep temple bell. No dialogue, music, subtitles or text.",
+  "summaries": {
+    "en": "Transform the manga reference into a cinematic, full-color Japanese action anime with expressive frame-by-frame animation, dynamic camera movements, det…",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 5 段分镜。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "9:16",
+    "resolution": "626x1114",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@openart_ai",
+    "url": "https://x.com/openart_ai"
+  },
+  "sourceUrl": "https://x.com/openart_ai/status/2132638873675354459",
+  "promptSourceUrl": "https://x.com/openart_ai/status/2132638875554308120",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T00:48:24Z",
+  "metrics": {
+    "likes": 15,
+    "views": 2715,
+    "retweets": 2,
+    "comments": 2,
+    "engagementScore": 122,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132638873675354459.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132638873675354459.webp",
+    "videoBytes": 4660100,
+    "coverBytes": 187664,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 5,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 1375
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/openart_ai/status/2132638873675354459"
+  }
+}

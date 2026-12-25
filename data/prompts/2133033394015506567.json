@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133033394015506567",
+  "title": "A Decisive Volleyball Play",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "a-decisive-volleyball-play-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "audio-cues",
+    "sakuga",
+    "camera-choreography",
+    "no-music-sfx-only"
+  ],
+  "prompt": "Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid sakuga action, sharp tapered ink, expressive faces with sweat, rich cel shadows, warm sun shafts in dusty air, sparkling varnished maple, teal court perimeter. Original adult male athletes. Petrol teal team with cream diagonal shoulder stripe attacks from LEFT toward RIGHT, opponents in deep wine red beyond the net on RIGHT. One blue and yellow volleyball throughout. No titles, text, logos or overlays.\n\n0–2.3 seconds: Open right in the action, floor-level tracking of teal team's cream-shirt libero sliding forward low, locked forearms just under the descending ball, crisp dig sends it high toward front court; his shoes skid across floor.\n\n2.3–4.2 seconds: Match cut on the ball to side view as tall teal setter plants beneath it, cushions it with spread fingers over forehead and extends hands, setting a perfect high arc toward left pin.\n\n4.2–7.6 seconds: Dynamic lateral tracking shot follows teal outside hitter, close-cropped dark curls, brown skin, single white left arm sleeve. Explosive two-foot takeoff, both arms sweeping up, then right elbow drawn back. Low angle, a brief instant of suspended time at peak, focused eyes tracking ball. Two wine blockers rise across net, spread hands. Hitter rotates shoulder and whips open right palm over ball at full reach, striking past fingertips. Punchy hand-drawn impact frame and sudden acceleration!\n\n7.6–10 seconds: Follow the single streaking ball down inside far sideline beyond a diving wine defender. Ball hits wood hard and rebounds. Cut to hitter landing on bent knees and clenching fist as crowd erupts. Realistic ball arcs between touches, readable silhouettes, net fixed. Audio of gym reverb, squeaking sneakers, distinct ball impacts, momentary hush before spike then roar, no music or dialogue.",
+  "summaries": {
+    "en": "Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-draw…",
+    "zh": "10s 二维动画 / 赛璐璐 Kling 4.5 脚本。",
+    "ja": "10s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "10s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 10,
+    "aspectRatio": "16:9",
+    "resolution": "848x480",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@moelabs_dev",
+    "url": "https://x.com/moelabs_dev"
+  },
+  "sourceUrl": "https://x.com/moelabs_dev/status/2133033394015506567",
+  "promptSourceUrl": "https://x.com/moelabs_dev/status/2133033781493715096",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T02:56:05Z",
+  "metrics": {
+    "likes": 1,
+    "views": 128,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 6,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133033394015506567.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133033394015506567.webp",
+    "videoBytes": 1004584,
+    "coverBytes": 43692,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133033394015506567-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133033394015506567-2.webp",
+        "durationSec": 55,
+        "resolution": "1008x566",
+        "videoBytes": 4591969
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 1,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 1943
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/moelabs_dev/status/2133033394015506567"
+  }
+}

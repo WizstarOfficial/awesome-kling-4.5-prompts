@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133842640332616105",
+  "title": "Doraemon vs Kaguya",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "zh",
+  "model": "Kling 4.5",
+  "seoSlug": "doraemon-vs-kaguya-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "audio-cues",
+    "camera-choreography",
+    "dialogue"
+  ],
+  "prompt": "【主體】\n黃昏的住宅區空地，地上堆著三根灰色水泥管，旁邊是木板圍牆和電線桿，夕陽橘光。\n多拉A夢：藍色圓滾滾的機器貓，白肚皮上有四次元口袋，紅鼻子，脖子戴紅項圈和金鈴鐺，圓手沒有手指。全片同一造型，站在畫左朝右。\n大筒木輝夜：成年女性，極長的白髮垂到地上，頭頂一對白色短角，白眼，額頭有第三隻紅色輪迴眼，穿白色和式長袍，浮在半空。站在畫右朝左。\n全片只有 2 個角色，左右站位不交換。\n\n【風格】\n45 秒，16:9，24fps，4K，日式 2D 賽璐珞電視動畫，線條乾淨，平塗上色，夕陽橘紫色調。多鏡頭硬切，衝擊瞬間 hit-stop 0.1 秒，不用慢動作。\n\n【時間線】\n【0.0–3.0s｜降臨】廣角：輝夜從天空慢慢降到空地上方，白髮飄散。硬切到多拉A夢中景，他眨眨眼，雙手握拳準備迎戰。\n【3.0–6.5s｜白髮纏縛】輝夜一甩頭，白髮變成好幾條長鞭，由右向左射出 → 纏住多拉A夢的腰 → 把他吊離地面。他雙腳亂踢，一臉慌張。\n【6.5–10.0s｜縮小燈】多拉A夢從口袋掏出縮小燈照自己 → 縮成拇指大小，從髮圈裡掉出來。白髮在空中合攏，抓了個空。\n【10.0–13.0s｜任意門】輝夜右掌射出一根白色骨刺（共殺灰骨），由右向左飛向變小的多拉A夢。他掏出粉紅色任意門，跳進去關上 → 骨刺扎進後面的水泥管，管壁碎成灰。\n【13.0–15.0s｜繞背】畫左另一扇任意門打開，多拉A夢恢復原本大小走出來，拍拍肚子。輝夜第三隻眼發光，雙掌浮出黑色光球。\n【15.0–18.5s｜求道玉】輝夜雙手往前推，六顆黑色求道玉由右向左畫弧線飛過來。多拉A夢抽出紅色反彈斗篷一甩 → 光球被彈回畫右，砸在輝夜腳下，炸出淺坑和塵土。\n【18.5–22.5s｜巨拳】輝夜發怒，身後浮出半透明的巨大查克拉拳頭，由上往下砸，鏡頭仰拍。多拉A夢張開時光包袱巾蓋住巨拳 → 掀開後巨拳縮成嬰兒拳頭那麼小，「啵」一聲輕敲在他頭上。\n【22.5–26.5s｜暫停時間錶】輝夜衝過來伸手要抓他。多拉A夢按下暫停時間錶 → 除了他自己，整個畫面定格、變灰，輝夜停在半空。他走過去，在她額頭彈一下，再走回原位。\n【26.5–28.0s｜時間恢復】再按一次錶，顏色恢復 → 額頭那一彈的力道同時生效，輝夜往後翻兩圈摔在地上，頭髮散亂。hit-stop 0.1 秒。\n【28.0–30.0s｜動搖】輝夜臉部特寫：白眼睜大，第三隻眼的光忽明忽暗，嘴角抽動，身體往後退，轉身。\n【30.0–33.0s｜逃跑】輝夜往畫右飛逃，揮手撕開一道黑紫色的次元裂縫，裂縫在畫右天空慢慢張開。\n【33.0–36.5s｜追擊】多拉A夢在頭頂裝上竹蜻蜓追上去，鏡頭由左向右側向跟拍。輝夜回頭甩出兩根骨刺：第一根被他閃過；第二根擦過鈴鐺，「叮」一聲刮出白痕，他在空中晃了一下。\n【36.5–40.0s｜空氣砲】多拉A夢穩住身體，把空氣砲套在右手，瞄準輝夜的背影。砲口聚氣，周圍空氣扭曲成一圈圈的環。\n【40.0–41.0s｜發射】他大喊「ドカン！」→ 透明空氣環由左向右射出 → 在輝夜進入裂縫前打中她的背 → 白髮和長袍被壓扁往前飛。hit-stop 0.1 秒，放射速度線。\n【41.0–43.5s｜打飛】輝夜被轟向夕陽天空，邊旋轉邊縮小。裂縫在她身後「啪」一聲合上。最後她變成天邊一顆閃光的小星星。\n【43.5–45.0s｜收尾】多拉A夢降落在空地上，摘下竹蜻蜓，從口袋拿出銅鑼燒咬一口，滿足地瞇起眼。背景天空還留著那顆星星。\n\n【聲音】\nBGM：開場用輕快管弦樂加日式鼓點，中段轉成滑稽，追逐時變急促，命中後輕快收尾。\n音效：白髮破風聲、縮小燈「嗶咻」、任意門「咔」、骨刺刺進水泥「咚」、光球彈開「鏘」、可愛的敲頭聲「啵」、時間暫停時聲音全部消失、竹蜻蜓旋轉聲、鈴鐺「叮」、空氣砲的「碰」和爆風、星星閃光音、咬銅鑼燒的「啊嗯」。\n台詞：\n0.5s，輝夜（日文，冷淡）：「小さきものよ。」\n22.5s，多拉A夢（日文，得意）：「タンマウォッチ！」\n40.0s，多拉A夢（日文，大喊）：「ドカン！」\n\n【限制】\n1. 全片固定 2 個角色，造型從頭到尾一致，左右站位不交換。\n2. 多拉A夢是沒有手指的圓手，所有道具只能從肚子上的口袋拿出來。\n3. 每個攻擊和道具效果都要看得出從哪裡發出、往哪個方向。輝夜的攻擊都不能真正打中多拉A夢，只有骨刺擦過鈴鐺那一下。\n4. 時間暫停時只有多拉A夢能動。\n5. 場景破壞會一直累積，不會復原。\n6. 不要血、字幕、浮水印。",
+  "summaries": {
+    "en": "45s 2D Anime / Cel Animation Kling 4.5 prompt.",
+    "zh": "【主體】",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1060x600",
+    "fps": 30,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@pound75423",
+    "url": "https://x.com/pound75423"
+  },
+  "sourceUrl": "https://x.com/pound75423/status/2133842640332616105",
+  "promptSourceUrl": "https://x.com/pound75423/status/2133842643897704671",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-18T08:31:44Z",
+  "metrics": {
+    "likes": 9,
+    "views": 812,
+    "retweets": 2,
+    "comments": 1,
+    "engagementScore": 73,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133842640332616105.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133842640332616105.webp",
+    "videoBytes": 4781410,
+    "coverBytes": 188664,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 1856
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/pound75423/status/2133842640332616105"
+  }
+}

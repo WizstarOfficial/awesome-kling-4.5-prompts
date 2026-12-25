@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132268398503772345",
+  "title": "The Yellow Jacket and the Bat",
+  "style": "Cartoon / Flat Animation",
+  "styleSlug": "cartoon-flat",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-yellow-jacket-and-the-bat-kling-4-5-prompt",
+  "tags": [
+    "cartoon-flat",
+    "long-form-45s",
+    "multi-shot",
+    "json-prompt",
+    "audio-cues",
+    "sakuga",
+    "camera-choreography",
+    "dialogue",
+    "sports"
+  ],
+  "prompt": "{\n \"visual_style\": \"Loose sketchy hand-drawn black ink outlines with 100% flat solid color fills, zero shading gradients, extreme fisheye lens distortion, aggressive squash-and-stretch, and stark black-and-white sumi-e ink impact frames\"\n },\n \"characters\": {\n \"mina\": {\n \"role\": \"Protagonist (original Japanese character)\",\n \"appearance\": \"18-year-old Japanese girl with messy chin-length bleached-blonde hair, intense eyes with rough hatched ink shadows under her brow, wearing a simple flat mustard-yellow oversized bomber jacket, flat black track shorts, tall white socks, and chunky red-and-white sneakers\",\n \"initial_weapon\": \"Plain dented aluminum baseball bat\",\n \"transformed_state_after_13s\": \"Yellow jacket snaps open into a wind-whipped flat stark-white and electric-yellow long streetwear coat with jagged flapping hems; aluminum bat stretches and morphs into a bold oversized flat white-and-yellow kinetic bat crackling with rough hand-drawn black-ink lightning bolts (no armor, no gradients, no glossy glow)\"\n },\n \"jiro\": {\n \"role\": \"Rival (original Japanese character)\",\n \"appearance\": \"Tall, lanky Japanese rival with messy jet-black hair and round wire glasses, wearing a simple flat slate-violet tracksuit with white side stripes and plain black sneakers\",\n \"fighting_style\": \"Bare-handed with flat white boxing tape wrapped around his forearms, ripping chunky flat geometric concrete blocks and raw magenta-and-black ink shockwaves straight out of the pool floor\"\n }\n },\n \"world\": {\n \"location\": \"Sun-baked, completely drained Japanese rooftop swimming pool in bright flat summer daylight\",\n \"elements\": \"Flat turquoise-blue painted pool floor with crisp white lane lines, flat pale-grey concrete walls, a simple red iron pool ladder, a chain-link fence around the rim, and a flat chalk-white sky crossed by thin black power lines\",\n \"lighting\": \"Bright flat daylight with zero rain, zero dark shadows, zero 3D reflections, and zero visual clutter\"\n },\n \"shots\": [\n {\n \"time\": \"0-3s\",\n \"scale\": \"Tight medium close-up\",\n \"framing_and_motion\": \"Locked still on Mina crouched inside the drained pool\",\n \"action\": \"Mina grips the dented aluminum bat across her knuckles with rough black ink hatching under her eyes; completely still except hair trembling in a hot summer breeze.\"\n },\n {\n \"time\": \"3-4s\",\n \"scale\": \"Extreme close-up impact cut\",\n \"framing_and_motion\": \"1-second stark pure black-and-white high-contrast hand-drawn ink flash\",\n \"action\": \"Mina's eye snaps wide open with a tiny white pupil.\"\n },\n {\n \"time\": \"4-6s\",\n \"scale\": \"Extreme circular fisheye bird's-eye view\",\n \"framing_and_motion\": \"Looking straight down, warping the drained turquoise swimming pool and white lane lines into a circle\",\n \"action\": \"Mina (mustard yellow, left) and Jiro (slate violet, right) face off across the center lane.\"\n },\n {\n \"time\": \"6-8s\",\n \"scale\": \"Extreme worm's-eye fisheye\",\n \"framing_and_motion\": \"Camera right under Mina's giant foreground red-and-white sneaker\",\n \"action\": \"Mina stomps hard onto the painted turquoise pool floor while her small torso twists violently overhead into a coiled batter's stance.\"\n },\n {\n \"time\": \"8-13s\",\n \"scale\": \"Impact burst to extreme macro squash-and-stretch\",\n \"framing_and_motion\": \"Pure black-and-white sumi-e ink static burst cutting into rapid macro transformation\",\n \"action\": \"Jagged black ink lightning spirals around Mina; extreme macro squash-and-stretch on her grip as the dented aluminum bat stretches and snaps into an oversized flat white-and-yellow kinetic bat, her jacket whipping into the stark-white and yellow flowing coat.\"\n },\n {\n \"time\": \"13-18s\",\n \"scale\": \"Locked-off deadpan flat side-view wide shot\",\n \"framing_and_motion\": \"Static flat side profile across the drained pool\",\n \"action\": \"Jiro (right) punches the floor to launch three chunky flat concrete blocks straight at Mina (left); on the third block Mina's bat multiplies into six overlapping multi-frame smear arcs as she blasts the blocks into flying flat geometric shards while Jiro leans impossibly far backward like rubber to dodge.\"\n },\n {\n \"time\": \"18-23s\",\n \"scale\": \"Ultra-macro to upside-down tumbling camera\",\n \"framing_and_motion\": \"Macro weapon clash, 1-second B&W ink-splatter frame, then wild upside-down tumbling chase\",\n \"action\": \"The aluminum bat bends like rubber against Jiro's taped fist, explodes into a pure black-and-white ink-splatter frame, then the upside-down camera chases Mina vaulting head-first off the curved fisheye chain-link fence.\"\n },\n {\n \"time\": \"23-28s\",\n \"scale\": \"Fisheye top-down view to macro impact squash\",\n \"framing_and_motion\": \"Top-down circular fisheye cutting into extreme ground-level macro\",\n \"action\": \"Both fighters zip across the turquoise lane lines leaving rough hand-drawn yellow and magenta ink trails with tiny white cartoon dust puffs at every footstep; quick cut to a macro close-up of Jiro's taped fist slamming the pool floor, squashing the concrete slab and shockwave ring flat like rubber before snapping back.\"\n },\n {\n \"time\": \"28-34s\",\n \"scale\": \"Continuous 360-degree tight fisheye wrap\",\n \"framing_and_motion\": \"Starts behind Mina's giant foreground sneaker and whips continuously around her twisting torso and swinging arms\",\n \"action\": \"Mina coils her entire body into one monstrous full-power home-run swing as rough black speed lines tear across the edges of the frame.\"\n },\n {\n \"time\": \"34-39s\",\n \"scale\": \"Macro flex to B&W ink slash to warped fisheye follow-through\",\n \"framing_and_motion\": \"Extreme macro on bat flexing, 1-second diagonal B&W sumi-e ink slash, then wide warped fisheye impact\",\n \"action\": \"Mina's swing connects cleanly in warped fisheye perspective, blasting Jiro sliding backward across the entire turquoise pool floor as flat yellow and magenta ink drops burst outward.\"\n },\n {\n \"time\": \"39-41s\",\n \"scale\": \"Quiet low-angle shot\",\n \"framing_and_motion\": \"Locked low shot along the painted white lane line\",\n \"action\": \"A small dented empty soda can rolls slowly across the white lane line and tips over with a tiny hollow metallic clink.\"\n },\n {\n \"time\": \"41-45s\",\n \"scale\": \"Deadpan ultra-wide static shot to upside-down close-up\",\n \"framing_and_motion\": \"Static wide shot of the empty drained rooftop pool (41-43s), then deadpan upside-down close-up (43-45s)\",\n \"action\": \"Jiro sits slumped against the red iron pool ladder on the right adjusting his crooked glasses while Mina lies sprawled flat on her back in the center lane with one sneaker stuck awkwardly up in the air; final 2-second upside-down close-up on Mina's exhausted, panting face with wild messy hair and a tiny relieved smirk.\"\n }\n ],\n \"camera\": {\n \"style\": \"Loose, raw hand-drawn indie Japanese sakuga look with wobbly expressive black ink lines, 100% flat solid color fills, zero soft shading, and zero 3D CGI polish\",\n \"lens_and_motion\": \"Circular fisheye bird's-eye shots warping the pool lanes, giant-sneaker worm's-eye views, macro rubbery squash-and-stretch, upside-down tumbling fence chases, one tight 360-degree body-wrap windup, contrasted against deadpan locked-off flat wide shots\"\n },\n \"audio\": {\n \"dialogue\": \"Zero spoken dialogue; pure rhythmic physical foley and Japanese math-rock groove music\",\n \"timeline\": [\n {\n \"time\": \"0-3s\",\n \"sound\": \"Hot summer silence and faint distant cicadas, with one sharp inhale at 3s on the B&W eye flash\"\n },\n {\n \"time\": \"4-8s\",\n \"sound\": \"Sharp rubber sneaker squeak on dry concrete and heavy foot stomp\"\n },\n {\n \"time\": \"8-39s\",\n \"sound\": \"Tight, funky, high-tempo Japanese math-rock slap-bass, choppy electric guitar, and crisp dry snare groove kicking in on the ink transformation and driving every cut, layered with hollow metallic aluminum-bat PINGS, cracking concrete chunks, sneaker squeaks, and snappy ink-lightning crackles\"\n },\n {\n \"time\": \"39-45s\",\n \"sound\": \"Music cuts dead silent the instant the soda can stops rolling with a hollow clink; only loud Japanese summer cicadas, a light rooftop breeze, and Mina's quiet exhausted panting until the end\"\n }\n ]\n },\n \"constraints\": [\n \"Completely original characters and designs; zero samurai, zero swords, zero medieval armor, zero glossy shading, zero airbrushing, zero gradients, zero 3D lighting, and zero glowing particles.\",\n \"Keep Mina in flat mustard-yellow and white and Jiro in flat slate-violet and black throughout.\",\n \"No text, no subtitles, no logos, and no watermarks anywhere.\"\n ]\n}",
+  "summaries": {
+    "en": "JSON-structured 45-second indie cartoon script pairing loose black ink outlines and 100% flat solid fills with extreme fisheye distortion and stark monochrome impact frames.",
+    "zh": "JSON 结构化 45 秒独立卡通脚本：粗犷黑墨勾线 + 100% 纯色平涂，融合极端鱼眼透视畸变与黑白水墨冲击帧。",
+    "ja": "JSON構造で記述された45秒インディーカートゥーン。ラフな黒線＋完全フラット塗り、極端な魚眼パースと白黒のインパクトフレーム。",
+    "ko": "JSON 구조로 작성된 45초 인디 카툰 프롬프트. 거친 흑선과 100% 플랫 컬러, 극단적인 어안 렌즈 왜곡과 흑백 임팩트 프레임."
+  },
+  "featured": true,
+  "featuredRank": 3,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1114x626",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@IamEmily2050",
+    "url": "https://x.com/IamEmily2050"
+  },
+  "sourceUrl": "https://x.com/IamEmily2050/status/2132268398503772345",
+  "promptSourceUrl": "https://x.com/IamEmily2050/status/2132268398503772345",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-14T00:16:16Z",
+  "metrics": {
+    "likes": 457,
+    "views": 28704,
+    "retweets": 32,
+    "comments": 29,
+    "engagementScore": 2892,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132268398503772345.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132268398503772345.webp",
+    "videoBytes": 4654105,
+    "coverBytes": 182682,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 17,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": true,
+    "hasAudioCue": true,
+    "promptChars": 8420
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/IamEmily2050/status/2132268398503772345"
+  }
+}

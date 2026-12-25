@@ -1,0 +1,546 @@
+Create a 45-second Japanese hand-drawn 2D anime sword combat sequence, 24 fps, 16:9 widescreen, featuring two original swordsmen.
+
+Use all four uploaded reference videos as primary motion references. Carefully study their animation timing, sword rotation, character silhouettes, exaggerated perspective, dynamic camera movement, impact frames, airborne movement, rapid exchanges, and hand-drawn deformation.
+
+Preserve the visual rhythm and expressive movement of the references.
+
+If character reference images are provided, strictly maintain their original character designs, facial features, hairstyles, costumes, body proportions, accessories, colors, and sword designs throughout the entire sequence.
+
+Do not reproduce unrelated characters, logos, subtitles, playback controls, or interface elements from the reference videos.
+
+━━━━━━━━━━━━━━━━━━━━
+VISUAL STYLE
+━━━━━━━━━━━━━━━━━━━━
+
+High-end Japanese theatrical hand-drawn 2D cel animation.
+
+Beautifully controlled flat color shapes.
+Almost completely lineless character rendering.
+Minimal outlines only where necessary for visual clarity.
+Clean, sharp cel shading.
+Almost no gradients.
+Strong separation between illuminated surfaces and shadows.
+Bold graphic silhouettes.
+Deep shadows and brilliant highlights.
+
+Every movement must feel individually drawn by skilled Japanese key animators.
+
+Expressive, dynamic, deliberately uneven animation timing.
+
+The entire sequence must retain the visual qualities of traditional Japanese 2D animation, even during extremely complex camera movements.
+
+No photorealistic rendering.
+No realistic 3D character models.
+No plastic textures.
+No game-like animation.
+No artificial motion interpolation.
+No puppet animation.
+No static image warping.
+
+The environment is a vast ruined stone city at twilight, featuring elevated stone bridges, broken architectural structures, enormous pillars, distant towers, scattered rubble and drifting dust.
+
+Deep indigo shadows, muted violet skies, warm orange light coming through distant windows, cold blue-white reflections across the swords.
+
+Strong backlighting creates beautiful silhouettes.
+
+━━━━━━━━━━━━━━━━━━━━
+ANIMATION PRINCIPLES
+━━━━━━━━━━━━━━━━━━━━
+
+24fps animation timeline.
+
+Primarily animate on twos, selectively using ones during explosive acceleration, sword rotation, rapid perspective changes, impact frames and extreme motion.
+
+Use occasional threes and short held poses during anticipation and moments of tension.
+
+Constantly alternate between:
+
+Anticipation.
+Sudden acceleration.
+Extreme motion.
+Impact.
+Recoil.
+Brief stillness.
+Explosive acceleration again.
+
+Use dramatic spacing between keyframes.
+
+Allow characters to travel enormous distances between consecutive drawings during extremely fast movement.
+
+Use hand-drawn smear frames, stretched silhouettes, multiple exposure drawings, elongated color shapes, distorted perspective, temporary anatomical exaggeration and directional speed lines.
+
+The deformation must exist for only a few frames before immediately returning to a clean, recognizable character drawing.
+
+Hair, clothing, belts, fabric and accessories follow the main movement with delayed secondary animation.
+
+The body moves first.
+The costume follows.
+Loose fabric continues moving after the body stops.
+
+Sword motion must have beautiful, readable, continuous arcs.
+
+The swords remain visually coherent throughout their movement, maintaining their original length, shape, thickness and design.
+
+Directional blade reflections briefly describe the path of each rotation.
+
+Avoid excessive glowing effects that hide the actual animation.
+
+━━━━━━━━━━━━━━━━━━━━
+SEQUENCE 01
+00:00–00:05
+THE FIRST SWORD ROTATION
+━━━━━━━━━━━━━━━━━━━━
+
+Begin with an extreme close-up of the protagonist's face in profile.
+
+A long sword extends horizontally across the screen very close to the character's eyes.
+
+The blade occupies almost the entire width of the frame.
+
+A thin blue-white highlight travels across its surface.
+
+The character remains completely focused.
+
+A few strands of hair move gently.
+
+The background is dark crimson with intense white backlighting, creating a striking graphic silhouette.
+
+Hold the composition briefly.
+
+Suddenly, the sword begins moving.
+
+The blade sweeps across the foreground, momentarily covering the character's face.
+
+The camera pulls backward rapidly and shifts from a side profile into a frontal three-quarter composition.
+
+The sword describes a large circular motion around the character's upper silhouette.
+
+The blade passes above the head, briefly disappears behind the silhouette and reappears dramatically in the foreground.
+
+The entire upper body participates in the movement.
+
+The free arm extends outward, creating a beautiful asymmetrical silhouette.
+
+The coat opens outward with delayed motion.
+
+Use several extremely fast hand-drawn blade smears between clean key poses.
+
+The camera must clearly reveal the complete circular movement.
+
+Finish with a powerful full-body pose.
+
+The sword becomes completely still for a brief moment while the clothing continues moving.
+
+━━━━━━━━━━━━━━━━━━━━
+SEQUENCE 02
+00:05–00:10
+SYNCHRONIZED SWORD FLOURISH
+━━━━━━━━━━━━━━━━━━━━
+
+The camera continues pulling backward.
+
+Reveal a second swordsman standing several meters away.
+
+Both characters are visible in a wide composition.
+
+They begin performing flowing sword flourishes with slightly different timing.
+
+The two swords create intersecting visual curves against the bright background.
+
+One sword appears as a thin horizontal silver line while the other creates a dramatic diagonal crescent.
+
+The characters rotate their entire silhouettes through a series of elegant, exaggerated animation poses.
+
+The blades move in front of their bodies, above their silhouettes and across the opposite side of the frame.
+
+Alternate between wide sweeping circular shapes and compact, extremely fast rotational shapes.
+
+The motion resembles a beautifully choreographed Japanese anime opening sequence.
+
+Show the contrast between the weight of the bodies and the speed of the blades.
+
+The camera performs a restrained, low-angle lateral arc around them.
+
+Keep both characters readable.
+
+Do not allow the camera movement to obscure the sword animation.
+
+For a fraction of a second, the background changes into a monochromatic blue-white landscape, emphasizing their silhouettes.
+
+Return instantly to the ruined city.
+
+Both characters complete their movements.
+
+Their eyes meet.
+
+A brief moment of absolute silence.
+
+━━━━━━━━━━━━━━━━━━━━
+SEQUENCE 03
+00:10–00:15
+EXPLOSIVE ACCELERATION
+━━━━━━━━━━━━━━━━━━━━
+
+Extreme close-up of the protagonist's eye.
+
+The opponent is reflected inside the pupil.
+
+The pupil contracts.
+
+Cut immediately to an extremely low camera position close to the stone ground.
+
+Both characters suddenly disappear from their original positions.
+
+A fraction of a second later, dust erupts from the ground.
+
+Their coats stretch into elongated graphic shapes.
+
+The camera struggles to catch up.
+
+Both characters rush across the ruined bridge at extraordinary speed.
+
+Foreground pillars and broken stone structures violently sweep across the screen.
+
+Use aggressive lateral tracking, dramatic perspective compression and strong foreground parallax.
+
+The camera briefly loses both characters.
+
+A sudden whip pan reveals them already in midair.
+
+Their swords collide at the center of the frame.
+
+One completely white impact frame.
+
+One black frame with sharp white silhouettes.
+
+Immediately return to full color.
+
+Blue-white sparks scatter outward.
+
+The collision produces a visible circular disturbance through the surrounding dust.
+
+The camera is pushed backward by the visual force of the impact.
+
+━━━━━━━━━━━━━━━━━━━━
+SEQUENCE 04
+00:15–00:21
+HIGH-SPEED SWORD EXCHANGE
+━━━━━━━━━━━━━━━━━━━━
+
+An intense uninterrupted exchange of sword clashes begins.
+
+Both characters remain active throughout the scene.
+
+Every collision leads immediately into another movement.
+
+Alternate between large sweeping silhouettes, extremely compact movements, sudden changes of direction and explosive separation.
+
+The swords create rapidly changing diagonal, horizontal and circular graphic shapes.
+
+Each contact is clearly readable.
+
+The blades briefly meet, recoil and separate before the next contact.
+
+Use irregular timing rather than evenly spaced repetitive clashes.
+
+Two extremely fast contacts.
+
+A slightly longer pause.
+
+Three rapid contacts.
+
+A dramatic separation.
+
+Another explosive collision.
+
+The camera follows from a low three-quarter angle, remaining dangerously close to the characters.
+
+A sword suddenly passes directly in front of the camera, filling the entire screen with a white streak.
+
+Use this as a natural transition into an overhead tracking shot.
+
+The two characters move rapidly across the stone pavement.
+
+Small pieces of debris bounce and scatter after each landing.
+
+Their clothing twists outward.
+
+Hair trails behind their sudden changes of direction.
+
+The camera dives back toward ground level between two broken pillars.
+
+Finish with both swords crossing directly in front of the camera.
+
+A shower of sharply drawn blue-white sparks fills the foreground.
+
+━━━━━━━━━━━━━━━━━━━━
+SEQUENCE 05
+00:21–00:27
+AERIAL ROTATION AND EXTREME PERSPECTIVE
+━━━━━━━━━━━━━━━━━━━━
+
+Both characters are thrown apart by the previous collision.
+
+The protagonist rises dramatically into the air.
+
+The camera follows from directly below.
+
+The character rotates through the air, temporarily becoming an exaggerated curved silhouette against the sky.
+
+The sword describes an enormous silver circular arc around the rotating figure.
+
+The coat expands outward like a dark flower.
+
+The camera rises past the character, changing from an extreme low angle into a steep overhead view.
+
+For two or three frames, exaggerate the perspective dramatically.
+
+The foreground hand and sword become enormous.
+
+The torso and legs rapidly diminish into the distance.
+
+The background stretches into abstract painted shapes.
+
+Use a brief sequence of hand-drawn motion smears.
+
+The opponent suddenly enters from outside the frame.
+
+Both characters collide again in midair.
+
+The animation freezes for only two frames at the strongest silhouette.
+
+A burst of white light.
+
+The camera rotates approximately 120 degrees around the airborne collision.
+
+The characters separate violently.
+
+One figure passes extremely close to the camera and briefly fills the screen.
+
+The other becomes a tiny silhouette against the distant city.
+
+The camera accelerates toward the distant figure.
+
+━━━━━━━━━━━━━━━━━━━━
+SEQUENCE 06
+00:27–00:33
+LONG-DISTANCE PURSUIT
+━━━━━━━━━━━━━━━━━━━━
+
+Cut to an extreme wide side view of a massive elevated stone bridge.
+
+Both characters appear very small within the enormous environment.
+
+The camera remains relatively distant.
+
+The characters race across the bridge at extraordinary speed.
+
+Their movements are shown through rapidly changing silhouettes, short white blade reflections, fragments of dust and momentary sparks.
+
+They repeatedly approach each other, collide and separate while continuing to travel across the bridge.
+
+Use the distant horizontal movement from the fourth reference video as the primary inspiration.
+
+The camera begins tracking their movement laterally.
+
+Large foreground pillars repeatedly conceal them for a fraction of a second.
+
+Each time the characters reappear, their poses and relative positions have dramatically changed.
+
+A section of the stone bridge cracks.
+
+Large stone fragments rise briefly before falling.
+
+The characters continue moving through the collapsing environment.
+
+The camera dives beneath the bridge.
+
+Broken stone fragments fall toward the lens.
+
+The camera passes through a gap in the debris and emerges directly beside the characters.
+
+Immediately transition into an extremely close tracking shot.
+
+━━━━━━━━━━━━━━━━━━━━
+SEQUENCE 07
+00:33–00:39
+CLIMACTIC HIGH-SPEED COMBAT
+━━━━━━━━━━━━━━━━━━━━
+
+The most intense section of the entire animation.
+
+The camera is now extremely close to the two characters.
+
+A continuous sequence of rapid sword collisions unfolds across the ruined architecture.
+
+The characters constantly move through changing depth and perspective.
+
+Foreground, middle ground and background exchange positions rapidly.
+
+The camera follows the protagonist from behind, accelerates past the shoulder, briefly overtakes the character and turns to face both figures.
+
+One character suddenly exits the frame.
+
+The camera reacts slightly too late.
+
+A violent whip pan catches the next collision.
+
+Use extremely exaggerated animation poses.
+
+Strongly curved body silhouettes.
+
+Elongated limbs for individual transitional drawings.
+
+Blade shapes stretched into broad white crescents.
+
+Multiple translucent hand-drawn afterimages lasting only one or two frames.
+
+Fragments of the environment rotate through the foreground.
+
+Every collision creates a distinct visual rhythm.
+
+Suddenly remove almost all background detail.
+
+The entire scene becomes black.
+
+Only the two characters, narrow white rim lights, silver sword arcs and brilliant sparks remain visible.
+
+Several extremely fast exchanges occur inside this abstract black space.
+
+Return abruptly to the fully painted environment.
+
+Both characters land on opposite sides of the ruined courtyard.
+
+Dust continues moving between them.
+
+A short moment of complete stillness.
+
+━━━━━━━━━━━━━━━━━━━━
+SEQUENCE 08
+00:39–00:45
+FINAL ROTATION AND LAST COLLISION
+━━━━━━━━━━━━━━━━━━━━
+
+Return to the visual composition of the opening shot.
+
+Extreme close-up of the protagonist's face.
+
+The sword once again appears horizontally beside the eyes.
+
+The character exhales.
+
+The eyes become sharply focused.
+
+A single strand of hair crosses the face.
+
+The camera pulls backward.
+
+The protagonist performs one final beautiful sword rotation.
+
+This movement is visually larger, faster and more expressive than the opening flourish.
+
+The sword creates a complete circular graphic shape around the character.
+
+The coat and hair follow with a strong delay.
+
+The opponent simultaneously begins moving.
+
+Both characters accelerate.
+
+The camera follows from an extremely low angle.
+
+The stone ground stretches toward the horizon.
+
+Both figures suddenly become elongated streaks of contrasting colors.
+
+Instantly cut to an extreme wide side view.
+
+Their silhouettes cross at the center of the screen.
+
+A single brilliant horizontal line appears.
+
+One pure white frame.
+
+One inverted black-and-white impact drawing.
+
+Complete silence.
+
+Both characters appear motionless on opposite sides of the courtyard, facing away from each other.
+
+Their swords remain completely still.
+
+Their hair and clothing continue moving.
+
+Dust slowly passes between them.
+
+Small fragments of stone fall to the ground.
+
+The camera slowly pulls backward.
+
+The final reflection travels across the protagonist's sword.
+
+Cut abruptly to black at exactly 45 seconds.
+
+Do not reveal a clear winner.
+
+Leave the result unresolved.
+
+━━━━━━━━━━━━━━━━━━━━
+CAMERA DIRECTION
+━━━━━━━━━━━━━━━━━━━━
+
+Dynamic hand-drawn Japanese anime action cinematography.
+
+Aggressive pursuit camera.
+Delayed camera reaction.
+Rapid acceleration and deceleration.
+Sudden character frame-outs.
+Whip pans motivated by character movement.
+Extreme low-angle shots.
+Steep overhead shots.
+Dramatic foreshortening.
+Rapid transitions between extreme close-ups and extreme wide shots.
+Foreground objects passing close to the lens.
+Selective orbital movement.
+Strong depth changes.
+Sudden perspective exaggeration.
+
+The camera must feel physically overwhelmed by the speed of the characters.
+
+Keep the camera relatively stable during important sword flourishes so the audience can appreciate their complete movement.
+
+Avoid continuous camera rotation.
+
+Avoid constant random camera shaking.
+
+The characters must generate the movement.
+
+The camera reacts to them.
+
+━━━━━━━━━━━━━━━━━━━━
+SOUND DESIGN
+━━━━━━━━━━━━━━━━━━━━
+
+No dialogue.
+No narration.
+No background music.
+
+Sharp metallic sword sounds.
+Different pitches for individual blade contacts.
+Fast air displacement sounds.
+Clothing movement.
+Footsteps.
+Heavy breathing.
+Stone fragments.
+Deep impact sounds.
+Distant environmental echoes.
+
+Use abrupt silence immediately before major collisions.
+
+Allow individual sounds to extend briefly beyond their corresponding visual movements.
+
+━━━━━━━━━━━━━━━━━━━━
+NEGATIVE PROMPT
+━━━━━━━━━━━━━━━━━━━━
+
+3D CGI, photorealism, realistic game graphics, plastic skin, glossy 3D surfaces, thick outlines, excessive gradients, motion capture appearance, stiff animation, robotic movement, evenly interpolated animation, floating characters, sliding feet, static character poses, still image animation, slow repetitive sword movement, endless spinning, constant slow motion, excessive motion blur, random camera movement, excessive camera shake, continuous 360-degree camera rotation, incoherent sword trajectories, disconnected hands, changing sword length, bending swords, disappearing swords, duplicated weapons, extra limbs, extra fingers, incorrect anatomy, inconsistent costumes, changing faces, character duplication, excessive magical effects, unnecessary explosions, gore, blood splatter, subtitles, text, logos, watermarks, playback controls.

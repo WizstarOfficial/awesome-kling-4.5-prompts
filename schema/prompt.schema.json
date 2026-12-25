@@ -1,0 +1,117 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/schema/prompt.schema.json",
+  "title": "Kling 4.5 Prompt Entry",
+  "description": "Schema for individual prompt records stored under data/prompts/{id}.json",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "title",
+    "style",
+    "styleSlug",
+    "lang",
+    "model",
+    "prompt",
+    "summaries",
+    "generation",
+    "author",
+    "sourceUrl",
+    "publishedAt",
+    "media",
+    "rights"
+  ],
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0.0" },
+    "id": { "type": "string", "pattern": "^[0-9]+$" },
+    "title": { "type": "string", "minLength": 1 },
+    "style": { "type": "string" },
+    "styleSlug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "lang": { "type": "string", "enum": ["en", "zh", "ja", "ko"] },
+    "model": { "type": "string" },
+    "seoSlug": { "type": "string" },
+    "tags": { "type": "array", "items": { "type": "string" } },
+    "prompt": { "type": "string", "minLength": 1 },
+    "summaries": {
+      "type": "object",
+      "required": ["en", "zh"],
+      "properties": {
+        "en": { "type": "string" },
+        "zh": { "type": "string" },
+        "ja": { "type": "string" },
+        "ko": { "type": "string" }
+      }
+    },
+    "featured": { "type": "boolean" },
+    "featuredRank": { "type": ["integer", "null"] },
+    "generation": {
+      "type": "object",
+      "required": ["mode", "durationSec", "aspectRatio", "resolution", "fps", "startFrameUrl"],
+      "properties": {
+        "mode": { "type": "string", "enum": ["image-to-video", "text-to-video"] },
+        "durationSec": { "type": ["integer", "null"] },
+        "aspectRatio": { "type": "string" },
+        "resolution": { "type": ["string", "null"] },
+        "fps": { "type": "integer" },
+        "startFrameUrl": { "type": ["string", "null"] },
+        "startFrameNote": { "type": "string" }
+      }
+    },
+    "author": {
+      "type": "object",
+      "required": ["name", "url"],
+      "properties": {
+        "name": { "type": "string" },
+        "url": { "type": "string", "format": "uri" }
+      }
+    },
+    "sourceUrl": { "type": "string", "format": "uri" },
+    "promptSourceUrl": { "type": "string", "format": "uri" },
+    "promptSourceType": { "type": "string", "enum": ["original_post", "author_reply", "post_and_reply"] },
+    "publishedAt": { "type": "string" },
+    "metrics": {
+      "type": "object",
+      "properties": {
+        "likes": { "type": "integer" },
+        "views": { "type": "integer" },
+        "retweets": { "type": "integer" },
+        "comments": { "type": "integer" },
+        "engagementScore": { "type": "integer" },
+        "capturedAt": { "type": "string" }
+      }
+    },
+    "media": {
+      "type": "object",
+      "required": ["videoCdnUrl", "coverCdnUrl", "mutedPreview"],
+      "properties": {
+        "videoCdnUrl": { "type": "string", "format": "uri" },
+        "coverCdnUrl": { "type": "string", "format": "uri" },
+        "videoBytes": { "type": ["integer", "null"] },
+        "coverBytes": { "type": ["integer", "null"] },
+        "mutedPreview": { "type": "boolean" }
+      }
+    },
+    "features": {
+      "type": "object",
+      "properties": {
+        "isLongForm": { "type": "boolean" },
+        "isExtendedOver45s": { "type": "boolean" },
+        "isMultiShot": { "type": "boolean" },
+        "cutCount": { "type": "integer" },
+        "isStartFrameI2V": { "type": "boolean" },
+        "isJsonPrompt": { "type": "boolean" },
+        "hasAudioCue": { "type": "boolean" },
+        "promptChars": { "type": "integer" }
+      }
+    },
+    "rights": {
+      "type": "object",
+      "required": ["promptOwner", "attributionRequired", "sourceUrl"],
+      "properties": {
+        "promptOwner": { "type": "string", "const": "original_creator" },
+        "attributionRequired": { "type": "boolean", "const": true },
+        "sourceUrl": { "type": "string", "format": "uri" }
+      }
+    }
+  }
+}

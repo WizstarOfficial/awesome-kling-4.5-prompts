@@ -1,41 +1,58 @@
+<a id="top"></a>
 <p>
-  <a href="../README.md"><b>← Back to Main Gallery</b></a> ·
+  <a href="../README.md"><b>← English README</b></a> ·
   <a href="../README_zh.md">简体中文</a> ·
   <a href="../README_ja.md">日本語</a> ·
   <a href="../README_ko.md">한국어</a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Try Kling 4.5 on Wizstar →</b></a>
+  <a href="../llms.txt">🤖 llms.txt</a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open Kling 4.5 Studio →</b></a>
 </p>
 
 # 🧱 Stop-Motion / Puppets (定格与玩偶动画)
 
 > Tactile brickfilms, claymation textures, miniature diorama lighting, and handcrafted stop-motion cadence.
 >
-> 积木定格、黏土指痕、微缩布景布光与手工逐帧抽帧节奏。
+> 积木定格、黏土质感、微缩布景布光与手工逐帧抽帧节奏。
 
-![Count](https://img.shields.io/badge/Prompts-6-6366f1) ![Range](https://img.shields.io/badge/Showing-1--6-10b981) [![Try on Wizstar](https://img.shields.io/badge/%E2%9A%A1-Try%20Kling%204.5%20on%20Wizstar-f59e0b)](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)
+**Total:** `6` prompts · **Showing:** `#1–#6` · **Style Slug:** `stop-motion-puppets`
+
+### 🧭 Quick Index
+
+| # | Title | Lang | Duration | Mode | Raw |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 1 | [Flooded Server Cathedral](#p-2134064397677219878) | `EN` | 48s | I2V | [.txt](../prompts/2134064397677219878.txt) |
+| 2 | [Brickstreet Burn](#p-2134273613725667623) | `EN` | 45s | T2V | [.txt](../prompts/2134273613725667623.txt) |
+| 3 | [The Hollow Drop](#p-2132817039484235870) | `EN` | 45s | I2V | [.txt](../prompts/2132817039484235870.txt) |
+| 4 | [The Stolen Pizza](#p-2132520055258902958) | `EN` | 45s | T2V | [.txt](../prompts/2132520055258902958.txt) |
+| 5 | [Felt and Brass Miniatures](#p-2133142088019566858) | `ZH` | 45s | T2V | [.txt](../prompts/2133142088019566858.txt) |
+| 6 | [A Porter on the Pier](#p-2132856256323076269) | `ZH` | 45s | I2V | [.txt](../prompts/2132856256323076269.txt) |
 
 ---
 
-### No. 1: Flooded Server Cathedral
+<a id="p-2134064397677219878"></a>
+### 1. Flooded Server Cathedral
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Stop--Motion%20%2F%20Puppets-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2048s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2018%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899) ![Featured](https://img.shields.io/badge/%E2%AD%90-Featured-eab308)
+`EN` · `Stop-Motion / Puppets` · `48s (extended)` · `16:9` · `18 cuts` · `I2V Start Frame` · `10,961 chars`
 
-> 48-second Matrix-graded brickfilm stop-motion horror-action ("BRICK PROTOCOL") locking glossy ABS plastic minifigure proportions, translucent red brick VFX, and mechanical stop-motion cadence.
+> Green-black graded brickfilm stop-motion horror-action ("BRICK PROTOCOL") locking glossy ABS plastic minifigure proportions, translucent red brick VFX, and mechanical stop-motion cadence (48s).
+>
+> 绿黑色调积木定格恐怖动作短片（BRICK PROTOCOL）：死锁亮面 ABS 塑料人仔比例、半透红砖特效与逐帧定格机械感（原帖成片 48s）。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134064397677219878.mp4" title="Click cover to open MP4 preview">
-    <img src="../assets/previews/2134064397677219878.webp" width="700" alt="Flooded Server Cathedral — Auto-playing Highlight Preview" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134064397677219878.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134064397677219878.webp" width="700" alt="Flooded Server Cathedral — Green-black graded brickfilm stop-motion horror-action (&quot;BRICK PROTOCOL&quot;) locking glossy ABS plastic minifigure proportions, translucent red brick VFX, and mechanical stop-motion cadence (48s)." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134064397677219878.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134064397677219878.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2134064397677219878.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134064397677219878.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/abulu8/status/2134064397677219878"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (18 timed beats · 10,961 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (18 cuts · 10,961 chars — or open <a href="../prompts/2134064397677219878.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 FLOODED SERVER CATHEDRAL — BRICK PROTOCOL
@@ -146,30 +163,34 @@ No music. Ambience: constant low server hum, dripping water, faint electrical cr
 
 </details>
 
-- **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 48s / `1032x580` / 479000000fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 178 · 👁️ 20.2K
+- **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 48s / `1032x580` / 479000000fps · **Published (UTC):** 2026-12-18 · ❤️ 178 · 👁️ 20.2K · [↑ Top](#top)
 
 ---
 
-### No. 2: Brickstreet Burn
+<a id="p-2134273613725667623"></a>
+### 2. Brickstreet Burn
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Stop--Motion%20%2F%20Puppets-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2015%20Beats-f59e0b)
+`EN` · `Stop-Motion / Puppets` · `45s` · `16:9` · `15 cuts` · `Text-to-Video` · `10,987 chars`
 
 > BRICKSTREET BURN
+>
+> 45s 定格与玩偶动画 Kling 4.5 脚本 · 15 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134273613725667623.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134273613725667623.webp" width="600" alt="Brickstreet Burn" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134273613725667623.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134273613725667623.webp" width="600" alt="Brickstreet Burn — BRICKSTREET BURN" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134273613725667623.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134273613725667623.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2134273613725667623.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134273613725667623.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/abulu8/status/2134273613725667623"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (15 timed beats · 10,987 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (15 cuts · 10,987 chars — or open <a href="../prompts/2134273613725667623.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 BRICKSTREET BURN
@@ -270,30 +291,34 @@ No music. Ambience: roaring fire, crumbling brick, distant sirens that never arr
 
 </details>
 
-- **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 45s / `1060x596` / 1364000000fps · **Published:** Dec 19, 2026 · **Original Post:** ❤️ 140 · 👁️ 14.3K
+- **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 45s / `1060x596` / 1364000000fps · **Published (UTC):** 2026-12-19 · ❤️ 140 · 👁️ 14.3K · [↑ Top](#top)
 
 ---
 
-### No. 3: The Hollow Drop
+<a id="p-2132817039484235870"></a>
+### 3. The Hollow Drop
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Stop--Motion%20%2F%20Puppets-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2018%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Stop-Motion / Puppets` · `45s` · `16:9` · `18 cuts` · `I2V Start Frame` · `9,912 chars`
 
 > 1. CHARACTER REFERENCE LOCK
+>
+> 45s 定格与玩偶动画 Kling 4.5 脚本 · 18 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132817039484235870.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132817039484235870.webp" width="600" alt="The Hollow Drop" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132817039484235870.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132817039484235870.webp" width="600" alt="The Hollow Drop — 1. CHARACTER REFERENCE LOCK" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132817039484235870.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132817039484235870.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2132817039484235870.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132817039484235870.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/abulu8/status/2132817039484235870"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (18 timed beats · 9,912 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (18 cuts · 9,912 chars — or open <a href="../prompts/2132817039484235870.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Title: THE HOLLOW DROP
@@ -405,30 +430,34 @@ SFX: roar of collapse fading into wind.
 
 </details>
 
-- **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 45s / `1058x600` / 1355000000fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 121 · 👁️ 9,015
+- **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 45s / `1058x600` / 1355000000fps · **Published (UTC):** 2026-12-15 · ❤️ 121 · 👁️ 9,015 · [↑ Top](#top)
 
 ---
 
-### No. 4: The Stolen Pizza
+<a id="p-2132520055258902958"></a>
+### 4. The Stolen Pizza
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Stop--Motion%20%2F%20Puppets-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%208%20Beats-f59e0b)
+`EN` · `Stop-Motion / Puppets` · `45s` · `16:9` · `8 cuts` · `Text-to-Video` · `4,448 chars`
 
-> Create an EXACTLY 45-second cinematic, high-end stop-motion claymation dark comedy titled “THE MISSING PIZZA,” inspired by the intense desert crime-thriller atmos…
+> Create an EXACTLY 45-second cinematic, high-end stop-motion claymation dark comedy titled “THE MISSING PIZZA,” inspired by the intense desert crime-thri…
+>
+> 45s 定格与玩偶动画 Kling 4.5 脚本 · 8 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132520055258902958.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132520055258902958.webp" width="600" alt="The Stolen Pizza" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132520055258902958.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132520055258902958.webp" width="600" alt="The Stolen Pizza — Create an EXACTLY 45-second cinematic, high-end stop-motion claymation dark comedy titled “THE MISSING PIZZA,” inspired by the intense desert crime-thri…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132520055258902958.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132520055258902958.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2132520055258902958.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132520055258902958.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/Diplomeme/status/2132520055258902958"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (8 timed beats · 4,448 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 4,448 chars — or open <a href="../prompts/2132520055258902958.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Create an EXACTLY 45-second cinematic, high-end stop-motion claymation dark comedy titled “THE MISSING PIZZA,” inspired by the intense desert crime-thriller atmosphere of Breaking Bad. Vertical 9:16 composition, designed for viral YouTube Shorts, TikTok and Instagram Reels.
@@ -481,32 +510,36 @@ OUTPUT: Exactly 45 seconds, 4K, vertical 9:16, premium theatrical stop-motion qu
 
 </details>
 
-- **Author:** [@Diplomeme](https://x.com/Diplomeme) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 14, 2026 · **Original Post:** ❤️ 21 · 👁️ 1,822
+- **Author:** [@Diplomeme](https://x.com/Diplomeme) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-14 · ❤️ 21 · 👁️ 1,822 · [↑ Top](#top)
 
 ---
 
-### No. 5: Felt and Brass Miniatures
+<a id="p-2133142088019566858"></a>
+### 5. Felt and Brass Miniatures
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Stop--Motion%20%2F%20Puppets-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%204%20Beats-f59e0b)
+`ZH` · `Stop-Motion / Puppets` · `45s` · `16:9` · `4 cuts` · `Text-to-Video` · `1,694 chars`
 
-> 45s Stop-Motion / Puppets Kling 4.5 video prompt · 4+ timed beats.
+> 45s Stop-Motion / Puppets Kling 4.5 prompt · 4 timed cuts.
+>
+> 【核心设定与规格】
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133142088019566858.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133142088019566858.webp" width="600" alt="Felt and Brass Miniatures" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133142088019566858.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133142088019566858.webp" width="600" alt="Felt and Brass Miniatures — 45s Stop-Motion / Puppets Kling 4.5 prompt · 4 timed cuts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133142088019566858.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133142088019566858.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133142088019566858.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133142088019566858.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/liyue_ai/status/2133142088019566858"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (67s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133142088019566858-2.mp4)</sub></p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (4 timed beats · 1,694 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 1,694 chars — or open <a href="../prompts/2133142088019566858.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 【核心设定与规格】
@@ -535,30 +568,34 @@ OUTPUT: Exactly 45 seconds, 4K, vertical 9:16, premium theatrical stop-motion qu
 
 </details>
 
-- **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 45s / `1060x602` / 30fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 13 · 👁️ 4,020
+- **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 45s / `1060x602` / 30fps · **Published (UTC):** 2026-12-16 · ❤️ 13 · 👁️ 4,020 · [↑ Top](#top)
 
 ---
 
-### No. 6: A Porter on the Pier
+<a id="p-2132856256323076269"></a>
+### 6. A Porter on the Pier
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Stop--Motion%20%2F%20Puppets-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%206%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`ZH` · `Stop-Motion / Puppets` · `45s` · `16:9` · `6 cuts` · `I2V Start Frame` · `653 chars`
 
-> 45s Stop-Motion / Puppets Kling 4.5 video prompt · 6+ timed beats.
+> 45s Stop-Motion / Puppets Kling 4.5 prompt · 6 timed cuts.
+>
+> 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132856256323076269.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132856256323076269.webp" width="600" alt="A Porter on the Pier" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132856256323076269.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132856256323076269.webp" width="600" alt="A Porter on the Pier — 45s Stop-Motion / Puppets Kling 4.5 prompt · 6 timed cuts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132856256323076269.mp4"><b>▶️ Watch MP4 (4.6 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132856256323076269.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
+  <a href="../prompts/2132856256323076269.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132856256323076269.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/Adam38363368936/status/2132856256323076269"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (6 timed beats · 653 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 653 chars — or open <a href="../prompts/2132856256323076269.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。
@@ -576,12 +613,12 @@ OUTPUT: Exactly 45 seconds, 4K, vertical 9:16, premium theatrical stop-motion qu
 
 </details>
 
-- **Author:** [@Adam38363368936](https://x.com/Adam38363368936) · **Specs:** 45s / `1060x602` / 30fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 6 · 👁️ 825
+- **Author:** [@Adam38363368936](https://x.com/Adam38363368936) · **Specs:** 45s / `1060x602` / 30fps · **Published (UTC):** 2026-12-15 · ❤️ 6 · 👁️ 825 · [↑ Top](#top)
 
 ---
 
 <div align="center">
 
-**[← Back to Main Gallery](../README.md)** • **[⚡ Generate on Wizstar Kling 4.5](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
+**[↑ Back to Top](#top)** • **[← English README](../README.md)** • **[简体中文](../README_zh.md)** • **[日本語](../README_ja.md)** • **[한국어](../README_ko.md)** • **[⚡ Open Wizstar Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
 
 </div>

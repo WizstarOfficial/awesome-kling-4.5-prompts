@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2135862737435795870",
+  "title": "The Hermit and the Lantern",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-hermit-and-the-lantern-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "combat-action"
+  ],
+  "prompt": "Modern anime, but slow and meditative this time: long held shots, a camera that barely moves, soft painterly backgrounds. Blue night, falling snow, a single warm point of lantern light in an endless dark. Almost no words. The only sounds are wind, crunching snow and breathing.\n\nStory.\n\nThe card turns over on the reading table: IX, the Hermit. The camera dives into it.\n\nThe Magician climbs a snowy mountain at night with nine cards in his fan. He is tired, but proud. He has beaten the Chariot, and he has even tamed Strength.\n\nFar above, on the peak, stands an old man in a long grey cloak, leaning on a wooden staff. Every detail of his card is there. He holds a lantern up high, and inside it glows a six-pointed star. He is completely alone.\n\nThe Magician calls out to him. The Hermit does not answer. He turns and walks away, slowly, up into the snow.\n\nThe Magician follows. He tries to light the way with fire, but the snow puts it out. He tries to cut a path with his sword, but the wind fills it again behind him. He tries to make the mountain carry him, but the mountain does not listen. All his tools fall silent here. The Hermit walks slowly, step by step, and still he is always ahead. Days and nights pass in the snow.\n\nAt last the Magician falls. He sits alone in the dark. The wind has covered his tracks, and he no longer knows where he came from or where he is going. For the first time on his whole journey, he has nothing to fight.\n\nThen a warm light appears beside him. The Hermit is standing over him, holding the lantern low. He was never running away. He was leading.\n\nIn the light of the lantern the Magician sees something he never noticed before: the cards in his fan. The Priestess, the Empress, the Lovers, the Chariot. He looks at them for a long time and silently asks himself the question he never asked: why is he collecting them at all?\n\nThe Hermit gives no answer. He only hands him the lantern. Then he steps into the blank card as quietly as snow settles. The Magician rises and walks on alone through the dark, now with the light in his own hand.\n\nThe action freezes into the painted card. At the top, IX. At the bottom, \"THE HERMIT\".\n\nIn the Tarot, the Hermit is solitude, reflection and inner light. Some answers can only be found when you stop and look within.",
+  "summaries": {
+    "en": "Modern anime, but slow and meditative this time: long held shots, a camera that barely moves, soft painterly backgrounds. Blue night, falling snow, a si…",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "848x480",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2135862737435795870",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2135862838392750544",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-23T22:18:53Z",
+  "metrics": {
+    "likes": 0,
+    "views": 30,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 0,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135862737435795870.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135862737435795870.webp",
+    "videoBytes": 1680854,
+    "coverBytes": 30656,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 2302
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2135862737435795870"
+  }
+}

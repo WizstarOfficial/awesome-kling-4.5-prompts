@@ -1,9 +1,11 @@
+<a id="top"></a>
 <p>
-  <a href="../README.md"><b>← Back to Main Gallery</b></a> ·
+  <a href="../README.md"><b>← English README</b></a> ·
   <a href="../README_zh.md">简体中文</a> ·
   <a href="../README_ja.md">日本語</a> ·
   <a href="../README_ko.md">한국어</a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Try Kling 4.5 on Wizstar →</b></a>
+  <a href="../llms.txt">🤖 llms.txt</a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open Kling 4.5 Studio →</b></a>
 </p>
 
 # 📖 Manga / Graphic Novel (漫画与木刻版画)
@@ -12,30 +14,46 @@
 >
 > 黑白网点、木刻刀法、高反差硬派漫画分格与强烈视觉冲击。
 
-![Count](https://img.shields.io/badge/Prompts-7-6366f1) ![Range](https://img.shields.io/badge/Showing-1--7-10b981) [![Try on Wizstar](https://img.shields.io/badge/%E2%9A%A1-Try%20Kling%204.5%20on%20Wizstar-f59e0b)](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)
+**Total:** `7` prompts · **Showing:** `#1–#7` · **Style Slug:** `manga-graphic-novel`
+
+### 🧭 Quick Index
+
+| # | Title | Lang | Duration | Mode | Raw |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 1 | [Moonlight Woodblock Duel](#p-2132761462506663976) | `ZH` | 45s | I2V | [.txt](../prompts/2132761462506663976.txt) |
+| 2 | [Inside the Octagon](#p-2132747960882807076) | `ZH` | 45s | I2V | [.txt](../prompts/2132747960882807076.txt) |
+| 3 | [Out of Ink](#p-2133342568356433974) | `EN` | 30s | T2V | [.txt](../prompts/2133342568356433974.txt) |
+| 4 | [A City in the Groove](#p-2132764677231038733) | `ZH` | 45s | I2V | [.txt](../prompts/2132764677231038733.txt) |
+| 5 | [Under a Sulfur Sky](#p-2133187686122799361) | `EN` | 45s | T2V | [.txt](../prompts/2133187686122799361.txt) |
+| 6 | [Lightning in the City Plaza](#p-2135932980594110950) | `ZH` | 45s | I2V | [.txt](../prompts/2135932980594110950.txt) |
+| 7 | [A Leak Between Comic Panels](#p-2133202525713310067) | `EN` | 45s | I2V | [.txt](../prompts/2133202525713310067.txt) |
 
 ---
 
-### No. 1: Moonlight Woodblock Duel
+<a id="p-2132761462506663976"></a>
+### 1. Moonlight Woodblock Duel
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Manga%20%2F%20Graphic%20Novel-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%209%3A16-475569) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`ZH` · `Manga / Graphic Novel` · `45s` · `9:16` · `I2V Start Frame` · `1,582 chars`
 
-> 45s Manga / Graphic Novel Kling 4.5 video prompt.
+> 45s Manga / Graphic Novel Kling 4.5 prompt.
+>
+> 45秒竖屏手绘剑戟动画电影，一段完整的月夜传说。第一张原画直接起动，最后一张原画在运动中收束。首尾之间用有力的动作匹配硬切，变化机位，展现真正逐帧绘制的全身动作和体积转面。开场已经在交锋，浪人两次冲散九尾，九尾两次从水月中复生。浪人终于看见，妖祟藏在水中月亮里的金面。一线破月，金面坠地，白狐自由。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132761462506663976.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132761462506663976.webp" width="600" alt="Moonlight Woodblock Duel" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132761462506663976.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132761462506663976.webp" width="600" alt="Moonlight Woodblock Duel — 45s Manga / Graphic Novel Kling 4.5 prompt." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132761462506663976.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132761462506663976.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2132761462506663976.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132761462506663976.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/MANISH1027512/status/2132761462506663976"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (1,582 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (1,582 chars — or open <a href="../prompts/2132761462506663976.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 45秒竖屏手绘剑戟动画电影，一段完整的月夜传说。第一张原画直接起动，最后一张原画在运动中收束。首尾之间用有力的动作匹配硬切，变化机位，展现真正逐帧绘制的全身动作和体积转面。开场已经在交锋，浪人两次冲散九尾，九尾两次从水月中复生。浪人终于看见，妖祟藏在水中月亮里的金面。一线破月，金面坠地，白狐自由。
@@ -63,30 +81,34 @@
 
 </details>
 
-- **Author:** [@MANISH1027512](https://x.com/MANISH1027512) · **Specs:** 45s / `626x1114` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 97 · 👁️ 8,863
+- **Author:** [@MANISH1027512](https://x.com/MANISH1027512) · **Specs:** 45s / `626x1114` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 97 · 👁️ 8,863 · [↑ Top](#top)
 
 ---
 
-### No. 2: Inside the Octagon
+<a id="p-2132747960882807076"></a>
+### 2. Inside the Octagon
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Manga%20%2F%20Graphic%20Novel-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%209%3A16-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2023%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`ZH` · `Manga / Graphic Novel` · `45s` · `9:16` · `23 cuts` · `I2V Start Frame` · `1,826 chars`
 
-> 45s Manga / Graphic Novel Kling 4.5 video prompt · 23+ timed beats.
+> 45s Manga / Graphic Novel Kling 4.5 prompt · 23 timed cuts.
+>
+> 45秒，9:16。成年职业选手的精彩综合格斗表演赛，二维彩色剧画体育动画，精准可控的竞技动作，干净利落。沿用首尾原画的两名原创选手、墨线、冷白顶光、暗红弹性地垫、八角围网与软包立柱。两人各自穿完整的专业运动服，手臂护具与护腿清楚。广角镜头贴近拳脚，放大迎面扑来的拳套和护腿，镜头从交错的护臂间穿过，顺着出…
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132747960882807076.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132747960882807076.webp" width="600" alt="Inside the Octagon" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132747960882807076.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132747960882807076.webp" width="600" alt="Inside the Octagon — 45s Manga / Graphic Novel Kling 4.5 prompt · 23 timed cuts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132747960882807076.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132747960882807076.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2132747960882807076.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132747960882807076.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/MANISH1027512/status/2132747960882807076"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (23 timed beats · 1,826 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (23 cuts · 1,826 chars — or open <a href="../prompts/2132747960882807076.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 45秒，9:16。成年职业选手的精彩综合格斗表演赛，二维彩色剧画体育动画，精准可控的竞技动作，干净利落。沿用首尾原画的两名原创选手、墨线、冷白顶光、暗红弹性地垫、八角围网与软包立柱。两人各自穿完整的专业运动服，手臂护具与护腿清楚。广角镜头贴近拳脚，放大迎面扑来的拳套和护腿，镜头从交错的护臂间穿过，顺着出招方向切换机位。侧闪抢位，格挡后立即突进，反击在对手收招前插入。关键碰撞处闪过一两帧朱红与青白的干刷墨迹，随即恢复原画质感。全片只有这两位选手。
@@ -124,30 +146,34 @@
 
 </details>
 
-- **Author:** [@MANISH1027512](https://x.com/MANISH1027512) · **Specs:** 45s / `626x1114` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 28 · 👁️ 4,561
+- **Author:** [@MANISH1027512](https://x.com/MANISH1027512) · **Specs:** 45s / `626x1114` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 28 · 👁️ 4,561 · [↑ Top](#top)
 
 ---
 
-### No. 3: Out of Ink
+<a id="p-2133342568356433974"></a>
+### 3. Out of Ink
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Manga%20%2F%20Graphic%20Novel-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%207%20Beats-f59e0b)
+`EN` · `Manga / Graphic Novel` · `30s` · `16:9` · `7 cuts` · `Text-to-Video` · `3,096 chars`
 
-> OUT OF INK. Exactly 30 seconds. A hand-drawn manga chase in which a courier outruns the ink drawing her. Sena discovers she can leave the panel, but so can the wo…
+> OUT OF INK. Exactly 30 seconds. A hand-drawn manga chase in which a courier outruns the ink drawing her. Sena discovers she can leave the panel, but so…
+>
+> 30s 漫画与木刻版画 Kling 4.5 脚本 · 7 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133342568356433974.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133342568356433974.webp" width="600" alt="Out of Ink" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133342568356433974.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133342568356433974.webp" width="600" alt="Out of Ink — OUT OF INK. Exactly 30 seconds. A hand-drawn manga chase in which a courier outruns the ink drawing her. Sena discovers she can leave the panel, but so…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133342568356433974.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133342568356433974.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2133342568356433974.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133342568356433974.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/openart_ai/status/2133342568356433974"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (7 timed beats · 3,096 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (7 cuts · 3,096 chars — or open <a href="../prompts/2133342568356433974.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 OUT OF INK. Exactly 30 seconds. A hand-drawn manga chase in which a courier outruns the ink drawing her. Sena discovers she can leave the panel, but so can the wolf. The only way to stop it is to change the shape of the page.
@@ -175,30 +201,34 @@ Keep the entire film in hand-drawn 2D anime. No live action, 3D rendering, print
 
 </details>
 
-- **Author:** [@openart_ai](https://x.com/openart_ai) · **Specs:** 30s / `1358x770` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 26 · 👁️ 3,106
+- **Author:** [@openart_ai](https://x.com/openart_ai) · **Specs:** 30s / `1358x770` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 26 · 👁️ 3,106 · [↑ Top](#top)
 
 ---
 
-### No. 4: A City in the Groove
+<a id="p-2132764677231038733"></a>
+### 4. A City in the Groove
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Manga%20%2F%20Graphic%20Novel-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%20Multi--Shot-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`ZH` · `Manga / Graphic Novel` · `45s` · `16:9` · `I2V Start Frame` · `5,660 chars`
 
-> 45s Manga / Graphic Novel Kling 4.5 video prompt · multi-shot sequence.
+> 45s Manga / Graphic Novel Kling 4.5 prompt · multi-shot.
+>
+> 一、核心生成任务
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132764677231038733.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132764677231038733.webp" width="600" alt="A City in the Groove" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132764677231038733.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132764677231038733.webp" width="600" alt="A City in the Groove — 45s Manga / Graphic Novel Kling 4.5 prompt · multi-shot." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132764677231038733.mp4"><b>▶️ Watch MP4 (4.7 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132764677231038733.mp4"><b>▶️ MP4 Preview (4.9 MB)</b></a> ·
+  <a href="../prompts/2132764677231038733.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132764677231038733.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/lansenai/status/2132764677231038733"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5,660 chars — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5,660 chars — or open <a href="../prompts/2132764677231038733.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 一、核心生成任务
@@ -474,30 +504,34 @@ Jazz Funk式交叉步。
 
 </details>
 
-- **Author:** [@lansenai](https://x.com/lansenai) · **Specs:** 45s / `1068x596` / 30fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 19 · 👁️ 1,990
+- **Author:** [@lansenai](https://x.com/lansenai) · **Specs:** 45s / `1068x596` / 30fps · **Published (UTC):** 2026-12-15 · ❤️ 19 · 👁️ 1,990 · [↑ Top](#top)
 
 ---
 
-### No. 5: Under a Sulfur Sky
+<a id="p-2133187686122799361"></a>
+### 5. Under a Sulfur Sky
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Manga%20%2F%20Graphic%20Novel-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%207%20Beats-f59e0b)
+`EN` · `Manga / Graphic Novel` · `45s` · `16:9` · `7 cuts` · `Text-to-Video` · `4,454 chars`
 
-> STYLE & VISUAL LOCK: Gritty, high-contrast dark-fantasy graphic novel animation brought to life—preserving the exact heavy jagged ink linework, dense cross-hatche…
+> STYLE & VISUAL LOCK: Gritty, high-contrast dark-fantasy graphic novel animation brought to life—preserving the exact heavy jagged ink linework, dense cr…
+>
+> 45s 漫画与木刻版画 Kling 4.5 脚本 · 7 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133187686122799361.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133187686122799361.webp" width="600" alt="Under a Sulfur Sky" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133187686122799361.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133187686122799361.webp" width="600" alt="Under a Sulfur Sky — STYLE &amp; VISUAL LOCK: Gritty, high-contrast dark-fantasy graphic novel animation brought to life—preserving the exact heavy jagged ink linework, dense cr…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133187686122799361.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133187686122799361.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2133187686122799361.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133187686122799361.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/NigelWatsonTFTC/status/2133187686122799361"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (7 timed beats · 4,454 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (7 cuts · 4,454 chars — or open <a href="../prompts/2133187686122799361.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 STYLE & VISUAL LOCK: Gritty, high-contrast dark-fantasy graphic novel animation brought to life—preserving the exact heavy jagged ink linework, dense cross-hatched shadows, raw brushwork textures, toxic sulfuric-yellow backlit sky, crimson mist, and splatter accents of the starting frame. Blend tactile comic-book cel shading with explosive Madhouse Studio Sakuga choreography, violent smear frames, severe fisheye perspective distortion, and stark black-and-white / burnt-amber impact frames. Relentless 3D-space camera movement with zero static holds. No on-screen text, no captions, no subtitles.
@@ -528,32 +562,36 @@ Howling wasteland gales and the slow, wet drip of blood hitting stone; a bone-ra
 
 </details>
 
-- **Author:** [@NigelWatsonTFTC](https://x.com/NigelWatsonTFTC) · **Specs:** 45s / `1118x624` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 9 · 👁️ 821
+- **Author:** [@NigelWatsonTFTC](https://x.com/NigelWatsonTFTC) · **Specs:** 45s / `1118x624` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 9 · 👁️ 821 · [↑ Top](#top)
 
 ---
 
-### No. 6: Lightning in the City Plaza
+<a id="p-2135932980594110950"></a>
+### 6. Lightning in the City Plaza
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Manga%20%2F%20Graphic%20Novel-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%201%3A1-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2010%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`ZH` · `Manga / Graphic Novel` · `45s` · `1:1` · `10 cuts` · `I2V Start Frame` · `2,171 chars`
 
-> 45s Manga / Graphic Novel Kling 4.5 video prompt · 10+ timed beats.
+> 45s Manga / Graphic Novel Kling 4.5 prompt · 10 timed cuts.
+>
+> SOUND. 无音乐，无对白。CBD广场正午环境声与远处车流。推进器轰鸣、金属拳砸碎花岗岩、加特林等离子连射、玻璃幕墙整面崩落、电弧噼啪、巨兽低吼与岩石崩裂。第9镜雷柱落下前一瞬全部声音抽空，只剩心跳一拍，随后巨响。结尾只剩风声与碎石滚落。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135932980594110950.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135932980594110950.webp" width="600" alt="Lightning in the City Plaza" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135932980594110950.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135932980594110950.webp" width="600" alt="Lightning in the City Plaza — 45s Manga / Graphic Novel Kling 4.5 prompt · 10 timed cuts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135932980594110950.mp4"><b>▶️ Watch MP4 (4.7 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135932980594110950.mp4"><b>▶️ MP4 Preview (4.9 MB)</b></a> ·
+  <a href="../prompts/2135932980594110950.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2135932980594110950.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/aehyok/status/2135932980594110950"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (9s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135932980594110950-2.mp4)</sub></p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (10 timed beats · 2,171 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (10 cuts · 2,171 chars — or open <a href="../prompts/2135932980594110950.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SOUND. 无音乐，无对白。CBD广场正午环境声与远处车流。推进器轰鸣、金属拳砸碎花岗岩、加特林等离子连射、玻璃幕墙整面崩落、电弧噼啪、巨兽低吼与岩石崩裂。第9镜雷柱落下前一瞬全部声音抽空，只剩心跳一拍，随后巨响。结尾只剩风声与碎石滚落。
@@ -591,30 +629,34 @@ TALK. 无对白，无字幕，无文字。
 
 </details>
 
-- **Author:** [@aehyok](https://x.com/aehyok) · **Specs:** 45s / `784x890` / 24fps · **Published:** Dec 24, 2026 · **Original Post:** ❤️ 7 · 👁️ 701
+- **Author:** [@aehyok](https://x.com/aehyok) · **Specs:** 45s / `784x890` / 24fps · **Published (UTC):** 2026-12-24 · ❤️ 7 · 👁️ 701 · [↑ Top](#top)
 
 ---
 
-### No. 7: A Leak Between Comic Panels
+<a id="p-2133202525713310067"></a>
+### 7. A Leak Between Comic Panels
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Manga%20%2F%20Graphic%20Novel-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2010%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Manga / Graphic Novel` · `45s` · `16:9` · `10 cuts` · `I2V Start Frame` · `7,540 chars`
 
 > SCENE CONTEXT
+>
+> 45s 漫画与木刻版画 Kling 4.5 脚本 · 10 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133202525713310067.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133202525713310067.webp" width="600" alt="A Leak Between Comic Panels" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133202525713310067.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133202525713310067.webp" width="600" alt="A Leak Between Comic Panels — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133202525713310067.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133202525713310067.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133202525713310067.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133202525713310067.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133202525713310067"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (10 timed beats · 7,540 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (10 cuts · 7,540 chars — or open <a href="../prompts/2133202525713310067.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -686,12 +728,12 @@ The first two seconds are a complete hook: the opening action is already at its 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 358
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 358 · [↑ Top](#top)
 
 ---
 
 <div align="center">
 
-**[← Back to Main Gallery](../README.md)** • **[⚡ Generate on Wizstar Kling 4.5](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
+**[↑ Back to Top](#top)** • **[← English README](../README.md)** • **[简体中文](../README_zh.md)** • **[日本語](../README_ja.md)** • **[한국어](../README_ko.md)** • **[⚡ Open Wizstar Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
 
 </div>

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133154022102323655",
+  "title": "Supernatural Duel at Dusk",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "supernatural-duel-at-dusk-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "fantasy-magic"
+  ],
+  "prompt": "A 35-second original 2D anime action short, modern dark supernatural shonen TV-anime look: thick ink linework with variable line weight, cel shading, muted desaturated palette, cool blue dusk light with hard warm rim light, deep high-contrast shadows, smear frames, speed lines, brief black-and-white inverted impact frames on big hits, flying debris and dust. Dynamic hand-drawn camera: low angles, fast tracking, Dutch tilts. One continuous fight, no text, no subtitles, no logos, no watermark.\n\nCHARACTERS (keep identical in every shot)\n- Heroine: 17-year-old girl, short messy copper-orange hair tied in a small stubby low ponytail, straight bangs, amber eyes, light freckles. Oversized charcoal-grey hooded windbreaker zipped up, black cargo pants, white high-top sneakers, red cord bracelet on left wrist. Weapon: a long oxblood-red lacquered umbrella with a brass tip, used as a staff and a shield. Her power: glowing cyan ink-brush energy with small gold sparks.\n- Monster: a towering yokai monster four stories tall, a column of stacked crimson paper lanterns forming its body, a long swaying neck crowned with five cracked white porcelain masks, six very long arms made of tangled black iron wire ending in claw hands. Red light glows inside the lanterns.\n\nSETTING\nAn abandoned elevated train platform in the rain at dusk, wet concrete, rusted rails, a derailed old train car beside the platform, a city skyline in fog behind.\n\nTIMELINE\n[0-3s] Wide high-angle shot. The heroine stands alone at the center of the rainy platform, umbrella closed at her side. Behind the tracks the lantern monster rises up into frame, all five masks turning toward her, lanterns flaring red.\n[3-6s] The monster slams two wire arms straight down at her. She leaps up; the platform concrete shatters in a ring shockwave under her feet. Low-angle camera tracks her mid-air through flying concrete chunks.\n[6-10s] She lands on one of the wire arms, sprints up along it, and swings the closed umbrella like a staff into the lowest porcelain mask. Cyan ink bursts on impact, the mask cracks, the monster recoils.\n[10-13s] A second wire arm swats sideways. She snaps the umbrella open as a shield; the claw hits it in a spray of sparks and she skids backward across the wet platform, heels dragging, water spraying.\n[13-17s] Close-up: her amber eyes flash cyan. She closes the umbrella and charges. Fast face-to-face exchange: three wire arms strike, she parries each one with the umbrella, ducks, spins and counter-strikes; every hit releases a cyan ink burst; quick inverted impact frames.\n[17-21s] The monster rips the derailed train car off the tracks and hurls it at her. She runs straight at it and splits it in half with one vertical umbrella strike; the two halves fly past on both sides of her and crash behind her in sparks.\n[21-25s] She leaps high above the platform. All five masks open and fire red lantern-light beams at her; she twists through the gaps in mid-air, cyan ink trails following her spin.\n[25-30s] At the top of her jump she holds the umbrella tip downward with both hands; a giant cyan ink brush stroke crashes down from the sky and slices the monster from its masks to its base. Black-and-white inverted impact frame, then a shockwave ripples the rain outward in a ring.\n[30-33s] The monster bursts into thousands of paper lanterns that float upward and turn into drifting gold embers. She lands kneeling on one rail, one hand on the ground.\n[33-35s] The rain stops; the clouds part into a golden sunset. She stands up, closes the umbrella and rests it on her right shoulder. Slow push-in from behind her as embers drift up into the sky.\n\nPROPS\nThe umbrella stays in her hands the whole fight and ends closed, resting on her right shoulder. The train car ends split in two halves behind her.\n\nAUDIO\nRain ambience, heavy impact hits, concrete cracking, metal screeching, whooshes, a driving taiko-and-strings action score that drops to quiet wind at the end. No dialogue, no voice.\n\nAVOID\nNo blood, no gore, no injuries shown, no text on screen, no logos, no watermark, no extra characters.",
+  "summaries": {
+    "en": "A 35-second original 2D anime action short, modern dark supernatural shonen TV-anime look: thick ink linework with variable line weight, cel shading, mu…",
+    "zh": "35s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 10 段分镜。",
+    "ja": "35s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "35s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 35,
+    "aspectRatio": "16:9",
+    "resolution": "1264x710",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@Mayz1169",
+    "url": "https://x.com/Mayz1169"
+  },
+  "sourceUrl": "https://x.com/Mayz1169/status/2133154022102323655",
+  "promptSourceUrl": "https://x.com/Mayz1169/status/2133154188259688752",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T10:55:25Z",
+  "metrics": {
+    "likes": 20,
+    "views": 1575,
+    "retweets": 1,
+    "comments": 5,
+    "engagementScore": 126,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133154022102323655.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133154022102323655.webp",
+    "videoBytes": 4681228,
+    "coverBytes": 187062,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133154022102323655-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133154022102323655-2.webp",
+        "durationSec": 35,
+        "resolution": "1264x710",
+        "videoBytes": 4702364
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 10,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 4102
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Mayz1169/status/2133154022102323655"
+  }
+}

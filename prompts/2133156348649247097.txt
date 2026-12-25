@@ -1,0 +1,63 @@
+STYLE: Chinese hand-drawn 2D donghua with ink-wash landscape painting. Brush-like umber-black outlines that taper at the ends, flat cel colours with one crisp shadow tone. Backgrounds like shan-shui scrolls: jade and teal mountains in soft watercolour, bands of white mist, turquoise water planes edged with gold-ochre rim lines, vermilion maples. Hand-animated elements: water as translucent turquoise with white highlight lines; fire as orange-yellow flame tongues with red-orange outlines curling into spirals; steam as cream puffs with thin brown outlines. Every hit gets black ink speed strokes and ink splatter; the strongest hits get inverted black-and-white impact frames. Sakuga on twos at 12 drawings per second, ones on the fastest strikes, smears, a held pose before each strike. Flowing continuous action: long fluid shots, every cut lands on a movement and carries it into the next shot. Palette: turquoise, jade, gold ochre, cream, vermilion. 16:9, wide compositions with lots of sky.
+
+SCENE CONTEXT: 30 seconds. A scarred goose saves its eggs from a giant lizard in a water-against-fire kung fu duel on lake terraces; dragged underwater, it remembers its eggs, bursts into the sky and finishes the lizard with a flying kick. Tone: epic with one comic beat.
+
+CHARACTERS:
+
+GOOSE: ordinary white domestic goose, knee-high, orange beak and webbed feet, one straight vertical scar line crossing its left eye from brow to cheek, calm deadpan face. POWER: turquoise lake water that follows its wing strokes, and a honk that becomes a shockwave.
+
+LIZARD: huge sand-ochre monitor lizard, three times the goose's height standing upright on its hind legs, rust-red back stripes, yellow slit eyes, pink forked tongue, long whip tail, black claws. POWER: orange-gold fire on its claws and from its mouth.
+
+LOCATION MAP: A small round stone-and-timber hut with a thatched roof and a round moon-gate doorway; inside, a straw nest with three pale eggs and a bamboo-and-plaster back wall. Behind it, turquoise water terraces with golden rims step down to a deep misty lake, jade mountains on the horizon.
+
+RULE: Every move is a real animal habit drawn as kung fu: the goose slaps with wings, jabs with its neck, stomps and honks, each move carrying lake water; the lizard swipes claws, grabs with its tail and breathes fire.
+
+FIRST FRAME: COMPOSITION: Nest-height camera, 24 mm, 84 degrees. Three eggs sharp in the lower right third; the lizard's open jaws enter from the upper left, tongue on the top egg; in the centre background the glowing white doorway with the small goose silhouette, reeds in its beak. The doorway is the brightest spot, the lizard's head the dark mass.
+
+CAMERA AND FRAMING: The camera skims low over the water with the fighters, then follows them underwater and up into the sky. Fighters full-figure in wide and medium-wide shots; close-ups only on the goose's face at 13.5-16s and 19-21s. Shake on hits, locked on impact frames. Goose on screen left, lizard on screen right.
+
+SHOTS:
+
+0.0-2.0s Nest-height camera, 24 mm: the tongue licks the egg and drool drips; in the doorway the goose freezes and the reeds fall from its beak.
+
+2.0-4.0s Low side camera, 35 mm: the goose crosses the hut in one smear and both feet slam into the lizard's jaw. Impact frame. The lizard bursts through the back wall in bamboo splinters and straw.
+
+4.0-6.0s Camera skimming the water, 28 mm: the lizard skips across the terraces three times like a stone and slides to a stop in a long spray.
+
+6.0-8.0s Low angle against the sky, 35 mm: the goose hops through the hole onto a golden rim and rises on one leg, wings spread like open palms, scarred eye narrowing.
+
+8.0-10.0s Medium-wide, 35 mm: the lizard rises from the water, wipes dark blood from its mouth, cracks its neck and sinks into a low stance as fire runs along its claws.
+
+10.0-13.5s One continuous side tracking shot, 28 mm: three burning claw swipes, each parried by a wing slap that throws a turquoise splash, then a neck jab to the throat. The lizard tail-sweeps; the goose hops onto the tail, runs up its back, springs high above its head and drops straight down, stomping both feet onto its skull. The lizard's face smashes into the water in a tall splash. Impact frame.
+
+13.5-15.0s Close-up of the goose, 50 mm, camera still: water drips from its feathers; it closes its eyes, lifts its beak and puffs out its chest, sure it has won. Soft in the background, the lizard's tail rises silently from the water.
+
+15.0-16.0s Same framing: the tail whips around the goose's neck, its eyes pop wide, and it is yanked backward under the surface.
+
+16.0-19.0s Underwater, camera drifting with them, 24 mm: turquoise depths, light shafts, bubbles. The lizard holds the goose by the neck with its tail and pounds it with glowing claws that boil the water: punch, punch, uppercut, tail slap. The goose's eyes turn into spirals.
+
+19.0-21.0s Close-up of the goose's dazed face underwater, 50 mm: a dream bubble opens beside its head in soft pastel drawing, its three eggs in the nest glowing gold among sparkles and pink blossoms. The goose's face goes super-deformed, beak wobbling, two comic streams of tear bubbles, then snaps back to full detail as its eyes turn into a blazing glare.
+
+21.0-22.0s Medium shot underwater, 28 mm: the goose clenches its wings and screams a huge honk; a sphere of white shockwave rings hurls the lizard backward into the dark blue.
+
+22.0-23.0s Wide, camera low on the lake surface, 24 mm: the goose bursts out of the water like a rocket, a spiral column of water trailing behind it, shooting straight up into the sky.
+
+23.0-24.5s Medium-wide, 35 mm: the lizard surfaces coughing water, head whipping left and right in panic, then slowly tilts up toward the sky, pupils shrinking.
+
+24.5-25.5s The lizard's view straight up, 35 mm: bright clouds and the sun; the goose hangs high in an epic pose, wings spread, rimmed with light. Stillness. Then it folds its wings and dives, one leg stretched out in a flying kick.
+
+25.5-27.0s Low angle over the lizard's shoulder looking up, 24 mm: the lizard blasts a thick stream of fire straight up; the goose drills down through it, the flames splitting around its outstretched foot, and the kick lands on the lizard's face. Three impact frames.
+
+27.0-28.0s Hard cut to an extreme wide aerial, 18 mm: a gigantic dome of white steam erupts over the terraces, golden rims bursting outward.
+
+28.0-30.0s Wide low angle across the water, 28 mm: the steam thins; the lizard floats unconscious on its back, tongue out, eyes rolled up. Beside it the goose stands on the water on one leg, wings folded, feathers stirring in the wind, the sun behind it. Hold.
+
+PHYSICS: Water heavy and elastic, flies in thick arcs; underwater everything slows: drifting feathers, bubbles, claws boiling the water. Fire fast and light; steam rolls slowly outward. Damage builds: ruffled feathers on the goose, cracked scales and a swollen jaw on the lizard.
+
+LIGHTING: Lock: soft high sun from the upper left under bright clouds, turquoise bounce from the water, the same sun as light shafts underwater, warm orange bounce from fire.
+
+AUDIO: The only music: a bamboo flute over deep war drums that grow with each exchange. Wall crash, splashes, wing slaps like whip cracks, the stomp, muffled underwater punches and bubbles. At the dream bubble a sweet chime and a soft choir, cut off by the cannon-boom honk. 24.5-25.5s silence with only wind, then the dive whistle, fire roar, the kick and a deep steam blast. End: lapping water and wind.
+
+QUALITY: 4K, crisp lines, stable designs: the goose keeps its vertical scar on the left eye, the lizard its stripes and size.
+
+POSITIVE CONSTRAINTS: Asymmetric thirds and diagonal lines of action. Natural animal anatomy. The animals speak only through sounds: honks, hisses, roars. The picture holds only the painted scene and the two animals. Cuts land on action.

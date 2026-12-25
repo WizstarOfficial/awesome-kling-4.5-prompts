@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134636938007285801",
+  "title": "Steve vs Madara",
+  "style": "Pixel / Voxel",
+  "styleSlug": "pixel-voxel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "steve-vs-madara-kling-4-5-prompt",
+  "tags": [
+    "pixel-voxel",
+    "long-form-45s",
+    "combat-action"
+  ],
+  "prompt": "Create a cinematic fight between Minecraft Steve and Madara Uchiha. Steve using all his features and appears with a glowing purple sword and overpowers Madara using fire, explosions, and blue energy effects. Madara’s Rinnegan is shown in a close-up looking defeated. Ends with Steve floating high in the sky above a dusty battlefield. Anime-style animation mixed with Minecraft aesthetics, dramatic and meme-like.",
+  "summaries": {
+    "en": "Create a cinematic fight between Minecraft Steve and Madara Uchiha. Steve using all his features and appears with a glowing purple sword and overpowers…",
+    "zh": "44s 像素与体素方块 Kling 4.5 脚本。",
+    "ja": "44s・ピクセル・ボクセルアート の Kling 4.5 プロンプト。",
+    "ko": "44s · 픽셀 · 복셀 아트 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 44,
+    "aspectRatio": "16:9",
+    "resolution": "848x480",
+    "fps": 267000,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@solyatic",
+    "url": "https://x.com/solyatic"
+  },
+  "sourceUrl": "https://x.com/solyatic/status/2134636938007285801",
+  "promptSourceUrl": "https://x.com/solyatic/status/2134636938007285801",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-20T13:08:00Z",
+  "metrics": {
+    "likes": 30,
+    "views": 2624,
+    "retweets": 2,
+    "comments": 3,
+    "engagementScore": 196,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134636938007285801.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134636938007285801.webp",
+    "videoBytes": 4473444,
+    "coverBytes": 37640,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 413
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/solyatic/status/2134636938007285801"
+  }
+}

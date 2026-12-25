@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133447213359767863",
+  "title": "Headphones in the City",
+  "style": "Painterly / Illustrated",
+  "styleSlug": "painterly-illustrated",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "headphones-in-the-city-kling-4-5-prompt",
+  "tags": [
+    "painterly-illustrated",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "no-music-sfx-only"
+  ],
+  "prompt": "25-second hand-painted urban animated film. The start image is the first frame: continue from it with the same character, brushwork, light, tilted horizon and extreme wide-angle close-ups.\n\nSTYLE. Flat angular brush patches, dry-brush texture, scratchy white and crimson contours redrawn on every drawing. Deep teal, black, cream, dark raspberry accent. Character animated on twos, strong held poses. Close-ups show bristle marks and paint grain.\n\nSMEARS. Only on the fastest moves, for 2-4 drawings: his body stretches into long curved brush strokes, limbs multiply, wavy hair and the cardigan stripes drag behind as olive, ochre, navy and burgundy streaks, the background turns into dry-brush lines. Then he snaps back into a clean solid pose with a small overshoot. Every fast move is prepared by a slow pull in the opposite direction. Slow moments stay crisp.\n\nHERO. Tall lean young man, fair skin with a few small moles on the cheek and neck, deep-set eyes, long straight nose with a rounded tip, full lips, defined jaw, medium-length tousled wavy dark-brown hair with a messy fringe and curls at the nape. Open olive knitted zip cardigan with ochre, navy, burgundy and cream stripes, sleeves pushed up, off-white T-shirt with a faded grey print, washed blue jeans, snakeskin belt, white high-top sneakers, silver watch with a green dial, matte black over-ear headphones. Slim relaxed fit. Same face and outfit throughout. His hands are always empty.\n\nBATHROOM. He stands left, sink in the middle, mirror on the wall above it, door to the right of the mirror.\n\nSTREET. Brooklyn, late morning sun. He walks along the pavement: brownstones, stoops and iron railings on his right, lampposts, parked cars and the road on his left, an elevated train line crossing the far end ahead of him.\n\n[00:00-00:03] He washes his face, one hand on the sink rim. The view glides low over that huge hand, knuckles and watch, up to his wet face. He lowers the other hand.\n\n[00:03-00:05] Extreme close-up of a wet curl of hair: a drop swells, hangs, falls. We fall with it into the basin. His hand shuts the tap. Silence.\n\n[00:05-00:08] Cut to the steamed mirror, filling the picture. His palm wipes one slow diagonal stroke. In the clear streak, his reflected eyes lift. Slow tilted push in.\n\n[00:08-00:11] Same mirror, closer. The reflection raises the headphones from neck to ears with both hands. The cups press shut. He holds still. One nod, then a crooked smirk.\n\n[00:11-00:13] Beside him, tight on the ear cup. He leans slowly left, winding up, then whips right toward the door. SMEAR: body and room stretch into sideways strokes, the matte black cup fills the picture.\n\n[00:13-00:15] Match cut inside the smear: same cup, same size, same direction, now in sunlight. Strokes snap back into his solid shape at the top of a stoop. We pull back behind his shoulder: the street opens, train line at the far end.\n\n[00:15-00:17.5] From the pavement below the steps, looking up. He crouches, holds, leaps over the last steps. SMEAR in the air, legs stretched long. A giant white sneaker lands right beside us and splashes a puddle.\n\n[00:17.5-00:20] Calm. From the house side, through the railings, he drifts left to right, eyes closed, shoulders rolling, fingers brushing the bars. We slip between two bars to his face. His eyes open.\n\n[00:20-00:23] Low behind him. Two quick skips, he catches the next lamppost, leans away from it and hangs for half a second, train crossing far behind. Then he swings around it. SMEAR: one big circular brush stroke around the post. He snaps out of it facing us.\n\n[00:23-00:25] Close, from below. The same smirk as in the mirror. He pulls his empty hand back, then reaches straight toward the viewer. SMEAR on the arm. The open palm grows until it covers the whole picture: skin lines, brush marks, black.\n\nMOVEMENT OF THE VIEW. Curved and alive: starts late, gathers speed, settles softly. Each shot has a new direction and distance, with something huge in the foreground.\n\nSOUND. Natural only: running water, one drop, palm on wet glass, soft click of the ear cups, then the room goes muffled. Street: sneakers, splash, fingers on iron, distant train, cloth whooshing in the smears. Ends on a soft thump. No music, no dialogue.\n\nAVOID. Photorealism, 3D look, digital motion blur, looping walk cycle, drone shot, static framing, extra people nearby, changing face, extra fingers on held poses, readable text, subtitles, logos.",
+  "summaries": {
+    "en": "25-second hand-painted urban animated film. The start image is the first frame: continue from it with the same character, brushwork, light, tilted horiz…",
+    "zh": "25s 水彩与绘本动画 Kling 4.5 脚本 · 9 段分镜。",
+    "ja": "25s・絵画調・絵本スタイル の Kling 4.5 プロンプト。",
+    "ko": "25s · 수채화 · 일러스트 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 25,
+    "aspectRatio": "21:9",
+    "resolution": "1716x732",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2133447213359767863",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2133447416464707896",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-17T06:20:27Z",
+  "metrics": {
+    "likes": 0,
+    "views": 205,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 2,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133447213359767863.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133447213359767863.webp",
+    "videoBytes": 4534667,
+    "coverBytes": 188426,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 9,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 4447
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2133447213359767863"
+  }
+}

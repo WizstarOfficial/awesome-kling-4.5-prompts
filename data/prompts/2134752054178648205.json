@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134752054178648205",
+  "title": "The Two Baskets",
+  "style": "Painterly / Illustrated",
+  "styleSlug": "painterly-illustrated",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-two-baskets-kling-4-5-prompt",
+  "tags": [
+    "painterly-illustrated",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues",
+    "fantasy-magic"
+  ],
+  "prompt": "Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized sound effects. No dialogue, voiceover, lettering, captions, titles, logos or watermarks. Preserve the shot order, screen direction, prop count and final hold.\n\nJapanese illustrated picture scroll brought to life with delicate vermilion contours, bamboo green, cut-paper silhouettes in the frightening moments. Follow the variant with a kind elderly couple and a separate greedy neighbor. The white-bearded husband wears blue, his gentle wife wears ochre, the stern neighbor wears a violet check robe. One brown sparrow with a cream cheek. Contrast a LIGHT pale basket and a HEAVY dark basket.\n\n0–6s The couple's pet sparrow affectionately hops between their hands, then flies through the adjoining laundry window and pecks at a bowl of white laundry starch. The neighbor turns sharply.\n\n6–10s The neighbor grabs scissors. Cut away to the paper screen before one sharp snip. Its lilting chirp stops mid-note. The bird tries to sing and flies away silently. Imply its injured tongue entirely through sound, no wound.\n\n10–17s The couple find the empty perch. Follow them searching up a bamboo mountain path until the same bird flutters into their open hands beside a tiny hillside inn. Quiet flute returns.\n\n17–23s Inside the sparrows' home the feathered family serves a feast and performs a lively dance with fans. The host offers two lidded baskets. The old man struggles to lift the dark one. They gratefully choose the light one.\n\n23–30s Home. They open the pale basket and lift out gold, jewels and silk. Each handful is magically replenished. The check-robed neighbor watches from her window, eyes widening.\n\n30–38s Match cut to the neighbor at the same inn. She eagerly points at the heavy dark basket and staggers all the way home under its weight. Percussion follows her uneven steps.\n\n38–45s She shuts the door and lifts the lid. From outside the translucent paper screen, enormous horned demon shadows erupt from the basket and engulf her silhouette. The lamp goes out. Hold on the deserted room and overturned basket in moonlight, her empty check robe on the floor. Imply her demise without graphic imagery.",
+  "summaries": {
+    "en": "Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized…",
+    "zh": "45s 水彩与绘本动画 Kling 4.5 脚本 · 7 段分镜。",
+    "ja": "45s・絵画調・絵本スタイル の Kling 4.5 プロンプト。",
+    "ko": "45s · 수채화 · 일러스트 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1114x626",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2134752054178648205",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2134752168632791181",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-20T20:45:26Z",
+  "metrics": {
+    "likes": 0,
+    "views": 46,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 0,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134752054178648205.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134752054178648205.webp",
+    "videoBytes": 4818924,
+    "coverBytes": 184756,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 7,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 2268
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2134752054178648205"
+  }
+}

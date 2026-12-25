@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132935891509493864",
+  "title": "The Flying School Bus",
+  "style": "Stylized 3D / CGI",
+  "styleSlug": "stylized-3d-cgi",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-flying-school-bus-kling-4-5-prompt",
+  "tags": [
+    "stylized-3d-cgi",
+    "multi-shot",
+    "audio-cues",
+    "sakuga",
+    "camera-choreography"
+  ],
+  "prompt": "15-second continuous cinematic action sequence, 16:9, 24 fps. A teenage girl with telekinetic powers duels a rival telekinetic boy in the middle of a sunny small-town American street, tearing the whole street apart. Every cut is hidden by an object passing the lens or a hard impact frame. GEOGRAPHY LOCK: the girl always screen-left facing right, the boy always screen-right facing left.\n\nSTYLE: hyper-detailed stylized CGI, photoreal render with a slightly heightened, illustrative look, like a high-end animated feature. Bright summer daylight, hard sun from upper right, deep blue sky with big white cumulus clouds, warm golden bounce light on asphalt. Saturated palette: school-bus yellow, sky blue, red brick, green leaves, grey asphalt. Extreme low-angle wide lens, looming foreground objects, worm's-eye view, strong forced perspective. Everything heavy floats in mid-air: cars, a school bus, bicycles, traffic cones, mailboxes, newspapers, chunks of asphalt, hundreds of green leaves and small debris suspended around the characters. Dust clouds lit by sunbeams, power lines snapping and whipping. Speed ramps: real-time bursts slowing into near-frozen hero moments, then snapping back. Whip pans, crash zooms, 15-degree dutch angles. No text, no logos, no subtitles, no glow halos, no magic sparkles: the power is shown only through physics, shockwaves, dust and floating objects.\n\nTHE GIRL: 15 years old, slim, light-brown hair in a low ponytail, white oversized T-shirt, blue-and-white floral mini skirt, white sneakers, scraped knees. Calm focused face, nose bleeding slightly when she strains.\n\nTHE BOY: 16 years old, taller, messy black hair, faded red hoodie with sleeves pushed up, black cargo pants, worn boots, cocky grin, hands always open like claws.\n\nLOCATION: a small-town main street: a white wooden drugstore with a red awning, a red-brick shop with graffiti, telephone poles with sagging wires, parked cars, a tree in a concrete planter, cracked asphalt.\n\nTIMELINE\n\n0-2s RISE. Worm's-eye view from the cracked asphalt, the girl standing in the centre with her back to us, arms rising slowly. The ground cracks outward from her feet in a ring, dust lifts, and around her a school bus, three cars and a bicycle peel off the road and rise into the sky, leaves swirling upward. Slow motion.\n\n2-4s THE RIVAL. The yellow school bus drifts across the lens and wipes the frame. Reveal the boy at the far end of the street, red hoodie, he clenches his fist and every parked car on his side lifts at once, windows shattering into floating glass.\n\n4-6s FIRST STRIKE. The boy throws both arms forward: a sedan rockets toward the camera, spinning. Cut on the impact to the girl's side: she splits it in mid-air with one sweep of her hand, the two halves pass either side of her in slow motion, sparks and glass streaming past her face, ponytail whipping.\n\n6-8s COUNTER. Fast tracking shot circling the girl at knee height as she sends the school bus flying sideways down the street like a battering ram. The bus fills the lens — hard cut on the hit — the boy catches it with both hands up, sliding backwards, his boots ploughing two trenches in the asphalt.\n\n8-10s CLASH. Both teenagers sprint toward each other down the centre of the street, debris orbiting them. Low wide shot: they meet in the middle and their outstretched palms stop an inch apart — a spherical shockwave blasts outward, every floating object freezes, then all the shop windows on both sides explode at once. Pure white impact frame.\n\n10-13s CHAOS. Speed ramp into slow motion: camera flies backward through the frozen storm of cars, leaves, glass and newspapers, the two figures pushing against each other at the centre, power lines snapping overhead, a telephone pole falling through frame as a foreground wipe.\n\n13-15s HERO SHOT. The girl screams and shoves forward: the boy is blasted down the street and through the drugstore's red awning. Final worm's-eye view, exact composition of the opening: the girl alone in the centre, arms spread wide, back to camera, the school bus and cars hanging motionless in the sky above her, leaves raining down, sun flaring behind the bus. Hold — everything drops at once — cut to black.\n\nAUDIO: deep sub-bass rumble, grinding metal, car alarms, shattering glass, creaking power lines, whooshes on every transition, heavy orchestral hits with hybrid trailer percussion, a sudden vacuum silence before the clash, then a huge boom. No dialogue, no narration.",
+  "summaries": {
+    "en": "15-second continuous cinematic action sequence, 16:9, 24 fps. A teenage girl with telekinetic powers duels a rival telekinetic boy in the middle of a su…",
+    "zh": "15s 风格化三维动画 Kling 4.5 脚本 · 7 段分镜。",
+    "ja": "15s・スタイライズド3D・CGI の Kling 4.5 プロンプト。",
+    "ko": "15s · 스타일라이즈드 3D · CGI Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 15,
+    "aspectRatio": "16:9",
+    "resolution": "1268x720",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2132935891509493864",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2132936132111577579",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T20:28:39Z",
+  "metrics": {
+    "likes": 0,
+    "views": 220,
+    "retweets": 0,
+    "comments": 2,
+    "engagementScore": 2,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132935891509493864.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132935891509493864.webp",
+    "videoBytes": 3802564,
+    "coverBytes": 142806,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 7,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 4480
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2132935891509493864"
+  }
+}

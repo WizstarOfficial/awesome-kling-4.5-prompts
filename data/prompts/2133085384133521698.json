@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133085384133521698",
+  "title": "Steam at the Swimming Pool",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "steam-at-the-swimming-pool-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "dialogue",
+    "fantasy-magic"
+  ],
+  "prompt": "SCENE CONTEXT\n\n30-second hand-drawn 2D anime fight that mixes martial arts with elemental magic: burning fists against freezing kicks in an abandoned swimming hall, with steam as the third fighter. Exactly two characters: KAGA and SHIMO. Tone: fierce, hissing, spectacular.\n\nCHARACTERS\n\nKAGA: man about 25, tanned, short dark hair with one orange streak, black sleeveless training top with a burnt-orange sash, forearms that glow like coals; his fists burn with orange flame. SHIMO: woman about 24, pale, long ice-blue braid, cropped white jacket, wide dark-blue trousers, bare feet rimed with frost; her kicks trail white ice.\n\nLOCATION MAP\n\nAn abandoned indoor swimming hall. An empty tiled pool basin 25 m long, a concrete diving tower, tall dirty windows along one wall, rusty pipes on the ceiling, puddles on the tiles.\n\nFIRST FRAME\n\nCOMPOSITION: the message is that two opposites touch. Camera on the pool-floor tiles at 0.1 m, 107° FOV, tilted 15°. A burning fist enters from the left and a frost-white shin from the right; they meet on the right third a hand-width from the lens, and a white burst of steam is already swelling as the big mass; orange light paints the left of the frame and blue the right; the tile lines run on a diagonal. Lit pocket: the point of contact. Contrast pair: angular vs curved.\n\nOPTICS\n\nGround and wall-run shots at 100° to 107°. Tower shot crash-zooms from 84° to 47°. Inside the steam: 63° with almost zero depth.\n\nCAMERA LIFE\n\nThe camera is a living operator inside the fight: handheld shake in every shot, a hard jolt of the frame on every impact, whip pans that overshoot and snap back, crash zooms on reactions, late focus pulls, the lens getting splashed, dusted and knocked sideways. It runs, falls and flies with the fighters. Impact frames are the one moment it holds perfectly still.\n\nSHOTS\n\n0:00–0:02 Camera on the pool-floor tiles, handheld. A burning fist and a frost-white shin collide a hand-width from the lens and a white blast of steam swallows the frame.\n\n0:02–0:06 Camera bursts out of the steam and circles them, shaking. KAGA throws a three-punch combination that leaves orange arcs hanging in the air; SHIMO turns each punch aside with a shin or a knee, and each block leaves a plate of ice that shatters.\n\n0:06–0:10 Camera races low beside SHIMO. She skates on a ribbon of ice that she lays with every step, up the wall of the basin and along it, while fire blasts burst the tiles behind her heels and shards rattle against the lens.\n\n0:10–0:13 Camera on the diving tower looking down, crash zoom. She leaps off the wall into a downward heel strike, a 3 m blade of ice growing from her heel; KAGA crosses his forearms and the flames flare.\n\n0:13–0:16 Camera static at basin level. Three impact frames: blue screen with black silhouettes, orange screen with black silhouettes, white negative. The ice blade bursts into a thousand shards that flash into steam.\n\n0:16–0:20 Camera inside the steam cloud, handheld, two glowing silhouettes, orange on the left and blue on the right. Fast macro glimpses: frost creeping over his wrist; a burning handprint on her sleeve; his fist charging, the knuckles glowing red, then orange, then white.\n\n0:20–0:23 Camera at chest height, held still, total silence. The steam parts in a ring: both are in mid-lunge, face to face.\n\n0:23–0:27 Camera tracks sideways with the blow, shaking hard. His white-hot punch meets her ice-armoured knee: every window of the hall blows outward in a row, the basin floor cracks from end to end and a ceiling pipe bursts.\n\n0:27–0:30 Camera low and wide in the rain from the burst pipe, a broken tile blurred in the foreground. Half the hall is iced white, half is scorched black; they stand back to back on opposite thirds. KAGA says in Japanese:「ぬるい。」SHIMO answers in Japanese:「のぼせた？」\n\nPHYSICS\n\nWherever fire and ice meet, steam bursts and hangs. Tiles glow under his feet and frost over under hers. Ice shatters in clean plates; flame leaves short-lived arcs. Water hisses on hot surfaces.\n\nLIGHTING\n\nLock: a grey hall lit by two moving sources, orange from his fists and blue-white from her ice, with steam glowing between them; daylight breaks in when the windows blow out.\n\nAUDIO\n\nThe only music is a taiko drum with a hissing cymbal: single hits at first, a roll building through the steam, total silence at 0:20–0:23, one huge hit on the collision. Roaring flame, cracking ice, violent hiss of steam, shattering glass, rushing water.\n\nSTYLE\n\nHand-drawn 2D anime action with clean confident line art, cel shading in two tones and painted backgrounds with real depth. Fight animation with bold smears, after-images, hand-drawn debris, dust and effects, strong poses and clear silhouettes. Animated on twos at 12 drawings per second with snappy timing. Every action is fast and decisive.\n\nQUALITY\n\n4K, crisp lines, stable faces, hair and outfits from the first frame to the last, well-drawn hands and feet, consistent colours, consistent screen direction, every hit readable.\n\nPOSITIVE CONSTRAINTS\n\nEvery frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All blood is glossy ink-black liquid with a thin white highlight. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.",
+  "summaries": {
+    "en": "SCENE CONTEXT",
+    "zh": "30s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 9 段分镜。",
+    "ja": "30s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "30s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 30,
+    "aspectRatio": "16:9",
+    "resolution": "952x540",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2133085384133521698",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2133085552169865577",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T06:22:41Z",
+  "metrics": {
+    "likes": 0,
+    "views": 75,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 1,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133085384133521698.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133085384133521698.webp",
+    "videoBytes": 3470616,
+    "coverBytes": 58954,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 9,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 5518
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2133085384133521698"
+  }
+}

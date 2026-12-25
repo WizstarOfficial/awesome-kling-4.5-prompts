@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2135949639807385846",
+  "title": "Lightning on Thunderstorm Mountain",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "lightning-on-thunderstorm-mountain-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "audio-cues",
+    "sakuga",
+    "dialogue"
+  ],
+  "prompt": "12 seconds | 30 FPS | 16:9\nSTYLE: Premium hand-drawn 2D cinematic Japanese anime. Fast high-sakuga action in one continuous shot. Tapered ink lines, angular cel shadows, layered storm clouds in deep perspective. Sharp face, hands and lightning. Slight motion blur on passing scenery only.\nSETTING: Rain lashes the cave ledge on Thunderstorm Mountain. Violet lightning splits towering indigo thunderheads above jagged peaks.\nCHARACTER DESIGN\nUse @ ref as the full-body opening frame. Electro Hype is muscular and tan with gold eyes, black cheek bolts and long spiked bleach-blond hair. Keep the dark roots and pale champagne highlights throughout. Silver chain, zigzag neck tattoo, yellow tank with one black bolt, lightning tattoos on both arms, black and gold right armband, bead bracelets, black cargos with silver straps and yellow bolts, black and white high-tops with glowing soles.\n0:00–0:00.7\nFull body. Gold sparks leap from his fists. He grins, dips sharply and explodes upward off both feet in a ring of spray.\n0:00.7–0:03\nTilt up from the cave with him, tracking from front to profile. He rockets through two cloud layers, accelerating hard. Rain streaks down. Hair and straps stream behind him.\n0:03–0:04.5\nAs he breaks into the eye of the storm, arc above his shoulder. Look steeply down past his boots at the tiny summit far below. Gold arcs race up his arms.\n0:04.5–0:06\nTrack beside him as he whips both arms overhead. One spinning gold sphere the size of his head forms above his palms. Violet light flickers across his eyes.\n0:06–0:07\nWiden as a thunderhead glows from within. A violet bolt forks out of the cloud into the sphere, turning gold on contact.\n0:07–0:09\nWide profile. Two more violet bolts from opposite clouds swell the sphere to his height, then to three times his height. Gold filaments spiral around its white core. As he twists back, the camera sweeps beneath him to a low frontal angle.\n0:09–0:10.5\nThe instant it reaches full size, he snaps his hips and shoulders forward. The sphere follows both palms through the overhead arc, then breaks free toward the lens. Thunder cracks as his arms follow through and his body recoils.\n0:10.5–0:12\nLock the camera. The round sphere tears through the clouds straight at us. One white-gold impact flash. Branching gold lightning fills every corner.\nRESTRICTIONS: Electro alone. No pauses, slow motion, beam, fade to black, dialogue, music or text.",
+  "summaries": {
+    "en": "12 seconds | 30 FPS | 16:9",
+    "zh": "12s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 5 段分镜。",
+    "ja": "12s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "12s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 12,
+    "aspectRatio": "16:9",
+    "resolution": "1920x1080",
+    "fps": 30,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@robazem",
+    "url": "https://x.com/robazem"
+  },
+  "sourceUrl": "https://x.com/robazem/status/2135949639807385846",
+  "promptSourceUrl": "https://x.com/robazem/status/2135949639807385846",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-24T04:04:12Z",
+  "metrics": {
+    "likes": 1,
+    "views": 58,
+    "retweets": 0,
+    "comments": 0,
+    "engagementScore": 6,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135949639807385846.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135949639807385846.webp",
+    "videoBytes": 4653020,
+    "coverBytes": 186152,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135949639807385846-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135949639807385846-2.webp",
+        "durationSec": 11,
+        "resolution": "1920x1080",
+        "videoBytes": 4425185
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 5,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 2423
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/robazem/status/2135949639807385846"
+  }
+}

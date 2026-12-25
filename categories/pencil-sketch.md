@@ -1,41 +1,60 @@
+<a id="top"></a>
 <p>
-  <a href="../README.md"><b>← Back to Main Gallery</b></a> ·
+  <a href="../README.md"><b>← English README</b></a> ·
   <a href="../README_zh.md">简体中文</a> ·
   <a href="../README_ja.md">日本語</a> ·
   <a href="../README_ko.md">한국어</a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Try Kling 4.5 on Wizstar →</b></a>
+  <a href="../llms.txt">🤖 llms.txt</a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open Kling 4.5 Studio →</b></a>
 </p>
 
 # ✏️ Pencil / Sketch (铅笔与手绘草稿)
 
-> Raw graphite linework, genga key-animation roughs, charcoal cross-hatching, and colored-pencil motion.
+> Raw graphite linework, genga key-animation roughs, cross-hatching, and colored-pencil motion.
 >
 > 铅笔原画稿、炭笔排线、纸面肌理与限色手绘动态表现。
 
-![Count](https://img.shields.io/badge/Prompts-8-6366f1) ![Range](https://img.shields.io/badge/Showing-1--8-10b981) [![Try on Wizstar](https://img.shields.io/badge/%E2%9A%A1-Try%20Kling%204.5%20on%20Wizstar-f59e0b)](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)
+**Total:** `8` prompts · **Showing:** `#1–#8` · **Style Slug:** `pencil-sketch`
+
+### 🧭 Quick Index
+
+| # | Title | Lang | Duration | Mode | Raw |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 1 | [Fast Break](#p-2132508645753803132) | `EN` | 50s | T2V | [.txt](../prompts/2132508645753803132.txt) |
+| 2 | [The Last Crumb](#p-2133382421525532695) | `ZH` | 45s | I2V | [.txt](../prompts/2133382421525532695.txt) |
+| 3 | [The Battle at Ichijoji](#p-2133834658768929130) | `EN` | 30s | I2V | [.txt](../prompts/2133834658768929130.txt) |
+| 4 | [Jump Serve](#p-2133174882724978810) | `EN` | 9s | T2V | [.txt](../prompts/2133174882724978810.txt) |
+| 5 | [The Noodle Cart](#p-2133113043861348408) | `EN` | 45s | I2V | [.txt](../prompts/2133113043861348408.txt) |
+| 6 | [Frame 24](#p-2134760821158985988) | `ZH` | 45s | T2V | [.txt](../prompts/2134760821158985988.txt) |
+| 7 | [A Portrait in the Wind](#p-2132877236353278294) | `EN` | 16s | I2V | [.txt](../prompts/2132877236353278294.txt) |
+| 8 | [The Unfinished Fighter](#p-2133122085967024282) | `EN` | 30s | T2V | [.txt](../prompts/2133122085967024282.txt) |
 
 ---
 
-### No. 1: Fast Break
+<a id="p-2132508645753803132"></a>
+### 1. Fast Break
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Pencil%20%2F%20Sketch-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2050s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![Featured](https://img.shields.io/badge/%E2%AD%90-Featured-eab308)
+`EN` · `Pencil / Sketch` · `50s (extended)` · `16:9` · `Text-to-Video` · `3,702 chars`
 
-> 50-second hand-drawn graphite & colored-pencil Japanese high school basketball clash on textured paper — visible construction lines, manga speed lines, and a strict 4-color accent palette.
+> Hand-drawn graphite & colored-pencil high school basketball clash on textured paper — visible construction lines, manga speed lines, and a strict 4-color accent palette (50s).
+>
+> 纸面铅笔 + 彩铅高中篮球对决：保留手绘草稿结构线、漫画速度线与炭笔排线，仅用亮橙篮球与红球鞋点睛（原帖成片 50s）。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132508645753803132.mp4" title="Click cover to open MP4 preview">
-    <img src="../assets/previews/2132508645753803132.webp" width="700" alt="Fast Break — Auto-playing Highlight Preview" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132508645753803132.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132508645753803132.webp" width="700" alt="Fast Break — Hand-drawn graphite &amp; colored-pencil high school basketball clash on textured paper — visible construction lines, manga speed lines, and a strict 4-color accent palette (50s)." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132508645753803132.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132508645753803132.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2132508645753803132.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132508645753803132.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/TechTalkNAVI/status/2132508645753803132"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (3,702 chars — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (3,702 chars — or open <a href="../prompts/2132508645753803132.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 A cinematic Japanese high school basketball anime, hand-drawn entirely with graphite pencils and colored pencils on textured white paper. Beautifully imperfect pencil strokes, visible construction lines, delicate cross-hatching, rough graphite shading, expressive hand-drawn anatomy, dynamic manga speed lines and explosive impact frames. Limited color palette: graphite black, pale blue, white, vivid orange basketball and red sneakers. Two rival Japanese high school boys. Black #7: athletic build, black two-block undercut hairstyle, black basketball uniform with white trim, red basketball shoes, black wristband. White #4: athletic build, short spiky silver hair, white basketball uniform with blue trim, white basketball shoes. Maintain identical character designs, hairstyles, jersey numbers and uniforms throughout every shot. Extremely dynamic Japanese 2D sports animation, realistic basketball physics, explosive acceleration, convincing body mechanics, dramatic foreshortening, cinematic camera movement. No 3D rendering, no photorealism, no glossy digital coloring, no subtitles, no titles, no narration.
@@ -101,30 +120,34 @@ End on the violently moving net and scattered graphite pencil strokes.
 
 </details>
 
-- **Author:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **Specs:** 50s / `1058x594` / 24fps · **Published:** Dec 14, 2026 · **Original Post:** ❤️ 148 · 👁️ 84.2K
+- **Author:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **Specs:** 50s / `1058x594` / 24fps · **Published (UTC):** 2026-12-14 · ❤️ 148 · 👁️ 84.2K · [↑ Top](#top)
 
 ---
 
-### No. 2: The Last Crumb
+<a id="p-2133382421525532695"></a>
+### 2. The Last Crumb
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Pencil%20%2F%20Sketch-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899) ![JSON](https://img.shields.io/badge/%F0%9F%A7%A9%20JSON%20Script-0ea5e9)
+`ZH` · `Pencil / Sketch` · `45s` · `16:9` · `I2V Start Frame` · `JSON Script` · `5,739 chars`
 
-> 45s Pencil / Sketch Kling 4.5 video prompt.
+> 45s Pencil / Sketch Kling 4.5 prompt.
+>
+> 【美术与角色｜让一张温柔的绘本纸承受一场世界末日】
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133382421525532695.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133382421525532695.webp" width="600" alt="The Last Crumb" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133382421525532695.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133382421525532695.webp" width="600" alt="The Last Crumb — 45s Pencil / Sketch Kling 4.5 prompt." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133382421525532695.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133382421525532695.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133382421525532695.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133382421525532695.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/caravfxaigc/status/2133382421525532695"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5,739 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5,739 chars — or open <a href="../prompts/2133382421525532695.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```json
 {{Image 1}} 为视频第一帧，创作一部45秒、32镜、16:9横屏的纯二维手绘动作喜剧短片《就剩一粒》。家里的阿比西尼亚猫和哈士奇为最后一粒小零食大打出手，从客厅一路扭打出窗，横跨太平洋和北美大陆，打到纽约。正要打出世界末日般的最后一击，忽然听到家门开锁，两只瞬间收手，原路狂飙回家，并排坐得端端正正，等主人开门喂饭。此时，开场被它们弹起来的那一粒零食才刚刚落地。
@@ -261,30 +284,34 @@ End on the violently moving net and scattered graphite pencil strokes.
 
 </details>
 
-- **Author:** [@caravfxaigc](https://x.com/caravfxaigc) · **Specs:** 45s / `1066x600` / 30fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 17 · 👁️ 1,973
+- **Author:** [@caravfxaigc](https://x.com/caravfxaigc) · **Specs:** 45s / `1066x600` / 30fps · **Published (UTC):** 2026-12-17 · ❤️ 17 · 👁️ 1,973 · [↑ Top](#top)
 
 ---
 
-### No. 3: The Battle at Ichijoji
+<a id="p-2133834658768929130"></a>
+### 3. The Battle at Ichijoji
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Pencil%20%2F%20Sketch-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2011%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Pencil / Sketch` · `30s` · `16:9` · `11 cuts` · `I2V Start Frame` · `9,127 chars`
 
 > SCENE CONTEXT
+>
+> 30s 铅笔与手绘草稿 Kling 4.5 脚本 · 11 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133834658768929130.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133834658768929130.webp" width="600" alt="The Battle at Ichijoji" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133834658768929130.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133834658768929130.webp" width="600" alt="The Battle at Ichijoji — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133834658768929130.mp4"><b>▶️ Watch MP4 (4.7 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133834658768929130.mp4"><b>▶️ MP4 Preview (4.9 MB)</b></a> ·
+  <a href="../prompts/2133834658768929130.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133834658768929130.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/AIC_Hugo/status/2133834658768929130"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (11 timed beats · 9,127 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (11 cuts · 9,127 chars — or open <a href="../prompts/2133834658768929130.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -341,30 +368,34 @@ The first two seconds are a complete hook: the opening attack is already at its 
 
 </details>
 
-- **Author:** [@AIC_Hugo](https://x.com/AIC_Hugo) · **Specs:** 30s / `1364x768` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 12 · 👁️ 806
+- **Author:** [@AIC_Hugo](https://x.com/AIC_Hugo) · **Specs:** 30s / `1364x768` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 12 · 👁️ 806 · [↑ Top](#top)
 
 ---
 
-### No. 4: Jump Serve
+<a id="p-2133174882724978810"></a>
+### 4. Jump Serve
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Pencil%20%2F%20Sketch-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%209s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`EN` · `Pencil / Sketch` · `9s` · `16:9` · `Text-to-Video` · `8,874 chars`
 
-> A highly dynamic hand-drawn volleyball cartoon built around one spectacular jump serve. Exaggerated perspective, expressive faces, elastic movement, carefully sta…
+> A highly dynamic hand-drawn volleyball cartoon built around one spectacular jump serve. Exaggerated perspective, expressive faces, elastic movement, car…
+>
+> 9s 铅笔与手绘草稿 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133174882724978810.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133174882724978810.webp" width="600" alt="Jump Serve" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133174882724978810.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133174882724978810.webp" width="600" alt="Jump Serve — A highly dynamic hand-drawn volleyball cartoon built around one spectacular jump serve. Exaggerated perspective, expressive faces, elastic movement, car…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133174882724978810.mp4"><b>▶️ Watch MP4 (1.7 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133174882724978810.mp4"><b>▶️ MP4 Preview (1.8 MB)</b></a> ·
+  <a href="../prompts/2133174882724978810.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133174882724978810.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133174882724978810"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (8,874 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (8,874 chars — or open <a href="../prompts/2133174882724978810.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 A highly dynamic hand-drawn volleyball cartoon built around one spectacular jump serve. Exaggerated perspective, expressive faces, elastic movement, carefully staged slow motion and sudden bursts of speed. Every shot belongs to the same continuous play, from the player holding the ball to its impact on the opposite court.
@@ -474,30 +505,34 @@ No music. No speech.
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 9s / `1268x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 652
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 9s / `1268x720` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 652 · [↑ Top](#top)
 
 ---
 
-### No. 5: The Noodle Cart
+<a id="p-2133113043861348408"></a>
+### 5. The Noodle Cart
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Pencil%20%2F%20Sketch-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2010%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Pencil / Sketch` · `45s` · `16:9` · `10 cuts` · `I2V Start Frame` · `7,852 chars`
 
 > SCENE CONTEXT
+>
+> 45s 铅笔与手绘草稿 Kling 4.5 脚本 · 10 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133113043861348408.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133113043861348408.webp" width="600" alt="The Noodle Cart" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133113043861348408.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133113043861348408.webp" width="600" alt="The Noodle Cart — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133113043861348408.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133113043861348408.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133113043861348408.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133113043861348408.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133113043861348408"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (10 timed beats · 7,852 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (10 cuts · 7,852 chars — or open <a href="../prompts/2133113043861348408.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -573,30 +608,34 @@ The first two seconds are a complete hook: the opening blow is already landing i
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 513
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 513 · [↑ Top](#top)
 
 ---
 
-### No. 6: Frame 24
+<a id="p-2134760821158985988"></a>
+### 6. Frame 24
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Pencil%20%2F%20Sketch-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2017%20Beats-f59e0b)
+`ZH` · `Pencil / Sketch` · `45s` · `16:9` · `17 cuts` · `Text-to-Video` · `3,553 chars`
 
-> 45s Pencil / Sketch Kling 4.5 video prompt · 17+ timed beats.
+> 45s Pencil / Sketch Kling 4.5 prompt · 17 timed cuts.
+>
+> 生成以下原创动画短片：
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134760821158985988.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134760821158985988.webp" width="600" alt="Frame 24" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134760821158985988.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134760821158985988.webp" width="600" alt="Frame 24 — 45s Pencil / Sketch Kling 4.5 prompt · 17 timed cuts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134760821158985988.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134760821158985988.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2134760821158985988.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134760821158985988.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134760821158985988"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (17 timed beats · 3,553 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (17 cuts · 3,553 chars — or open <a href="../prompts/2134760821158985988.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 生成以下原创动画短片：
@@ -672,30 +711,34 @@ The first two seconds are a complete hook: the opening blow is already landing i
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 0 · 👁️ 309
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 0 · 👁️ 309 · [↑ Top](#top)
 
 ---
 
-### No. 7: A Portrait in the Wind
+<a id="p-2132877236353278294"></a>
+### 7. A Portrait in the Wind
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Pencil%20%2F%20Sketch-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2016s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%205%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Pencil / Sketch` · `16s` · `16:9` · `5 cuts` · `I2V Start Frame` · `4,152 chars`
 
 > SCENE CONTEXT
+>
+> 16s 铅笔与手绘草稿 Kling 4.5 脚本 · 5 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132877236353278294.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132877236353278294.webp" width="600" alt="A Portrait in the Wind" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132877236353278294.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132877236353278294.webp" width="600" alt="A Portrait in the Wind — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132877236353278294.mp4"><b>▶️ Watch MP4 (2.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132877236353278294.mp4"><b>▶️ MP4 Preview (2.6 MB)</b></a> ·
+  <a href="../prompts/2132877236353278294.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132877236353278294.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132877236353278294"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5 timed beats · 4,152 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 4,152 chars — or open <a href="../prompts/2132877236353278294.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -757,30 +800,34 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 16s / `1268x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 195
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 16s / `1268x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 195 · [↑ Top](#top)
 
 ---
 
-### No. 8: The Unfinished Fighter
+<a id="p-2133122085967024282"></a>
+### 8. The Unfinished Fighter
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Pencil%20%2F%20Sketch-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2011%20Beats-f59e0b)
+`EN` · `Pencil / Sketch` · `30s` · `16:9` · `11 cuts` · `Text-to-Video` · `2,721 chars`
 
-> Create a groundbreaking 30-second experimental Japanese anime fight in which the entire animation production process becomes part of the physical world and combat…
+> Create a groundbreaking 30-second experimental Japanese anime fight in which the entire animation production process becomes part of the physical world…
+>
+> 30s 铅笔与手绘草稿 Kling 4.5 脚本 · 11 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133122085967024282.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133122085967024282.webp" width="600" alt="The Unfinished Fighter" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133122085967024282.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133122085967024282.webp" width="600" alt="The Unfinished Fighter — Create a groundbreaking 30-second experimental Japanese anime fight in which the entire animation production process becomes part of the physical world…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133122085967024282.mp4"><b>▶️ Watch MP4 (2.9 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133122085967024282.mp4"><b>▶️ MP4 Preview (3.0 MB)</b></a> ·
+  <a href="../prompts/2133122085967024282.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133122085967024282.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133122085967024282"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (11 timed beats · 2,721 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (11 cuts · 2,721 chars — or open <a href="../prompts/2133122085967024282.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Create a groundbreaking 30-second experimental Japanese anime fight in which the entire animation production process becomes part of the physical world and combat choreography.
@@ -830,12 +877,12 @@ Pencil scratches, paper flipping, mechanical animation desk sounds, rhythmic ele
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 95
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 95 · [↑ Top](#top)
 
 ---
 
 <div align="center">
 
-**[← Back to Main Gallery](../README.md)** • **[⚡ Generate on Wizstar Kling 4.5](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
+**[↑ Back to Top](#top)** • **[← English README](../README.md)** • **[简体中文](../README_zh.md)** • **[日本語](../README_ja.md)** • **[한국어](../README_ko.md)** • **[⚡ Open Wizstar Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
 
 </div>

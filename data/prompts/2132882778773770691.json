@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132882778773770691",
+  "title": "Rearview Mirror Pursuit",
+  "style": "Retro Cel / Vintage Anime",
+  "styleSlug": "retro-cel-vintage",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "rearview-mirror-pursuit-kling-4-5-prompt",
+  "tags": [
+    "retro-cel-vintage",
+    "multi-shot",
+    "audio-cues",
+    "camera-choreography",
+    "sci-fi-cyberpunk"
+  ],
+  "prompt": "15-second cinematic Japanese cyberpunk anime sequence in the visual style of Katsuhiro Otomo's late-1980s animation.\n\nAuthentic 1988 theatrical Japanese cel animation, extraordinarily detailed hand-painted backgrounds, intricate mechanical designs, realistic human anatomy, delicate ink outlines, traditional cel shading, subtle analog film grain, optical light effects and richly saturated nighttime colors.\n\nA dystopian Japanese megacity at midnight, enormous concrete skyscrapers, elevated expressways, tangled electrical cables, industrial infrastructure, glowing neon advertisements, wet asphalt reflecting thousands of colored lights.\n\nThe protagonist is a rebellious young female motorcycle courier with short messy black hair, a mustard-yellow oversized racing jacket, black leather trousers, heavy boots and round orange goggles resting on her forehead.\n\nShe rides a massive pearl-white futuristic motorcycle with an exposed mechanical engine, oversized wheels and glowing turquoise rear lights.\n\n[00:00–00:03]\n\nExtreme close-up of the spinning rear motorcycle wheel accelerating across wet asphalt. Water sprays violently behind the tire.\n\nThe camera pulls backward into an extremely low-angle tracking shot, racing alongside the motorcycle through a dense neon-lit highway.\n\n[00:03–00:06]\n\nFrontal close-up of the rider's face. Neon reflections travel across her eyes and cheeks.\n\nShe notices something in her rearview mirror.\n\nBehind her, an enormous invisible gravitational disturbance begins bending the surrounding skyscrapers inward.\n\nWindows shatter simultaneously across entire buildings.\n\n[00:06–00:10]\n\nSpectacular wide aerial tracking shot.\n\nThe motorcycle races forward while entire city blocks collapse behind it in a rapidly advancing wave.\n\nConcrete fractures, exposed steel structures twist, elevated highways buckle, thousands of individual debris fragments scatter through the air.\n\nBuildings collapse with convincing structural weight and sequential destruction.\n\n[00:10–00:13]\n\nThe camera drops toward street level.\n\nThe rider leans aggressively into a sharp corner, the motorcycle sliding sideways across the wet road.\n\nBright orange sparks, water spray and turquoise light trails stretch across the frame.\n\nA gigantic collapsing structure narrowly misses her.\n\n[00:13–00:15]\n\nExtreme wide shot from the opposite side of a broken highway.\n\nThe motorcycle launches across the gap, silhouetted against the collapsing illuminated megacity.\n\nA massive expanding cloud of dust swallows the entire background.\n\nCut to black.\n\nAuthentic hand-drawn mechanical animation, highly detailed environmental destruction, realistic inertia, complex perspective changes, cinematic motion blur created through traditional animation techniques.\n\nPowerful motorcycle engine, distorted electronic percussion, industrial metallic sounds, distant city sirens.\n\nNo dialogue, no subtitles, no CGI, no modern digital anime aesthetic, no photorealism, no existing anime characters.",
+  "summaries": {
+    "en": "15-second cinematic Japanese cyberpunk anime sequence in the visual style of Katsuhiro Otomo's late-1980s animation.",
+    "zh": "15s 复古赛璐璐动画 Kling 4.5 脚本 · 5 段分镜。",
+    "ja": "15s・レトロセル・90年代アニメ の Kling 4.5 プロンプト。",
+    "ko": "15s · 레트로 셀 · 빈티지 애니 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 15,
+    "aspectRatio": "21:9",
+    "resolution": "1688x720",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2132882778773770691",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2132882975742390475",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T16:57:36Z",
+  "metrics": {
+    "likes": 0,
+    "views": 138,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 1,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132882778773770691.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132882778773770691.webp",
+    "videoBytes": 3774867,
+    "coverBytes": 81052,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 5,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 2985
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2132882778773770691"
+  }
+}

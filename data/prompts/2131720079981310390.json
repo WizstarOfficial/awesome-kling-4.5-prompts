@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2131720079981310390",
+  "title": "Twilight Exorcist Kunoichi",
+  "style": "2.5D / Hybrid",
+  "styleSlug": "2-5d-hybrid",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "twilight-exorcist-kunoichi-kling-4-5-prompt",
+  "tags": [
+    "2-5d-hybrid",
+    "long-form-45s",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "fantasy-magic"
+  ],
+  "prompt": "Title: 宵闇の祓い忍 (Twilight Exorcist Kunoichi)\n \n45-second high-speed martial arts action sequence, semi-realistic anime (2.5D), 24fps, 16:9. Highly detailed painterly 3D backgrounds, anime-styled characters with fine lines and smooth shading. Muted teal night sky against warm amber city light, strong rim light.\nPacing: relentless, fast-cut, 18 cuts, hard cuts and match-on-action, 3-5 strikes per combat cut, no pauses between exchanges, real-time speed with only two very brief speed ramps, smear frames and motion blur, camera shake on every impact. No subtitles, no on-screen text, no blood or gore.\n \nStart frame: use  exactly as the opening composition, character design and lighting.\nHeroine: adult female kunoichi, tied black hair with loose strands, sharp amber eyes, black face mask, black high-neck combat suit with mesh sleeves, utility belt with dark red straps, thigh bands. Identical in every cut.\nEnemies: six possessed men (M1-M6) in black suits, white shirts, black ties, glowing crimson eyes, black smoke aura, jerky inhuman speed. When defeated, smoke tears out of the body and the man collapses unconscious.\nSetting: flat high-rise rooftop above a dense Japanese city at night: parapet, bundled cables, water tank, air-conditioning units, pipes, steel antenna tower, glowing billboard.\n \nCUT01 [00:00-00:02]\nAction: She stands as in the start frame. Red eyes ignite around her; she snaps two kunai out from behind her back.\nAngle: eye-level medium, front\nCamera: fast push-in to her eyes, then whip pan right\nVFX: red eye-lights ignite one by one; black smoke creeps along the roof; amber glint runs along the kunai\n \nCUT02 [00:02-00:04]\nAction: M1 lunges. She parries, elbows his ribs, knees his stomach, palm-strikes his chin.\nAngle: tight side medium\nCamera: handheld, shaking with each hit\nVFX: white-amber impact flashes and ring shockwaves on each hit; smoke puffs from his body\n \nCUT03 [00:04-00:06]\nAction: M2 swings a steel pipe twice; she ducks, deflects with sparks, sweeps his legs.\nAngle: low angle from floor level\nCamera: quick half-orbit around both\nVFX: orange spark showers on each deflection; curved speed lines on the pipe; dust swirl on the sweep\n \nCUT04 [00:06-00:08]\nAction: Spinning back kick blasts M1 into an air-conditioning unit, then an axe kick drops M2. Both exorcised.\nAngle: wide, full body\nCamera: tracking the kick, impact punch-in\nVFX: dented metal and debris burst; smoke rips out of both bodies and dissolves\n \nCUT05 [00:08-00:11]\nAction: She sprints along the parapet while M3 and M4 leap after her; she bats away claws left and right mid-run.\nAngle: side view, city far below\nCamera: high-speed lateral tracking, foreground cables streaking past\nVFX: claw trails of black smoke, sparks on parries, streaked city lights\n \nCUT06 [00:11-00:13]\nAction: She runs up the side of the water tank, backflips over M3.\nAngle: extreme low angle\nCamera: camera rotates with the flip\nVFX: water droplets spray from the tank; crescent afterimage of the flip\n \nCUT07 [00:13-00:15]\nAction: Landing behind M3: two punches to the back, spinning elbow, he drops.\nAngle: over-the-shoulder\nCamera: drops with her landing, snap zoom on the elbow\nVFX: layered smear frames on the punches; burst of smoke on the elbow\n \nCUT08 [00:15-00:18]\nAction: M4, M5 and M6 attack at once; she parries, ducks and counters in three directions.\nAngle: top-down overhead\nCamera: camera spins fast above her\nVFX: crossing amber slash arcs against black tendrils; circular dust shockwave\n \nCUT09 [00:18-00:20]\nAction: Extreme exchange with M5: block, block, jab, jab, knee.\nAngle: close-up on hands, arms and faces\nCamera: rapid handheld, rack focus between fists and eyes\nVFX: small sharp sparks, sweat droplets, air ripples on each blow\n \nCUT10 [00:20-00:23]\nAction: She hurls a wired kunai around the antenna tower and swings in a wide arc.\nAngle: first-person-like view just behind her shoulder\nCamera: camera flies with her, city spinning behind\nVFX: glowing wire trail; city lights stretch into circular streaks\n \nCUT11 [00:23-00:25]\nAction: Flying kick takes M4 off his feet; he slides across the roof, exorcised.\nAngle: low-angle wide\nCamera: whip pan along the flight, hard shake on impact\nVFX: large shockwave ring, skid dust and friction sparks, smoke escaping\n \nCUT12 [00:25-00:28]\nAction: M5 and M6 close in from both sides with black tendrils; she weaves between them, cutting the tendrils.\nAngle: tight close-up\nCamera: fast 360-degree orbit\nVFX: black tendrils sliced apart into ash particles; rotating slash light\n \nCUT13 [00:28-00:30]\nAction: She kicks off the parapet into a mid-air split kick, hitting M5 and M6 at the same instant.\nAngle: low-angle wide, billboard behind\nCamera: very brief slow motion, then snap back to full speed\nVFX: twin impact flashes, air distortion, billboard flickers and sparks\n \nCUT14 [00:30-00:33]\nAction: Smoke from all six merges into a huge horned yokai that instantly slams its fist down; she dodges.\nAngle: extreme low angle looking up at the yokai\nCamera: rapid crane up, violent shake\nVFX: smoke vortex, crimson lightning, cracking concrete, flying debris\n \nCUT15 [00:33-00:36]\nAction: She dashes up its arm, slashing through tendrils that burst from it.\nAngle: side wide, then behind her\nCamera: aggressive chase cam\nVFX: black ichor-like smoke sprays from each cut; her glowing footprints streak up the arm\n \nCUT16 [00:36-00:39]\nAction: It swats; she flips off the swipe, throws both kunai into its eyes.\nAngle: high angle\nCamera: roll with her flip, snap zoom to the eyes\nVFX: two amber light trails from the kunai; red bursts from the eyes\n \nCUT17 [00:39-00:42]\nAction: She dives and slams a paper talisman onto its forehead; it cracks with pale light and scatters into ash.\nAngle: frontal close-up to extreme wide\nCamera: crash zoom in, then rapid pull-back\nVFX: talisman script glows gold; white fissures spread; explosion of ash and embers\n \nCUT18 [00:42-00:45]\nAction: She lands, rises at the roof edge in the opening pose, breathing hard, eyes into the lens. The men lie unconscious.\nAngle: eye-level medium\nCamera: drops with the landing, then slow settle\nVFX: drifting embers and fading smoke; city lights return to calm; wind in her hair\n \nAudio: wind, rapid footsteps, cloth snaps, metal clashes, dense rapid impacts, inhuman growls, one clear bell-like tone on the talisman, then only wind.",
+  "summaries": {
+    "en": "Structured 18-cut timecoded Kling 4.5 script (CUT01–CUT18 across 45s): 2.5D painterly rooftop kunoichi battle with match-on-action pacing, whip pans, spark VFX, and a giant yokai climax.",
+    "zh": "18 镜精确时间轴脚本（CUT01–CUT18 覆盖 45 秒）：2.5D 夜幕天台女忍除魔战，动作接剪、甩镜运镜与巨型妖怪高潮一气呵成。",
+    "ja": "CUT01〜CUT18まで秒単位で組まれた45秒タイムコード脚本。2.5D夜の屋上で繰り広げられるくノ一と巨大妖怪の高速バトル。",
+    "ko": "CUT01~CUT18까지 초 단위로 정교하게 설계된 45초 타임코드 스크립트. 2.5D 밤 옥상에서 펼쳐지는 쿠노이치와 거대 요괴의 고속 액션."
+  },
+  "featured": true,
+  "featuredRank": 5,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1128x640",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@towya_aillust",
+    "url": "https://x.com/towya_aillust"
+  },
+  "sourceUrl": "https://x.com/towya_aillust/status/2131720079981310390",
+  "promptSourceUrl": "https://x.com/towya_aillust/status/2131720082854465932",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-12T11:57:27Z",
+  "metrics": {
+    "likes": 249,
+    "views": 10854,
+    "retweets": 30,
+    "comments": 15,
+    "engagementScore": 1654,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2131720079981310390.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2131720079981310390.webp",
+    "videoBytes": 4876540,
+    "coverBytes": 187760,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 37,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 6378
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/towya_aillust/status/2131720079981310390"
+  }
+}

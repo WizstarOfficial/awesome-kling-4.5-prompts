@@ -1,10 +1,12 @@
-name: Build & Verify READMEs
+name: Build & Verify Gallery Artifacts
 
 on:
   push:
     branches: [main]
     paths:
-      - 'data/**'
+      - 'data/prompts.json'
+      - 'data/categories.json'
+      - 'data/featured-videos.json'
       - 'scripts/**'
       - '.github/workflows/build-readme.yml'
   workflow_dispatch:
@@ -24,22 +26,22 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Rebuild READMEs and category galleries
+      - name: Rebuild READMEs, Agent index, split prompts, and category galleries
         run: node scripts/build-readme.mjs
 
-      - name: Verify generated markdown integrity
+      - name: Verify generated artifacts, anchors, schema hygiene, and size budgets
         run: node scripts/verify-output.mjs
 
       - name: Commit generated files
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          git add README*.md categories/*.md
+          git add README*.md categories/*.md data/index.json data/prompts.jsonl data/prompts/*.json prompts/*.txt
           if git diff --quiet && git diff --staged --quiet; then
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "docs: rebuild multi-language READMEs and category galleries [skip ci]"
+          git commit -m "docs: rebuild READMEs, Agent index, and category galleries [skip ci]"
           for i in 1 2 3 4 5; do
             if git push; then
               echo "Pushed on attempt $i"

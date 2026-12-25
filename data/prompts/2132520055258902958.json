@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132520055258902958",
+  "title": "The Stolen Pizza",
+  "style": "Stop-Motion / Puppets",
+  "styleSlug": "stop-motion-puppets",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-stolen-pizza-kling-4-5-prompt",
+  "tags": [
+    "stop-motion-puppets",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues",
+    "sakuga",
+    "camera-choreography",
+    "dialogue",
+    "comedy-cute",
+    "noir-horror"
+  ],
+  "prompt": "Create an EXACTLY 45-second cinematic, high-end stop-motion claymation dark comedy titled “THE MISSING PIZZA,” inspired by the intense desert crime-thriller atmosphere of Breaking Bad. Vertical 9:16 composition, designed for viral YouTube Shorts, TikTok and Instagram Reels.\n\nCHARACTERS: An intimidating silver-haired chemistry professor with oversized round glasses, thick eyebrows, olive-green shirt and brown suspenders. His chaotic young adult assistant has messy curly hair, an oversized red hoodie and exaggerated expressive eyes. Maintain identical character designs throughout.\n\n00:00–00:05 — THE HOOK\nExtreme macro close-up of the professor's twitching eye. He aggressively opens a greasy pizza box. Inside is a single pineapple chunk. Dramatic crash zoom, heavy cinematic bass impact. His clay fingers slowly crush the cardboard.\nPROFESSOR: “Where… is… my pizza?”\n\n00:05–00:11 — THE REVEAL\nRapid whip pan toward the assistant sitting inside the vintage desert camper, cheeks ridiculously stuffed with pizza. A long strand of melted mozzarella hangs from his mouth. He freezes mid-chew. A pepperoni slice falls onto his hoodie.\nASSISTANT: “Yo… you said we were partners!”\n\n00:11–00:18 — THE TENSION\nLow-angle cinematic shot. The professor slowly removes his glasses. Golden sunlight cuts across his furious face. Dramatic western guitar echoes. His eyebrows tighten with terrifying intensity.\nPROFESSOR: “Partners share the profits.”\nASSISTANT: “And the pizza?”\nSudden silence. Extreme close-up of the professor's nostrils flaring.\n\n00:18–00:25 — THE BREAKDOWN\nThe professor slams the empty pizza box onto the table. Every miniature object inside the camper jumps into the air. His glasses spin around dramatically. A tiny clay fly lands on his forehead. Hold an awkward two-second silence. His left eye begins uncontrollably twitching.\n\n00:25–00:33 — FALSE HOPE\nThe assistant nervously pulls another pizza box from behind his back.\nASSISTANT: “Relax, man! I ordered you another one.”\nThe professor's expression softens. Heavenly orchestral music begins. Warm golden light illuminates the box as he slowly opens it.\n\n00:33–00:38 — THE PLOT TWIST\nExtreme overhead macro shot revealing a pizza completely covered with hundreds of miniature pineapple chunks. Not a single pepperoni. The heavenly music abruptly stops. A pineapple chunk slowly rolls off the pizza. Dramatic horror-style camera push toward the professor's face.\n\n00:38–00:42 — THE MELTDOWN\nHis plasticine face turns bright red. Steam shoots from both ears. His eyebrows practically detach.\nPROFESSOR: “YOU HAD ONE JOB!”\nThe entire camper violently shakes, its roof launches into the desert sky, and miniature objects scatter everywhere in exaggerated stop-motion physics.\n\n00:42–00:45 — VIRAL ENDING\nThe assistant sits completely unharmed beneath the open sky. He casually takes another bite, looks directly into the camera and whispers:\n“Worth it.”\nA tiny piece of pineapple lands on his head. Smash cut to the opening eye close-up for a perfect seamless loop.\n\nVISUAL DIRECTION: Feature-film-quality handcrafted plasticine animation, authentic frame-by-frame stop-motion at 12 FPS, visible sculpting fingerprints, realistic miniature fabric fibers, detailed handmade props, expressive replacement-face animation, exaggerated squash and stretch, rich golden desert sunlight, mustard-yellow highlights, deep teal shadows, floating dust particles, cinematic macro lenses, shallow depth of field, dramatic crash zooms, precise focus pulls, practical miniature effects, subtle 35mm film grain, premium cinematic color grading.\n\nAUDIO: Perfectly synchronized English dialogue, deep intimidating professor voice, energetic sarcastic assistant voice, suspenseful western guitar, cinematic bass drops, exaggerated chewing sounds, cardboard creaks, comedic silence, realistic miniature sound effects and perfectly timed dramatic music interruptions.\n\nNEGATIVE PROMPT: Generic CGI, smooth computer animation, glossy plastic characters, photorealistic humans, inconsistent faces, changing clothes, extra fingers, distorted anatomy, poor lip synchronization, floating objects, random camera movement, low-resolution textures, unnecessary transitions, subtitles, logos, watermarks or on-screen text.\n\nOUTPUT: Exactly 45 seconds, 4K, vertical 9:16, premium theatrical stop-motion quality, fast-paced visual storytelling, strong opening hook, escalating absurdity and a seamless replay loop.",
+  "summaries": {
+    "en": "Create an EXACTLY 45-second cinematic, high-end stop-motion claymation dark comedy titled “THE MISSING PIZZA,” inspired by the intense desert crime-thri…",
+    "zh": "45s 定格与玩偶动画 Kling 4.5 脚本 · 8 段分镜。",
+    "ja": "45s・ストップモーション・人形劇 の Kling 4.5 プロンプト。",
+    "ko": "45s · 스톱모션 · 퍼펫 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1108x630",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@Diplomeme",
+    "url": "https://x.com/Diplomeme"
+  },
+  "sourceUrl": "https://x.com/Diplomeme/status/2132520055258902958",
+  "promptSourceUrl": "https://x.com/Diplomeme/status/2132520058505380157",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-14T16:56:16Z",
+  "metrics": {
+    "likes": 21,
+    "views": 1822,
+    "retweets": 1,
+    "comments": 14,
+    "engagementScore": 133,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132520055258902958.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132520055258902958.webp",
+    "videoBytes": 4675767,
+    "coverBytes": 155876,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 8,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 4448
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Diplomeme/status/2132520055258902958"
+  }
+}

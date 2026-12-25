@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133199020679975152",
+  "title": "The Neon Rooftop Duel",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-neon-rooftop-duel-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "sci-fi-cyberpunk"
+  ],
+  "prompt": "Cinematic 2D anime, high-budget theatrical quality, one continuous 45-second shot with no cuts. Night, heavy rain, a neon-lit rooftop high above a futuristic Tokyo. A young swordswoman with short silver hair, a torn red scarf and a black long coat faces a masked ronin holding a katana that glows electric blue.\n0–8s: Slow low-angle push-in through falling rain. Neon signs reflect in puddles. Her scarf whips in the wind, and she slowly draws her blade. Close-up on her eyes as they narrow.8–20s: The ronin dashes forward. The camera whips around them in a fast 360° orbit while their blades clash, and every hit throws sparks and a rain-splash shockwave. Fluid, readable choreography: parry, spin, low sweep, she flips backwards over his strike.20–32s: She runs along the rooftop edge. The camera tracks beside her at full speed, then tilts down as she jumps across a gap between buildings. Slow motion mid-air, raindrops frozen, the city lights blurred far below.32–42s: She lands on a giant billboard and turns. The ronin leaps after her. One final clash in mid-air, a white flash, and the blue blade shatters into glowing shards.42–45s: The camera slowly pulls back and up. She stands alone on the billboard while the rain softens, the ronin's mask falls into the street below, and her scarf drifts in the wind.\nStyle: crisp line art, rich cel shading, dramatic rim lighting in neon pink and cyan, detailed rain and particle effects, expressive faces, dynamic smear frames on fast moves, smooth 24fps anime motion, deep blacks, film grain. Mood: intense, epic, emotional.",
+  "summaries": {
+    "en": "Cinematic 2D anime, high-budget theatrical quality, one continuous 45-second shot with no cuts. Night, heavy rain, a neon-lit rooftop high above a futur…",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 5 段分镜。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "4:3",
+    "resolution": "980x742",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@heyrobinai",
+    "url": "https://x.com/heyrobinai"
+  },
+  "sourceUrl": "https://x.com/heyrobinai/status/2133199020679975152",
+  "promptSourceUrl": "https://x.com/heyrobinai/status/2133199020679975152",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-16T13:54:14Z",
+  "metrics": {
+    "likes": 235,
+    "views": 10770,
+    "retweets": 0,
+    "comments": 11,
+    "engagementScore": 1283,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133199020679975152.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133199020679975152.webp",
+    "videoBytes": 4881854,
+    "coverBytes": 163036,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133199020679975152-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133199020679975152-2.webp",
+        "durationSec": 42,
+        "resolution": "1158x652",
+        "videoBytes": 4573836
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 5,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 1576
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/heyrobinai/status/2133199020679975152"
+  }
+}

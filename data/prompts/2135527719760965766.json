@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2135527719760965766",
+  "title": "Falcon at the Aqueduct",
+  "style": "Painterly / Illustrated",
+  "styleSlug": "painterly-illustrated",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "falcon-at-the-aqueduct-kling-4-5-prompt",
+  "tags": [
+    "painterly-illustrated",
+    "audio-cues",
+    "camera-choreography"
+  ],
+  "prompt": "One breathless sweeping crane shot, kinetic painterly animated feature. Twilit aqueduct @图片 1 high above medieval stone city. Dark bruised blue shadows, hints of oil bristle texture in the steel, wind and street mist, plane changes defined with light not outlines. Warm skin and acting of @图片 5. From a low angle looking UP from the viaduct wall we rise above the parapet. Freckled green cloaked mage @图片 3 in a dead run smashes a flying chunk of stone with a flick of amber lightning. The little brown falcon @图片 2 springs from his RIGHT gauntlet and folds its wings for a steep dive from the bridge. Follow the falcon in tight aerial formation BELOW the arches, past fluttering scrolls to the wooden passenger gondola @图片 4 suspended and STUCK under the bridge. An animated empty suit of heavy plate @图片 6 is climbing through a window. A split-second glimpse of frightened passengers through glass. Bank fast through the air with the falcon's talons RIPPING the last armored glove from the sill. The whole knight falls away into the abyss. The bird wheels up with a powerful wingbeat and we rocket past the hanging cables toward the rooftop again. Plunging parallax, legible action, crisp silhouettes, no dialogue or captions.",
+  "summaries": {
+    "en": "One breathless sweeping crane shot, kinetic painterly animated feature. Twilit aqueduct @图片 1 high above medieval stone city. Dark bruised blue shadows…",
+    "zh": "9s 水彩与绘本动画 Kling 4.5 脚本。",
+    "ja": "9s・絵画調・絵本スタイル の Kling 4.5 プロンプト。",
+    "ko": "9s · 수채화 · 일러스트 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 9,
+    "aspectRatio": "21:9",
+    "resolution": "2196x940",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2135527719760965766",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2135527833984536620",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-23T00:07:39Z",
+  "metrics": {
+    "likes": 0,
+    "views": 37,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 0,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135527719760965766.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135527719760965766.webp",
+    "videoBytes": 4600282,
+    "coverBytes": 129322,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 1228
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2135527719760965766"
+  }
+}

@@ -1,0 +1,49 @@
+name: 🛡️ Copyright / Attribution Takedown (Priority)
+description: Request attribution correction or prompt/media removal as a rights holder
+title: "[Takedown] <Prompt Title or Record ID>"
+labels: ["copyright-takedown"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ## 🛡️ Priority Attribution & Removal Request
+
+        Every third-party prompt and preview in this repository is collected strictly for educational reference, with original creators retaining all rights.
+        Issues created with this template are tagged `copyright-takedown`, exempt from automatic stale closure, and prioritized by maintainers.
+
+  - type: dropdown
+    id: action_type
+    attributes:
+      label: Requested Action
+      options:
+        - "Remove prompt and preview media completely"
+        - "Update creator attribution / profile link"
+        - "Remove preview video/cover only (keep source link)"
+    validations:
+      required: true
+
+  - type: input
+    id: entry_id
+    attributes:
+      label: Record ID or Prompt Title
+      description: Record ID from the URL or card (e.g., 2131720079981310390)
+      placeholder: "e.g., 2131720079981310390 — Twilight Exorcist Kunoichi"
+    validations:
+      required: true
+
+  - type: input
+    id: original_url
+    attributes:
+      label: Original Work URL
+      placeholder: "https://x.com/username/status/..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Verification & Additional Details
+      description: Provide any details needed to confirm authorship or specify the requested change
+      placeholder: "Details..."
+    validations:
+      required: true

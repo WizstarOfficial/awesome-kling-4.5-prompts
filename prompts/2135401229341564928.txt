@@ -1,0 +1,279 @@
+High-quality, 2D, action-packed, "shonen" (youth-oriented) anime-style animation, reminiscent of a Japanese theatrical feature. Features intricate character designs, fluid and dynamic hand-drawn action lines, a blend of cel-shaded flat coloring and multi-layered shadows, crisp black outlines, and vivid, saturated colors. Characters possess natural, fluid proportions, expressive facial features, and dynamic poses that—while exaggerated—adhere to the principles of animation and motion.
+
+The visual aesthetic draws from the "shonen" battle-anime genre, with action choreography emphasizing speed, power, momentum, and impact. High-speed sequences utilize dynamic speed lines, hand-drawn motion trails, localized motion blur, brief black-and-white "impact frames," and exaggerated, dramatic perspective. Flames are rendered with distinct orange-red gradations, while ice and snow feature a translucent, icy-blue hue combined with pure white highlights.
+
+The first half of the sequence is bathed in the warm, cozy indoor lighting of Christmas; the second half transitions into a striking color contrast between the cool blue of a moonlit night and the fiery orange-red of flames.
+
+The animation runs at a fluid 24fps. While key moments of impact may feature brief, stylized hand-drawn frames, the overall character motion remains at a consistent, real-time speed. This is strictly a 2D, hand-drawn style—no 3D or photorealistic CG.
+
+The imagery must be free of any on-screen text, subtitles, watermarks, split-screen layouts, comic-book panels, or speech bubbles.
+
+# 【Scene Overview】
+
+A European-style town blanketed in snow on Christmas night.
+
+Key settings include:
+
+1. A cozy home living room: Featuring wooden flooring, a fireplace, a Christmas tree, colorful decorative lights, beautifully wrapped gifts, a glass vase, and a large floor-to-ceiling window looking out toward the exterior.
+2. The town at night: A deep-blue night sky with moonlight illuminating snow-covered rooftops; European-style buildings line the streets, their windows glowing with warm, yellow light.
+3. The Christmas flight path: Santa Claus’s red sleigh, pulled by reindeer and carrying a massive sack of gifts, streaks at high speed above the town’s rooftops. 4. Distant Snowy Mountains: Towering, snow-capped mountain ranges, with the peaks blanketed in thick snow; moonlight traces a sharp, silvery-white outline along the ridges.
+
+The entire outdoor chase and combat sequence takes place along a single flight path above the town. The camera follows the characters and the sleigh, without cutting away to other locations, eventually moving toward the distant snowy mountains.
+
+# [Character Anchors]
+
+**Akia (Protagonist)**
+
+A young man, approximately 18 years old, designed in the style of an energetic, "shonen" (youth-oriented) anime protagonist. He has a lean, athletic build and a distinct youthful aura. He sports messy, short pink hair with naturally upturned tips, and his eyes are bright and sharp. He wears noticeable metal braces, which catch the light whenever he smiles.
+
+He is dressed in a black, cropped, sleeveless top, with a white scarf wrapped loosely around his neck, dark trousers, and black lace-up boots. His overall appearance conveys a free-spirited, lively, impulsive, and adventurous personality.
+
+Akia possesses the ability to manipulate fire—primarily in shades of orange-red and golden-yellow. He can exhale high-temperature flames and condense them into blade-like weapons. The flames always trail in the direction of his movement, showing a clear, directional flow and a continuous, burning path.
+
+Akia’s appearance—his short pink hair, metal braces, white scarf, and original outfit—must remain consistent throughout; his look cannot be altered.
+
+**Santa (Santa Claus)**
+
+A classic depiction of Santa Claus: robust and sturdy, with a thick white beard. He wears a traditional red suit trimmed with white fur at the collar and cuffs, complete with a black belt and black leather boots, topped with a red Santa hat.
+
+While he appears kind-hearted and laid-back—often wearing a relaxed smile—his movements are exceptionally agile, and his reaction time is lightning-fast. He remains composed and confident throughout, showing almost no signs of panic even when faced with Akia’s relentless attacks.
+
+Santa possesses the ability to manipulate ice and snow. Through the use of objects in his hands, specific gestures, or physical movements, he can conjure ice barriers, swirling snowstorms, and large-scale blizzards. **Reindeer and the Flying Sleigh**
+
+A classic red Christmas sleigh, pulled by a team of reindeer, features golden bells, red decorative accents, and a wooden cabin. Secured to the back of the sleigh is a massive red sack, overflowing with Christmas gifts of various sizes.
+
+The reindeer remain in flight ahead of the sleigh at all times; the spatial relationship between the sleigh and the gift sack must remain consistent—no sudden disappearances or structural changes are permitted.
+
+# [Storyboard Beats]
+
+### 0–5s | Disappointment with Christmas Gifts
+
+**Shot:** A wide, eye-level interior shot, slowly tracking forward with a warm, symmetrical composition.
+
+In a living room on Christmas Eve, string lights on the Christmas tree twinkle, and a fire burns warmly in the fireplace. Several beautifully wrapped Christmas gifts lie on the floor.
+
+Akia sits cross-legged on the carpet, excitedly unwrapping a gift box. He tears off the wrapping paper and opens the box with great anticipation—only to find it neatly packed with several heavy, thick books.
+
+Cut to a medium close-up, tracking slowly toward his face.
+
+The excitement on Akia’s face vanishes instantly; his eyes twitch slightly. He stares down at the books in disbelief, then offers a look of resignation mixed with disdain—his metal braces catching a glint of light from the Christmas decorations.
+
+He grabs one of the books and tosses it toward the right side of the frame.
+
+The camera pans rapidly to follow the book’s trajectory. It strikes a decorative cabinet, causing a glass vase on top to lose its balance; the vase slides off the edge and tumbles toward the floor.
+
+Just as the vase is about to hit the ground, the shot cuts quickly to the view outside the window.
+
+Sound Effects: The sound of tearing wrapping paper, the thud of a book hitting an object, and the sharp, crisp crash of the vase shattering. The background music features a lighthearted, whimsical Christmas piano melody.
+
+### 5–9s | Spotting Santa Claus
+
+**Shot:** A close-up shifts to a side profile of Akia as the camera moves slowly toward the window.
+
+Akia, who had been leaning against the sofa with an air of impatience, suddenly notices something passing by outside the window. The camera shifts to Akia’s point of view.
+
+Bathed in moonlight outside the window, a red Christmas sleigh flies past the house, pulled by a team of reindeer. Santa, seated in the sleigh, holds the reins in one hand while casually sipping from a can of soda with the other.
+
+The camera cuts back briefly to a close-up of Akia’s face.
+
+His previously dejected expression suddenly brightens; the corners of his mouth curl upward, revealing a mischievous grin—accentuated by his metal braces.
+
+In an instant, he springs to his feet, leans forward, and—pushing off with his legs—dashes straight toward the open floor-to-ceiling window.
+
+Sound effect: The music pauses for a half-beat, then kicks back in with a crisp electronic drum beat and the sound of rapid footsteps.
+
+### 9–14s | High-Speed ​​Parkour Chase Across Rooftops
+
+**Shot:** An extreme long shot from a low, upward-looking angle. The camera tilts rapidly upward, transitioning into a high-speed lateral tracking shot.
+
+Akia leaps from a second-story window, performing a forward flip in mid-air; his white scarf trails behind him, caught in the rushing air.
+
+He lands precisely on the edge of the eaves, using the momentum to spring upward again, clearing the gap between two houses.
+
+The camera shifts to a lateral tracking shot.
+
+Akia sprints across a sloped roof, plants one hand on a chimney to execute a fluid side-flip, and—upon landing—kicks off a wall to propel himself forward.
+
+The camera maintains a parallel position to Akia as rooftops, chimneys, and strings of Christmas lights blur past in the background.
+
+The camera switches to a low-angle tracking shot from behind.
+
+Akia launches himself from the edge of a roof into mid-air, body extended forward with his legs tucked naturally; his white scarf traces a clear arc of motion behind him.
+
+Not far ahead, the Christmas sleigh continues its flight through the sky.
+
+Sound effects: A rapid sequence of footsteps, the thud of shoes pushing off walls, and the whistling of rushing air. The background music shifts into an energetic, high-tempo rock track. ### 14–19s | First Encounter: Akia vs. Santa
+
+**Shot:** Wide shot, tracking from the side with a wide-angle lens; the camera pushes in rapidly.
+
+Akia catches up to Santa’s sleigh in mid-air. Tensing her body, she thrusts her right leg forward, aiming directly at Santa.
+
+Santa remains seated, holding a can of soda, showing not a hint of alarm.
+
+Cut to a close-up of Santa’s face.
+
+Santa offers a faint smile, casting a casual glance toward Akia.
+
+With a flick of his wrist, he tosses the soda can—aiming precisely at Akia’s incoming leg.
+
+Cut to an extreme close-up.
+
+Akia’s leg collides head-on with the rapidly approaching soda can.
+
+The impact triggers a burst of bright orange-and-white sparks. The aluminum can crumples instantly, and the soda inside explodes outward, sending a spray of dark brown liquid flying.
+
+Akia’s kick is abruptly halted; the force of the impact sends her spinning backward in mid-air.
+
+She quickly regains control, pulling her legs in and using the momentum of the spin to execute a series of consecutive somersaults.
+
+The camera follows Akia’s rotation before tilting sharply downward.
+
+Akia spots a massive red sack of gifts loaded on the back of the sleigh; her eyes lock onto the target.
+
+Sound Effects: The whoosh of a leg cutting through the air, the metallic crunch of the soda can, the explosive burst of liquid, and the whistling air as she performs the consecutive somersaults.
+
+### 19–24s | Santa Joins the Fray
+
+**Shot:** Medium-long shot; the camera pans around from the side of the sleigh toward the rear (an arc of approximately 90 degrees).
+
+Akia shifts her trajectory, landing toward the area where the sack of gifts is stowed.
+
+Santa springs up from his seat, pushes off the edge of the sleigh, and leaps forward into a dive.
+
+Captured via a side-tracking shot, Santa executes a clean front flip in mid-air, landing precisely on the rack holding the gifts.
+
+At the same moment, Akia lands in front of the gift sack. The two stand a few meters apart at the rear of a high-speed, flying sleigh.
+
+Cut to a medium shot from a low angle, facing the characters.
+
+Akia crouches low, her white scarf whipping violently in the wind. With hands clenched into fists, she begins to gather orange-red flames in her mouth.
+
+Santa stands before a sack of gifts, his feet planted firmly on the wooden platform. His arms hang naturally at his sides, and a faint, gentle smile remains on his lips.
+
+The two lock eyes for a brief moment.
+
+Sound effects: The jingling of reindeer bells, the rushing sound of the sleigh in high-speed flight, and a low, rumbling drone as the flames intensify.
+
+### 24–29s | The First Collision: Flames vs. Snowflakes
+
+**Shot:** A close-up of Akia from the front; the camera pushes in rapidly.
+
+Akia suddenly opens her mouth, unleashing a high-speed, rotating stream of orange-red fire.
+
+The flames surge forward in a straight line, rapidly coalescing into a massive blade of fire. Sparks shower from the edges of the blade as it hurtles toward Santa’s position.
+
+The camera cuts quickly to a close-up of Santa from the side.
+
+Santa simply raises his right hand, fingers spread wide. A crystalline, hexagonal, ice-blue snowflake appears in his palm.
+
+In an instant, the snowflake expands, forming a massive, rotating barrier of ice and snow.
+
+The fiery blade slams head-on into the icy barrier.
+
+As the orange-red flames collide violently with the ice-blue snowflake, a brilliant white shockwave erupts from the center. The flames split and flow around the sides of the barrier, while the snowflake continues to spin, releasing a flurry of ice crystals.
+
+The camera pans rapidly around the point of impact, showcasing the visual interplay between the fire and the ice.
+
+Santa remains behind the barrier, his posture barely shifting.
+
+Akia’s brows furrow slightly, and she immediately lunges forward once more.
+
+Sound effects: The roar of erupting flames, the sharp sound of ice crystals forming, and a thunderous boom from the clash of energies.
+
+### 29–35s | A Barrage of Fire and Icy Defenses
+
+**Shot:** A wide shot; the camera circles rapidly along the axis of the battle between the two.
+
+Akia launches a series of close-quarters attacks against Santa. He steps forward, his right fist wreathed in flames, and throws a straight punch toward Santa’s chest.
+
+Santa sidesteps, sweeping his right hand outward; an arched barrier of ice and snow instantly manifests before the incoming fist.
+
+Akia pivots, swinging his left arm upward—flames erupt from his limb, extending into a curved blade of fire.
+
+Santa raises his left hand; several massive, hexagonal snowflakes spin rapidly before him, intercepting the fiery blade with pinpoint precision.
+
+Without pausing, Akia leans back and exhales a far more ferocious torrent of flame, which sweeps toward Santa in a widening, fan-shaped surge.
+
+The camera pulls back rapidly, revealing the flames engulfing the entire rear section of the sleigh.
+
+Santa finally takes a step forward, thrusting his right hand out.
+
+A colossal, rotating barrier of ice and snow expands from his palm, forming a hemispherical blizzard that cleaves the torrent of fire straight down the middle.
+
+The flames are forced to the sides, while ice crystals and sparks dance and collide in the air.
+
+Akia is pushed back half a step by the recoil, his boot soles leaving marks on the wooden planks of the sleigh.
+
+Santa remains standing firmly, casually brushing a few sparks from his shoulder.
+
+Sound effects: The rush of punches, the roar of erupting flames, the clatter of ice crystals, and the vibration of the wooden planks—the music swells to a crescendo.
+
+### 35–41s | Ultimate Ability: The Great Snowfall
+
+**Shot:** A medium-close-up of Santa, captured from a low angle as the camera slowly pushes in.
+
+The smile on Santa’s face gradually fades.
+
+He slowly raises both hands; clouds gather rapidly in the sky, obscuring the moonlight behind a thick, snowy veil.
+
+The sparse snowflakes suddenly thicken into a dense flurry. The entire sky begins to swirl, and massive white snowflakes converge around Santa.
+
+The camera cuts to an ultra-wide, low-angle shot.
+
+Santa abruptly thrusts both hands downward.
+
+**Ultimate Ability: The Great Snowfall.**
+
+A massive, swirling vortex of white snow erupts in the sky, cascading downward like a colossal tidal wave of snow. A wave of snow surged toward Akia at lightning speed; the surrounding air froze instantly, with ice crystals and snowflakes coalescing into a violent, swirling vortex.
+
+Akia immediately threw up his arms, unleashing a torrent of intense, orange-red flames that formed a massive barrier in front of him.
+
+The fire collided head-on with the blizzard.
+
+After a brief stalemate, the white wave of snow swept around the sides, rapidly overwhelming the fiery barrier.
+
+In the next instant, the full force of the ice and snow slammed into Akia.
+
+Lifted off the sled, Akia was sent hurtling backward by the immense impact. He spun rapidly through the air, his white scarf and the lingering trails of his flames trailing behind him.
+
+Captured in a long-range, side-profile tracking shot, Akia soared through the blizzard toward a distant snow-capped mountain.
+
+He finally crashed into a deep drift on the mountainside, sending a massive plume of snow billowing into the air.
+
+Sound effects: The low-frequency roar of a blizzard, the sharp, piercing whistle of ice and snow tearing through the air, the hiss of flames being extinguished, and a heavy, dull thud upon impact.
+
+### 41–45s | Santa’s Composed Departure
+
+**Shot:** Medium-long shot; the camera slowly pushes in from behind the sled.
+
+Akia has vanished into the snow clouds near the distant mountain.
+
+Santa lowers his hands and adjusts his red cuffs, his expression returning to one of relaxed ease.
+
+He turns, hops back into the driver’s seat, settles in firmly, and takes hold of the reins once more.
+
+Cut to a wide, side-profile shot.
+
+Santa picks up a fresh can of soda, pops the tab, and takes a drink.
+
+With a faint smile, he flicks the reins.
+
+The reindeer accelerate in unison, and the sled surges forward, the large red sack of gifts swaying gently behind it.
+
+The camera pulls back and rises slowly as the sled glides through the moonlit, snowy night, continuing its journey toward the city in the distance. The final frame freezes on a view of Santa from behind, seated on his sleigh, with his reindeer running ahead and snowflakes falling all around.
+
+Sound effects: The sound of a soda tab being pulled, the sound of someone taking a drink, and the jingling of reindeer bells. The background music shifts from intense rock to a lighthearted, festive Christmas melody, coming to an abrupt stop on the final frame.
+
+# 【Constraints for the Conclusion】
+
+1. The story must unfold in the established sequence; no key plot points may be omitted or reordered.
+2. Akia must retain her metal braces, short pink hair, white scarf, and signature outfit.
+3. Santa must consistently embody the classic Santa Claus persona, while projecting a striking contrast—appearing laid-back and confident, yet possessing immense, hidden power.
+4. The reindeer is positioned at the front of the sleigh, while the sack of gifts remains at the rear.
+5. Akia’s parkour, flips, kicks, and combat maneuvers must feature clearly defined starting poses, movement trajectories, and landing points.
+6. All combat sequences must unfold at a standard, real-time speed; gratuitous slow motion, comical falls, repetitive actions, or character teleportation are not permitted.
+7. Fire, ice, and snow effects must exhibit clear directionality, collision feedback, and visual layering.
+8. No additional characters may be introduced, and there shall be no arbitrary changes to any character’s attire, hair color, physique, or weaponry.
+9. Unjustified scene transitions, inconsistent spatial framing, character clipping (mesh penetration), or anatomical/limb distortions are prohibited.
+10. The final 4 seconds must clearly depict Santa returning to the sleigh and continuing his flight forward.
+11. At the 45-second mark, the sequence must freeze on the image of Santa flying away in his sleigh; there should be no fade to black, no dissolves, and no text or watermarks of any kind.

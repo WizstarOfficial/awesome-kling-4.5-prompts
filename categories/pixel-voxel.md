@@ -1,9 +1,11 @@
+<a id="top"></a>
 <p>
-  <a href="../README.md"><b>← Back to Main Gallery</b></a> ·
+  <a href="../README.md"><b>← English README</b></a> ·
   <a href="../README_zh.md">简体中文</a> ·
   <a href="../README_ja.md">日本語</a> ·
   <a href="../README_ko.md">한국어</a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Try Kling 4.5 on Wizstar →</b></a>
+  <a href="../llms.txt">🤖 llms.txt</a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open Kling 4.5 Studio →</b></a>
 </p>
 
 # 👾 Pixel / Voxel (像素与体素方块)
@@ -12,88 +14,104 @@
 >
 > 复古像素对决、体素方块世界与怀旧游戏级动作编排。
 
-![Count](https://img.shields.io/badge/Prompts-3-6366f1) ![Range](https://img.shields.io/badge/Showing-1--3-10b981) [![Try on Wizstar](https://img.shields.io/badge/%E2%9A%A1-Try%20Kling%204.5%20on%20Wizstar-f59e0b)](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)
+**Total:** `3` prompts · **Showing:** `#1–#3` · **Style Slug:** `pixel-voxel`
+
+### 🧭 Quick Index
+
+| # | Title | Lang | Duration | Mode | Raw |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 1 | [Steve vs Madara](#p-2134636938007285801) | `EN` | 44s | T2V | [.txt](../prompts/2134636938007285801.txt) |
+| 2 | [Doomspire Brickbattle](#p-2133715266555003382) | `EN` | 15s | T2V | [.txt](../prompts/2133715266555003382.txt) |
+| 3 | [Dark King and Knight of Light](#p-2133027400565039483) | `EN` | 30s | T2V | [.txt](../prompts/2133027400565039483.txt) |
 
 ---
 
-### No. 1: Steve vs Madara
+<a id="p-2134636938007285801"></a>
+### 1. Steve vs Madara
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Pixel%20%2F%20Voxel-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2044s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`EN` · `Pixel / Voxel` · `44s` · `16:9` · `Text-to-Video` · `413 chars`
 
-> Create a cinematic fight between Minecraft Steve and Madara Uchiha. Steve using all his features and appears with a glowing purple sword and overpowers Madara usi…
+> Create a cinematic fight between Minecraft Steve and Madara Uchiha. Steve using all his features and appears with a glowing purple sword and overpowers…
+>
+> 44s 像素与体素方块 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134636938007285801.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134636938007285801.webp" width="600" alt="Steve vs Madara" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134636938007285801.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134636938007285801.webp" width="600" alt="Steve vs Madara — Create a cinematic fight between Minecraft Steve and Madara Uchiha. Steve using all his features and appears with a glowing purple sword and overpowers…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134636938007285801.mp4"><b>▶️ Watch MP4 (4.3 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134636938007285801.mp4"><b>▶️ MP4 Preview (4.5 MB)</b></a> ·
+  <a href="../prompts/2134636938007285801.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134636938007285801.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/solyatic/status/2134636938007285801"><b>🐦 Original Post</b></a>
 </p>
-
-#### 📝 Prompt
 
 ```text
 Create a cinematic fight between Minecraft Steve and Madara Uchiha. Steve using all his features and appears with a glowing purple sword and overpowers Madara using fire, explosions, and blue energy effects. Madara’s Rinnegan is shown in a close-up looking defeated. Ends with Steve floating high in the sky above a dusty battlefield. Anime-style animation mixed with Minecraft aesthetics, dramatic and meme-like.
 ```
 
-- **Author:** [@solyatic](https://x.com/solyatic) · **Specs:** 44s / `848x480` / 267000fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 30 · 👁️ 2,624
+- **Author:** [@solyatic](https://x.com/solyatic) · **Specs:** 44s / `848x480` / 267000fps · **Published (UTC):** 2026-12-20 · ❤️ 30 · 👁️ 2,624 · [↑ Top](#top)
 
 ---
 
-### No. 2: Doomspire Brickbattle
+<a id="p-2133715266555003382"></a>
+### 2. Doomspire Brickbattle
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Pixel%20%2F%20Voxel-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2015s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%204%3A3-475569)
+`EN` · `Pixel / Voxel` · `15s` · `4:3` · `Text-to-Video` · `107 chars`
 
 > Make me an animation of Alex Minecraft fighting the best Doomspire Brickbattle player ever, Hairytinkle2929
+>
+> 15s 像素与体素方块 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133715266555003382.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133715266555003382.webp" width="600" alt="Doomspire Brickbattle" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133715266555003382.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133715266555003382.webp" width="600" alt="Doomspire Brickbattle — Make me an animation of Alex Minecraft fighting the best Doomspire Brickbattle player ever, Hairytinkle2929" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133715266555003382.mp4"><b>▶️ Watch MP4 (0.6 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133715266555003382.mp4"><b>▶️ MP4 Preview (0.6 MB)</b></a> ·
+  <a href="../prompts/2133715266555003382.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133715266555003382.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/hairytinkl2929/status/2133715266555003382"><b>🐦 Original Post</b></a>
 </p>
-
-#### 📝 Prompt
 
 ```text
 Make me an animation of Alex Minecraft fighting the best Doomspire Brickbattle player ever, Hairytinkle2929
 ```
 
-- **Author:** [@hairytinkl2929](https://x.com/hairytinkl2929) · **Specs:** 15s / `960x720` / 50fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 18 · 👁️ 0
+- **Author:** [@hairytinkl2929](https://x.com/hairytinkl2929) · **Specs:** 15s / `960x720` / 50fps · **Published (UTC):** 2026-12-18 · ❤️ 18 · 👁️ 0 · [↑ Top](#top)
 
 ---
 
-### No. 3: Dark King and Knight of Light
+<a id="p-2133027400565039483"></a>
+### 3. Dark King and Knight of Light
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Pixel%20%2F%20Voxel-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%206%20Beats-f59e0b)
+`EN` · `Pixel / Voxel` · `30s` · `16:9` · `6 cuts` · `Text-to-Video` · `2,599 chars`
 
-> A single continuous 30-second shot, widescreen 16:9, original 3D voxel animation: a world built entirely of cube blocks, chunky stylized cube characters, clean ci…
+> A single continuous 30-second shot, widescreen 16:9, original 3D voxel animation: a world built entirely of cube blocks, chunky stylized cube characters…
+>
+> 30s 像素与体素方块 Kling 4.5 脚本 · 6 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133027400565039483.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133027400565039483.webp" width="600" alt="Dark King and Knight of Light" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133027400565039483.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133027400565039483.webp" width="600" alt="Dark King and Knight of Light — A single continuous 30-second shot, widescreen 16:9, original 3D voxel animation: a world built entirely of cube blocks, chunky stylized cube characters…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133027400565039483.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133027400565039483.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133027400565039483.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133027400565039483.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/tanabe_fragm/status/2133027400565039483"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (20s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133027400565039483-2.mp4)</sub></p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (6 timed beats · 2,599 chars — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 2,599 chars — or open <a href="../prompts/2133027400565039483.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 A single continuous 30-second shot, widescreen 16:9, original 3D voxel animation: a world built entirely of cube blocks, chunky stylized cube characters, clean cinematic lighting. An epic duel between a towering Dark King and a Knight of Light, ending at sunrise.
@@ -111,12 +129,12 @@ Overall: one unbroken take, no cuts; the camera moves smoothly to follow the act
 
 </details>
 
-- **Author:** [@tanabe_fragm](https://x.com/tanabe_fragm) · **Specs:** 30s / `1358x770` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 5 · 👁️ 644
+- **Author:** [@tanabe_fragm](https://x.com/tanabe_fragm) · **Specs:** 30s / `1358x770` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 5 · 👁️ 644 · [↑ Top](#top)
 
 ---
 
 <div align="center">
 
-**[← Back to Main Gallery](../README.md)** • **[⚡ Generate on Wizstar Kling 4.5](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
+**[↑ Back to Top](#top)** • **[← English README](../README.md)** • **[简体中文](../README_zh.md)** • **[日本語](../README_ja.md)** • **[한국어](../README_ko.md)** • **[⚡ Open Wizstar Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
 
 </div>

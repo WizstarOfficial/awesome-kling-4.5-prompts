@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133001613572964843",
+  "title": "Martial Arts in Splashed Ink",
+  "style": "Chinese Ink Wash",
+  "styleSlug": "chinese-ink-wash",
+  "lang": "zh",
+  "model": "Kling 4.5",
+  "seoSlug": "martial-arts-in-splashed-ink-kling-4-5-prompt",
+  "tags": [
+    "chinese-ink-wash",
+    "long-form-45s",
+    "i2v-start-frame",
+    "combat-action"
+  ],
+  "prompt": "【视频规格与全局视觉风格】\n\n45秒连续武打动画，16:9横屏，电影级东方水墨泼彩美学，超高精度手绘动画，极致流畅的武打动作，充满想象力的动态色彩表现。\n\n严格以参考图片作为视频第一帧和全片唯一视觉风格基准，完整继承原图人物五官、发型、服装、盔甲结构、身体比例、笔触质感、色彩关系、光影层次与构图气质。\n\n东方写实人物绘画与中国传统水墨、现代水彩、重彩厚涂、抽象表现主义泼彩艺术相融合。温暖米白色宣纸底纹，细腻可见的纸张纤维，浓淡干湿变化丰富的墨迹，毛笔飞白、湿润晕染、水彩渗透、颜料堆积与半透明色层相互交织。人物面部精致写实，发丝具有水墨笔触的灵动感，盔甲兼具金属结构与手绘水彩质感。\n\n整个世界仿佛一幅正在被两位武者共同创作的巨幅东方泼彩画卷。每一次挥拳、转身、踢腿、格挡、碰撞、踏步，都在天地之间留下具有生命力的彩色笔触。随着战斗推进，原本素雅的水墨世界被逐渐染成绚丽多彩的重彩山河。\n\n画面极具色彩冲击力，颜色鲜艳、通透、明亮、浓郁，冷暖色相互碰撞，始终保留黑白人物轮廓与宣纸留白。每一帧都具有艺术画作般的构图和美感。",
+  "summaries": {
+    "en": "45s Chinese Ink Wash Kling 4.5 prompt.",
+    "zh": "【视频规格与全局视觉风格】",
+    "ja": "45s・中国水墨画アニメ の Kling 4.5 プロンプト。",
+    "ko": "45s · 동양 수묵화 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "848x480",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@samdychan",
+    "url": "https://x.com/samdychan"
+  },
+  "sourceUrl": "https://x.com/samdychan/status/2133001613572964843",
+  "promptSourceUrl": "https://x.com/samdychan/status/2133002010723246380",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T00:49:48Z",
+  "metrics": {
+    "likes": 5,
+    "views": 320,
+    "retweets": 0,
+    "comments": 3,
+    "engagementScore": 28,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843.webp",
+    "videoBytes": 4688531,
+    "coverBytes": 102124,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843-2.webp",
+        "durationSec": 67,
+        "resolution": "914x514",
+        "videoBytes": 4644796
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 463
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/samdychan/status/2133001613572964843"
+  }
+}

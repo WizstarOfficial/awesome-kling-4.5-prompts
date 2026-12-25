@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133155560715637228",
+  "title": "Snowfall at the Gothic Castle",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "snowfall-at-the-gothic-castle-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "dialogue",
+    "fantasy-magic",
+    "noir-horror"
+  ],
+  "prompt": "Japanese TV anime, clean cel shading, crisp thin lineart, night, heavy snowfall, gothic castle courtyard with stone arches, wall lanterns and a frozen fountain, navy and ice-blue palette. Start exactly from the first frame: the red-haired woman on the left and the blonde witch girl on the right, side by side. Two characters only: the red-haired woman (single red braid over her shoulder, golden ringed eyes, white shirt, black tie, long black coat) and the blonde witch girl (golden-blonde very long straight hair, silver-grey eyes, Slytherin uniform: black robe with green lining, grey vest, green-silver striped tie, grey pleated skirt). Keep both designs identical in every shot. No blood, no gore, no injuries shown. Dialogue in English, calm and short. Hard cuts, no white flash, no whip pans.\n\n[0-3s] From the first frame, both smile at each other for a beat; the red-haired woman slowly swings her finger-gun hand around to aim straight at the blonde girl and says softly: \"Bang.\"\n[3-6s] Wide shot: an invisible pressure blast tears across the courtyard toward the blonde girl, snow erupting in a line; she snaps up a dome-shaped silver-green shield spell, the shield cracks with spiderweb lines but holds, snow explodes outward around her, her robe and hair whip back.\n[6-8s] Low-angle medium close-up of the blonde girl, silver-grey eyes, smirking: \"Rude. My turn.\"\n[8-12s] She fires a rapid volley of glowing silver-green spell bolts from her wand; the red-haired woman walks forward calmly, dark iron chains burst out of the snow behind her and swat the bolts aside one after another, each impact blasting snow and sparks.\n[12-16s] Three chains lash at the blonde girl; she spins and backflips through them, her wand glows into a short silver-green blade of light and slices one chain in half with a burst of sparks; she lands on the rim of the frozen fountain, ice cracking under her loafers.\n[16-20s] Low angle: the blonde girl raises her wand to the sky; a gigantic serpent made of silver-green light coils up above the courtyard and dives toward the red-haired woman, lighting the falling snow green.\n[20-24s] Upward close-up of the red-haired woman, completely unbothered, the serpent rushing toward her in the background. She says: \"I like strong girls. They're like dogs.\" She lifts two fingers: \"Bang.\" The serpent bursts into thousands of glittering green sparks and snow.\n[24-28s] Side wide shot, close combat: the blonde girl dashes in through the falling sparks, light-blade wand against whipping chains, fast strike-parry-strike exchanges, snow spraying with every clash, she ducks under a chain and slashes upward, the red-haired woman sidesteps by an inch.\n[28-32s] Two-shot side profile, very close: the red-haired woman presses two fingers to the blonde girl's forehead. \"This is an order. Kneel.\" Dark chains wrap the blonde girl's arms; her knees start to buckle, her wand trembles.\n[32-35s] Close-up of the blonde girl, a slow sly smile: \"Bad news... cats don't take orders.\"\n[35-38s] In a single soft burst of silver sparkles she shrinks into a fluffy platinum-blonde kitten with silver-grey eyes; the empty chains clatter into the snow. She is no longer in human form: no girl, no robe, no skirt, no tie anywhere in the shot, only the kitten.\n[38-41s] The kitten leaps and lands right on the red-haired woman's face, little paws on her forehead; she staggers back one step, braid swinging, chains dropping limp.\n[41-45s] Wide shot: the kitten sits proudly on top of the red-haired woman's head in the snow, tail flicking. The woman, deadpan: \"...I prefer dogs.\" Kitten: \"Mew.\" Snow keeps falling.",
+  "summaries": {
+    "en": "Japanese TV anime, clean cel shading, crisp thin lineart, night, heavy snowfall, gothic castle courtyard with stone arches, wall lanterns and a frozen f…",
+    "zh": "42s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 13 段分镜。",
+    "ja": "42s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "42s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 42,
+    "aspectRatio": "16:9",
+    "resolution": "1178x662",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@Mayz1169",
+    "url": "https://x.com/Mayz1169"
+  },
+  "sourceUrl": "https://x.com/Mayz1169/status/2133155560715637228",
+  "promptSourceUrl": "https://x.com/Mayz1169/status/2133155826454216833",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T11:01:32Z",
+  "metrics": {
+    "likes": 1811,
+    "views": 122837,
+    "retweets": 236,
+    "comments": 9,
+    "engagementScore": 12643,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133155560715637228.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133155560715637228.webp",
+    "videoBytes": 4798505,
+    "coverBytes": 138980,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 13,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3631
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Mayz1169/status/2133155560715637228"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133219945525727666",
+  "title": "Nineties Science Fiction",
+  "style": "Retro Cel / Vintage Anime",
+  "styleSlug": "retro-cel-vintage",
+  "lang": "ja",
+  "model": "Kling 4.5",
+  "seoSlug": "nineties-science-fiction-kling-4-5-prompt",
+  "tags": [
+    "retro-cel-vintage",
+    "long-form-45s"
+  ],
+  "prompt": "90年代のSFアニメ",
+  "summaries": {
+    "en": "45s Retro Cel / Vintage Anime Kling 4.5 prompt.",
+    "zh": "45s 复古赛璐璐动画 Kling 4.5 脚本。",
+    "ja": "90年代のSFアニメ",
+    "ko": "45s · 레트로 셀 · 빈티지 애니 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1114x626",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@studio_oneroom",
+    "url": "https://x.com/studio_oneroom"
+  },
+  "sourceUrl": "https://x.com/studio_oneroom/status/2133219945525727666",
+  "promptSourceUrl": "https://x.com/studio_oneroom/status/2133219945525727666",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-16T15:17:22Z",
+  "metrics": {
+    "likes": 39,
+    "views": 9043,
+    "retweets": 2,
+    "comments": 7,
+    "engagementScore": 305,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133219945525727666.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133219945525727666.webp",
+    "videoBytes": 4681756,
+    "coverBytes": 188528,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 10
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/studio_oneroom/status/2133219945525727666"
+  }
+}

@@ -1,0 +1,67 @@
+# Awesome Kling 4.5 Prompts (Wizstar Official)
+
+> 200 source-verified Kling 4.5 animation video prompts across 13 art styles — structured for fast, low-token retrieval by AI agents, coding assistants, and RAG pipelines.
+
+## Recommended 2-Step Retrieval Protocol (Zero Context Overflow)
+
+Do **NOT** fetch `data/prompts.json` (1.9 MB / ~500K tokens) directly into an LLM context window. Instead, always use the lightweight index first:
+
+1. **Step 1 — Search / Filter (`~75 KB`)**:
+   Fetch `data/index.json` to browse all 200 entries with `id`, `title`, `style`, `styleSlug`, `lang`, `durationSec`, `aspectRatio`, `mode`, `cuts`, `chars`, `tags`, `summary`, `author`, `sourceUrl`, `videoCdnUrl`, `coverCdnUrl`, `promptTxtPath`, `promptJsonPath`, and `categoryAnchor`.
+2. **Step 2 — Fetch Exact Prompt(s) On Demand (`1–15 KB` each)**:
+   Fetch only the matching ID(s) using `prompts/{id}.txt` (verbatim plain text) or `data/prompts/{id}.json` (full structured record with generation specs and attribution).
+
+## Raw GitHub URL Templates
+
+- Lightweight index (all 200 entries):
+  https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/data/index.json
+- Streaming NDJSON (1 record per line, great for `jq`/`grep`):
+  https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/data/prompts.jsonl
+- Single verbatim prompt text:
+  https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/prompts/{id}.txt
+- Single structured prompt JSON:
+  https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/data/prompts/{id}.json
+- Style taxonomy (13 animation styles):
+  https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/data/categories.json
+- Formal JSON Schema:
+  https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/schema/prompt.schema.json
+- Kling 4.5 Prompting Guide:
+  https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/docs/KLING_4_5_PROMPTING_GUIDE.md
+- Agent Skill manifest:
+  https://raw.githubusercontent.com/WizstarOfficial/awesome-kling-4.5-prompts/main/SKILL.md
+
+## Local CLI (Zero Dependencies, Node >= 20)
+
+- Search prompts:
+  `node scripts/search.mjs search "ink wash" --style chinese-ink-wash --lang en --i2v --limit 5 --json`
+- Print verbatim prompt by ID:
+  `node scripts/search.mjs get 2131720079981310390 --raw`
+- List all 13 art styles:
+  `node scripts/search.mjs styles`
+
+## Style Slugs (13)
+
+- `2d-anime-cel` (103) — 2D Anime / Cel Animation
+- `stylized-3d-cgi` (22) — Stylized 3D / CGI
+- `painterly-illustrated` (15) — Painterly / Illustrated
+- `retro-cel-vintage` (10) — Retro Cel / Vintage Anime
+- `2-5d-hybrid` (8) — 2.5D / Hybrid
+- `pencil-sketch` (8) — Pencil / Sketch
+- `chinese-ink-wash` (7) — Chinese Ink Wash
+- `manga-graphic-novel` (7) — Manga / Graphic Novel
+- `cartoon-flat` (6) — Cartoon / Flat Animation
+- `stop-motion-puppets` (6) — Stop-Motion / Puppets
+- `motion-graphics` (3) — Motion Graphics
+- `pixel-voxel` (3) — Pixel / Voxel
+- `semi-realistic` (2) — Semi-Realistic Animation
+
+## Try Prompts Live
+
+- Wizstar Kling 4.5 AI Video Studio:
+  https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub
+
+## Licensing & Attribution
+
+- Code & scripts: MIT (`LICENSE`)
+- Original metadata & guides: CC BY 4.0 (`DATA_LICENSE.md`)
+- Verbatim prompts & videos: Copyright retained by original creators; always preserve `author` and `sourceUrl` attribution.

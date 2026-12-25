@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133277641755205638",
+  "title": "Greenhouse Duel",
+  "style": "Stylized 3D / CGI",
+  "styleSlug": "stylized-3d-cgi",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "greenhouse-duel-kling-4-5-prompt",
+  "tags": [
+    "stylized-3d-cgi",
+    "long-form-45s",
+    "multi-shot",
+    "combat-action"
+  ],
+  "prompt": "Create a spectacular 3D anime-inspired action sequence inside a breathtaking abandoned greenhouse, filled with towering tropical plants, hanging vines, glass ceilings, and sunlight reflecting across a water-covered metal walkway.\n\nTwo skilled martial arts performers face each other: a muscular man wearing a dark sleeveless coat and red trousers, and an athletic dark-haired woman wearing an orange vest and green cargo pants.\n\n0–10 seconds: Establish the beautiful greenhouse with a cinematic aerial shot. The camera moves closer as both characters take their stances. Suddenly, they rush toward each other, narrowly avoiding a series of fast, coordinated martial arts movements.\n\n10–25 seconds: Their movements become increasingly spectacular. They perform rapid hand combinations, spinning kicks, evasive jumps, elegant blocks, and impressive aerial flips. Every movement feels intentional and physically believable. Water splashes across the walkway with every landing.\n\n25–35 seconds: The woman performs a breathtaking midair rotation while the man smoothly evades her movement. They exchange another sequence of incredibly fast movements, using the narrow walkway and surrounding environment to create visually exciting choreography.\n\n35–45 seconds: Both performers launch into a beautifully synchronized final sequence of acrobatic movements. Capture the action in cinematic slow motion as sunlight illuminates the water droplets around them. Finish with both landing in impressive martial arts stances, facing each other as the camera slowly pulls back.\n\nVisual Quality: Premium 3D anime aesthetics, fluid character animation, consistent character appearances, detailed environments, realistic physics, expressive faces, natural movement, cinematic lighting, and spectacular environmental effects.\n\nCamera Direction: Seamless tracking shots, dramatic low angles, rotating camera movements, dynamic close-ups, and carefully timed slow motion.\n\nMake the entire sequence feel like a high-budget animated action film.**",
+  "summaries": {
+    "en": "Create a spectacular 3D anime-inspired action sequence inside a breathtaking abandoned greenhouse, filled with towering tropical plants, hanging vines…",
+    "zh": "45s 风格化三维动画 Kling 4.5 脚本 · 4 段分镜。",
+    "ja": "45s・スタイライズド3D・CGI の Kling 4.5 プロンプト。",
+    "ko": "45s · 스타일라이즈드 3D · CGI Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1108x630",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@Goodmanprotocol",
+    "url": "https://x.com/Goodmanprotocol"
+  },
+  "sourceUrl": "https://x.com/Goodmanprotocol/status/2133277641755205638",
+  "promptSourceUrl": "https://x.com/Goodmanprotocol/status/2133277641755205638",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-16T19:06:38Z",
+  "metrics": {
+    "likes": 32,
+    "views": 2523,
+    "retweets": 2,
+    "comments": 7,
+    "engagementScore": 205,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133277641755205638.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133277641755205638.webp",
+    "videoBytes": 4559134,
+    "coverBytes": 187724,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 4,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 2024
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Goodmanprotocol/status/2133277641755205638"
+  }
+}

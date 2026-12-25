@@ -1,0 +1,80 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132826368547451054",
+  "title": "Runaway Fish",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "runaway-fish-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot"
+  ],
+  "prompt": "2D hand-drawn Japanese TV-anime cel animation, flat cel shading with one hard shadow tone, clean thin linework, painted watercolor-gouache backgrounds with paper texture. Late-morning Mediterranean light after rain: whitewashed walls, cobalt-blue doors and shutters, wet glossy stone steps reflecting the sky, terracotta pots, bougainvillea pink, turquoise sea. Ultra-wide fisheye lens with strong barrel distortion, paws and whiskers foreshortened into the lens. Smooth full animation.\n\n[CHARACTERS]\nA chubby ginger tabby cat with a white chest and a bent left ear. A small silver fish. An old fisherman seen only from the waist down (yellow rubber boots), no face.\n\n[STORY & CAMERA, 30 seconds]\n0-2.5s, four quick cuts: a fisherman's yellow boots set a tin bucket on the top step of a harbour stairway; close-up, a silver fish flips out of the bucket; low angle, the fish spins through the air against the blue sky; ground-level shot, the fish lands on the wet stone and starts bouncing down the steps. The cat's eyes go wide.\n2.5-25s, ONE CONTINUOUS UNBROKEN SHOT, no cuts: the camera skims just above the wet stone a little ahead of the bouncing fish, keeping the fish in the lower centre of frame the whole time, while the ginger cat sprints after it toward the lens. Down the long stairway -> the cat leaps onto a sagging clothesline and runs along it as laundry flaps past -> a white sheet sweeps across the lens as a natural wipe -> camera barrel-rolls 180 degrees as the cat bounds over a row of terracotta pots into a top-down view, then rolls back level -> through a blue arched doorway, the arch frame passing across the lens -> the cat slides down a striped café awning and drops onto the quay. Momentum never stops; a tiny slow-motion hang at the top of every leap, then accelerate on landing.\n25-27s, hard cut: close-up of the cat at the very edge of the pier, the fish held proudly in its mouth, eyes half-closed and smug.\n\n[CONSTRAINTS]\nSame cat design in every shot. No humans' faces. No text, no subtitles, no logo, no watermark.",
+  "summaries": {
+    "en": "2D hand-drawn Japanese TV-anime cel animation, flat cel shading with one hard shadow tone, clean thin linework, painted watercolor-gouache backgrounds w…",
+    "zh": "28s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 2 段分镜。",
+    "ja": "28s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "28s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 28,
+    "aspectRatio": "16:9",
+    "resolution": "1426x802",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@Mayz1169",
+    "url": "https://x.com/Mayz1169"
+  },
+  "sourceUrl": "https://x.com/Mayz1169/status/2132826368547451054",
+  "promptSourceUrl": "https://x.com/Mayz1169/status/2132826611779096858",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T13:13:26Z",
+  "metrics": {
+    "likes": 7,
+    "views": 1072,
+    "retweets": 1,
+    "comments": 1,
+    "engagementScore": 56,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132826368547451054.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132826368547451054.webp",
+    "videoBytes": 4631330,
+    "coverBytes": 178766,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132826368547451054-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132826368547451054-2.webp",
+        "durationSec": 67,
+        "resolution": "914x514",
+        "videoBytes": 4644796
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 2,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 2048
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Mayz1169/status/2132826368547451054"
+  }
+}

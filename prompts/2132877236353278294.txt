@@ -1,0 +1,55 @@
+SCENE CONTEXT
+
+16-second hand-drawn chase in a rough sketch look with a boiling pencil line. The wind tears a portrait out of a young woman's hands and she runs after it across the rooftops; the faster she runs, the wilder the drawing becomes. One character: NAGI. Tone: raw, breathless, tender at the end.
+
+STYLE
+
+Rough sketch animation on textured cream paper: loose charcoal and pencil outlines that boil and shift from drawing to drawing, visible construction strokes, colour laid in as light watercolour washes that leave paper showing, backgrounds reduced to a few brushed shapes. As speed rises, the line breaks into raw slashing strokes and the colour drops to black charcoal; in calm moments the line settles and the washes return. Animated on twos at 12 drawings per second. Every action is fast and urgent.
+
+CHARACTERS
+
+NAGI: woman about 20, short choppy black hair, loose indigo work coat with paint stains, rolled trousers, bare feet, a flat wooden drawing board under one arm. PORTRAIT: a sheet of paper with a pencil drawing of a smiling old woman.
+
+LOCATION MAP
+
+A hillside town of tiled roofs above a river, in strong wind. A drying platform on a roof where she draws, a chain of roofs stepping downhill, a stone bridge, the wide river with reeds.
+
+FIRST FRAME
+
+COMPOSITION: the message is that the wind takes what she loves. Camera at 1.2 m on the drying platform, 84° FOV, tilted 15°. The sheet of paper slaps flat against the lens and covers the right two thirds, the pencil portrait seen from behind through the paper; in the clear left third NAGI lunges with her hand outstretched, her coat blown sideways on a diagonal. Lit pocket: the sunlit paper. Contrast pair: big vs small.
+
+OPTICS
+
+Running shots at 84°, low and shaking. Upshot at 107°. Final shot at 63°.
+
+SHOTS
+
+0:00–0:02 Camera on the drying platform. The portrait slaps against the lens, peels away and sails off over the roofs; NAGI lunges after it.
+
+0:02–0:07 Camera runs beside her along the roof ridges, low and shaking, 84°. She sprints barefoot from roof to roof; with every stride the outlines grow rougher, the colour drains, and the tiles and sky smear into long charcoal strokes.
+
+0:07–0:10 Camera ahead of her, running backward, three-quarter. Her face is a few furious black lines, mouth open, eyes fixed above the lens; the drawing board flies out from under her arm.
+
+0:10–0:13 Camera below the last roof edge, 107° upshot, static, total silence. She leaps off the edge over the river as pure black scribble against white paper, one hand stretched toward the small sheet turning in the air.
+
+0:13–0:16 Camera at reed height by the river, held still. She stands waist-deep in the water on the left third, soaked, holding the sheet above her head; the line settles, soft watercolour flows back into the picture, and on the paper the old woman still smiles. NAGI laughs and says in Japanese:「つかまえた。」
+
+PHYSICS
+
+The wind drives everything from left to right: coat, hair, paper, reeds. The sheet tumbles and planes like real paper. Tiles rattle under her feet.
+
+LIGHTING
+
+Lock: bright windy daylight shown as white paper, shadows as grey wash. During the run the image goes to black line on bare paper; at the end soft blue and green washes return.
+
+AUDIO
+
+The only music is a solo cello: scratchy fast bowing that grows harsher through the run, cuts to total silence during the leap at 0:10–0:13, and resolves into one warm long note in the river. Roaring wind, bare feet on tiles, hard breathing, a splash.
+
+QUALITY
+
+4K. The described drawing style is held identically in every shot. Stable faces, hair and outfits from the first frame to the last, well-drawn hands, consistent colours, consistent screen direction.
+
+POSITIVE CONSTRAINTS
+
+Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.

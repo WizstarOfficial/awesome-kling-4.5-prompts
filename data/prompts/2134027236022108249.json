@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134027236022108249",
+  "title": "Fifty Years in One Window",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "ja",
+  "model": "Kling 4.5",
+  "seoSlug": "fifty-years-in-one-window-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues",
+    "sakuga",
+    "dialogue"
+  ],
+  "prompt": "全編、日本語音声のみ。台詞は下記の「」内のみ。字幕なし、文字なし、ロゴなし。オリジナルのダークファンタジーTVアニメ第１話。最後まで同じ作画監督の統一した手描き２Dセルアニメ。細い輪郭線、影は一段、落ち着いた紫がかった夕暮れ、マットな背景美術。人の動きは自然で滑らか。未来の場面も全く同じ街角、同じ画風、同じ色調。ネオン街、CG、実写、光沢、過剰な発光は禁止。若い女性ミカの静かなモノローグ。自然な日本語の演技。繊細なピアノと低い弦、臨場感のある効果音。声を明瞭に。\n\n0–7秒 鳥が一斉に飛び去り、夕空の細い赤い線が一気に裂ける。マンションの窓が赤く染まる。ミカの声「初めてリフトが現れた日、空は血のように赤く染まった。」\n\n7–15秒 裂け目から巨大な黒い岩の怪物が降り立つ。灰色の四角いオフィスビルの前を逃げる会社員を真横から追う。巨大な脚が歩道を砕き、窓ガラスが飛び散る。「その向こうに何がいるのか、誰も知らなかった。」\n\n15–25秒 シャツの袖をまくったバスの運転手が倒れた乗客のもとへ駆け戻る。崩れ落ちる瓦礫に向かってとっさに手をかざす。青い光の盾が広がり、二人を守る。驚いて自分の手を見つめる運転手。「そして、人々の中に、力に目覚める者が現れた。」\n\n25–32秒 割れた窓のアップから同じ構図で修復された同じビルの窓にカット。小雨の夕暮れ。カメラが下がり、赤いひさしの市場と傘を差して歩く人々。「あれから五十年。今じゃ、世界を救うのも仕事のひとつだ。」\n\n32–39秒 通りの小さな街頭テレビに赤い裂け目が映る。女性アナウンサーの事務的な声「第四地区郊外に、Ｂ級リフトが出現。ブレイカーの出動を要請します。」立ち止まる群衆の間を銀髪のポニーテールのミカが左へ歩いていく。黒いコート、フードは下ろしている。\n\n39–45秒 横からミカを追う。歩みを緩めてコートの襟を握り、ふと青い目を上げる。まばたき、風になびく髪。瞳は常に青。口は閉じたまま、心の声「私には関係ない。……そう言い聞かせてた。」最後は雨音だけ。",
+  "summaries": {
+    "en": "45s 2D Anime / Cel Animation Kling 4.5 prompt · 6 timed cuts.",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 6 段分镜。",
+    "ja": "全編、日本語音声のみ。台詞は下記の「」内のみ。字幕なし、文字なし、ロゴなし。オリジナルのダークファンタジーTVアニメ第１話。最後まで同じ作画監督の統一した手描き２Dセルアニメ。細い輪郭線、影は一段、落ち着いた紫がかった夕暮れ、マットな背景美術。人の動きは自然で滑らか。未来の場面も全く同じ街角、同じ画風、…",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1108x630",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2134027236022108249",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2134027379207282915",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-18T20:45:16Z",
+  "metrics": {
+    "likes": 0,
+    "views": 88,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 1,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134027236022108249.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134027236022108249.webp",
+    "videoBytes": 4634651,
+    "coverBytes": 188850,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 6,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 863
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2134027236022108249"
+  }
+}

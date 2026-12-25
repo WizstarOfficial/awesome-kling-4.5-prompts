@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133571254758396269",
+  "title": "Winter Duel in Teal and Orange",
+  "style": "Painterly / Illustrated",
+  "styleSlug": "painterly-illustrated",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "winter-duel-in-teal-and-orange-kling-4-5-prompt",
+  "tags": [
+    "painterly-illustrated",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "no-music-sfx-only",
+    "fantasy-magic"
+  ],
+  "prompt": "30-second anime fight film, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, detailed glassy eyes, strand-by-strand hair, painted backgrounds, soft volumetric light, light film grain. Muted teal-grey winter afternoon where only the green lightning and orange fire are vivid. Multi-shot with hard cuts.\n\n[CHARACTERS ~ identical in every shot, match the first frame]\nFEMALE - Japanese Woman in her early 20s, very short green hair with black streaks, narrow glowing green eyes, jagged green lightning scar from left brow to cheek. Cold, cruel stare, chin lowered. Asymmetrical black high-collar battle coat with split tails and torn ash-grey lining, one bare arm wrapped in dark cord, silver ear cuffs and neck ring, wide sash, loose trousers in strapped boots.\n\nMALE - Man in his mid 20s, long white hair tied back with loose front strands, sharp amber eyes, calm unreadable face. Rust-red wrap coat off one shoulder, black high-neck top, ember-charred hem, blackened gauntlet on right forearm, layered belts, wide dark trousers, wrapped boots.\n\n[LOCATION]\nWorn neighbourhood store bar: tiled walls, wooden counter, stools, bottle shelves, big front window with snow falling, pale afternoon light, a snowy street outside.\n\n[TIMELINE]\n[0:00-0:02] Wide, waist height: girl small on the left, boy on the right, empty floor between. A glass trembles.\n[0:02-0:05] Extreme close-up of her eyes through loose braids, scar pulsing green. Cold stare.\n[0:05-0:08] Low tracking shot behind her boots, walk into sprint, sparks tearing the floorboards.\n[0:08] One-beat impact frame: white with black ink silhouettes.\n[0:08-0:11] She streaks across the bar, debris flying. He doesn't move.\n[0:11-0:14] He lifts his gauntlet. A wall of fire erupts, backlighting him gold.\n[0:14-0:16] Top-down: green and orange spiral into each other, floor cracking.\n[0:16-0:21] Fast fight, orbiting camera. Fire coils like a dragon, she slices through it. Cut between her gritted teeth and his cold profile.\n[0:21-0:22] Rapid strikes, one on every beat.\n[0:22-0:23] Extreme slow motion: her lightning fist and his fire fist close in, snowflakes frozen.\n[0:23] Impact frame, then full-screen whiteout.\n[0:24-0:26] Wide: window explodes into the street. She lands in a low crouch, slow motion, coat tails settling.\n[0:26-0:28] Close-up of him, a cut on his cheek, faint smirk.\n[0:28-0:30] Final wide, locked off: her crouched in front, him far behind, snow drifting in. Her eyes flash green.\n\n[CAMERA]\nStill, slow framing at start and end; low tracking, orbiting and fast cuts in the fight. Speed lines and smears.\n\n[SOUND]\nNo music, no dialogue. Glass rattle, crackling lightning, roaring fire, heavy boom at 0:23, then soft wind.\n\n[RULES]\nFaces, outfits and bar never change. Pure 2D anime, no 3D look. No text, logos or watermark.",
+  "summaries": {
+    "en": "30-second anime fight film, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, detailed glassy eyes, strand-by-strand hair, painted backgrou…",
+    "zh": "31s 水彩与绘本动画 Kling 4.5 脚本 · 12 段分镜。",
+    "ja": "31s・絵画調・絵本スタイル の Kling 4.5 プロンプト。",
+    "ko": "31s · 수채화 · 일러스트 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 31,
+    "aspectRatio": "16:9",
+    "resolution": "1282x728",
+    "fps": 30,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@jemachristian",
+    "url": "https://x.com/jemachristian"
+  },
+  "sourceUrl": "https://x.com/jemachristian/status/2133571254758396269",
+  "promptSourceUrl": "https://x.com/jemachristian/status/2133571393442766979",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-17T14:33:21Z",
+  "metrics": {
+    "likes": 6,
+    "views": 616,
+    "retweets": 1,
+    "comments": 2,
+    "engagementScore": 46,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133571254758396269.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133571254758396269.webp",
+    "videoBytes": 4664762,
+    "coverBytes": 104688,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 12,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 2814
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/jemachristian/status/2133571254758396269"
+  }
+}

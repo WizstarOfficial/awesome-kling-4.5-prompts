@@ -1,9 +1,11 @@
+<a id="top"></a>
 <p>
-  <a href="../README.md"><b>← Back to Main Gallery</b></a> ·
+  <a href="../README.md"><b>← English README</b></a> ·
   <a href="../README_zh.md">简体中文</a> ·
   <a href="../README_ja.md">日本語</a> ·
   <a href="../README_ko.md">한국어</a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Try Kling 4.5 on Wizstar →</b></a>
+  <a href="../llms.txt">🤖 llms.txt</a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open Kling 4.5 Studio →</b></a>
 </p>
 
 # 🎨 Painterly / Illustrated (水彩与绘本动画)
@@ -12,32 +14,56 @@
 >
 > 水彩、厚涂、干笔飞白与治愈系绘本逐帧动画美学。
 
-![Count](https://img.shields.io/badge/Prompts-15-6366f1) ![Range](https://img.shields.io/badge/Showing-1--15-10b981) [![Try on Wizstar](https://img.shields.io/badge/%E2%9A%A1-Try%20Kling%204.5%20on%20Wizstar-f59e0b)](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)
+**Total:** `15` prompts · **Showing:** `#1–#15` · **Style Slug:** `painterly-illustrated`
+
+### 🧭 Quick Index
+
+| # | Title | Lang | Duration | Mode | Raw |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 1 | [Momo Lights the Town](#p-2132943787391615367) | `JA` | 45s | I2V | [.txt](../prompts/2132943787391615367.txt) |
+| 2 | [A Crayon Crush](#p-2132751070543925684) | `EN` | 45s | I2V | [.txt](../prompts/2132751070543925684.txt) |
+| 3 | [Green Lightning and Orange Fire](#p-2134586680753713246) | `EN` | 45s | I2V | [.txt](../prompts/2134586680753713246.txt) |
+| 4 | [Fire Seeds](#p-2132963372715188392) | `EN` | 45s | I2V | [.txt](../prompts/2132963372715188392.txt) |
+| 5 | [Mia and the Little Cloud](#p-2133087312791982447) | `ZH` | 45s | I2V | [.txt](../prompts/2133087312791982447.txt) |
+| 6 | [Winter Duel in Teal and Orange](#p-2133571254758396269) | `EN` | 31s | I2V | [.txt](../prompts/2133571254758396269.txt) |
+| 7 | [Watercolor Hand Dance](#p-2135155442867446131) | `EN` | 15s | I2V | [.txt](../prompts/2135155442867446131.txt) |
+| 8 | [The Graffiti Wall](#p-2133147380900102155) | `EN` | 45s | I2V | [.txt](../prompts/2133147380900102155.txt) |
+| 9 | [Headphones in the City](#p-2133447213359767863) | `EN` | 25s | I2V | [.txt](../prompts/2133447213359767863.txt) |
+| 10 | [The High Whistle](#p-2134805663708860892) | `EN` | 45s | T2V | [.txt](../prompts/2134805663708860892.txt) |
+| 11 | [The Painter and the Blue Bird](#p-2133969427590987921) | `EN` | 10s | T2V | [.txt](../prompts/2133969427590987921.txt) |
+| 12 | [Falcon at the Aqueduct](#p-2135527719760965766) | `EN` | 9s | T2V | [.txt](../prompts/2135527719760965766.txt) |
+| 13 | [Six Jizo and Five Hats](#p-2134778157484105782) | `EN` | 45s | T2V | [.txt](../prompts/2134778157484105782.txt) |
+| 14 | [The Two Baskets](#p-2134752054178648205) | `EN` | 45s | T2V | [.txt](../prompts/2134752054178648205.txt) |
+| 15 | [The Domino Door](#p-2133978196332933293) | `EN` | 45s | T2V | [.txt](../prompts/2133978196332933293.txt) |
 
 ---
 
-### No. 1: Momo Lights the Town
+<a id="p-2132943787391615367"></a>
+### 1. Momo Lights the Town
 
-![Lang-JA](https://img.shields.io/badge/Lang-JA-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%201%3A1-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2015%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899) ![Featured](https://img.shields.io/badge/%E2%AD%90-Featured-eab308)
+`JA` · `Painterly / Illustrated` · `45s` · `1:1` · `15 cuts` · `I2V Start Frame` · `9,986 chars`
 
-> Heartwarming 45-second wordless winter storybook film animated strictly on threes (8 unique brush-painted frames/sec) with dry-brush gouache texture and delicate lighting shifts from dusk to midnight.
+> 45-second wordless winter storybook short animated strictly on threes (8 unique brush-painted frames/sec) with dry-brush gouache texture and dusk-to-midnight lighting shifts.
+>
+> 45 秒无对白冬日绘本短片：严控“一拍三”手绘节奏（每秒 8 张独立笔触画），干笔厚涂肌理与黄昏到雪夜的细腻光影过渡。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132943787391615367.mp4" title="Click cover to open MP4 preview">
-    <img src="../assets/previews/2132943787391615367.webp" width="700" alt="Momo Lights the Town — Auto-playing Highlight Preview" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132943787391615367.mp4">
+    <img src="../assets/previews/2132943787391615367.webp" width="700" alt="Momo Lights the Town — 45-second wordless winter storybook short animated strictly on threes (8 unique brush-painted frames/sec) with dry-brush gouache texture and dusk-to-midnight lighting shifts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132943787391615367.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132943787391615367.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2132943787391615367.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132943787391615367.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/craftcapitallab/status/2132943787391615367"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (45s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132943787391615367-2.mp4)</sub></p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (15 timed beats · 9,986 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (15 cuts · 9,986 chars — or open <a href="../prompts/2132943787391615367.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 冬の短編アニメーション。45秒、横長。開始画像の絵を第一画として、同じ絵本作家が最後まで一枚ずつ描く。台詞のない冬の物語。気乗りしない小人のモモがサンタに頼まれ、街にクリスマスの灯りをともす。仕事を終えたあと、自分の意志でもう一度だけ子のために魔法を使う。喜ぶ父子を見て、モモもようやくクリスマスが楽しみになる。感情は口元だけに出す。
@@ -180,30 +206,34 @@
 
 </details>
 
-- **Author:** [@craftcapitallab](https://x.com/craftcapitallab) · **Specs:** 45s / `788x886` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 2,292 · 👁️ 120.8K
+- **Author:** [@craftcapitallab](https://x.com/craftcapitallab) · **Specs:** 45s / `788x886` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 2,292 · 👁️ 120.8K · [↑ Top](#top)
 
 ---
 
-### No. 2: A Crayon Crush
+<a id="p-2132751070543925684"></a>
+### 2. A Crayon Crush
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%206%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Painterly / Illustrated` · `45s` · `16:9` · `6 cuts` · `I2V Start Frame` · `7,692 chars`
 
-> Create a 45-second exceptionally expressive, visually inventive romantic comedy short animation using the uploaded image as the exact character and artistic style…
+> Create a 45-second exceptionally expressive, visually inventive romantic comedy short animation using the uploaded image as the exact character and arti…
+>
+> 45s 水彩与绘本动画 Kling 4.5 脚本 · 6 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132751070543925684.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132751070543925684.webp" width="600" alt="A Crayon Crush" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132751070543925684.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132751070543925684.webp" width="600" alt="A Crayon Crush — Create a 45-second exceptionally expressive, visually inventive romantic comedy short animation using the uploaded image as the exact character and arti…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132751070543925684.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132751070543925684.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2132751070543925684.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132751070543925684.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/imhealmachine/status/2132751070543925684"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (6 timed beats · 7,692 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 7,692 chars — or open <a href="../prompts/2132751070543925684.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Create a 45-second exceptionally expressive, visually inventive romantic comedy short animation using the uploaded image as the exact character and artistic style reference.
@@ -363,30 +393,34 @@ The final result should feel like an extraordinarily imaginative handmade animat
 
 </details>
 
-- **Author:** [@imhealmachine](https://x.com/imhealmachine) · **Specs:** 45s / `1118x624` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 45 · 👁️ 2,468
+- **Author:** [@imhealmachine](https://x.com/imhealmachine) · **Specs:** 45s / `1118x624` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 45 · 👁️ 2,468 · [↑ Top](#top)
 
 ---
 
-### No. 3: Green Lightning and Orange Fire
+<a id="p-2134586680753713246"></a>
+### 3. Green Lightning and Orange Fire
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2016%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Painterly / Illustrated` · `45s` · `16:9` · `16 cuts` · `I2V Start Frame` · `3,919 chars`
 
-> 45-second anime fight, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, glassy eyes, detailed hair, painted backgrounds, volumetric light, film grai…
+> 45-second anime fight, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, glassy eyes, detailed hair, painted backgrounds, volumetric light…
+>
+> 45s 水彩与绘本动画 Kling 4.5 脚本 · 16 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134586680753713246.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134586680753713246.webp" width="600" alt="Green Lightning and Orange Fire" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134586680753713246.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134586680753713246.webp" width="600" alt="Green Lightning and Orange Fire — 45-second anime fight, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, glassy eyes, detailed hair, painted backgrounds, volumetric light…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134586680753713246.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134586680753713246.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2134586680753713246.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134586680753713246.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/itxabdullaa/status/2134586680753713246"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (16 timed beats · 3,919 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (16 cuts · 3,919 chars — or open <a href="../prompts/2134586680753713246.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 45-second anime fight, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, glassy eyes, detailed hair, painted backgrounds, volumetric light, film grain. Muted teal-grey winter with vivid green lightning and orange fire.
@@ -450,32 +484,36 @@ Consistent faces, hairstyles, proportions, outfits and bar layout. Environmental
 
 </details>
 
-- **Author:** [@itxabdullaa](https://x.com/itxabdullaa) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 32 · 👁️ 1,077
+- **Author:** [@itxabdullaa](https://x.com/itxabdullaa) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 32 · 👁️ 1,077 · [↑ Top](#top)
 
 ---
 
-### No. 4: Fire Seeds
+<a id="p-2132963372715188392"></a>
+### 4. Fire Seeds
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2012%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Painterly / Illustrated` · `45s` · `16:9` · `12 cuts` · `I2V Start Frame` · `3,473 chars`
 
-> Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation…
+> Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga…
+>
+> 45s 水彩与绘本动画 Kling 4.5 脚本 · 12 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392.webp" width="600" alt="Fire Seeds" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392.webp" width="600" alt="Fire Seeds — Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2132963372715188392.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132963372715188392.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/itsPixieVerse/status/2132963372715188392"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (55s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392-2.mp4)</sub></p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (12 timed beats · 3,473 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (12 cuts · 3,473 chars — or open <a href="../prompts/2132963372715188392.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines, smear frames, fluid hair, skirt and coat, flying embers and leaves. Animate from the start frame to the end frame and keep both characters, the ancient forest and the art style exactly as in the frames. Elowen is the auburn-haired forest druid; Ashur is the cinder sorcerer with ember-tipped braids.
@@ -498,30 +536,34 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 </details>
 
-- **Author:** [@itsPixieVerse](https://x.com/itsPixieVerse) · **Specs:** 45s / `1118x624` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 20 · 👁️ 794
+- **Author:** [@itsPixieVerse](https://x.com/itsPixieVerse) · **Specs:** 45s / `1118x624` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 20 · 👁️ 794 · [↑ Top](#top)
 
 ---
 
-### No. 5: Mia and the Little Cloud
+<a id="p-2133087312791982447"></a>
+### 5. Mia and the Little Cloud
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%204%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`ZH` · `Painterly / Illustrated` · `45s` · `16:9` · `4 cuts` · `I2V Start Frame` · `759 chars`
 
-> 45s Painterly / Illustrated Kling 4.5 video prompt · 4+ timed beats.
+> 45s Painterly / Illustrated Kling 4.5 prompt · 4 timed cuts.
+>
+> 全局设定： 画面风格为细腻日系手绘水彩动画，透明水彩叠色与钢笔线稿，带有柔和纸张纹理与树叶斑驳碎光，空气中漂浮着发光微尘。 角色特征保持一致：少女米娅（深色卷发高髻系朱红发带，面带雀斑，身穿青绿刺绣外套与奶白衣袖）、白猫（戴橙色领巾）、小乌云（靛蓝色棉絮形态，尾部有V形缺口，两枚白色发光圆眼）。 全片无…
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133087312791982447.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133087312791982447.webp" width="600" alt="Mia and the Little Cloud" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133087312791982447.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133087312791982447.webp" width="600" alt="Mia and the Little Cloud — 45s Painterly / Illustrated Kling 4.5 prompt · 4 timed cuts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133087312791982447.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133087312791982447.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
+  <a href="../prompts/2133087312791982447.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133087312791982447.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/Stellakjbk/status/2133087312791982447"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (4 timed beats · 759 chars — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 759 chars — or open <a href="../prompts/2133087312791982447.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 全局设定： 画面风格为细腻日系手绘水彩动画，透明水彩叠色与钢笔线稿，带有柔和纸张纹理与树叶斑驳碎光，空气中漂浮着发光微尘。 角色特征保持一致：少女米娅（深色卷发高髻系朱红发带，面带雀斑，身穿青绿刺绣外套与奶白衣袖）、白猫（戴橙色领巾）、小乌云（靛蓝色棉絮形态，尾部有V形缺口，两枚白色发光圆眼）。 全片无文字、无字幕、无水印，动作与运镜平滑流畅。 
@@ -537,30 +579,34 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 </details>
 
-- **Author:** [@Stellakjbk](https://x.com/Stellakjbk) · **Specs:** 45s / `892x504` / 60fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 10 · 👁️ 703
+- **Author:** [@Stellakjbk](https://x.com/Stellakjbk) · **Specs:** 45s / `892x504` / 60fps · **Published (UTC):** 2026-12-16 · ❤️ 10 · 👁️ 703 · [↑ Top](#top)
 
 ---
 
-### No. 6: Winter Duel in Teal and Orange
+<a id="p-2133571254758396269"></a>
+### 6. Winter Duel in Teal and Orange
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2031s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2012%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Painterly / Illustrated` · `31s` · `16:9` · `12 cuts` · `I2V Start Frame` · `2,814 chars`
 
-> 30-second anime fight film, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, detailed glassy eyes, strand-by-strand hair, painted backgrounds, soft…
+> 30-second anime fight film, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, detailed glassy eyes, strand-by-strand hair, painted backgrou…
+>
+> 31s 水彩与绘本动画 Kling 4.5 脚本 · 12 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133571254758396269.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133571254758396269.webp" width="600" alt="Winter Duel in Teal and Orange" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133571254758396269.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133571254758396269.webp" width="600" alt="Winter Duel in Teal and Orange — 30-second anime fight film, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, detailed glassy eyes, strand-by-strand hair, painted backgrou…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133571254758396269.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133571254758396269.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133571254758396269.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133571254758396269.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/jemachristian/status/2133571254758396269"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (12 timed beats · 2,814 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (12 cuts · 2,814 chars — or open <a href="../prompts/2133571254758396269.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 30-second anime fight film, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, detailed glassy eyes, strand-by-strand hair, painted backgrounds, soft volumetric light, light film grain. Muted teal-grey winter afternoon where only the green lightning and orange fire are vivid. Multi-shot with hard cuts.
@@ -601,30 +647,34 @@ Faces, outfits and bar never change. Pure 2D anime, no 3D look. No text, logos o
 
 </details>
 
-- **Author:** [@jemachristian](https://x.com/jemachristian) · **Specs:** 31s / `1282x728` / 30fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 6 · 👁️ 616
+- **Author:** [@jemachristian](https://x.com/jemachristian) · **Specs:** 31s / `1282x728` / 30fps · **Published (UTC):** 2026-12-17 · ❤️ 6 · 👁️ 616 · [↑ Top](#top)
 
 ---
 
-### No. 7: Watercolor Hand Dance
+<a id="p-2135155442867446131"></a>
+### 7. Watercolor Hand Dance
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2015s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%203%3A4-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%205%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Painterly / Illustrated` · `15s` · `3:4` · `5 cuts` · `I2V Start Frame` · `3,142 chars`
 
-> Use the reference image and precisely preserve the character design, facial features, outfit, and art style. Stylized 2D Japanese anime painterly animation with d…
+> Use the reference image and precisely preserve the character design, facial features, outfit, and art style. Stylized 2D Japanese anime painterly animat…
+>
+> 15s 水彩与绘本动画 Kling 4.5 脚本 · 5 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135155442867446131.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135155442867446131.webp" width="600" alt="Watercolor Hand Dance" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135155442867446131.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135155442867446131.webp" width="600" alt="Watercolor Hand Dance — Use the reference image and precisely preserve the character design, facial features, outfit, and art style. Stylized 2D Japanese anime painterly animat…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135155442867446131.mp4"><b>▶️ Watch MP4 (1.3 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135155442867446131.mp4"><b>▶️ MP4 Preview (1.3 MB)</b></a> ·
+  <a href="../prompts/2135155442867446131.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2135155442867446131.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/N1n3VASthR33H/status/2135155442867446131"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5 timed beats · 3,142 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 3,142 chars — or open <a href="../prompts/2135155442867446131.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Use the reference image and precisely preserve the character design, facial features, outfit, and art style. Stylized 2D Japanese anime painterly animation with delicate dark ink outlines, soft textured watercolor and gouache brushwork, cool diffused lighting, crisp glossy highlights, and exquisite hand-drawn animation.
@@ -646,30 +696,34 @@ Use the reference image and precisely preserve the character design, facial feat
 
 </details>
 
-- **Author:** [@N1n3VASthR33H](https://x.com/N1n3VASthR33H) · **Specs:** 15s / `560x704` / 24fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 8 · 👁️ 497
+- **Author:** [@N1n3VASthR33H](https://x.com/N1n3VASthR33H) · **Specs:** 15s / `560x704` / 24fps · **Published (UTC):** 2026-12-21 · ❤️ 8 · 👁️ 497 · [↑ Top](#top)
 
 ---
 
-### No. 8: The Graffiti Wall
+<a id="p-2133147380900102155"></a>
+### 8. The Graffiti Wall
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2010%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Painterly / Illustrated` · `45s` · `16:9` · `10 cuts` · `I2V Start Frame` · `8,262 chars`
 
 > SCENE CONTEXT
+>
+> 45s 水彩与绘本动画 Kling 4.5 脚本 · 10 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133147380900102155.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133147380900102155.webp" width="600" alt="The Graffiti Wall" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133147380900102155.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133147380900102155.webp" width="600" alt="The Graffiti Wall — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133147380900102155.mp4"><b>▶️ Watch MP4 (4.7 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133147380900102155.mp4"><b>▶️ MP4 Preview (4.9 MB)</b></a> ·
+  <a href="../prompts/2133147380900102155.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133147380900102155.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133147380900102155"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (10 timed beats · 8,262 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (10 cuts · 8,262 chars — or open <a href="../prompts/2133147380900102155.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -745,30 +799,34 @@ The first two seconds are a complete hook: the opening blow is already landing i
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 1,186
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 1,186 · [↑ Top](#top)
 
 ---
 
-### No. 9: Headphones in the City
+<a id="p-2133447213359767863"></a>
+### 9. Headphones in the City
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2025s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2021%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%209%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Painterly / Illustrated` · `25s` · `21:9` · `9 cuts` · `I2V Start Frame` · `4,447 chars`
 
-> 25-second hand-painted urban animated film. The start image is the first frame: continue from it with the same character, brushwork, light, tilted horizon and ext…
+> 25-second hand-painted urban animated film. The start image is the first frame: continue from it with the same character, brushwork, light, tilted horiz…
+>
+> 25s 水彩与绘本动画 Kling 4.5 脚本 · 9 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133447213359767863.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133447213359767863.webp" width="600" alt="Headphones in the City" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133447213359767863.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133447213359767863.webp" width="600" alt="Headphones in the City — 25-second hand-painted urban animated film. The start image is the first frame: continue from it with the same character, brushwork, light, tilted horiz…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133447213359767863.mp4"><b>▶️ Watch MP4 (4.3 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133447213359767863.mp4"><b>▶️ MP4 Preview (4.5 MB)</b></a> ·
+  <a href="../prompts/2133447213359767863.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133447213359767863.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133447213359767863"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (9 timed beats · 4,447 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (9 cuts · 4,447 chars — or open <a href="../prompts/2133447213359767863.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 25-second hand-painted urban animated film. The start image is the first frame: continue from it with the same character, brushwork, light, tilted horizon and extreme wide-angle close-ups.
@@ -812,30 +870,34 @@ AVOID. Photorealism, 3D look, digital motion blur, looping walk cycle, drone sho
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 25s / `1716x732` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 0 · 👁️ 205
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 25s / `1716x732` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 0 · 👁️ 205 · [↑ Top](#top)
 
 ---
 
-### No. 10: The High Whistle
+<a id="p-2134805663708860892"></a>
+### 10. The High Whistle
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%206%20Beats-f59e0b)
+`EN` · `Painterly / Illustrated` · `45s` · `16:9` · `6 cuts` · `Text-to-Video` · `4,284 chars`
 
 > THE HIGH WHISTLE | 45 seconds | 16:9 | Audio on
+>
+> 45s 水彩与绘本动画 Kling 4.5 脚本 · 6 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134805663708860892.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134805663708860892.webp" width="600" alt="The High Whistle" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134805663708860892.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134805663708860892.webp" width="600" alt="The High Whistle — THE HIGH WHISTLE | 45 seconds | 16:9 | Audio on" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134805663708860892.mp4"><b>▶️ Watch MP4 (4.6 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134805663708860892.mp4"><b>▶️ MP4 Preview (4.9 MB)</b></a> ·
+  <a href="../prompts/2134805663708860892.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134805663708860892.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134805663708860892"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (6 timed beats · 4,284 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 4,284 chars — or open <a href="../prompts/2134805663708860892.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 THE HIGH WHISTLE | 45 seconds | 16:9 | Audio on
@@ -873,30 +935,34 @@ Sound follows distance. Close pawbeats, wool brushing wood, sheep bells and High
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 0 · 👁️ 95
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-21 · ❤️ 0 · 👁️ 95 · [↑ Top](#top)
 
 ---
 
-### No. 11: The Painter and the Blue Bird
+<a id="p-2133969427590987921"></a>
+### 11. The Painter and the Blue Bird
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2010s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%204%20Beats-f59e0b)
+`EN` · `Painterly / Illustrated` · `10s` · `16:9` · `4 cuts` · `Text-to-Video` · `2,156 chars`
 
 > Continue seamlessly from the supplied image.
+>
+> 10s 水彩与绘本动画 Kling 4.5 脚本 · 4 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133969427590987921.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133969427590987921.webp" width="600" alt="The Painter and the Blue Bird" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133969427590987921.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133969427590987921.webp" width="600" alt="The Painter and the Blue Bird — Continue seamlessly from the supplied image." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133969427590987921.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133969427590987921.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2133969427590987921.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133969427590987921.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133969427590987921"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (4 timed beats · 2,156 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 2,156 chars — or open <a href="../prompts/2133969427590987921.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Continue seamlessly from the supplied image.
@@ -962,30 +1028,34 @@ No dialogue. No narration.
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 10s / `1888x1072` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 0 · 👁️ 66
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 10s / `1888x1072` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 0 · 👁️ 66 · [↑ Top](#top)
 
 ---
 
-### No. 12: Falcon at the Aqueduct
+<a id="p-2135527719760965766"></a>
+### 12. Falcon at the Aqueduct
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%209s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2021%3A9-475569)
+`EN` · `Painterly / Illustrated` · `9s` · `21:9` · `Text-to-Video` · `1,228 chars`
 
-> One breathless sweeping crane shot, kinetic painterly animated feature. Twilit aqueduct @图片 1 high above medieval stone city. Dark bruised blue shadows, hints of…
+> One breathless sweeping crane shot, kinetic painterly animated feature. Twilit aqueduct @图片 1 high above medieval stone city. Dark bruised blue shadows…
+>
+> 9s 水彩与绘本动画 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135527719760965766.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135527719760965766.webp" width="600" alt="Falcon at the Aqueduct" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135527719760965766.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135527719760965766.webp" width="600" alt="Falcon at the Aqueduct — One breathless sweeping crane shot, kinetic painterly animated feature. Twilit aqueduct @图片 1 high above medieval stone city. Dark bruised blue shadows…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135527719760965766.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135527719760965766.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2135527719760965766.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2135527719760965766.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2135527719760965766"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (1,228 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (1,228 chars — or open <a href="../prompts/2135527719760965766.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 One breathless sweeping crane shot, kinetic painterly animated feature. Twilit aqueduct @图片 1 high above medieval stone city. Dark bruised blue shadows, hints of oil bristle texture in the steel, wind and street mist, plane changes defined with light not outlines. Warm skin and acting of @图片 5. From a low angle looking UP from the viaduct wall we rise above the parapet. Freckled green cloaked mage @图片 3 in a dead run smashes a flying chunk of stone with a flick of amber lightning. The little brown falcon @图片 2 springs from his RIGHT gauntlet and folds its wings for a steep dive from the bridge. Follow the falcon in tight aerial formation BELOW the arches, past fluttering scrolls to the wooden passenger gondola @图片 4 suspended and STUCK under the bridge. An animated empty suit of heavy plate @图片 6 is climbing through a window. A split-second glimpse of frightened passengers through glass. Bank fast through the air with the falcon's talons RIPPING the last armored glove from the sill. The whole knight falls away into the abyss. The bird wheels up with a powerful wingbeat and we rocket past the hanging cables toward the rooftop again. Plunging parallax, legible action, crisp silhouettes, no dialogue or captions.
@@ -993,30 +1063,34 @@ One breathless sweeping crane shot, kinetic painterly animated feature. Twilit a
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 9s / `2196x940` / 24fps · **Published:** Dec 23, 2026 · **Original Post:** ❤️ 0 · 👁️ 37
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 9s / `2196x940` / 24fps · **Published (UTC):** 2026-12-23 · ❤️ 0 · 👁️ 37 · [↑ Top](#top)
 
 ---
 
-### No. 13: Six Jizo and Five Hats
+<a id="p-2134778157484105782"></a>
+### 13. Six Jizo and Five Hats
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%207%20Beats-f59e0b)
+`EN` · `Painterly / Illustrated` · `45s` · `16:9` · `7 cuts` · `Text-to-Video` · `1,870 chars`
 
-> Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized sound effe…
+> Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized…
+>
+> 45s 水彩与绘本动画 Kling 4.5 脚本 · 7 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134778157484105782.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134778157484105782.webp" width="600" alt="Six Jizo and Five Hats" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134778157484105782.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134778157484105782.webp" width="600" alt="Six Jizo and Five Hats — Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134778157484105782.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134778157484105782.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2134778157484105782.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134778157484105782.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134778157484105782"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (7 timed beats · 1,870 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (7 cuts · 1,870 chars — or open <a href="../prompts/2134778157484105782.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized sound effects. No dialogue, voiceover, lettering, captions, titles, logos or watermarks. Preserve the shot order, screen direction, prop count and final hold.
@@ -1040,30 +1114,34 @@ A Japanese winter folktale in layered woodblock prints, warm amber interiors, sn
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 0 · 👁️ 40
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 0 · 👁️ 40 · [↑ Top](#top)
 
 ---
 
-### No. 14: The Two Baskets
+<a id="p-2134752054178648205"></a>
+### 14. The Two Baskets
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%207%20Beats-f59e0b)
+`EN` · `Painterly / Illustrated` · `45s` · `16:9` · `7 cuts` · `Text-to-Video` · `2,268 chars`
 
-> Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized sound effe…
+> Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized…
+>
+> 45s 水彩与绘本动画 Kling 4.5 脚本 · 7 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134752054178648205.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134752054178648205.webp" width="600" alt="The Two Baskets" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134752054178648205.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134752054178648205.webp" width="600" alt="The Two Baskets — Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134752054178648205.mp4"><b>▶️ Watch MP4 (4.6 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134752054178648205.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
+  <a href="../prompts/2134752054178648205.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134752054178648205.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134752054178648205"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (7 timed beats · 2,268 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (7 cuts · 2,268 chars — or open <a href="../prompts/2134752054178648205.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized sound effects. No dialogue, voiceover, lettering, captions, titles, logos or watermarks. Preserve the shot order, screen direction, prop count and final hold.
@@ -1087,30 +1165,34 @@ Japanese illustrated picture scroll brought to life with delicate vermilion cont
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 0 · 👁️ 46
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 0 · 👁️ 46 · [↑ Top](#top)
 
 ---
 
-### No. 15: The Domino Door
+<a id="p-2133978196332933293"></a>
+### 15. The Domino Door
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Painterly%20%2F%20Illustrated-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%203%20Beats-f59e0b)
+`EN` · `Painterly / Illustrated` · `45s` · `16:9` · `3 cuts` · `Text-to-Video` · `956 chars`
 
-> Create a complete original 45-second widescreen 16:9 hand-painted anime short called The Other Side of the Domino. Wholesome all-ages original visual storytelling…
+> Create a complete original 45-second widescreen 16:9 hand-painted anime short called The Other Side of the Domino. Wholesome all-ages original visual st…
+>
+> 45s 水彩与绘本动画 Kling 4.5 脚本 · 3 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133978196332933293.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133978196332933293.webp" width="600" alt="The Domino Door" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133978196332933293.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133978196332933293.webp" width="600" alt="The Domino Door — Create a complete original 45-second widescreen 16:9 hand-painted anime short called The Other Side of the Domino. Wholesome all-ages original visual st…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133978196332933293.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133978196332933293.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2133978196332933293.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133978196332933293.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133978196332933293"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (3 timed beats · 956 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (3 cuts · 956 chars — or open <a href="../prompts/2133978196332933293.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Create a complete original 45-second widescreen 16:9 hand-painted anime short called The Other Side of the Domino. Wholesome all-ages original visual storytelling. 0–3 seconds: A giant wooden domino tile tips sideways and opens a doorway instead of knocking the next tile. 3–34 seconds: In a spacious orange exhibition hall, two adult craftspeople follow a geometric chain of tilting doorways, orbits and overhead shots showing the corridors line up. When the expanding chain reaches a stack of chairs, they rotate just one tile ninety degrees so the wave loops back into the hall. 34–45 seconds: The last tile returns upright and reveals the two craftspeople looking at each other through square doorways across the entire room. Fast purposeful changes of viewpoint, around 26 distinct shots, clearly readable action, pay off with a quiet hold. Native sound effects, no lyrics or recognizable song, no on-screen titles, no brands or other media reference.
@@ -1118,12 +1200,12 @@ Create a complete original 45-second widescreen 16:9 hand-painted anime short ca
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 0 · 👁️ 45
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 0 · 👁️ 45 · [↑ Top](#top)
 
 ---
 
 <div align="center">
 
-**[← Back to Main Gallery](../README.md)** • **[⚡ Generate on Wizstar Kling 4.5](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
+**[↑ Back to Top](#top)** • **[← English README](../README.md)** • **[简体中文](../README_zh.md)** • **[日本語](../README_ja.md)** • **[한국어](../README_ko.md)** • **[⚡ Open Wizstar Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
 
 </div>

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2135239384270266829",
+  "title": "Building Our Forever",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "building-our-forever-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues",
+    "comedy-cute"
+  ],
+  "prompt": "Create an exactly 45-second cinematic 2D anime romantic short film titled “Building Our Forever” in 16:9 format.\n\nVISUAL STYLE: Premium hand-drawn theatrical anime, beautifully detailed countryside, expressive character animation, realistic material physics, cozy interiors, cinematic lighting, and emotional storytelling. Gradually transition from muted colors to vibrant greenery and warm golden tones.\n\nCHARACTERS:\n\n* Boyfriend: 26-year-old, messy dark brown hair, amber eyes, sage-green rolled-sleeve shirt, beige trousers, brown boots.\n\n* Girlfriend: 24-year-old, chestnut-brown ponytail, hazel-green eyes, cream T-shirt, light blue denim overalls, white sneakers.\n\nMaintain identical faces, hairstyles, outfits, and body proportions throughout.\n\nSTORY & TIMELINE:\n\n0–7s — The Beginning of a Dream Close-up of an antique key in the girl's palm. Pull back to reveal the couple standing before an abandoned countryside cottage with faded walls, dusty windows, and overgrown grass. They smile, hold hands, and open the wooden door as sunlight illuminates floating dust particles.\n\n7–15s — Painting Their Dream Satisfying renovation montage of cleaning, opening windows, removing old curtains, and painting walls warm cream. The boyfriend accidentally paints her nose; she playfully paints his cheek. Smooth rhythmic match cuts reveal a brighter interior.\n\n15–23s — Building Together Detailed close-ups of assembling wooden furniture, hammering, sanding, and polishing. They position a cozy sofa, arrange cushions, paint a bookshelf, and decorate the walls. Synchronize movements with uplifting acoustic music.\n\n23–31s — The Garden of Love The couple clears weeds, plants colorful flowers, installs a wooden fence, and playfully splashes water at each other. A controlled time-lapse transforms the neglected garden into a vibrant paradise filled with roses, daisies, lavender, and butterflies.\n\n31–38s — A House Becomes a Home Reveal the renovated cottage with cream walls, sage-green shutters, polished furniture, cozy curtains, flowers, framed photographs, and glowing decorative lights. A smooth cinematic camera tour showcases the beautiful interior and garden.\n\n38–45s — Building Our Forever The couple sits on their porch bench holding warm mugs, watching a magnificent golden sunset. She rests her head on his shoulder as they intertwine fingers. Slowly pull back to reveal their beautiful glowing cottage surrounded by colorful flowers and peaceful green hills.\n\nANIMATION REQUIREMENTS: Exceptional character consistency, unchanged cottage architecture, gradual renovation progression, realistic object interactions, accurate hand anatomy, natural expressions, smooth camera movements, and fluid animation. No morphing, flickering, extra limbs, logos, subtitles, or generated text.\n\nMUSIC & SOUND DESIGN: Original acoustic guitar, playful rhythmic percussion, emotional orchestral melodies, and gentle closing piano. Include natural birdsong, wind, paint rollers, hammering, sanding, flowing water, and joyful laughter. Immersive spatial audio with no spoken dialogue.\n\nThe film should feel like a premium romantic anime celebrating love, teamwork, happiness, and building a beautiful future together.",
+  "summaries": {
+    "en": "Create an exactly 45-second cinematic 2D anime romantic short film titled “Building Our Forever” in 16:9 format.",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 6 段分镜。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1132x644",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@saniaspeaks_",
+    "url": "https://x.com/saniaspeaks_"
+  },
+  "sourceUrl": "https://x.com/saniaspeaks_/status/2135239384270266829",
+  "promptSourceUrl": "https://x.com/saniaspeaks_/status/2135239384270266829",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-22T05:01:54Z",
+  "metrics": {
+    "likes": 344,
+    "views": 5270,
+    "retweets": 23,
+    "comments": 20,
+    "engagementScore": 2003,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135239384270266829.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135239384270266829.webp",
+    "videoBytes": 4879839,
+    "coverBytes": 100780,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 6,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3210
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/saniaspeaks_/status/2135239384270266829"
+  }
+}

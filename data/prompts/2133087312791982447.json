@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133087312791982447",
+  "title": "Mia and the Little Cloud",
+  "style": "Painterly / Illustrated",
+  "styleSlug": "painterly-illustrated",
+  "lang": "zh",
+  "model": "Kling 4.5",
+  "seoSlug": "mia-and-the-little-cloud-kling-4-5-prompt",
+  "tags": [
+    "painterly-illustrated",
+    "long-form-45s",
+    "multi-shot",
+    "i2v-start-frame",
+    "camera-choreography",
+    "comedy-cute"
+  ],
+  "prompt": "全局设定： 画面风格为细腻日系手绘水彩动画，透明水彩叠色与钢笔线稿，带有柔和纸张纹理与树叶斑驳碎光，空气中漂浮着发光微尘。 角色特征保持一致：少女米娅（深色卷发高髻系朱红发带，面带雀斑，身穿青绿刺绣外套与奶白衣袖）、白猫（戴橙色领巾）、小乌云（靛蓝色棉絮形态，尾部有V形缺口，两枚白色发光圆眼）。 全片无文字、无字幕、无水印，动作与运镜平滑流畅。 \n \n【00-05秒】风的织机 从首帧画面开始，镜头沿着织机紧绷的发光经线平稳向右滑移推进。一缕半透明雾气在丝线间穿梭缠绕，凝结出朱红色的山峰刺绣纹样。少女眼眸轻眨，嘴角浮现温和微笑，额前碎发与工坊遮阳薄纱在晨风中舒展起伏。斑驳树影在木架上轻轻晃动，伴随清脆微弱的水滴凝结声。 \n\n【05-10秒】迷路的雨云与相遇 镜头切换至中景，一阵强风席卷工坊，白色薄纱翻飞舞动。戴着橙色领巾的白猫好奇抬头，一朵尾部带着V形缺口的靛蓝色小乌云旋转翻滚着撞入工坊，在空中洒落发光水珠，跌跌撞撞坠入少女掌心。少女微微一怔，双手温柔托住湿漉漉的小乌云，小乌云两只发光的白色圆眼微微颤动。 \n\n【10-15秒】温暖的修补 柔和的侧面特写镜头，微风轻轻吹拂。少女拿起刚织好的朱红色山峰刺绣织带，轻柔地环绕包裹住小乌云尾部的破损缺口。少女微微垂眸，对准织带轻轻吹出一口温暖的气流。织带随之泛起微光，小乌云的身体随之充盈稳定漂浮起来，欣喜地蹭向少女带有雀斑的脸颊，少女展颜微笑。 \n\n【15-20秒】飞越云海与团聚 广角镜头快速拉远并俯仰升高，形成宏大的黄昏全景。小乌云身后飘曳着朱红飘带，欢快地穿透金色云海，奔向远方迎面而来的两朵巨大浅蓝母云怀抱。夕阳洒下万道金光，在弥散的水雾中折射出一道柔和的彩虹。工坊露台上，少女与白猫背对镜头并肩伫立，花朵在木栏旁静静绽放，定格在宁静治愈的云端晚景之中。",
+  "summaries": {
+    "en": "45s Painterly / Illustrated Kling 4.5 prompt · 4 timed cuts.",
+    "zh": "全局设定： 画面风格为细腻日系手绘水彩动画，透明水彩叠色与钢笔线稿，带有柔和纸张纹理与树叶斑驳碎光，空气中漂浮着发光微尘。 角色特征保持一致：少女米娅（深色卷发高髻系朱红发带，面带雀斑，身穿青绿刺绣外套与奶白衣袖）、白猫（戴橙色领巾）、小乌云（靛蓝色棉絮形态，尾部有V形缺口，两枚白色发光圆眼）。 全片无…",
+    "ja": "45s・絵画調・絵本スタイル の Kling 4.5 プロンプト。",
+    "ko": "45s · 수채화 · 일러스트 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "892x504",
+    "fps": 60,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@Stellakjbk",
+    "url": "https://x.com/Stellakjbk"
+  },
+  "sourceUrl": "https://x.com/Stellakjbk/status/2133087312791982447",
+  "promptSourceUrl": "https://x.com/Stellakjbk/status/2133087610113523961",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T06:30:20Z",
+  "metrics": {
+    "likes": 10,
+    "views": 703,
+    "retweets": 0,
+    "comments": 3,
+    "engagementScore": 57,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133087312791982447.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133087312791982447.webp",
+    "videoBytes": 4766502,
+    "coverBytes": 187246,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 4,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 759
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Stellakjbk/status/2133087312791982447"
+  }
+}

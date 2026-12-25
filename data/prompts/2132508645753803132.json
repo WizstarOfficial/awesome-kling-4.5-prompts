@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132508645753803132",
+  "title": "Fast Break",
+  "style": "Pencil / Sketch",
+  "styleSlug": "pencil-sketch",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "fast-break-kling-4-5-prompt",
+  "tags": [
+    "pencil-sketch",
+    "long-form-45s",
+    "sakuga",
+    "camera-choreography",
+    "sports"
+  ],
+  "prompt": "A cinematic Japanese high school basketball anime, hand-drawn entirely with graphite pencils and colored pencils on textured white paper. Beautifully imperfect pencil strokes, visible construction lines, delicate cross-hatching, rough graphite shading, expressive hand-drawn anatomy, dynamic manga speed lines and explosive impact frames. Limited color palette: graphite black, pale blue, white, vivid orange basketball and red sneakers. Two rival Japanese high school boys. Black #7: athletic build, black two-block undercut hairstyle, black basketball uniform with white trim, red basketball shoes, black wristband. White #4: athletic build, short spiky silver hair, white basketball uniform with blue trim, white basketball shoes. Maintain identical character designs, hairstyles, jersey numbers and uniforms throughout every shot. Extremely dynamic Japanese 2D sports animation, realistic basketball physics, explosive acceleration, convincing body mechanics, dramatic foreshortening, cinematic camera movement. No 3D rendering, no photorealism, no glossy digital coloring, no subtitles, no titles, no narration.\n\nAn orange basketball is thrown across the entire basketball court.\n\nExtreme close-up of Black #7's determined eyes. Cut to White #4 exchanging a fierce glance with him.\n\nBoth players explode into a full sprint simultaneously.\n\nFloor-level tracking shot of their sneakers violently pushing against the wooden floor. Dynamic overhead camera following their race.\n\nBlack #7 reaches the ball first.\n\nThe instant his right hand touches the basketball, he immediately pushes it downward into a running dribble. No pause, no carrying the ball, no holding it against his chest.\n\nThe ball strikes the floor and rebounds naturally into his right hand as he accelerates toward the basket.\n\nWhite #4 desperately pursues him at full speed.\n\nPowerful hand-drawn speed lines, intense facial expressions, sweat particles, rapidly changing cinematic camera angles.\n\nBlack #7 takes his final dribble, gathers the basketball and launches himself toward the rim for a powerful one-handed dunk.\n\nExtreme low-angle camera beneath the basket.\n\nWhite #4 suddenly rises from behind and extends one arm toward the basketball.\n\nAt the exact instant before the dunk, White #4 blocks the ball cleanly with his open palm.\n\nA single explosive black-and-white pencil impact frame.\n\nThe basketball is violently deflected high into the air, spinning rapidly toward the free-throw area.\n\nBoth players land with realistic momentum, immediately turn their heads upward and chase the falling ball.\n\nThe camera follows the basketball continuously, establishing its exact landing position on the court.\n\nBegin at the exact location where the blocked basketball falls. Maintain complete spatial continuity.\n\nBlack #7 recovers the ball at the landing point. White #4 immediately takes a defensive stance in front of him.\n\nBlack #7 lowers his center of gravity and performs an incredibly fast attacking dribble.\n\nA sudden explosive first step makes White #4 believe he is about to be beaten.\n\nWhite #4 commits his weight in the wrong direction.\n\nBlack #7 abruptly plants his foot, stops his forward momentum and jumps backward into a perfectly controlled fadeaway jump shot.\n\nDramatic slow motion.\n\nHis torso leans backward while his eyes remain locked on the rim. His shooting wrist snaps forward, releasing the basketball with beautiful backspin.\n\nWhite #4 desperately reaches out, missing the ball by centimeters.\n\nThe camera follows the high arc of the spinning orange basketball.\n\nPerfect swish. The ball passes cleanly through the center of the net.\n\nEnd on the violently moving net and scattered graphite pencil strokes.",
+  "summaries": {
+    "en": "Hand-drawn graphite & colored-pencil high school basketball clash on textured paper — visible construction lines, manga speed lines, and a strict 4-color accent palette (50s).",
+    "zh": "纸面铅笔 + 彩铅高中篮球对决：保留手绘草稿结构线、漫画速度线与炭笔排线，仅用亮橙篮球与红球鞋点睛（原帖成片 50s）。",
+    "ja": "紙の質感と鉛筆のラフ線を生かした50秒の高校バスケ作画。黒鉛の陰影にオレンジのボールと赤いバッシュだけが映える限定配色。",
+    "ko": "종이 질감과 연필 스케치 선을 살린 50초 고교 농구 애니메이션. 흑연 음영 속에 선명한 오렌지 농구공과 붉은 농구화만 강조한 제한 팔레트."
+  },
+  "featured": true,
+  "featuredRank": 7,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 50,
+    "aspectRatio": "16:9",
+    "resolution": "1058x594",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@TechTalkNAVI",
+    "url": "https://x.com/TechTalkNAVI"
+  },
+  "sourceUrl": "https://x.com/TechTalkNAVI/status/2132508645753803132",
+  "promptSourceUrl": "https://x.com/TechTalkNAVI/status/2132508890059448769\nhttps://x.com/TechTalkNAVI/status/2132509003674718628\nhttps://x.com/TechTalkNAVI/status/2132509132888690791\nhttps://x.com/TechTalkNAVI/status/2132509218091712593",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-14T16:10:55Z",
+  "metrics": {
+    "likes": 148,
+    "views": 84173,
+    "retweets": 12,
+    "comments": 14,
+    "engagementScore": 1702,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132508645753803132.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132508645753803132.webp",
+    "videoBytes": 4626247,
+    "coverBytes": 3772,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": true,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 3702
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/TechTalkNAVI/status/2132508645753803132"
+  }
+}

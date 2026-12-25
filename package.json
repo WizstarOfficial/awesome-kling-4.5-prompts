@@ -1,26 +1,40 @@
 {
   "name": "awesome-kling-4.5-prompts",
-  "version": "1.0.0",
-  "description": "A curated collection of 200+ verified Kling 4.5 animation video prompts across 13 art styles — featuring 45s multi-shot scripts, camera choreography, and native audio cues.",
+  "version": "1.1.0",
+  "description": "Official Wizstar open-source gallery of 200 source-verified Kling 4.5 animation video prompts across 13 art styles — built for both human creators and AI agents (llms.txt, SKILL.md, lightweight index.json, per-prompt files & zero-dependency CLI).",
   "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/WizstarOfficial/awesome-kling-4.5-prompts",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/WizstarOfficial/awesome-kling-4.5-prompts.git"
+  },
+  "bin": {
+    "kling-prompts": "./scripts/search.mjs"
+  },
   "scripts": {
     "import": "node scripts/import-local-dataset.mjs",
     "previews": "node scripts/make-animated-previews.mjs",
     "build": "node scripts/build-readme.mjs",
     "verify": "node scripts/verify-output.mjs",
+    "search": "node scripts/search.mjs",
     "all": "npm run build && npm run verify"
   },
   "keywords": [
     "kling-4.5",
     "kling-ai",
+    "kling-prompts",
+    "可灵",
+    "keling",
     "ai-video",
     "prompt-gallery",
-    "awesome-list",
     "animation-prompts",
+    "image-to-video",
     "text-to-video",
-    "image-to-video"
+    "llms-txt",
+    "agent-skill",
+    "wizstar"
   ],
-  "license": "CC-BY-4.0",
   "engines": {
     "node": ">=20.0.0"
   }

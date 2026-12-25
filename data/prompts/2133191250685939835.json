@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133191250685939835",
+  "title": "A Kiss in the Kitchen",
+  "style": "Retro Cel / Vintage Anime",
+  "styleSlug": "retro-cel-vintage",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "a-kiss-in-the-kitchen-kling-4-5-prompt",
+  "tags": [
+    "retro-cel-vintage",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "no-music-sfx-only"
+  ],
+  "prompt": "STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive sakuga: characters go deliberately off-model in motion, rubbery limbs, smear frames, hair moving as one big mass, hands and fists ballooning toward the lens in extreme foreshortening. Handheld wide-angle camera, fully animated rotating backgrounds, 2-frame motion-blur whips across the ceiling tube lights. Dim restaurant kitchen lit only by the bright overexposed heat lamps of the pass window, characters mostly backlit with soft rim light, steam and flour dust in the air. Palette: dark teal-grey room, brushed steel tables, orange-white lamp glare, white chef jackets. 16:9. No text, no subtitles.\n\nCHARACTER A — THE JUNIOR: 22-year-old woman, short and thin, neat black bun under a white paper cook's cap, chef jacket buttoned to the top, apron tied tight, clean white clogs. Clumsy, furious, has never been in a fight.\n\nCHARACTER B — THE LINE COOK: 26-year-old man, tall and lean, short copper-dyed hair with dark roots swept back, two ear piercings, chef jacket open over a black T-shirt, sleeves rolled up over tattooed forearms, a towel over one shoulder, sharp narrow eyes, a half-smile he cannot hide.\n\nLOCATION: restaurant kitchen after closing, rows of steel prep tables and stools, a rack of hanging pans, a walk-in fridge door, the long pass window with glowing heat lamps on the left. Six kitchen staff stand frozen along the back wall.\n\nGEOGRAPHY: A attacks from screen right, B stands screen left near the pass window.\n\n0.0-2.0s Close handheld shot against the heat lamps: A launches herself over a prep table straight at the camera, teeth clenched, eyes catching a white flash of lamp light, jacket and apron strings whipping back, body stretched into a smear.\n\n2.0-4.0s Whip to B, close-up: he yelps, copper hair flying, and throws a long wooden pizza peel up in front of himself to block — the peel smears across the whole frame. Its edge clips A's paper cap, which spins away. 2-frame blur across the ceiling tube lights.\n\n4.0-6.5s Wide shot of the kitchen, low angle from between the tables: A grabs the peel with both hands, the two of them shoving back and forth down the aisle, a steel table screeching sideways, a stool toppling, a stack of trays sliding off a shelf.\n\n6.5-9.0s POV from B: A's face fills the frame, wild squinting eyes, hair coming loose from the bun, mouth open in a yell, her small fist ballooning into the lens. Cut to POV from A: B's face leaning back out of reach, eyebrows up, her hand grabbing his collar.\n\n9.0-12.5s Low fisheye camera circling the two of them locked together, ceiling, hanging pans and pass window rotating behind. A swings wildly, every punch missing; B ducks and sways, his hair and shoulder towel whipping around; her elbow sets the hanging pans swinging; both stumble into the tables.\n\n12.5-14.5s A lunges, B sidesteps — her own momentum carries her over a prep table: she flips upside down across the frame, legs in the air, and lands sitting on the steel tabletop; ladles and metal bowls scatter.\n\n14.5-18.0s Locked wide shot from the back of the kitchen, completely still. Staff frozen along the wall, the pans still swaying. A slowly climbs down from the table, hair fallen over her eyes, breathing hard, jacket open at the top button. B lowers the peel, sets it against a table and takes one step toward her.\n\n18.0-20.0s Handheld again: A charges with a raw yell, arms spread, and tackles B around the waist. Both go down between the tables, camera dropping with them.\n\n20.0-23.5s Close-up on the floor from above: B on his back, copper hair spread on the floor tiles, eyes wide, breathing fast. A sits over him, one trembling hand gripping his collar, the other fist raised. The fist stays in the air for a long beat, then opens. She pulls him up by the collar and kisses him. His hand comes up and rests on the back of her head.\n\n23.5-25.0s Locked wide shot from the back of the kitchen again, completely still: the two of them hidden behind the tables, only their clogs and sneakers visible in the aisle. The staff along the wall have not moved. One metal bowl spins to a stop on the floor.\n\nAUDIO: no music. Steel tables scraping, a stool falling, trays crashing, pans clanging on their hooks, cloth grabbing, ragged breathing, two short yells, then silence, and one metal bowl spinning to a stop.",
+  "summaries": {
+    "en": "STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive saku…",
+    "zh": "30s 复古赛璐璐动画 Kling 4.5 脚本。",
+    "ja": "30s・レトロセル・90年代アニメ の Kling 4.5 プロンプト。",
+    "ko": "30s · 레트로 셀 · 빈티지 애니 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 30,
+    "aspectRatio": "16:9",
+    "resolution": "952x540",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2133191250685939835",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2133191417862492190",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T13:23:21Z",
+  "metrics": {
+    "likes": 0,
+    "views": 142,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 1,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133191250685939835.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133191250685939835.webp",
+    "videoBytes": 2908783,
+    "coverBytes": 61160,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 4427
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2133191250685939835"
+  }
+}

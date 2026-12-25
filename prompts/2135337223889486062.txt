@@ -1,0 +1,433 @@
+Use the provided image strictly as the first frame of the video and the sole reference for character designs, artistic style, scene composition, lighting, color palette, and linework texture. Motion begins immediately at 0.01 seconds. No jump cuts, no borders, no letterboxing, no anticipation sequence, and no standoff. The collision depicted in the first frame happens instantly.
+
+【OVERALL CREATIVE DIRECTION】
+
+Japanese theatrical-quality, purely hand-drawn 2D animation. Expressive hand-inked linework with varying line weights, cross-hatching on areas under physical stress, two-tone hard-edged cel shading, richly layered gouache-painted backgrounds, and subtle optical bloom. Maintain this single, consistent visual style throughout the entire film. No 3D, no photorealistic rendering.
+
+45 seconds, 5 acts, 32 shots. Each shot lasts 1.4–1.5 seconds. Each shot focuses on one fully articulated action chain:
+
+Wind-up and trajectory → deformation and shockwave rings at the moment of contact → impact freeze → force-driven knockback and environmental destruction → momentum-driven deceleration.
+
+Use contrasting animation timing to accentuate impact beats. Animate power buildup on threes, standard combat on twos, and explosive impacts on ones.
+
+【HIGHEST PRIORITY | BOTH CREATURES FIGHT SIMULTANEOUSLY】
+
+This is NOT turn-based combat. In every shot, while one creature attacks, the other must simultaneously dodge, block, redirect the force, or counterattack.
+
+The Steel-Blue Beast fights through sheer physical resilience, taking attacks head-on, crushing everything beneath its four clawed feet, and using ice-cyan stasis rings to freeze or reverse the motion of objects.
+
+The Pearl Dragon fights through high-speed diving attacks, devastating blade-arm slashes, and instantaneous teleportation through magenta spatial rifts.
+
+【CHARACTER DESIGNS AND SCREEN POSITIONS | LOCKED THROUGHOUT】
+
+Steel-Blue Beast:
+
+A colossal quadrupedal beast with a deep steel-blue armored body covered in glowing ice-cyan markings. A row of silver-white, blade-shaped plates forms a fan-like dorsal crest along its back. A luminous diamond-shaped crystal sits at the exact center of its chest. Its four pillar-like limbs end in massive silver-white claws.
+
+Its energy is exclusively ice-cyan, manifested as concentric rings and cyan ripples that freeze objects in place or reverse their motion.
+
+Always remains quadrupedal. Never grows wings.
+
+Pearl Dragon:
+
+A bipedal dragon with a pearlescent white body covered in purple stripes. One large, luminous pink pearl is embedded in each shoulder. It has broad white fin-like wings extending from its back, a long tail, and razor-sharp blade-like forearms.
+
+Its energy is exclusively magenta, manifested as glowing spatial rifts that slice through the air like glass, mirror-like shards, and folded space.
+
+Always remains bipedal. Exactly one pearl on each shoulder at all times.
+
+Absolute Color Rules:
+
+Ice-cyan belongs exclusively to the Steel-Blue Beast. Magenta belongs exclusively to the Pearl Dragon. Never mix or swap their energy colors throughout the entire film.
+
+In every two-character composition, the Steel-Blue Beast stays on the left and the Pearl Dragon stays on the right. Immediately restore this screen arrangement after any POV shot or extreme long shot.
+
+【DRAMATIC STRUCTURE】
+
+Two equally powerful gods are rewriting the world against each other. One freezes and reverses time. The other cuts and folds space.
+
+The same signature attack, the Ice-Cyan Stasis Ring, appears three times, with three different outcomes.
+
+First use — A successful direct hit.
+
+Second use — Anticipated and evaded.
+
+Third use — A successful counter-prediction that deceives even the camera itself.
+
+Destroyed objects never restore themselves. Objects frozen in time remain suspended until physically shattered.
+
+The battle ends without a winner. Their combined power splits the world into two halves.
+
+【ACT I | 0.0–8.4 SECONDS | COLLISION AT THE VERY FIRST FRAME】
+
+Shot 01 (0.0–1.4s | On Ones)
+
+Continue the action directly from the reference image. The ice-cyan concentric rings erupting from the Steel-Blue Beast's mouth collide with the magenta slash unleashed by the Pearl Dragon's blade-arm at the exact center of the frame.
+
+The contact point compresses into a perfectly flattened disc of light. Both creatures' heads and necks snap backward simultaneously from the recoil.
+
+Freeze the impact for exactly two frames. Raindrops and flying debris stop in midair.
+
+Shot 02 (1.4–2.8s | On Twos)
+
+The freeze releases. The Pearl Dragon uses the recoil to dive straight into close range, delivering a horizontal slash.
+
+At the same instant, the Steel-Blue Beast lowers its head and twists sideways. The blade grazes its fan-shaped dorsal crest, slicing off a single armor plate in a shower of sparks.
+
+All four claws carve four deep trenches through the white stone floor, plowing through and snapping two stone pillars.
+
+Shot 03 (2.8–4.2s | On Twos)
+
+The Pearl Dragon executes a reverse slash, cutting a luminous spatial rift through the air that travels diagonally toward the lower left.
+
+Simultaneously, the Steel-Blue Beast raises a foreclaw and strikes the incoming rift. A glowing gash is carved into its claw armor as the rift is deflected off course.
+
+The redirected rift cleanly slices through the upper halves of three stone pillars behind the Beast. Their exposed cross-sections are perfectly smooth and mirror-like. The severed sections begin sliding slowly downward.
+
+Shot 04 (4.2–5.6s | Power Buildup on Threes)
+
+The crystal in the Steel-Blue Beast's chest ignites.
+
+It unleashes the Ice-Cyan Stasis Ring for the first time.
+
+Concentric rings expand outward. The sliding pillar sections, falling rain, branching lightning bolts, and the Pearl Dragon diving toward it all freeze completely in midair.
+
+Only the Pearl Dragon's eyes remain capable of moving.
+
+Shot 05 (5.6–7.0s | On Ones)
+
+The Steel-Blue Beast drives its hind legs into the ground, pulverizing the stone beneath them as it launches upward.
+
+Its head crest rams directly into the frozen Pearl Dragon's abdomen. The abdomen caves inward into a pronounced concave arc. A penetrating shockwave ring erupts from the opposite side of its body.
+
+Freeze the impact for exactly two frames, immediately followed by two monochrome impact frames.
+
+Frame 1 — Black ink silhouettes against a pure white background.
+
+Frame 2 — White radiating fracture lines against a pure black background.
+
+Shot 06 (7.0–8.4s | On Twos)
+
+The time freeze releases.
+
+The Pearl Dragon is launched horizontally hundreds of meters, smashing straight through a floating section of ruined stone wall. Debris erupts backward in a violent spray.
+
+It spreads its wings to brake abruptly. The wing membranes arrest their motion first, while the long tail continues whipping through a sweeping arc half a beat later.
+
+【ACT II | 8.4–16.8 SECONDS | PURSUIT THROUGH THE SEA OF CLOUDS AND THE SECOND STASIS RING】
+
+Shot 07 (8.4–9.8s | On Twos)
+
+The camera dives from an extreme long shot straight into the space between the two creatures. Far beneath the thunderstorm clouds, entire islands appear as tiny grains of sand.
+
+The Steel-Blue Beast pursues by repeatedly leaping from one piece of floating rubble to another.
+
+Simultaneously, the Pearl Dragon crosses both blade-arms and violently pulls them apart. The space directly in front of it shatters into countless mirror-like fragments.
+
+Shot 08 (9.8–11.2s | On Twos)
+
+All the mirror shards launch toward the Steel-Blue Beast simultaneously.
+
+It makes no attempt to dodge. It turns its shoulder into the barrage and absorbs the full force head-on.
+
+The shards burst against its shoulder armor in rapid succession, spraying magenta sparks. Its forward movement never slows.
+
+It catches the final shard directly in front of its forehead and crushes it between its jaws.
+
+Shot 09 (11.2–12.6s | On Threes Transitioning into Ones)
+
+The Steel-Blue Beast unleashes the Ice-Cyan Stasis Ring for the second time.
+
+The Pearl Dragon has already anticipated the attack. At the same instant, it delivers a vertical slash directly in front of itself, opening a magenta spatial rift and diving through it.
+
+The stasis ring sweeps through the now-empty position, freezing an entire cumulonimbus cloud behind it into a motionless cyan sculpture.
+
+Shot 10 (12.6–14.0s | On Ones)
+
+The air directly behind the Steel-Blue Beast splits open.
+
+The Pearl Dragon thrusts a blade-arm through the rift and delivers a diagonal downward slash.
+
+Simultaneously, the Steel-Blue Beast twists its body and raises its armored tail to block.
+
+The blade crashes into the tail armor. Sparks erupt sequentially along the Beast's entire spine. The force flips it headfirst into a downward free fall.
+
+Shot 11 (14.0–15.4s | On Twos)
+
+The camera falls faster than the Steel-Blue Beast, dropping beneath it before looking upward.
+
+The Beast crashes straight through the frozen cloud sculpture. The cyan cloud mass shatters into thousands of fragments.
+
+Simultaneously, the Pearl Dragon dives after it, its blade-arms trailing vivid magenta afterimages.
+
+Shot 12 (15.4–16.8s | On Ones)
+
+During its fall, the Steel-Blue Beast rotates upright, plants its hind claws against a falling cloud fragment, and kicks off with explosive force.
+
+It swings a foreclaw directly into the descending Pearl Dragon.
+
+Claw and blade-arm collide. Both creatures are driven downward together into the ocean below.
+
+Towering walls of seawater erupt from the impact. The sound instantly becomes muffled.
+
+【ACT III | 16.8–25.2 SECONDS | THE OCEAN IS SPLIT APART, THEN LIFTED INTO THE SKY】
+
+Shot 13 (16.8–18.2s | On Twos)
+
+Deep underwater, both creatures remain locked together as they sink.
+
+The Steel-Blue Beast bites down on the Pearl Dragon's shoulder armor. Simultaneously, the Pearl Dragon drives its knee upward into the Beast's lower jaw.
+
+The impact pushes a spherical pressure wave through the surrounding water. Violent clouds of bubbles surge outward.
+
+Shot 14 (18.2–19.6s | On Ones)
+
+The Steel-Blue Beast digs all four claws into the rocky seabed to arrest its momentum. The bedrock fractures into a massive spiderweb pattern.
+
+Simultaneously, the Pearl Dragon breaks free, surges upward, and delivers a devastating downward blade-arm slash.
+
+The entire ocean is sliced in two.
+
+A magenta spatial rift forces the seawater apart, creating a completely dry canyon extending all the way down to the seabed. Enormous vertical walls of water stand on both sides.
+
+Shot 15 (19.6–21.0s | On Ones)
+
+At the bottom of the exposed ocean canyon, both creatures charge directly into each other, head crest against head crest.
+
+The seabed splits apart beneath them. Concentric ripples spread across both towering walls of seawater.
+
+Freeze the collision for exactly two frames.
+
+Shot 16 (21.0–22.4s | On Twos)
+
+Cyan ripples sweep outward from the Steel-Blue Beast's entire body, reversing the flow of time.
+
+The two vertical walls of seawater collapse inward toward the center, crashing toward the Pearl Dragon.
+
+Simultaneously, the Pearl Dragon raises both blade-arms overhead and folds the space above itself upward.
+
+Shot 17 (22.4–23.8s | On Twos)
+
+The converging seawater never reaches the ground.
+
+The entire ocean is lifted upward, overturning as it rises into the clouds and transforms into a colossal waterspout.
+
+The Steel-Blue Beast is caught in the current and hurled skyward. It tumbles violently through the rushing water, digging its claws desperately into the inner wall of the vortex.
+
+Shot 18 (23.8–25.2s | On Ones)
+
+The camera orbits around the two creatures as they charge toward each other vertically through the center of the waterspout, one descending from above and the other ascending from below.
+
+Far beneath them, the dried-out seabed and the ruins of the white stone temple are fully exposed.
+
+At the exact moment of contact, the center of the waterspout is forced outward, opening into a massive ring-shaped cavity.
+
+【ACT IV | 25.2–35.0 SECONDS | THE OCEAN IN THE SKY AND THE THIRD STASIS RING】
+
+Shot 19 (25.2–26.6s | On Twos)
+
+Both creatures burst through the top of the waterspout into the upper atmosphere.
+
+The muffled underwater sound instantly transitions into howling high-altitude winds.
+
+A black solar eclipse hangs directly overhead.
+
+The Pearl Dragon immediately twists around and slashes. Simultaneously, the Steel-Blue Beast raises a foreclaw to intercept the blade.
+
+Shot 20 (26.6–28.0s | On Twos)
+
+The first beat of a rapid close-combat combination.
+
+The trajectory of the Pearl Dragon's first slash is completely clear and readable.
+
+The Steel-Blue Beast simultaneously executes its first block.
+
+Claw armor and blade collide with a short, sharp metallic snap.
+
+Shot 21 (28.0–29.4s | On Ones)
+
+The second and third slashes accelerate dramatically, leaving fan-shaped afterimages.
+
+The third slash lands with a clearly defined silhouette against the Steel-Blue Beast's foreclaw armor, sending fragments of armor flying.
+
+Simultaneously, the Steel-Blue Beast delivers a sweeping counterstrike with its foreclaw directly into the Pearl Dragon's shoulder.
+
+A fine hairline crack appears across the pink pearl embedded in that shoulder.
+
+Shot 22 (29.4–30.8s | On Threes)
+
+The Pearl Dragon cuts open a spatial rift directly in front of itself, preparing to disappear through it.
+
+This time, the Steel-Blue Beast deliberately redirects the third Ice-Cyan Stasis Ring behind its own body, away from the Pearl Dragon's current position.
+
+Even the camera is deceived.
+
+It continues staring at the empty position where the Pearl Dragon has just disappeared.
+
+Shot 23 (30.8–32.2s | On Ones)
+
+The Pearl Dragon emerges from a spatial rift behind the Steel-Blue Beast and flies directly into the waiting stasis ring.
+
+It freezes instantly, together with the magenta rift itself.
+
+Every fragment of fractured space along the edges of the rift remains perfectly suspended in midair.
+
+Shot 24 (32.2–33.6s | On Ones)
+
+The Steel-Blue Beast spins around and delivers a massive horizontal tail sweep into the frozen Pearl Dragon.
+
+At the exact moment of contact, the Pearl Dragon's body bends into a pronounced arc under the force of the strike.
+
+Freeze the impact for exactly two frames.
+
+The stasis effect releases. The Pearl Dragon is launched sideways, skipping across the surface of the airborne ocean three consecutive times and carving up three enormous walls of water.
+
+Shot 25 (33.6–35.0s | On Twos)
+
+The Pearl Dragon spreads its wings against the water's surface to brake. Its long tail whips through a sweeping arc.
+
+It raises its head.
+
+The pearls on both shoulders ignite with blinding intensity.
+
+Across from it, the diamond-shaped crystal in the Steel-Blue Beast's chest simultaneously flares to an equally blinding brightness.
+
+The entire sky is divided into two halves, ice-cyan on the left and magenta on the right.
+
+【ACT V | 35.0–45.0 SECONDS | THE ULTIMATE CLASH AND THE WORLD SPLIT IN TWO】
+
+Shot 26 (35.0–36.4s | Power Buildup on Threes)
+
+Both creatures open their mouths simultaneously.
+
+Intense concentrations of light gather inside their jaws.
+
+Surrounding raindrops, loose stones, and suspended debris are drawn toward their respective mouths by the immense gathering energy.
+
+Shot 27 (36.4–37.8s | On Twos)
+
+Both creatures unleash their energy beams simultaneously.
+
+An ice-cyan beam and a magenta beam collide at the exact center of the frame.
+
+The contact point compresses into a brilliant white core of light.
+
+Both creatures are pushed backward by the recoil. Their claws and tails carve long trails across the surface of the airborne ocean.
+
+Shot 28 (37.8–39.2s | On Ones)
+
+Both creatures force themselves one step forward against the overwhelming pressure of their opposing beams.
+
+The central white core becomes increasingly bright and compressed, flattening under the immense opposing forces.
+
+Around it, cyan temporal stasis patterns and magenta spatial fractures tear into each other, continuously consuming one another's edges.
+
+Shot 29 (39.2–40.6s | Exclusive Impact Sequence)
+
+A 0.3-second inverted-color negative image.
+
+All sound is completely stripped away.
+
+Immediately follow with four consecutive impact frames.
+
+Frame 1 — Rough pencil key-animation drawings.
+
+Frame 2 — High-contrast black-and-white silhouettes.
+
+Frame 3 — Neon contour outlines.
+
+Frame 4 — White radiating fracture lines against a pure black background.
+
+This exact four-frame impact sequence appears only once in the entire film, exclusively at this moment.
+
+Shot 30 (40.6–42.0s | On Ones)
+
+The compressed white core detonates into an enormous expanding ring-shaped shockwave.
+
+The airborne ocean is forced outward into successive concentric walls of gigantic waves.
+
+The golden corona surrounding the solar eclipse shatters under the force of the explosion.
+
+Both creatures are simultaneously driven backward.
+
+Shot 31 (42.0–43.5s | On Threes)
+
+As the shockwave dissipates, the world is revealed to have been split into two halves.
+
+The entire left half is frozen in ice-cyan stillness. Raindrops, breaking wave crests, and shattered debris hang motionless in midair.
+
+The entire right half has fragmented into countless magenta mirror-like shards, slowly folding into one another.
+
+The Steel-Blue Beast gently takes a single step forward.
+
+The motionless surface of the ocean cracks beneath its foot.
+
+Shot 32 (43.5–45.0s | On Threes)
+
+At the same instant, the Pearl Dragon is forced half a step backward.
+
+The tips of its wings fold inward. It raises its head and locks eyes with the Steel-Blue Beast.
+
+Directly above the dividing line between the two worlds, the eclipsed sun splits into two halves, one ice-cyan and the other magenta.
+
+The camera slowly pulls away.
+
+Final freeze-frame.
+
+【CONTINUITY AND CONSISTENCY REQUIREMENTS】
+
+Maintain exact consistency with the first frame in character design, body proportions, colors, screen positions, artistic style, and linework throughout the entire film.
+
+The Steel-Blue Beast must remain quadrupedal and wingless at all times.
+
+The Pearl Dragon must remain bipedal with exactly one pearl embedded in each shoulder.
+
+Ice-cyan energy belongs exclusively to the Steel-Blue Beast. Magenta energy belongs exclusively to the Pearl Dragon.
+
+Severed stone pillars remain destroyed. The cracked shoulder pearl remains cracked. The frozen cloud never restores itself after being shattered.
+
+All environmental destruction and accumulated battle damage must persist across subsequent shots.
+
+Every impact must clearly communicate which creature is attacking, which creature is being struck, and exactly where physical contact occurs.
+
+Energy effects, bloom, sparks, and shockwaves must never obscure the actual point of contact.
+
+Both creatures must remain actively engaged in combat simultaneously throughout every shot.
+
+Preserve the visual clarity of attack trajectories, physical deformation, impact freezes, knockback, and momentum-driven recovery.
+
+【SOUND DESIGN】
+
+ABSOLUTELY NO BACKGROUND MUSIC.
+
+Use immersive environmental sound design and physical combat sound effects exclusively.
+
+Impact Sound Hierarchy:
+
+Missed attacks — Sharp rushing wind and displaced air.
+
+Glancing hits — Harsh scraping and grinding of armor plates.
+
+Successful blocks — Short, crisp metallic snaps.
+
+Direct heavy hits — Deep, dense, weighty thuds with powerful low-frequency impact.
+
+Temporal Stasis:
+
+Whenever a stasis ring activates, all sound stops instantaneously, leaving only a sustained low-frequency hum.
+
+Underwater Sequence:
+
+The moment both creatures enter the ocean, all sound becomes heavily muffled, accompanied by turbulent bubbles and deep underwater pressure waves.
+
+High-Altitude Sequence:
+
+The instant both creatures burst through the waterspout, transition sharply from muffled underwater acoustics to violent, howling high-altitude winds.
+
+Final Energy Collision:
+
+Immediately before the ultimate detonation, create exactly 0.3 seconds of absolute vacuum-like silence.
+
+Then unleash multiple layers of powerful low-frequency explosive rumbles simultaneously.
+
+No music, no soundtrack, no musical accompaniment. Only immersive environmental audio, physical impacts, energy effects, and precisely timed silence.

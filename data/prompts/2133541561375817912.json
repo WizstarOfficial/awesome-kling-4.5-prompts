@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133541561375817912",
+  "title": "Monster Rumble",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "monster-rumble-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "i2v-start-frame",
+    "combat-action"
+  ],
+  "prompt": "MONSTER RUMBLE — 45-second original hand-drawn 2D action animation. Animate the illustrated choreography as a single immersive full-screen 16:9 fight. The Start frame storyboard contains 36 sequential poses for 00–22s. The End frame storyboard contains 36 sequential poses for 22–45s. Read each sheet left to right, six columns and six rows. Treat all 72 drawings as animation key poses. Expand each pose into an individual full-screen world with fluid connecting action. Begin immediately in close combat and finish in a distant view of the devastated arena.\n\n[VISUAL IDENTITY]\nRaw expressive hand-drawn action animation, broken black ink contours, overlapping pencil construction, powerful gesture poses, dry-brush colour masses, extreme foreshortening. Burning orange sunset, coral clouds, golden fractured stone, indigo spectator stands, monumental stone pillars around a circular arena. Accumulate damage throughout the fight. Dust, cloth and falling rubble retain their momentum. Kai is a compact athletic adult human, spiky ivory hair, sharp focused eyes, bare torso, loose white martial arts trousers, bare feet, long crimson waist sash. Calm, precise, understated expression, clearly drawn eyes, nose and mouth. Brutus is a gigantic muscular upright brown rhinoceros fighter, three times Kai's height, massive shoulders, enormous fists, one curved ivory nasal horn, broad muzzle, fierce eyes and crimson waist cloth. He moves with shocking speed and enormous weight. Maintain recognizable faces and consistent proportions.\n\n[ACTION & CAMERA]\nDense continuous exchanges in a small number of long connected tracking shots. Every action creates an immediate physical response. Attacks overlap, guards redirect force, bodies compress before launching, cloth follows through. Violent acceleration alternating with abrupt stops, stretched action poses, hard contact and brief impact holds. Camera behaves like a fearless FPV stunt pilot inside the fight: chase at ground level, react a fraction late, overshoot, whip around and accelerate to catch up. Let huge fists and falling stones sweep across the foreground. Use carefully timed viewpoint changes for recognition, danger and decisive contact. Emphasize readable body mechanics and dramatic changes of scale.\n\n[00–07s]\nOpen inches from Kai as Brutus's huge right fist misses his face. Kai leans away, ducks the incoming left hook and dives inside. A right body blow flows directly into a left rib hook. Brutus absorbs both and drives his knee upward into Kai's crossed forearms, launching him. Chase the rising Kai. Brutus throws a straight at him midair. Kai plants both soles on the advancing knuckles, compresses his knees, springs off and twists into a spinning heel kick. Brutus blocks beside his jaw. Kai rebounds sideways.\n\n[07–14s]\nKai touches down, turns sharply and accelerates around Brutus's blind side. Track his feet, then rise behind the giant. Kai lands a right fist against the left ribs, ducks a backward elbow, sprints around the back and kicks the opposite flank. Brutus swings through empty air. Suddenly he stops chasing and anticipates the pattern. Kai repeats his low entry toward the left ribs. Brutus catches Kai's right forearm in his open left hand. Violent stop; the crimson sash and dust continue past them.\n\n[14–22s]\nBrutus hoists Kai by that arm, pivots and slams him into stone. A brief black, ivory and crimson impact drawing. Maintaining the grip, Brutus sprints while dragging Kai through the slabs, carving a trench. Kai braces with his free hand. Brutus plants a foot, rotates and releases Kai toward a massive pillar. Kai crashes through its center. Fly through the opening behind him as the column collapses. Brutus launches past the camera, overtakes airborne Kai and joins both fists overhead. A downward hammer strike drives Kai vertically toward the floor. Plunge after him.\n\n[22–31s]\nKai hits the ground, creating a circular crater. Brutus lands beside him and punches down through the dust. Sound drops away. Reveal Kai crouching, stopping the giant right fist with his left palm. Stone chips fall in the stillness. He slowly stands beneath the pressure, lifts his head and smiles faintly for the first time. His toes grip fractured stone. Kai redirects the fist outward, slips inside and explodes upward with a right uppercut. Black pencil and white paper, crimson sash accent at contact. Colour returns as Brutus lifts completely off the ground. Kai pursues.\n\n[31–37s]\nKai throws a left straight in the air. Brutus deflects it and counters with a right elbow. Kai arches away and kicks off his chest with both feet. Both land and immediately launch again. Kai parries a right straight, punches the body, blocks a left hook and converts the skid into a spinning back kick. Brutus blocks. Their right fists collide head-on in a stark monochrome impact drawing. The ground splits radially. Brutus skids left, Kai right.\n\n[37–45s]\nQuiet breathing. Brutus opens his left hand to repeat the earlier catch. Kai lowers his shoulder. Both charge at 39s. Kai deliberately repeats the same right-hand entry, then retracts it just before the fingers close. Slip under the empty grasp, plant the lead foot, rotate through the hips and drive the decisive right punch into the solar plexus at 41.65s. Switch to raw graphite and crimson, invert the silhouettes, dissolve into white. At 43.25s restore sunset colour in a vast aerial view. Brutus lands on the distant left, Kai lowers his fist at center-right. A delayed circular shockwave tears through the ruined arena. Hold the aftermath.\n\n[SOUND]\nsharp air displacement, cloth snaps, heavy body impacts, cracking stone, falling rubble, breath, sudden quiet and thunderous final impact.",
+  "summaries": {
+    "en": "MONSTER RUMBLE — 45-second original hand-drawn 2D action animation. Animate the illustrated choreography as a single immersive full-screen 16:9 fight. T…",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 8 段分镜。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "1:1",
+    "resolution": "836x872",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@Yun_HDY",
+    "url": "https://x.com/Yun_HDY"
+  },
+  "sourceUrl": "https://x.com/Yun_HDY/status/2133541561375817912",
+  "promptSourceUrl": "https://x.com/Yun_HDY/status/2133541565742428224",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-17T12:35:22Z",
+  "metrics": {
+    "likes": 2189,
+    "views": 256922,
+    "retweets": 141,
+    "comments": 35,
+    "engagementScore": 14924,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133541561375817912.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133541561375817912.webp",
+    "videoBytes": 4811851,
+    "coverBytes": 185278,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 8,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 5727
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Yun_HDY/status/2133541561375817912"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134768782078091641",
+  "title": "A Koi Becomes a Paper Bird",
+  "style": "Motion Graphics",
+  "styleSlug": "motion-graphics",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "a-koi-becomes-a-paper-bird-kling-4-5-prompt",
+  "tags": [
+    "motion-graphics",
+    "camera-choreography"
+  ],
+  "prompt": "Inventive graphic animation for the opening credits of an original Japanese anime. Full screen hand inked 2D anime motion design with remarkable draftsmanship. Strong black, vermilion, warm ivory paper, and saturated ultramarine blue only. No people, no text, no borders. One fluid graphic metamorphosis. 0 to 1 second, an ivory origami crane darts along a scarlet calligraphy ribbon over an intense blue sky. The ribbon folds into an impossibly tall wave of black Japanese city towers with hundreds of ivory window cutouts. 1 to 2.2 seconds, a giant elegant red koi fish with luxuriant white flowing fins leaps out of a perfect circular pool of ink, twisting in the air as the camera travels through a tunnel of those inverted skyscrapers overhead. The fish swims right across lens. 2.2 to 3 seconds, its tail becomes a dramatic fan of red sun rays, then vanishes into a black disc. 3 to 4 seconds overhead view, rotating black eclipse with vermilion concentric orbit lines, dozens of delicate white origami birds peel from its edge in a spiral on vermilion paper. Sophisticated, daring graphic negative space, razor sharp silhouette changes, exquisite analog ink and fine halftone print texture. Continuous lively transitions, major changes every half second, no photography, no CGI, no letters, no symbols or logos.",
+  "summaries": {
+    "en": "Inventive graphic animation for the opening credits of an original Japanese anime. Full screen hand inked 2D anime motion design with remarkable draftsm…",
+    "zh": "4s 动态图形设计 Kling 4.5 脚本。",
+    "ja": "4s・モーショングラフィックス の Kling 4.5 プロンプト。",
+    "ko": "4s · 모션 그래픽스 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 4,
+    "aspectRatio": "16:9",
+    "resolution": "848x480",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2134768782078091641",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2134768872851223025",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-20T21:51:54Z",
+  "metrics": {
+    "likes": 0,
+    "views": 48,
+    "retweets": 0,
+    "comments": 2,
+    "engagementScore": 0,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134768782078091641.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134768782078091641.webp",
+    "videoBytes": 600065,
+    "coverBytes": 32722,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 1318
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2134768782078091641"
+  }
+}

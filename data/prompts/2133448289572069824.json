@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133448289572069824",
+  "title": "Primal Reversion",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "primal-reversion-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "combat-action",
+    "sakuga"
+  ],
+  "prompt": "Groudon vs. Kyogre | Primal Reversion. A 36-second epic Japanese anime battle trailer, theatrical-film quality: cel-shaded 2.5D anime rendering with painterly backgrounds, bold ink-stroke impact lines, sakuga-style hand-drawn effects animation, heavy volumetric light, film grain. Rapid cutting, every cut lands on an impact. Two colossal legendary Pokémon, Groudon (massive red continent titan, grey-white armored plates and claws, glowing yellow eyes) and Kyogre (gigantic deep-blue whale-like sea titan, red line markings, huge white-tipped pectoral fins, glowing yellow eyes), fight over a stormy volcanic ocean archipelago at night. Colour clash: molten orange-red vs. electric ocean blue. No blood, no gore. No text on screen.\n\n0-1s: Extreme head-on collision: Groudon's flaming claw smashes into Kyogre's water-armored fin, fire vs. water splitting the frame, a white starburst.\n1-2s: Extreme close-up of Groudon's yellow eye, magma veins lighting up across its plates.\n2-3s: Extreme close-up of Kyogre's eye, ocean water spiralling around it.\n3-5s: Groudon stomps; a wall of lava erupts and races across the sea toward Kyogre.\n5-7s: Kyogre rises from the ocean, a tsunami slams head-on into the lava wall; a giant steam explosion whites out the frame.\n7-9s: Inside the steam, both titans charge and lock claw against fin, shockwave rings, camera shaking.\n9-11s: Kyogre fires a colossal blue water beam (Hydro Pump); it explodes into spray against Groudon's crossed arms.\n11-13s: Groudon counter-punches through the spray, sending Kyogre skidding across the ocean.\n13-15s: Groudon raises its arms: a blinding orange sun burns the clouds away (Drought), the sea boils around Kyogre.\n15-17s: Kyogre roars: storm clouds and lightning crash back (Heavy Rain), the sky split half orange, half blue.\n17-19s: Rapid alternating cuts: lava fist vs. water fin, three head-on hits, each a white flash and ink-stroke impact frame.\n19-21s: Groudon's slam (Precipice Blades): jagged stone blades erupt toward Kyogre and throw it into the air.\n21-24s: Kyogre crashes down, a glowing blue water spout (Origin Pulse) blasts Groudon into a cliff; the cliff crumbles.\n24-25s: PRIMAL REVERSION. Groudon engulfed in a pillar of red light, transforming into Primal Groudon with glowing magma markings.\n25-27s: Kyogre engulfed in a pillar of blue light, transforming into Primal Kyogre with glowing cyan markings.\n27-30s: Ultra-wide: a red pillar and a blue pillar of light rise from the sea on opposite sides of the horizon.\n30-31s: Both Primal titans charge each other across the sea, lava trail vs. tidal trail.\n31-35s: Final head-on clash: a red-orange magma beam and a cyan water beam collide at the centre, the collision point grows white-hot, full-screen white flash.\n35-36s: Cut to red and blue radial lines, then the explosion seen from above: a ring of scorched rock and steam in the sea, the clouds blown into a red-and-blue ring.\n\nSound: epic orchestral trailer score with heavy taiko and sub-bass hits on every impact, roars, lava rumble, crashing waves, thunder; biggest hit at the final clash.",
+  "summaries": {
+    "en": "Groudon vs. Kyogre | Primal Reversion. A 36-second epic Japanese anime battle trailer, theatrical-film quality: cel-shaded 2.5D anime rendering with pai…",
+    "zh": "36s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 19 段分镜。",
+    "ja": "36s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "36s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 36,
+    "aspectRatio": "16:9",
+    "resolution": "1234x702",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@Mayz1169",
+    "url": "https://x.com/Mayz1169"
+  },
+  "sourceUrl": "https://x.com/Mayz1169/status/2133448289572069824",
+  "promptSourceUrl": "https://x.com/Mayz1169/status/2133472267665653979",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-17T06:24:44Z",
+  "metrics": {
+    "likes": 32,
+    "views": 2846,
+    "retweets": 4,
+    "comments": 3,
+    "engagementScore": 228,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133448289572069824.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133448289572069824.webp",
+    "videoBytes": 4628873,
+    "coverBytes": 194318,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 19,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 3092
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Mayz1169/status/2133448289572069824"
+  }
+}

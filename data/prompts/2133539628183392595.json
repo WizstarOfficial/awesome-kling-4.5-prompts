@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133539628183392595",
+  "title": "Alamo Square Reimagined",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "alamo-square-reimagined-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel"
+  ],
+  "prompt": "Anime style action video showing a San Francisco YIMBY activist buying one of the painted ladies on Alamo Square Park in San Francisco and rebuilding it into a 20 story apartment building in the same exact architectural style",
+  "summaries": {
+    "en": "Anime style action video showing a San Francisco YIMBY activist buying one of the painted ladies on Alamo Square Park in San Francisco and rebuilding it…",
+    "zh": "30s 二维动画 / 赛璐璐 Kling 4.5 脚本。",
+    "ja": "30s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "30s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 30,
+    "aspectRatio": "16:9",
+    "resolution": "1358x770",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@denizofficialk",
+    "url": "https://x.com/denizofficialk"
+  },
+  "sourceUrl": "https://x.com/denizofficialk/status/2133539628183392595",
+  "promptSourceUrl": "https://x.com/denizofficialk/status/2133539628183392595",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-17T12:27:41Z",
+  "metrics": {
+    "likes": 43,
+    "views": 5964,
+    "retweets": 0,
+    "comments": 5,
+    "engagementScore": 275,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133539628183392595.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133539628183392595.webp",
+    "videoBytes": 4790419,
+    "coverBytes": 187312,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 225
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/denizofficialk/status/2133539628183392595"
+  }
+}

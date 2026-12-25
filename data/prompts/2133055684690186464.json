@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133055684690186464",
+  "title": "Late for the Guitar Gig",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "late-for-the-guitar-gig-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "audio-cues",
+    "dialogue"
+  ],
+  "prompt": "30-second award winning anime. Josh is late to a guitar gig, but he is still in his uniform as a farmer. Have him run in a Filipino rural area trying to get to the gig at a karaoke bar, his bandmates are waiting for him. He gets there and is running out of breath as he grabs his guitar and they play. Tagalog dialogue, very dynamic action and scenery.",
+  "summaries": {
+    "en": "30-second award winning anime. Josh is late to a guitar gig, but he is still in his uniform as a farmer. Have him run in a Filipino rural area trying to…",
+    "zh": "30s 二维动画 / 赛璐璐 Kling 4.5 脚本。",
+    "ja": "30s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "30s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 30,
+    "aspectRatio": "4:3",
+    "resolution": "1176x890",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@katamaris4ever",
+    "url": "https://x.com/katamaris4ever"
+  },
+  "sourceUrl": "https://x.com/katamaris4ever/status/2133055684690186464",
+  "promptSourceUrl": "https://x.com/katamaris4ever/status/2133055684690186464",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-16T04:24:40Z",
+  "metrics": {
+    "likes": 1,
+    "views": 823,
+    "retweets": 0,
+    "comments": 0,
+    "engagementScore": 13,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133055684690186464.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133055684690186464.webp",
+    "videoBytes": 4696970,
+    "coverBytes": 187456,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 352
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/katamaris4ever/status/2133055684690186464"
+  }
+}

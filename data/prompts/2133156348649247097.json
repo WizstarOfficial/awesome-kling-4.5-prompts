@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133156348649247097",
+  "title": "Goose on the Lake",
+  "style": "Chinese Ink Wash",
+  "styleSlug": "chinese-ink-wash",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "goose-on-the-lake-kling-4-5-prompt",
+  "tags": [
+    "chinese-ink-wash",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography"
+  ],
+  "prompt": "STYLE: Chinese hand-drawn 2D donghua with ink-wash landscape painting. Brush-like umber-black outlines that taper at the ends, flat cel colours with one crisp shadow tone. Backgrounds like shan-shui scrolls: jade and teal mountains in soft watercolour, bands of white mist, turquoise water planes edged with gold-ochre rim lines, vermilion maples. Hand-animated elements: water as translucent turquoise with white highlight lines; fire as orange-yellow flame tongues with red-orange outlines curling into spirals; steam as cream puffs with thin brown outlines. Every hit gets black ink speed strokes and ink splatter; the strongest hits get inverted black-and-white impact frames. Sakuga on twos at 12 drawings per second, ones on the fastest strikes, smears, a held pose before each strike. Flowing continuous action: long fluid shots, every cut lands on a movement and carries it into the next shot. Palette: turquoise, jade, gold ochre, cream, vermilion. 16:9, wide compositions with lots of sky.\n\nSCENE CONTEXT: 30 seconds. A scarred goose saves its eggs from a giant lizard in a water-against-fire kung fu duel on lake terraces; dragged underwater, it remembers its eggs, bursts into the sky and finishes the lizard with a flying kick. Tone: epic with one comic beat.\n\nCHARACTERS:\n\nGOOSE: ordinary white domestic goose, knee-high, orange beak and webbed feet, one straight vertical scar line crossing its left eye from brow to cheek, calm deadpan face. POWER: turquoise lake water that follows its wing strokes, and a honk that becomes a shockwave.\n\nLIZARD: huge sand-ochre monitor lizard, three times the goose's height standing upright on its hind legs, rust-red back stripes, yellow slit eyes, pink forked tongue, long whip tail, black claws. POWER: orange-gold fire on its claws and from its mouth.\n\nLOCATION MAP: A small round stone-and-timber hut with a thatched roof and a round moon-gate doorway; inside, a straw nest with three pale eggs and a bamboo-and-plaster back wall. Behind it, turquoise water terraces with golden rims step down to a deep misty lake, jade mountains on the horizon.\n\nRULE: Every move is a real animal habit drawn as kung fu: the goose slaps with wings, jabs with its neck, stomps and honks, each move carrying lake water; the lizard swipes claws, grabs with its tail and breathes fire.\n\nFIRST FRAME: COMPOSITION: Nest-height camera, 24 mm, 84 degrees. Three eggs sharp in the lower right third; the lizard's open jaws enter from the upper left, tongue on the top egg; in the centre background the glowing white doorway with the small goose silhouette, reeds in its beak. The doorway is the brightest spot, the lizard's head the dark mass.\n\nCAMERA AND FRAMING: The camera skims low over the water with the fighters, then follows them underwater and up into the sky. Fighters full-figure in wide and medium-wide shots; close-ups only on the goose's face at 13.5-16s and 19-21s. Shake on hits, locked on impact frames. Goose on screen left, lizard on screen right.\n\nSHOTS:\n\n0.0-2.0s Nest-height camera, 24 mm: the tongue licks the egg and drool drips; in the doorway the goose freezes and the reeds fall from its beak.\n\n2.0-4.0s Low side camera, 35 mm: the goose crosses the hut in one smear and both feet slam into the lizard's jaw. Impact frame. The lizard bursts through the back wall in bamboo splinters and straw.\n\n4.0-6.0s Camera skimming the water, 28 mm: the lizard skips across the terraces three times like a stone and slides to a stop in a long spray.\n\n6.0-8.0s Low angle against the sky, 35 mm: the goose hops through the hole onto a golden rim and rises on one leg, wings spread like open palms, scarred eye narrowing.\n\n8.0-10.0s Medium-wide, 35 mm: the lizard rises from the water, wipes dark blood from its mouth, cracks its neck and sinks into a low stance as fire runs along its claws.\n\n10.0-13.5s One continuous side tracking shot, 28 mm: three burning claw swipes, each parried by a wing slap that throws a turquoise splash, then a neck jab to the throat. The lizard tail-sweeps; the goose hops onto the tail, runs up its back, springs high above its head and drops straight down, stomping both feet onto its skull. The lizard's face smashes into the water in a tall splash. Impact frame.\n\n13.5-15.0s Close-up of the goose, 50 mm, camera still: water drips from its feathers; it closes its eyes, lifts its beak and puffs out its chest, sure it has won. Soft in the background, the lizard's tail rises silently from the water.\n\n15.0-16.0s Same framing: the tail whips around the goose's neck, its eyes pop wide, and it is yanked backward under the surface.\n\n16.0-19.0s Underwater, camera drifting with them, 24 mm: turquoise depths, light shafts, bubbles. The lizard holds the goose by the neck with its tail and pounds it with glowing claws that boil the water: punch, punch, uppercut, tail slap. The goose's eyes turn into spirals.\n\n19.0-21.0s Close-up of the goose's dazed face underwater, 50 mm: a dream bubble opens beside its head in soft pastel drawing, its three eggs in the nest glowing gold among sparkles and pink blossoms. The goose's face goes super-deformed, beak wobbling, two comic streams of tear bubbles, then snaps back to full detail as its eyes turn into a blazing glare.\n\n21.0-22.0s Medium shot underwater, 28 mm: the goose clenches its wings and screams a huge honk; a sphere of white shockwave rings hurls the lizard backward into the dark blue.\n\n22.0-23.0s Wide, camera low on the lake surface, 24 mm: the goose bursts out of the water like a rocket, a spiral column of water trailing behind it, shooting straight up into the sky.\n\n23.0-24.5s Medium-wide, 35 mm: the lizard surfaces coughing water, head whipping left and right in panic, then slowly tilts up toward the sky, pupils shrinking.\n\n24.5-25.5s The lizard's view straight up, 35 mm: bright clouds and the sun; the goose hangs high in an epic pose, wings spread, rimmed with light. Stillness. Then it folds its wings and dives, one leg stretched out in a flying kick.\n\n25.5-27.0s Low angle over the lizard's shoulder looking up, 24 mm: the lizard blasts a thick stream of fire straight up; the goose drills down through it, the flames splitting around its outstretched foot, and the kick lands on the lizard's face. Three impact frames.\n\n27.0-28.0s Hard cut to an extreme wide aerial, 18 mm: a gigantic dome of white steam erupts over the terraces, golden rims bursting outward.\n\n28.0-30.0s Wide low angle across the water, 28 mm: the steam thins; the lizard floats unconscious on its back, tongue out, eyes rolled up. Beside it the goose stands on the water on one leg, wings folded, feathers stirring in the wind, the sun behind it. Hold.\n\nPHYSICS: Water heavy and elastic, flies in thick arcs; underwater everything slows: drifting feathers, bubbles, claws boiling the water. Fire fast and light; steam rolls slowly outward. Damage builds: ruffled feathers on the goose, cracked scales and a swollen jaw on the lizard.\n\nLIGHTING: Lock: soft high sun from the upper left under bright clouds, turquoise bounce from the water, the same sun as light shafts underwater, warm orange bounce from fire.\n\nAUDIO: The only music: a bamboo flute over deep war drums that grow with each exchange. Wall crash, splashes, wing slaps like whip cracks, the stomp, muffled underwater punches and bubbles. At the dream bubble a sweet chime and a soft choir, cut off by the cannon-boom honk. 24.5-25.5s silence with only wind, then the dive whistle, fire roar, the kick and a deep steam blast. End: lapping water and wind.\n\nQUALITY: 4K, crisp lines, stable designs: the goose keeps its vertical scar on the left eye, the lizard its stripes and size.\n\nPOSITIVE CONSTRAINTS: Asymmetric thirds and diagonal lines of action. Natural animal anatomy. The animals speak only through sounds: honks, hisses, roars. The picture holds only the painted scene and the two animals. Cuts land on action.",
+  "summaries": {
+    "en": "STYLE: Chinese hand-drawn 2D donghua with ink-wash landscape painting. Brush-like umber-black outlines that taper at the ends, flat cel colours with one…",
+    "zh": "30s 国风水墨动画 Kling 4.5 脚本 · 2 段分镜。",
+    "ja": "30s・中国水墨画アニメ の Kling 4.5 プロンプト。",
+    "ko": "30s · 동양 수묵화 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 30,
+    "aspectRatio": "16:9",
+    "resolution": "952x540",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2133156348649247097",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2133156477305282644",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T11:04:40Z",
+  "metrics": {
+    "likes": 1,
+    "views": 456,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 10,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133156348649247097.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133156348649247097.webp",
+    "videoBytes": 3134879,
+    "coverBytes": 85912,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 2,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 7907
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2133156348649247097"
+  }
+}

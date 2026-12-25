@@ -1,39 +1,36 @@
 # 🤝 Contributing to Awesome Kling 4.5 Prompts
 
-Thank you for helping grow the most verifiable, creator-attributed **Kling 4.5** video prompt gallery on GitHub!
+Thank you for helping grow a verifiable, creator-attributed **Kling 4.5** video prompt gallery for both human creators and AI agents!
 
 ## 🚀 How to Submit a Prompt
 
-We accept new prompt submissions via **GitHub Issues** (not direct Pull Requests to `README*.md`) so formatting, metadata extraction, and multi-language builds remain 100% consistent.
+We accept new prompt submissions via **GitHub Issues** so metadata normalization, schema validation, and multi-language builds remain consistent:
 
-1. Open the [**Submit a Kling 4.5 Prompt**](../.github/ISSUE_TEMPLATE/submit-prompt.yml) issue form.
-2. Fill in the title, primary art style, generation mode (`Image-to-Video` / `Text-to-Video` / `Start + End Keyframes`), duration, one-line summary, **complete verbatim prompt**, and original creator links.
-3. Attach your preview MP4 clip (recommended `< 10 MB`) or provide a verified direct video/cover URL.
-4. Once reviewed and labeled `approved`, the prompt is added to `data/prompts.json` and our GitHub Action automatically rebuilds all 4 language READMEs and the 13 category galleries.
+1. Open [**🎬 Submit a Kling 4.5 Prompt**](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=submit-prompt.yml).
+2. Provide the title, primary art style, generation mode (`Image-to-Video` / `Text-to-Video`), duration, one-line summary, **complete verbatim prompt**, and original creator links.
+3. Attach your preview MP4 (`< 10 MB`) or paste a verified media URL.
+4. Once reviewed and merged into `data/prompts.json` by a maintainer, our GitHub Action (`build-readme.yml`) automatically regenerates all 4 language READMEs, `data/index.json`, per-prompt `.txt`/`.json` files, and the 13 category galleries.
 
 ## ✅ Quality Standards
 
-We accept submissions that are:
-- **Authentic & Complete**: Full original prompts from the creator (no reverse-engineered or heavily truncated prompts).
+- **Authentic & Verbatim**: Full original prompts from the creator (no reverse-engineered or AI-rewritten prompts).
 - **Properly Attributed**: Clear link to the original creator profile and source post.
-- **Playable & High-Visual-Quality**: Clean, verified Kling 4.5 output without misleading third-party edits.
+- **Playable & Verifiable**: Output matches the disclosed Kling 4.5 prompt.
 - **Safe for Work**: No NSFW, hate speech, or infringing content.
 
-## ⚠️ Copyright & Takedown Policy
+## 🛡️ Copyright & Takedown Requests
 
-Every entry in this gallery is collected for educational and research reference under [CC BY 4.0](../LICENSE), with direct credit to the original author. If you are the rights holder and want attribution updated or an entry removed, please open a [**Bug Report / Copyright Takedown**](../.github/ISSUE_TEMPLATE/bug-report.yml) issue and we will act promptly.
+Original creators retain full copyright over their prompts and video outputs (see [`DATA_LICENSE.md`](../DATA_LICENSE.md)). To request an attribution fix or immediate removal, open a priority [**Copyright / Attribution Takedown**](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=takedown.yml) issue (tagged `copyright-takedown` and exempt from stale-issue closure).
 
-## 🛠️ Local Development
-
-Requires **Node.js >= 20** (zero third-party `npm` dependencies required):
+## 🛠️ Local Development (Zero Dependencies, Node >= 20)
 
 ```bash
-# Re-import from a local Kling 4.5 dataset export
-npm run import -- /path/to/Kling-4.5-Animation-Prompts-Original-Posts.json /path/to/media-manifest.json
+# Search prompts from the lightweight index
+node scripts/search.mjs search "ink wash" --limit 5
 
-# Rebuild README*.md (EN/ZH/JA/KO) + all categories/*.md pages
+# Rebuild READMEs, data/index.json, split prompt files, and category galleries
 npm run build
 
-# Verify file sizes (<512 KB GitHub limit), broken anchors, and media URLs
+# Run full integrity, schema, anchor, and file-size verification
 npm run verify
 ```

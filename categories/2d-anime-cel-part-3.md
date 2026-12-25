@@ -1,43 +1,87 @@
+<a id="top"></a>
 <p>
-  <a href="../README.md"><b>← Back to Main Gallery</b></a> ·
+  <a href="../README.md"><b>← English README</b></a> ·
   <a href="../README_zh.md">简体中文</a> ·
   <a href="../README_ja.md">日本語</a> ·
   <a href="../README_ko.md">한국어</a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Try Kling 4.5 on Wizstar →</b></a>
+  <a href="../llms.txt">🤖 llms.txt</a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open Kling 4.5 Studio →</b></a>
 </p>
 
-# ⚔️ 2D Anime / Cel Animation (日系二维动画)
+# ⚔️ 2D Anime / Cel Animation (二维动画 / 赛璐璐)
 
-> High-energy sakuga action, theatrical anime scenes, and hand-drawn cel animation.
+> High-energy sakuga action, theatrical 2D scenes, and hand-drawn cel animation.
 >
-> 高燃作画打斗、剧场版动画质感与传统手绘赛璐璐分镜。
+> 高燃作画打斗、剧场版二维动画质感与传统手绘赛璐璐分镜。
 
-![Count](https://img.shields.io/badge/Prompts-103-6366f1) ![Range](https://img.shields.io/badge/Showing-71--103-10b981) [![Try on Wizstar](https://img.shields.io/badge/%E2%9A%A1-Try%20Kling%204.5%20on%20Wizstar-f59e0b)](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)
+**Total:** `103` prompts · **Showing:** `#71–#103` · **Style Slug:** `2d-anime-cel`
 
 > 📑 **Pages (103 total):** [Part 1](2d-anime-cel.md) · [Part 2](2d-anime-cel-part-2.md) · **Part 3**
 
+### 🧭 Quick Index
+
+| # | Title | Lang | Duration | Mode | Raw |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 71 | [Newton vs Mendeleev](#p-2134860792038322576) | `ZH` | 45s | I2V | [.txt](../prompts/2134860792038322576.txt) |
+| 72 | [Duel of Two Swordsmen](#p-2132274677225816255) | `EN` | 111s | T2V | [.txt](../prompts/2132274677225816255.txt) |
+| 73 | [Fire in the Palace Square](#p-2134118265291194370) | `ZH` | 45s | I2V | [.txt](../prompts/2134118265291194370.txt) |
+| 74 | [The Melting Ice Cream](#p-2133397462413201561) | `JA` | 10s | T2V | [.txt](../prompts/2133397462413201561.txt) |
+| 75 | [Kiiro and EME Chase a Spark](#p-2134181464866435359) | `EN` | 35s | I2V | [.txt](../prompts/2134181464866435359.txt) |
+| 76 | [Everything Turns to Sand](#p-2133165305426001960) | `EN` | 30s | I2V | [.txt](../prompts/2133165305426001960.txt) |
+| 77 | [Late for the Guitar Gig](#p-2133055684690186464) | `EN` | 30s | T2V | [.txt](../prompts/2133055684690186464.txt) |
+| 78 | [A Bicycle Between Film Frames](#p-2133129661739839793) | `EN` | 24s | I2V | [.txt](../prompts/2133129661739839793.txt) |
+| 79 | [Somewhere With You](#p-2135962294442172746) | `EN` | 45s | T2V | [.txt](../prompts/2135962294442172746.txt) |
+| 80 | [Nika vs Imu](#p-2133360391346626831) | `EN` | 90s | T2V | [.txt](../prompts/2133360391346626831.txt) |
+| 81 | [Red Mask in an Ice Cave](#p-2133182467557433467) | `EN` | 45s | T2V | [.txt](../prompts/2133182467557433467.txt) |
+| 82 | [Fire Blade and Iron Knight](#p-2134125748219003384) | `ZH` | 45s | I2V | [.txt](../prompts/2134125748219003384.txt) |
+| 83 | [The Yellow Saxophone Ribbon](#p-2132909073549115633) | `EN` | 15s | T2V | [.txt](../prompts/2132909073549115633.txt) |
+| 84 | [Lightning on Thunderstorm Mountain](#p-2135949639807385846) | `EN` | 12s | T2V | [.txt](../prompts/2135949639807385846.txt) |
+| 85 | [Sumo at the Rope](#p-2134904277844050351) | `EN` | 45s | I2V | [.txt](../prompts/2134904277844050351.txt) |
+| 86 | [A Decisive Volleyball Play](#p-2133033394015506567) | `EN` | 10s | T2V | [.txt](../prompts/2133033394015506567.txt) |
+| 87 | [Sparring above the Harbor](#p-2133806302027722926) | `ZH` | 17s | I2V | [.txt](../prompts/2133806302027722926.txt) |
+| 88 | [Golden Trails in the Cave](#p-2133094227668242902) | `EN` | 20s | T2V | [.txt](../prompts/2133094227668242902.txt) |
+| 89 | [Table Football](#p-2132979881151705440) | `EN` | 45s | T2V | [.txt](../prompts/2132979881151705440.txt) |
+| 90 | [Ramen Stand Showdown](#p-2133707275110142288) | `EN` | 16s | I2V | [.txt](../prompts/2133707275110142288.txt) |
+| 91 | [Gold Light and Living Water](#p-2133218093677834297) | `EN` | 30s | I2V | [.txt](../prompts/2133218093677834297.txt) |
+| 92 | [Lightning and the Glass Forest](#p-2132953602885124531) | `EN` | 30s | I2V | [.txt](../prompts/2132953602885124531.txt) |
+| 93 | [The Last Tennis Rally](#p-2132926915896045761) | `EN` | 45s | T2V | [.txt](../prompts/2132926915896045761.txt) |
+| 94 | [The Mirror Salt Lake](#p-2135214911714447830) | `JA` | 30s | T2V | [.txt](../prompts/2135214911714447830.txt) |
+| 95 | [Fifty Years in One Window](#p-2134027236022108249) | `JA` | 45s | T2V | [.txt](../prompts/2134027236022108249.txt) |
+| 96 | [A Battle over a Rice Seed](#p-2133934955957027278) | `ZH` | 45s | T2V | [.txt](../prompts/2133934955957027278.txt) |
+| 97 | [A Punch through the Mountain](#p-2133236409612095576) | `EN` | 25s | I2V | [.txt](../prompts/2133236409612095576.txt) |
+| 98 | [From the Kick to the Dryer](#p-2133226514930102705) | `EN` | 15s | T2V | [.txt](../prompts/2133226514930102705.txt) |
+| 99 | [The Frozen Wedding](#p-2133138718173376674) | `EN` | 45s | I2V | [.txt](../prompts/2133138718173376674.txt) |
+| 100 | [Steam at the Swimming Pool](#p-2133085384133521698) | `EN` | 30s | I2V | [.txt](../prompts/2133085384133521698.txt) |
+| 101 | [The Rooftop Race](#p-2132917980594164050) | `EN` | 15s | T2V | [.txt](../prompts/2132917980594164050.txt) |
+| 102 | [Through the Peephole](#p-2132891576611545104) | `EN` | 25s | I2V | [.txt](../prompts/2132891576611545104.txt) |
+| 103 | [The Hermit and the Lantern](#p-2135862737435795870) | `EN` | 45s | T2V | [.txt](../prompts/2135862737435795870.txt) |
+
 ---
 
-### No. 71: Newton vs Mendeleev
+<a id="p-2134860792038322576"></a>
+### 71. Newton vs Mendeleev
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2021%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2012%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`ZH` · `2D Anime / Cel Animation` · `45s` · `21:9` · `12 cuts` · `I2V Start Frame` · `10,987 chars`
 
-> 45s 2D Anime / Cel Animation Kling 4.5 video prompt · 12+ timed beats.
+> 45s 2D Anime / Cel Animation Kling 4.5 prompt · 12 timed cuts.
+>
+> 横版16:9，45秒完整连续叙事，24fps动画观感，纯文生视频直出。科学家巅峰对决《牛顿VS门捷列夫》，万有引力大战元素周期律。极具荒诞反差、疯狂力量感、科学幻想与毁天灭地视觉奇观的日本二维手绘热血格斗动画短片。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134860792038322576.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134860792038322576.webp" width="600" alt="Newton vs Mendeleev" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134860792038322576.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134860792038322576.webp" width="600" alt="Newton vs Mendeleev — 45s 2D Anime / Cel Animation Kling 4.5 prompt · 12 timed cuts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134860792038322576.mp4"><b>▶️ Watch MP4 (4.2 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134860792038322576.mp4"><b>▶️ MP4 Preview (4.4 MB)</b></a> ·
+  <a href="../prompts/2134860792038322576.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134860792038322576.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/Lishiye24/status/2134860792038322576"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (12 timed beats · 10,987 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (12 cuts · 10,987 chars — or open <a href="../prompts/2134860792038322576.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 横版16:9，45秒完整连续叙事，24fps动画观感，纯文生视频直出。科学家巅峰对决《牛顿VS门捷列夫》，万有引力大战元素周期律。极具荒诞反差、疯狂力量感、科学幻想与毁天灭地视觉奇观的日本二维手绘热血格斗动画短片。
@@ -635,32 +679,36 @@
 
 </details>
 
-- **Author:** [@Lishiye24](https://x.com/Lishiye24) · **Specs:** 45s / `976x416` / 24fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 4 · 👁️ 984
+- **Author:** [@Lishiye24](https://x.com/Lishiye24) · **Specs:** 45s / `976x416` / 24fps · **Published (UTC):** 2026-12-21 · ❤️ 4 · 👁️ 984 · [↑ Top](#top)
 
 ---
 
-### No. 72: Duel of Two Swordsmen
+<a id="p-2132274677225816255"></a>
+### 72. Duel of Two Swordsmen
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%20111s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%208%20Beats-f59e0b)
+`EN` · `2D Anime / Cel Animation` · `111s (extended)` · `16:9` · `8 cuts` · `Text-to-Video` · `17,228 chars`
 
 > Create a 45-second Japanese hand-drawn 2D anime sword combat sequence, 24 fps, 16:9 widescreen, featuring two original swordsmen.
+>
+> 111s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 8 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132274677225816255.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132274677225816255.webp" width="600" alt="Duel of Two Swordsmen" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132274677225816255.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132274677225816255.webp" width="600" alt="Duel of Two Swordsmen — Create a 45-second Japanese hand-drawn 2D anime sword combat sequence, 24 fps, 16:9 widescreen, featuring two original swordsmen." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132274677225816255.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132274677225816255.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2132274677225816255.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132274677225816255.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/shiyou27700/status/2132274677225816255"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (91s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132274677225816255-2.mp4)</sub></p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (8 timed beats · 17,228 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 17,228 chars — or open <a href="../prompts/2132274677225816255.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Create a 45-second Japanese hand-drawn 2D anime sword combat sequence, 24 fps, 16:9 widescreen, featuring two original swordsmen.
@@ -1213,30 +1261,34 @@ NEGATIVE PROMPT
 
 </details>
 
-- **Author:** [@shiyou27700](https://x.com/shiyou27700) · **Specs:** 111s / `730x410` / 30fps · **Published:** Dec 14, 2026 · **Original Post:** ❤️ 3 · 👁️ 525
+- **Author:** [@shiyou27700](https://x.com/shiyou27700) · **Specs:** 111s / `730x410` / 30fps · **Published (UTC):** 2026-12-14 · ❤️ 3 · 👁️ 525 · [↑ Top](#top)
 
 ---
 
-### No. 73: Fire in the Palace Square
+<a id="p-2134118265291194370"></a>
+### 73. Fire in the Palace Square
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`ZH` · `2D Anime / Cel Animation` · `45s` · `16:9` · `I2V Start Frame` · `6,354 chars`
 
-> 45s 2D Anime / Cel Animation Kling 4.5 video prompt.
+> 45s 2D Anime / Cel Animation Kling 4.5 prompt.
+>
+> 顶级高预算 2D 手绘二次元战斗番原画演出（High-budget 2D hand-drawn Japanese anime sakuga），19 镜 1.5 倍极速高压快剪。严格继承首帧的硬朗几何切面构图、粗砺画笔平涂色块、锐利黑墨轮廓线、硬边双色赛璐璐阴影（hard two-tone cel sha…
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134118265291194370.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134118265291194370.webp" width="600" alt="Fire in the Palace Square" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134118265291194370.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134118265291194370.webp" width="600" alt="Fire in the Palace Square — 45s 2D Anime / Cel Animation Kling 4.5 prompt." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134118265291194370.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134118265291194370.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2134118265291194370.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134118265291194370.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/HongLei9204/status/2134118265291194370"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (6,354 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (6,354 chars — or open <a href="../prompts/2134118265291194370.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 顶级高预算 2D 手绘二次元战斗番原画演出（High-budget 2D hand-drawn Japanese anime sakuga），19 镜 1.5 倍极速高压快剪。严格继承首帧的硬朗几何切面构图、粗砺画笔平涂色块、锐利黑墨轮廓线、硬边双色赛璐璐阴影（hard two-tone cel shading）与东方青绿琉璃瓦古宫广场黑烟火光氛围，严禁任何 3D 渲染、写实材质、摄影式运动模糊、光学景深虚化、平滑矢量线与均匀机械补间动画。广场中央严格只有首帧两位角色：白袍短发女剑客（黑短发、米白宽袖束腰长袍、黑阔腿裤、腰间朱红丝带，全程专属冷钢直刃长刀，刀尖永远背离自身指向敌人）与双角黑甲巨汉（高大宽阔、双角漆黑铁面盔、厚重棱角黑板甲，全程专属巨型黑铁重斩刀，刃口永远背离自身指向敌人），远景残破战旗与倒伏兵士剪影保持纯背景不动。全程执行手绘拍数控制（爆发一拍一 on-ones、攻防一拍二 on-twos、蓄力微停一拍三 on-threes），融合极致鱼眼透视（Extreme Foreshortening）、挤压拉伸（Squash and Stretch）、锋利手绘涂抹帧（Smear Frames）、白色速度线、中村方块碎石（Yutapon cubes）与多类高反差 2D 冲击帧（Impact Frames），严禁 360 度连续大环绕。
@@ -1285,30 +1337,34 @@ NEGATIVE PROMPT
 
 </details>
 
-- **Author:** [@HongLei9204](https://x.com/HongLei9204) · **Specs:** 45s / `1070x596` / 30fps · **Published:** Dec 19, 2026 · **Original Post:** ❤️ 4 · 👁️ 675
+- **Author:** [@HongLei9204](https://x.com/HongLei9204) · **Specs:** 45s / `1070x596` / 30fps · **Published (UTC):** 2026-12-19 · ❤️ 4 · 👁️ 675 · [↑ Top](#top)
 
 ---
 
-### No. 74: The Melting Ice Cream
+<a id="p-2133397462413201561"></a>
+### 74. The Melting Ice Cream
 
-![Lang-JA](https://img.shields.io/badge/Lang-JA-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2010s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%209%3A16-475569)
+`JA` · `2D Anime / Cel Animation` · `10s` · `9:16` · `Text-to-Video` · `2,955 chars`
 
-> 10s 2D Anime / Cel Animation Kling 4.5 video prompt.
+> 10s 2D Anime / Cel Animation Kling 4.5 prompt.
+>
+> 10s 二维动画 / 赛璐璐 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133397462413201561.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133397462413201561.webp" width="600" alt="The Melting Ice Cream" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133397462413201561.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133397462413201561.webp" width="600" alt="The Melting Ice Cream — 10s 2D Anime / Cel Animation Kling 4.5 prompt." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133397462413201561.mp4"><b>▶️ Watch MP4 (1.1 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133397462413201561.mp4"><b>▶️ MP4 Preview (1.1 MB)</b></a> ·
+  <a href="../prompts/2133397462413201561.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133397462413201561.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/MariaHayesAI/status/2133397462413201561"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (2,955 chars — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (2,955 chars — or open <a href="../prompts/2133397462413201561.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 10秒間、縦画面9:16、24fps。最高峰の日本劇場版バトルアニメーションを制作する。
@@ -1474,30 +1530,34 @@ NEGATIVE PROMPT
 
 </details>
 
-- **Author:** [@MariaHayesAI](https://x.com/MariaHayesAI) · **Specs:** 10s / `496x816` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 4 · 👁️ 384
+- **Author:** [@MariaHayesAI](https://x.com/MariaHayesAI) · **Specs:** 10s / `496x816` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 4 · 👁️ 384 · [↑ Top](#top)
 
 ---
 
-### No. 75: Kiiro and EME Chase a Spark
+<a id="p-2134181464866435359"></a>
+### 75. Kiiro and EME Chase a Spark
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2035s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2012%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899) ![JSON](https://img.shields.io/badge/%F0%9F%A7%A9%20JSON%20Script-0ea5e9)
+`EN` · `2D Anime / Cel Animation` · `35s` · `16:9` · `12 cuts` · `I2V Start Frame` · `JSON Script` · `13,121 chars`
 
 > },
+>
+> 35s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 12 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134181464866435359.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134181464866435359.webp" width="600" alt="Kiiro and EME Chase a Spark" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134181464866435359.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134181464866435359.webp" width="600" alt="Kiiro and EME Chase a Spark — }," />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134181464866435359.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134181464866435359.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2134181464866435359.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134181464866435359.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/kaizenbuild/status/2134181464866435359"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (12 timed beats · 13,121 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (12 cuts · 13,121 chars — or open <a href="../prompts/2134181464866435359.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```json
 {
@@ -1639,30 +1699,34 @@ NEGATIVE PROMPT
 
 </details>
 
-- **Author:** [@kaizenbuild](https://x.com/kaizenbuild) · **Specs:** 35s / `1264x712` / 24fps · **Published:** Dec 19, 2026 · **Original Post:** ❤️ 3 · 👁️ 320
+- **Author:** [@kaizenbuild](https://x.com/kaizenbuild) · **Specs:** 35s / `1264x712` / 24fps · **Published (UTC):** 2026-12-19 · ❤️ 3 · 👁️ 320 · [↑ Top](#top)
 
 ---
 
-### No. 76: Everything Turns to Sand
+<a id="p-2133165305426001960"></a>
+### 76. Everything Turns to Sand
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%208%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `2D Anime / Cel Animation` · `30s` · `16:9` · `8 cuts` · `I2V Start Frame` · `5,844 chars`
 
 > SCENE CONTEXT
+>
+> 30s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 8 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133165305426001960.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133165305426001960.webp" width="600" alt="Everything Turns to Sand" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133165305426001960.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133165305426001960.webp" width="600" alt="Everything Turns to Sand — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133165305426001960.mp4"><b>▶️ Watch MP4 (3.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133165305426001960.mp4"><b>▶️ MP4 Preview (3.6 MB)</b></a> ·
+  <a href="../prompts/2133165305426001960.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133165305426001960.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133165305426001960"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (8 timed beats · 5,844 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 5,844 chars — or open <a href="../prompts/2133165305426001960.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -1734,58 +1798,64 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 2 · 👁️ 398
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 2 · 👁️ 398 · [↑ Top](#top)
 
 ---
 
-### No. 77: Late for the Guitar Gig
+<a id="p-2133055684690186464"></a>
+### 77. Late for the Guitar Gig
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%204%3A3-475569)
+`EN` · `2D Anime / Cel Animation` · `30s` · `4:3` · `Text-to-Video` · `352 chars`
 
-> 30-second award winning anime. Josh is late to a guitar gig, but he is still in his uniform as a farmer. Have him run in a Filipino rural area trying to get to th…
+> 30-second award winning anime. Josh is late to a guitar gig, but he is still in his uniform as a farmer. Have him run in a Filipino rural area trying to…
+>
+> 30s 二维动画 / 赛璐璐 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133055684690186464.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133055684690186464.webp" width="600" alt="Late for the Guitar Gig" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133055684690186464.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133055684690186464.webp" width="600" alt="Late for the Guitar Gig — 30-second award winning anime. Josh is late to a guitar gig, but he is still in his uniform as a farmer. Have him run in a Filipino rural area trying to…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133055684690186464.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133055684690186464.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133055684690186464.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133055684690186464.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/katamaris4ever/status/2133055684690186464"><b>🐦 Original Post</b></a>
 </p>
-
-#### 📝 Prompt
 
 ```text
 30-second award winning anime. Josh is late to a guitar gig, but he is still in his uniform as a farmer. Have him run in a Filipino rural area trying to get to the gig at a karaoke bar, his bandmates are waiting for him. He gets there and is running out of breath as he grabs his guitar and they play. Tagalog dialogue, very dynamic action and scenery.
 ```
 
-- **Author:** [@katamaris4ever](https://x.com/katamaris4ever) · **Specs:** 30s / `1176x890` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 1 · 👁️ 823
+- **Author:** [@katamaris4ever](https://x.com/katamaris4ever) · **Specs:** 30s / `1176x890` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 1 · 👁️ 823 · [↑ Top](#top)
 
 ---
 
-### No. 78: A Bicycle Between Film Frames
+<a id="p-2133129661739839793"></a>
+### 78. A Bicycle Between Film Frames
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2024s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%206%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `2D Anime / Cel Animation` · `24s` · `16:9` · `6 cuts` · `I2V Start Frame` · `5,353 chars`
 
 > SCENE CONTEXT
+>
+> 24s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 6 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133129661739839793.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133129661739839793.webp" width="600" alt="A Bicycle Between Film Frames" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133129661739839793.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133129661739839793.webp" width="600" alt="A Bicycle Between Film Frames — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133129661739839793.mp4"><b>▶️ Watch MP4 (2.3 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133129661739839793.mp4"><b>▶️ MP4 Preview (2.4 MB)</b></a> ·
+  <a href="../prompts/2133129661739839793.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133129661739839793.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133129661739839793"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (6 timed beats · 5,353 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 5,353 chars — or open <a href="../prompts/2133129661739839793.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -1849,30 +1919,34 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 24s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 2 · 👁️ 243
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 24s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 2 · 👁️ 243 · [↑ Top](#top)
 
 ---
 
-### No. 79: Somewhere With You
+<a id="p-2135962294442172746"></a>
+### 79. Somewhere With You
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%206%20Beats-f59e0b)
+`EN` · `2D Anime / Cel Animation` · `45s` · `16:9` · `6 cuts` · `Text-to-Video` · `2,468 chars`
 
 > Create an extraordinary 45-second cinematic 2D anime romantic short film titled “Somewhere With You.”
+>
+> 45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 6 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135962294442172746.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135962294442172746.webp" width="600" alt="Somewhere With You" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135962294442172746.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135962294442172746.webp" width="600" alt="Somewhere With You — Create an extraordinary 45-second cinematic 2D anime romantic short film titled “Somewhere With You.”" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135962294442172746.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135962294442172746.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2135962294442172746.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2135962294442172746.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/saniaspeaks_/status/2135962294442172746"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (6 timed beats · 2,468 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 2,468 chars — or open <a href="../prompts/2135962294442172746.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Create an extraordinary 45-second cinematic 2D anime romantic short film titled “Somewhere With You.”
@@ -1910,58 +1984,64 @@ End with the feeling that the destination doesn't matter when you're traveling w
 
 </details>
 
-- **Author:** [@saniaspeaks_](https://x.com/saniaspeaks_) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 24, 2026 · **Original Post:** ❤️ 2 · 👁️ 66
+- **Author:** [@saniaspeaks_](https://x.com/saniaspeaks_) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-24 · ❤️ 2 · 👁️ 66 · [↑ Top](#top)
 
 ---
 
-### No. 80: Nika vs Imu
+<a id="p-2133360391346626831"></a>
+### 80. Nika vs Imu
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2090s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%209%3A16-475569)
+`EN` · `2D Anime / Cel Animation` · `90s (extended)` · `9:16` · `Text-to-Video` · `204 chars`
 
-> Epic TOEI Anime Fight between 'Monkey D Luffy' in his Nika God Form vs 'Imu' the king of the world government. Nika is evil and Imu is Stoic, and Nika Makes Monke…
+> Epic TOEI Anime Fight between 'Monkey D Luffy' in his Nika God Form vs 'Imu' the king of the world government. Nika is evil and Imu is Stoic, and Nika M…
+>
+> 90s 二维动画 / 赛璐璐 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133360391346626831.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133360391346626831.webp" width="600" alt="Nika vs Imu" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133360391346626831.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133360391346626831.webp" width="600" alt="Nika vs Imu — Epic TOEI Anime Fight between 'Monkey D Luffy' in his Nika God Form vs 'Imu' the king of the world government. Nika is evil and Imu is Stoic, and Nika M…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133360391346626831.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133360391346626831.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2133360391346626831.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133360391346626831.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/AIWhispererLab/status/2133360391346626831"><b>🐦 Original Post</b></a>
 </p>
-
-#### 📝 Prompt
 
 ```text
 Epic TOEI Anime Fight between 'Monkey D Luffy' in his Nika God Form vs 'Imu' the king of the world government. Nika is evil and Imu is Stoic, and Nika Makes Monkey like smiles "Uki ki ki" when he attacks.
 ```
 
-- **Author:** [@AIWhispererLab](https://x.com/AIWhispererLab) · **Specs:** 90s / `424x756` / 30fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 1 · 👁️ 364
+- **Author:** [@AIWhispererLab](https://x.com/AIWhispererLab) · **Specs:** 90s / `424x756` / 30fps · **Published (UTC):** 2026-12-17 · ❤️ 1 · 👁️ 364 · [↑ Top](#top)
 
 ---
 
-### No. 81: Red Mask in an Ice Cave
+<a id="p-2133182467557433467"></a>
+### 81. Red Mask in an Ice Cave
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2017%20Beats-f59e0b)
+`EN` · `2D Anime / Cel Animation` · `45s` · `16:9` · `17 cuts` · `Text-to-Video` · `10,253 chars`
 
-> 45-second continuous 2D anime action sequence, 16:9, 24 fps. A masked rider on a wooden board escapes a pack of giant wolves down a snowy mountain. Fast cutting…
+> 45-second continuous 2D anime action sequence, 16:9, 24 fps. A masked rider on a wooden board escapes a pack of giant wolves down a snowy mountain. Fast…
+>
+> 45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 17 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133182467557433467.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133182467557433467.webp" width="600" alt="Red Mask in an Ice Cave" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133182467557433467.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133182467557433467.webp" width="600" alt="Red Mask in an Ice Cave — 45-second continuous 2D anime action sequence, 16:9, 24 fps. A masked rider on a wooden board escapes a pack of giant wolves down a snowy mountain. Fast…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133182467557433467.mp4"><b>▶️ Watch MP4 (4.1 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133182467557433467.mp4"><b>▶️ MP4 Preview (4.3 MB)</b></a> ·
+  <a href="../prompts/2133182467557433467.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133182467557433467.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133182467557433467"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (17 timed beats · 10,253 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (17 cuts · 10,253 chars — or open <a href="../prompts/2133182467557433467.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 45-second continuous 2D anime action sequence, 16:9, 24 fps. A masked rider on a wooden board escapes a pack of giant wolves down a snowy mountain. Fast cutting, every cut hidden by a foreground wipe. The chase always runs LEFT TO RIGHT.
@@ -2013,30 +2093,34 @@ AUDIO: wind, board carving and hissing on snow, heavy wolf breathing and snarls,
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 850
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 850 · [↑ Top](#top)
 
 ---
 
-### No. 82: Fire Blade and Iron Knight
+<a id="p-2134125748219003384"></a>
+### 82. Fire Blade and Iron Knight
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`ZH` · `2D Anime / Cel Animation` · `45s` · `16:9` · `I2V Start Frame` · `5,339 chars`
 
-> 45s 2D Anime / Cel Animation Kling 4.5 video prompt.
+> 45s 2D Anime / Cel Animation Kling 4.5 prompt.
+>
+> 严格承接首帧，45秒，24镜，横屏。暗黑奇幻二次元手绘原画，保留冷青雾海、焦黑石滩、浅水倒影与飞散余烬。左侧红披风少年右手握一把弧刃火刀，左手可辅握。右侧黑甲骑士沿用首帧持斧手，只用一柄长柄巨斧。固定少年与骑士的体型差，远处枪林剪影留在雾里。少年压肩折步，身形先到，披风迟半拍甩过原路。骑士用短步抢位，斧…
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134125748219003384.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134125748219003384.webp" width="600" alt="Fire Blade and Iron Knight" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134125748219003384.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134125748219003384.webp" width="600" alt="Fire Blade and Iron Knight — 45s 2D Anime / Cel Animation Kling 4.5 prompt." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134125748219003384.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134125748219003384.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2134125748219003384.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134125748219003384.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/HongLei9204/status/2134125748219003384"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5,339 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5,339 chars — or open <a href="../prompts/2134125748219003384.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 严格承接首帧，45秒，24镜，横屏。暗黑奇幻二次元手绘原画，保留冷青雾海、焦黑石滩、浅水倒影与飞散余烬。左侧红披风少年右手握一把弧刃火刀，左手可辅握。右侧黑甲骑士沿用首帧持斧手，只用一柄长柄巨斧。固定少年与骑士的体型差，远处枪林剪影留在雾里。少年压肩折步，身形先到，披风迟半拍甩过原路。骑士用短步抢位，斧头的惯性带动整副重甲。少年火焰用白金刃芯、赤橙洪流、焦墨飞白外缘；骑士黑雷用银白电芯、青紫电弧、漆黑锯齿外壳。两色碰撞只在触点爆亮。高速作画一拍一，常态一拍二，用手绘涂抹帧（Smear Frames）和极端透视拉开速度差。每镜开头零点三秒内发生接触，切在碰撞或变向当帧。
@@ -2096,30 +2180,34 @@ AUDIO: wind, board carving and hissing on snow, heavy wolf breathing and snarls,
 
 </details>
 
-- **Author:** [@HongLei9204](https://x.com/HongLei9204) · **Specs:** 45s / `1070x596` / 30fps · **Published:** Dec 19, 2026 · **Original Post:** ❤️ 1 · 👁️ 315
+- **Author:** [@HongLei9204](https://x.com/HongLei9204) · **Specs:** 45s / `1070x596` / 30fps · **Published (UTC):** 2026-12-19 · ❤️ 1 · 👁️ 315 · [↑ Top](#top)
 
 ---
 
-### No. 83: The Yellow Saxophone Ribbon
+<a id="p-2132909073549115633"></a>
+### 83. The Yellow Saxophone Ribbon
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2015s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2021%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%206%20Beats-f59e0b)
+`EN` · `2D Anime / Cel Animation` · `15s` · `21:9` · `6 cuts` · `Text-to-Video` · `3,613 chars`
 
 > 15-second wildly imaginative experimental Japanese anime musical sequence in the visual language of Masaaki Yuasa.
+>
+> 15s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 6 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132909073549115633.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132909073549115633.webp" width="600" alt="The Yellow Saxophone Ribbon" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132909073549115633.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132909073549115633.webp" width="600" alt="The Yellow Saxophone Ribbon — 15-second wildly imaginative experimental Japanese anime musical sequence in the visual language of Masaaki Yuasa." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132909073549115633.mp4"><b>▶️ Watch MP4 (3.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132909073549115633.mp4"><b>▶️ MP4 Preview (3.7 MB)</b></a> ·
+  <a href="../prompts/2132909073549115633.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132909073549115633.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132909073549115633"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (6 timed beats · 3,613 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 3,613 chars — or open <a href="../prompts/2132909073549115633.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 15-second wildly imaginative experimental Japanese anime musical sequence in the visual language of Masaaki Yuasa.
@@ -2229,32 +2317,36 @@ No dialogue, no subtitles, no realistic physics restrictions during surreal tran
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 1 · 👁️ 231
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 1 · 👁️ 231 · [↑ Top](#top)
 
 ---
 
-### No. 84: Lightning on Thunderstorm Mountain
+<a id="p-2135949639807385846"></a>
+### 84. Lightning on Thunderstorm Mountain
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2012s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%205%20Beats-f59e0b)
+`EN` · `2D Anime / Cel Animation` · `12s` · `16:9` · `5 cuts` · `Text-to-Video` · `2,423 chars`
 
 > 12 seconds | 30 FPS | 16:9
+>
+> 12s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 5 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135949639807385846.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135949639807385846.webp" width="600" alt="Lightning on Thunderstorm Mountain" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135949639807385846.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135949639807385846.webp" width="600" alt="Lightning on Thunderstorm Mountain — 12 seconds | 30 FPS | 16:9" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135949639807385846.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135949639807385846.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2135949639807385846.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2135949639807385846.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/robazem/status/2135949639807385846"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (11s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135949639807385846-2.mp4)</sub></p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5 timed beats · 2,423 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 2,423 chars — or open <a href="../prompts/2135949639807385846.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 12 seconds | 30 FPS | 16:9
@@ -2283,30 +2375,34 @@ RESTRICTIONS: Electro alone. No pauses, slow motion, beam, fade to black, dialog
 
 </details>
 
-- **Author:** [@robazem](https://x.com/robazem) · **Specs:** 12s / `1920x1080` / 30fps · **Published:** Dec 24, 2026 · **Original Post:** ❤️ 1 · 👁️ 58
+- **Author:** [@robazem](https://x.com/robazem) · **Specs:** 12s / `1920x1080` / 30fps · **Published (UTC):** 2026-12-24 · ❤️ 1 · 👁️ 58 · [↑ Top](#top)
 
 ---
 
-### No. 85: Sumo at the Rope
+<a id="p-2134904277844050351"></a>
+### 85. Sumo at the Rope
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2013%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `2D Anime / Cel Animation` · `45s` · `16:9` · `13 cuts` · `I2V Start Frame` · `7,373 chars`
 
-> Hot-blooded hand-drawn Japanese sports anime, one sumo match told in a single 45-second film, a sakuga showcase. Detailed 2D anime film look, thin clean dark line…
+> Hot-blooded hand-drawn Japanese sports anime, one sumo match told in a single 45-second film, a sakuga showcase. Detailed 2D anime film look, thin clean…
+>
+> 45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 13 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134904277844050351.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134904277844050351.webp" width="600" alt="Sumo at the Rope" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134904277844050351.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134904277844050351.webp" width="600" alt="Sumo at the Rope — Hot-blooded hand-drawn Japanese sports anime, one sumo match told in a single 45-second film, a sakuga showcase. Detailed 2D anime film look, thin clean…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134904277844050351.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134904277844050351.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2134904277844050351.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134904277844050351.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/atorias_5Y_ai/status/2134904277844050351"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (13 timed beats · 7,373 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (13 cuts · 7,373 chars — or open <a href="../prompts/2134904277844050351.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Hot-blooded hand-drawn Japanese sports anime, one sumo match told in a single 45-second film, a sakuga showcase. Detailed 2D anime film look, thin clean dark linework, soft natural cel shading, richly painted background, overcast rainy light, muted gray-green and blue-gray palette with small warm amber lanterns, wet reflections, fine rain streaks, misty depth. Keep this exact art style, both character designs, belt colors and lighting from the first frame for the whole video; never switch to 3D or photoreal. No on-screen text.
@@ -2343,32 +2439,36 @@ SOUND AND MUSIC: no dialogue, no narration, only breathing, grunts and roars. 0-
 
 </details>
 
-- **Author:** [@atorias_5Y_ai](https://x.com/atorias_5Y_ai) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 1 · 👁️ 76
+- **Author:** [@atorias_5Y_ai](https://x.com/atorias_5Y_ai) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-21 · ❤️ 1 · 👁️ 76 · [↑ Top](#top)
 
 ---
 
-### No. 86: A Decisive Volleyball Play
+<a id="p-2133033394015506567"></a>
+### 86. A Decisive Volleyball Play
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2010s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`EN` · `2D Anime / Cel Animation` · `10s` · `16:9` · `Text-to-Video` · `1,943 chars`
 
-> Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic…
+> Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-draw…
+>
+> 10s 二维动画 / 赛璐璐 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133033394015506567.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133033394015506567.webp" width="600" alt="A Decisive Volleyball Play" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133033394015506567.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133033394015506567.webp" width="600" alt="A Decisive Volleyball Play — Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-draw…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133033394015506567.mp4"><b>▶️ Watch MP4 (1.0 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133033394015506567.mp4"><b>▶️ MP4 Preview (1.0 MB)</b></a> ·
+  <a href="../prompts/2133033394015506567.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133033394015506567.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/moelabs_dev/status/2133033394015506567"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (55s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133033394015506567-2.mp4)</sub></p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (1,943 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (1,943 chars — or open <a href="../prompts/2133033394015506567.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor volleyball rally in the middle of a packed college tournament. Hand-drawn athletic anatomy, fluid sakuga action, sharp tapered ink, expressive faces with sweat, rich cel shadows, warm sun shafts in dusty air, sparkling varnished maple, teal court perimeter. Original adult male athletes. Petrol teal team with cream diagonal shoulder stripe attacks from LEFT toward RIGHT, opponents in deep wine red beyond the net on RIGHT. One blue and yellow volleyball throughout. No titles, text, logos or overlays.
@@ -2384,30 +2484,34 @@ Original theatrical 2D Japanese sports anime, 10 seconds of ONE decisive indoor 
 
 </details>
 
-- **Author:** [@moelabs_dev](https://x.com/moelabs_dev) · **Specs:** 10s / `848x480` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 1 · 👁️ 128
+- **Author:** [@moelabs_dev](https://x.com/moelabs_dev) · **Specs:** 10s / `848x480` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 1 · 👁️ 128 · [↑ Top](#top)
 
 ---
 
-### No. 87: Sparring above the Harbor
+<a id="p-2133806302027722926"></a>
+### 87. Sparring above the Harbor
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2017s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%20Multi--Shot-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`ZH` · `2D Anime / Cel Animation` · `17s` · `16:9` · `I2V Start Frame` · `3,470 chars`
 
-> 17s 2D Anime / Cel Animation Kling 4.5 video prompt · multi-shot sequence.
+> 17s 2D Anime / Cel Animation Kling 4.5 prompt · multi-shot.
+>
+> 一、画面与节奏
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133806302027722926.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133806302027722926.webp" width="600" alt="Sparring above the Harbor" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133806302027722926.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133806302027722926.webp" width="600" alt="Sparring above the Harbor — 17s 2D Anime / Cel Animation Kling 4.5 prompt · multi-shot." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133806302027722926.mp4"><b>▶️ Watch MP4 (1.8 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133806302027722926.mp4"><b>▶️ MP4 Preview (1.9 MB)</b></a> ·
+  <a href="../prompts/2133806302027722926.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133806302027722926.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/jiguangshe/status/2133806302027722926"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (3,470 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (3,470 chars — or open <a href="../prompts/2133806302027722926.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 一、画面与节奏
@@ -2455,30 +2559,34 @@ Extreme Foreshortening, Forced Perspective, Extreme Squash and Stretch, Smear Fr
 
 </details>
 
-- **Author:** [@jiguangshe](https://x.com/jiguangshe) · **Specs:** 17s / `848x480` / 30fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 0 · 👁️ 367
+- **Author:** [@jiguangshe](https://x.com/jiguangshe) · **Specs:** 17s / `848x480` / 30fps · **Published (UTC):** 2026-12-18 · ❤️ 0 · 👁️ 367 · [↑ Top](#top)
 
 ---
 
-### No. 88: Golden Trails in the Cave
+<a id="p-2133094227668242902"></a>
+### 88. Golden Trails in the Cave
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2020s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2021%3A9-475569)
+`EN` · `2D Anime / Cel Animation` · `20s` · `21:9` · `Text-to-Video` · `6,178 chars`
 
-> STYLE: mid-2010s digital 2D fantasy action anime (webgen sakuga PV aesthetic), hand-drawn 2D key animation with crisp digital compositing, thin clean uniform dark…
+> STYLE: mid-2010s digital 2D fantasy action anime (webgen sakuga PV aesthetic), hand-drawn 2D key animation with crisp digital compositing, thin clean un…
+>
+> 20s 二维动画 / 赛璐璐 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133094227668242902.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133094227668242902.webp" width="600" alt="Golden Trails in the Cave" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133094227668242902.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133094227668242902.webp" width="600" alt="Golden Trails in the Cave — STYLE: mid-2010s digital 2D fantasy action anime (webgen sakuga PV aesthetic), hand-drawn 2D key animation with crisp digital compositing, thin clean un…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133094227668242902.mp4"><b>▶️ Watch MP4 (3.9 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133094227668242902.mp4"><b>▶️ MP4 Preview (4.1 MB)</b></a> ·
+  <a href="../prompts/2133094227668242902.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133094227668242902.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133094227668242902"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (6,178 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (6,178 chars — or open <a href="../prompts/2133094227668242902.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 STYLE: mid-2010s digital 2D fantasy action anime (webgen sakuga PV aesthetic), hand-drawn 2D key animation with crisp digital compositing, thin clean uniform dark-charcoal pencil lines, flat cel-shaded characters with sharp two-tone hard-edge shadows, no soft gradients on skin or clothing, no 3D CGI models. Dimly lit painted rocky cavern backgrounds kept low-contrast and muted to make additive glow VFX pop intensely. Signature 2D VFX & compositing: tight continuous golden-amber outer-glow bloom aura hugging Fighter A's entire silhouette; thin translucent white air-slipstream ribbons; fan-shaped golden multi-punch smear arcs; flat-shaded matte-obsidian prehensile cloak tendrils; expanding translucent golden-white spherical shockwave domes; jagged neon-yellow 2D lightning arcs; stark pure-white flat geometric cross-slash planes; chunky flat-shaded angular brown rock debris and soft dust puffs. Dynamic spatial 2D camera: sweeping wall-bounce tracking shots, over-the-shoulder depth framing, abrupt high-angle cuts, parallel horizontal knockback tracking, steep vertical ceiling tilts, and visceral facial-impact close-ups with subtle screen shake. Palette: cool striated slate-grey cave walls, dusty umber stone ledges, deep plum and matte-black robes, ivory and slate-teal cloth, radiant golden-amber aura, blood-crimson magic glow, electric-yellow lightning. 16:9. No text, no subtitles.
@@ -2514,30 +2622,34 @@ AUDIO: no music. Rapid boot-on-stone ricochets, heavy whip-cracks of thick cloth
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 20s / `1688x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 273
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 20s / `1688x720` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 273 · [↑ Top](#top)
 
 ---
 
-### No. 89: Table Football
+<a id="p-2132979881151705440"></a>
+### 89. Table Football
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2022%20Beats-f59e0b)
+`EN` · `2D Anime / Cel Animation` · `45s` · `16:9` · `22 cuts` · `Text-to-Video` · `4,804 chars`
 
-> STYLE: hand-drawn 2D anime, thin wobbly uneven ink outlines, flat color fills, no gradients, no 3D, hatching for shadows, paper grain. Limited palette: bottle-gre…
+> STYLE: hand-drawn 2D anime, thin wobbly uneven ink outlines, flat color fills, no gradients, no 3D, hatching for shadows, paper grain. Limited palette…
+>
+> 45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 22 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132979881151705440.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132979881151705440.webp" width="600" alt="Table Football" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132979881151705440.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132979881151705440.webp" width="600" alt="Table Football — STYLE: hand-drawn 2D anime, thin wobbly uneven ink outlines, flat color fills, no gradients, no 3D, hatching for shadows, paper grain. Limited palette…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132979881151705440.mp4"><b>▶️ Watch MP4 (3.3 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132979881151705440.mp4"><b>▶️ MP4 Preview (3.5 MB)</b></a> ·
+  <a href="../prompts/2132979881151705440.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132979881151705440.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132979881151705440"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (22 timed beats · 4,804 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (22 cuts · 4,804 chars — or open <a href="../prompts/2132979881151705440.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 STYLE: hand-drawn 2D anime, thin wobbly uneven ink outlines, flat color fills, no gradients, no 3D, hatching for shadows, paper grain. Limited palette: bottle-green table felt, cream-white pitch lines, chrome-grey rods, worn dark wood cabinet, tomato-red and cobalt-blue plastic figures, warm amber lamp light, deep brown shadows. Animated on twos and threes, bursts on ones. Extreme fisheye foreshortening, smear frames, squash and stretch, 2-frame black-and-white ink impact frames. 16:9. No text, no logos.
@@ -2599,30 +2711,34 @@ AUDIO: no music, no dialogue. Rod slams, bushing squeaks, sharp ball clacks, bre
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 274
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 274 · [↑ Top](#top)
 
 ---
 
-### No. 90: Ramen Stand Showdown
+<a id="p-2133707275110142288"></a>
+### 90. Ramen Stand Showdown
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2016s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `2D Anime / Cel Animation` · `16s` · `16:9` · `I2V Start Frame` · `1,505 chars`
 
-> An original 2D anime action scene, hand-drawn cel animation look like a high-budget Japanese action anime, starting exactly from the provided first frame. Night…
+> An original 2D anime action scene, hand-drawn cel animation look like a high-budget Japanese action anime, starting exactly from the provided first fram…
+>
+> 16s 二维动画 / 赛璐璐 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133707275110142288.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133707275110142288.webp" width="600" alt="Ramen Stand Showdown" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133707275110142288.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133707275110142288.webp" width="600" alt="Ramen Stand Showdown — An original 2D anime action scene, hand-drawn cel animation look like a high-budget Japanese action anime, starting exactly from the provided first fram…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133707275110142288.mp4"><b>▶️ Watch MP4 (4.3 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133707275110142288.mp4"><b>▶️ MP4 Preview (4.5 MB)</b></a> ·
+  <a href="../prompts/2133707275110142288.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133707275110142288.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/PixelDojoAI/status/2133707275110142288"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (1,505 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (1,505 chars — or open <a href="../prompts/2133707275110142288.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 An original 2D anime action scene, hand-drawn cel animation look like a high-budget Japanese action anime, starting exactly from the provided first frame. Night, heavy snow, a tiny ramen stand glowing under red paper lanterns in an empty mountain village. A short young woman ramen chef with a white headband, black hair tied back, rolled-up white sleeves, navy apron and a long wooden ladle stands behind the counter while a towering horned snow demon made of jagged blue ice and storm cloud leans over the stand. Both are in frame from the opening moment. In the first second she looks up, calm, and says clearly in English: "Kitchen's closed." The demon roars and swings its claw, she vaults over the counter, blocks with the ladle, spins and flicks a ladle of hot broth that bursts into a cloud of steam, slides under its claw across the snow and strikes upward with the ladle in a flash of white light, and the demon shatters into falling snowflakes as the lanterns sway. She lands and rests the ladle on her shoulder. Hand-drawn smear frames, bright white impact frames, bold speed lines, a camera that swings and pushes in, painterly snowy background, crisp clean line art, sharp key poses. Her design and outfit never change. All limbs and the ladle stay clear and correct. Sound: her one spoken line, then wind, snow crunch, a deep roar, wooden ladle impacts, sizzling steam, shattering ice. No music, no other dialogue, no logos, no readable text, no subtitles, no existing franchise characters.
@@ -2630,30 +2746,34 @@ An original 2D anime action scene, hand-drawn cel animation look like a high-bud
 
 </details>
 
-- **Author:** [@PixelDojoAI](https://x.com/PixelDojoAI) · **Specs:** 16s / `1858x1056` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 0 · 👁️ 184
+- **Author:** [@PixelDojoAI](https://x.com/PixelDojoAI) · **Specs:** 16s / `1858x1056` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 0 · 👁️ 184 · [↑ Top](#top)
 
 ---
 
-### No. 91: Gold Light and Living Water
+<a id="p-2133218093677834297"></a>
+### 91. Gold Light and Living Water
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%208%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `2D Anime / Cel Animation` · `30s` · `16:9` · `8 cuts` · `I2V Start Frame` · `5,570 chars`
 
 > SCENE CONTEXT
+>
+> 30s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 8 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133218093677834297.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133218093677834297.webp" width="600" alt="Gold Light and Living Water" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133218093677834297.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133218093677834297.webp" width="600" alt="Gold Light and Living Water — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133218093677834297.mp4"><b>▶️ Watch MP4 (3.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133218093677834297.mp4"><b>▶️ MP4 Preview (3.7 MB)</b></a> ·
+  <a href="../prompts/2133218093677834297.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133218093677834297.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133218093677834297"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (8 timed beats · 5,570 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 5,570 chars — or open <a href="../prompts/2133218093677834297.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -2725,30 +2845,34 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 159
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 159 · [↑ Top](#top)
 
 ---
 
-### No. 92: Lightning and the Glass Forest
+<a id="p-2132953602885124531"></a>
+### 92. Lightning and the Glass Forest
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%209%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `2D Anime / Cel Animation` · `30s` · `16:9` · `9 cuts` · `I2V Start Frame` · `6,352 chars`
 
 > SCENE CONTEXT
+>
+> 30s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 9 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132953602885124531.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132953602885124531.webp" width="600" alt="Lightning and the Glass Forest" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132953602885124531.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132953602885124531.webp" width="600" alt="Lightning and the Glass Forest — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132953602885124531.mp4"><b>▶️ Watch MP4 (3.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132953602885124531.mp4"><b>▶️ MP4 Preview (3.6 MB)</b></a> ·
+  <a href="../prompts/2132953602885124531.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132953602885124531.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132953602885124531"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (9 timed beats · 6,352 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (9 cuts · 6,352 chars — or open <a href="../prompts/2132953602885124531.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -2822,30 +2946,34 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 182
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 182 · [↑ Top](#top)
 
 ---
 
-### No. 93: The Last Tennis Rally
+<a id="p-2132926915896045761"></a>
+### 93. The Last Tennis Rally
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2022%20Beats-f59e0b)
+`EN` · `2D Anime / Cel Animation` · `45s` · `16:9` · `22 cuts` · `Text-to-Video` · `4,312 chars`
 
-> STYLE: hand-drawn 2D anime, thin wobbly uneven ink outlines, flat color fills, no gradients, no 3D, hatching for shadows, paper grain. Limited palette: terracotta…
+> STYLE: hand-drawn 2D anime, thin wobbly uneven ink outlines, flat color fills, no gradients, no 3D, hatching for shadows, paper grain. Limited palette…
+>
+> 45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 22 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132926915896045761.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132926915896045761.webp" width="600" alt="The Last Tennis Rally" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132926915896045761.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132926915896045761.webp" width="600" alt="The Last Tennis Rally — STYLE: hand-drawn 2D anime, thin wobbly uneven ink outlines, flat color fills, no gradients, no 3D, hatching for shadows, paper grain. Limited palette…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132926915896045761.mp4"><b>▶️ Watch MP4 (3.1 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132926915896045761.mp4"><b>▶️ MP4 Preview (3.3 MB)</b></a> ·
+  <a href="../prompts/2132926915896045761.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132926915896045761.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132926915896045761"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (22 timed beats · 4,312 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (22 cuts · 4,312 chars — or open <a href="../prompts/2132926915896045761.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 STYLE: hand-drawn 2D anime, thin wobbly uneven ink outlines, flat color fills, no gradients, no 3D, hatching for shadows, paper grain. Limited palette: terracotta clay court, chalk-white lines, pale cream sky, dark green windscreen fence, mustard-yellow and navy shirts, acid-yellow ball. Animated on twos and threes, bursts on ones. Extreme fisheye foreshortening, smear frames, squash and stretch, 2-frame black-and-white ink impact frames. 16:9. No text, no logos.
@@ -2905,30 +3033,34 @@ AUDIO: no music, no dialogue. Ball thwacks, sliding clay, grunts, breathing, cic
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 165
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 165 · [↑ Top](#top)
 
 ---
 
-### No. 94: The Mirror Salt Lake
+<a id="p-2135214911714447830"></a>
+### 94. The Mirror Salt Lake
 
-![Lang-JA](https://img.shields.io/badge/Lang-JA-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%20Multi--Shot-f59e0b)
+`JA` · `2D Anime / Cel Animation` · `30s` · `16:9` · `Text-to-Video` · `1,537 chars`
 
-> 30s 2D Anime / Cel Animation Kling 4.5 video prompt · multi-shot sequence.
+> 30s 2D Anime / Cel Animation Kling 4.5 prompt · multi-shot.
+>
+> 30s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 多镜头。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135214911714447830.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135214911714447830.webp" width="600" alt="The Mirror Salt Lake" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135214911714447830.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135214911714447830.webp" width="600" alt="The Mirror Salt Lake — 30s 2D Anime / Cel Animation Kling 4.5 prompt · multi-shot." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135214911714447830.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135214911714447830.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2135214911714447830.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2135214911714447830.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/ito1217yo/status/2135214911714447830"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (1,537 chars — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (1,537 chars — or open <a href="../prompts/2135214911714447830.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 【共通スタイル】
@@ -2970,30 +3102,34 @@ AUDIO: no music, no dialogue. Ball thwacks, sliding clay, grunts, breathing, cic
 
 </details>
 
-- **Author:** [@ito1217yo](https://x.com/ito1217yo) · **Specs:** 30s / `1366x768` / 24fps · **Published:** Dec 22, 2026 · **Original Post:** ❤️ 0 · 👁️ 128
+- **Author:** [@ito1217yo](https://x.com/ito1217yo) · **Specs:** 30s / `1366x768` / 24fps · **Published (UTC):** 2026-12-22 · ❤️ 0 · 👁️ 128 · [↑ Top](#top)
 
 ---
 
-### No. 95: Fifty Years in One Window
+<a id="p-2134027236022108249"></a>
+### 95. Fifty Years in One Window
 
-![Lang-JA](https://img.shields.io/badge/Lang-JA-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%206%20Beats-f59e0b)
+`JA` · `2D Anime / Cel Animation` · `45s` · `16:9` · `6 cuts` · `Text-to-Video` · `863 chars`
 
-> 45s 2D Anime / Cel Animation Kling 4.5 video prompt · 6+ timed beats.
+> 45s 2D Anime / Cel Animation Kling 4.5 prompt · 6 timed cuts.
+>
+> 45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 6 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134027236022108249.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134027236022108249.webp" width="600" alt="Fifty Years in One Window" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134027236022108249.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134027236022108249.webp" width="600" alt="Fifty Years in One Window — 45s 2D Anime / Cel Animation Kling 4.5 prompt · 6 timed cuts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134027236022108249.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134027236022108249.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2134027236022108249.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134027236022108249.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134027236022108249"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (6 timed beats · 863 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 863 chars — or open <a href="../prompts/2134027236022108249.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 全編、日本語音声のみ。台詞は下記の「」内のみ。字幕なし、文字なし、ロゴなし。オリジナルのダークファンタジーTVアニメ第１話。最後まで同じ作画監督の統一した手描き２Dセルアニメ。細い輪郭線、影は一段、落ち着いた紫がかった夕暮れ、マットな背景美術。人の動きは自然で滑らか。未来の場面も全く同じ街角、同じ画風、同じ色調。ネオン街、CG、実写、光沢、過剰な発光は禁止。若い女性ミカの静かなモノローグ。自然な日本語の演技。繊細なピアノと低い弦、臨場感のある効果音。声を明瞭に。
@@ -3013,29 +3149,31 @@ AUDIO: no music, no dialogue. Ball thwacks, sliding clay, grunts, breathing, cic
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 0 · 👁️ 88
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 0 · 👁️ 88 · [↑ Top](#top)
 
 ---
 
-### No. 96: A Battle over a Rice Seed
+<a id="p-2133934955957027278"></a>
+### 96. A Battle over a Rice Seed
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`ZH` · `2D Anime / Cel Animation` · `45s` · `16:9` · `Text-to-Video` · `219 chars`
 
-> 45s 2D Anime / Cel Animation Kling 4.5 video prompt.
+> 45s 2D Anime / Cel Animation Kling 4.5 prompt.
+>
+> 袁隆平大战达尔文。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133934955957027278.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133934955957027278.webp" width="600" alt="A Battle over a Rice Seed" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133934955957027278.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133934955957027278.webp" width="600" alt="A Battle over a Rice Seed — 45s 2D Anime / Cel Animation Kling 4.5 prompt." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133934955957027278.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133934955957027278.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133934955957027278.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133934955957027278.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/lzzczcc/status/2133934955957027278"><b>🐦 Original Post</b></a>
 </p>
-
-#### 📝 Prompt
 
 ```text
 袁隆平大战达尔文。
@@ -3046,30 +3184,34 @@ AUDIO: no music, no dialogue. Ball thwacks, sliding clay, grunts, breathing, cic
 快节奏电子音乐卡点，无对白、无旁白、无字幕。
 ```
 
-- **Author:** [@lzzczcc](https://x.com/lzzczcc) · **Specs:** 45s / `848x480` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 0 · 👁️ 149
+- **Author:** [@lzzczcc](https://x.com/lzzczcc) · **Specs:** 45s / `848x480` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 0 · 👁️ 149 · [↑ Top](#top)
 
 ---
 
-### No. 97: A Punch through the Mountain
+<a id="p-2133236409612095576"></a>
+### 97. A Punch through the Mountain
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2025s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%208%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `2D Anime / Cel Animation` · `25s` · `16:9` · `8 cuts` · `I2V Start Frame` · `5,534 chars`
 
 > SCENE CONTEXT
+>
+> 25s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 8 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133236409612095576.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133236409612095576.webp" width="600" alt="A Punch through the Mountain" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133236409612095576.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133236409612095576.webp" width="600" alt="A Punch through the Mountain — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133236409612095576.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133236409612095576.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133236409612095576.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133236409612095576.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133236409612095576"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (8 timed beats · 5,534 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 5,534 chars — or open <a href="../prompts/2133236409612095576.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -3141,30 +3283,34 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 25s / `1488x844` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 146
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 25s / `1488x844` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 146 · [↑ Top](#top)
 
 ---
 
-### No. 98: From the Kick to the Dryer
+<a id="p-2133226514930102705"></a>
+### 98. From the Kick to the Dryer
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2015s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%205%20Beats-f59e0b)
+`EN` · `2D Anime / Cel Animation` · `15s` · `16:9` · `5 cuts` · `Text-to-Video` · `1,873 chars`
 
-> 15s, 16:9. Start on the exact supplied kick. Hand-drawn 2D cel anime, crisp dark outlines, painted mint laundromat at night, yellow bench, fine grain. Left: older…
+> 15s, 16:9. Start on the exact supplied kick. Hand-drawn 2D cel anime, crisp dark outlines, painted mint laundromat at night, yellow bench, fine grain. L…
+>
+> 15s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 5 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133226514930102705.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133226514930102705.webp" width="600" alt="From the Kick to the Dryer" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133226514930102705.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133226514930102705.webp" width="600" alt="From the Kick to the Dryer — 15s, 16:9. Start on the exact supplied kick. Hand-drawn 2D cel anime, crisp dark outlines, painted mint laundromat at night, yellow bench, fine grain. L…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133226514930102705.mp4"><b>▶️ Watch MP4 (2.9 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133226514930102705.mp4"><b>▶️ MP4 Preview (3.1 MB)</b></a> ·
+  <a href="../prompts/2133226514930102705.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133226514930102705.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133226514930102705"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5 timed beats · 1,873 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 1,873 chars — or open <a href="../prompts/2133226514930102705.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 15s, 16:9. Start on the exact supplied kick. Hand-drawn 2D cel anime, crisp dark outlines, painted mint laundromat at night, yellow bench, fine grain. Left: older woman, swept silver hair, dark sunglasses, lavender tracksuit, long pearls. Right: big man, blue pompadour, green-white checks, blue sneakers, ONE lidded white coffee cup. Preserve both designs, weight and proportions in every shot.
@@ -3188,30 +3334,34 @@ Fast physical comedy. Crisp contacts and recovery, elastic cloth, grounded feet.
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 135
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 135 · [↑ Top](#top)
 
 ---
 
-### No. 99: The Frozen Wedding
+<a id="p-2133138718173376674"></a>
+### 99. The Frozen Wedding
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2011%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `2D Anime / Cel Animation` · `45s` · `16:9` · `11 cuts` · `I2V Start Frame` · `7,155 chars`
 
 > SCENE CONTEXT
+>
+> 45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 11 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133138718173376674.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133138718173376674.webp" width="600" alt="The Frozen Wedding" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133138718173376674.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133138718173376674.webp" width="600" alt="The Frozen Wedding — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133138718173376674.mp4"><b>▶️ Watch MP4 (3.3 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133138718173376674.mp4"><b>▶️ MP4 Preview (3.5 MB)</b></a> ·
+  <a href="../prompts/2133138718173376674.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133138718173376674.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133138718173376674"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (11 timed beats · 7,155 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (11 cuts · 7,155 chars — or open <a href="../prompts/2133138718173376674.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -3285,30 +3435,34 @@ The first two seconds are a complete hook: the opening action is already at its 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 114
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 114 · [↑ Top](#top)
 
 ---
 
-### No. 100: Steam at the Swimming Pool
+<a id="p-2133085384133521698"></a>
+### 100. Steam at the Swimming Pool
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%209%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `2D Anime / Cel Animation` · `30s` · `16:9` · `9 cuts` · `I2V Start Frame` · `5,518 chars`
 
 > SCENE CONTEXT
+>
+> 30s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 9 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133085384133521698.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133085384133521698.webp" width="600" alt="Steam at the Swimming Pool" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133085384133521698.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133085384133521698.webp" width="600" alt="Steam at the Swimming Pool — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133085384133521698.mp4"><b>▶️ Watch MP4 (3.3 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133085384133521698.mp4"><b>▶️ MP4 Preview (3.5 MB)</b></a> ·
+  <a href="../prompts/2133085384133521698.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133085384133521698.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133085384133521698"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (9 timed beats · 5,518 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (9 cuts · 5,518 chars — or open <a href="../prompts/2133085384133521698.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -3382,30 +3536,34 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 75
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 75 · [↑ Top](#top)
 
 ---
 
-### No. 101: The Rooftop Race
+<a id="p-2132917980594164050"></a>
+### 101. The Rooftop Race
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2015s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2021%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%205%20Beats-f59e0b)
+`EN` · `2D Anime / Cel Animation` · `15s` · `21:9` · `5 cuts` · `Text-to-Video` · `3,575 chars`
 
-> 15-second experimental hand-drawn Japanese urban anime sequence inspired by the visual language of Taiyo Matsumoto and early-2000s independent Japanese animated c…
+> 15-second experimental hand-drawn Japanese urban anime sequence inspired by the visual language of Taiyo Matsumoto and early-2000s independent Japanese…
+>
+> 15s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 5 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132917980594164050.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132917980594164050.webp" width="600" alt="The Rooftop Race" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132917980594164050.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132917980594164050.webp" width="600" alt="The Rooftop Race — 15-second experimental hand-drawn Japanese urban anime sequence inspired by the visual language of Taiyo Matsumoto and early-2000s independent Japanese…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132917980594164050.mp4"><b>▶️ Watch MP4 (3.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132917980594164050.mp4"><b>▶️ MP4 Preview (3.5 MB)</b></a> ·
+  <a href="../prompts/2132917980594164050.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132917980594164050.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132917980594164050"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5 timed beats · 3,575 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 3,575 chars — or open <a href="../prompts/2132917980594164050.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 15-second experimental hand-drawn Japanese urban anime sequence inspired by the visual language of Taiyo Matsumoto and early-2000s independent Japanese animated cinema.
@@ -3499,30 +3657,34 @@ No dialogue, no subtitles, no glossy modern anime aesthetic, no CGI, no photorea
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 129
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 129 · [↑ Top](#top)
 
 ---
 
-### No. 102: Through the Peephole
+<a id="p-2132891576611545104"></a>
+### 102. Through the Peephole
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2025s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%207%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `2D Anime / Cel Animation` · `25s` · `16:9` · `7 cuts` · `I2V Start Frame` · `4,455 chars`
 
 > SCENE CONTEXT
+>
+> 25s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 7 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132891576611545104.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132891576611545104.webp" width="600" alt="Through the Peephole" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132891576611545104.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132891576611545104.webp" width="600" alt="Through the Peephole — SCENE CONTEXT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132891576611545104.mp4"><b>▶️ Watch MP4 (1.2 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132891576611545104.mp4"><b>▶️ MP4 Preview (1.2 MB)</b></a> ·
+  <a href="../prompts/2132891576611545104.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132891576611545104.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132891576611545104"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (7 timed beats · 4,455 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (7 cuts · 4,455 chars — or open <a href="../prompts/2132891576611545104.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 SCENE CONTEXT
@@ -3588,30 +3750,34 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 25s / `952x540` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 129
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 25s / `952x540` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 129 · [↑ Top](#top)
 
 ---
 
-### No. 103: The Hermit and the Lantern
+<a id="p-2135862737435795870"></a>
+### 103. The Hermit and the Lantern
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/2D%20Anime%20%2F%20Cel%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`EN` · `2D Anime / Cel Animation` · `45s` · `16:9` · `Text-to-Video` · `2,302 chars`
 
-> Modern anime, but slow and meditative this time: long held shots, a camera that barely moves, soft painterly backgrounds. Blue night, falling snow, a single warm…
+> Modern anime, but slow and meditative this time: long held shots, a camera that barely moves, soft painterly backgrounds. Blue night, falling snow, a si…
+>
+> 45s 二维动画 / 赛璐璐 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135862737435795870.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135862737435795870.webp" width="600" alt="The Hermit and the Lantern" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135862737435795870.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135862737435795870.webp" width="600" alt="The Hermit and the Lantern — Modern anime, but slow and meditative this time: long held shots, a camera that barely moves, soft painterly backgrounds. Blue night, falling snow, a si…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135862737435795870.mp4"><b>▶️ Watch MP4 (1.6 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135862737435795870.mp4"><b>▶️ MP4 Preview (1.7 MB)</b></a> ·
+  <a href="../prompts/2135862737435795870.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2135862737435795870.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2135862737435795870"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (2,302 chars — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (2,302 chars — or open <a href="../prompts/2135862737435795870.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Modern anime, but slow and meditative this time: long held shots, a camera that barely moves, soft painterly backgrounds. Blue night, falling snow, a single warm point of lantern light in an endless dark. Almost no words. The only sounds are wind, crunching snow and breathing.
@@ -3643,7 +3809,7 @@ In the Tarot, the Hermit is solitude, reflection and inner light. Some answers c
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `848x480` / 24fps · **Published:** Dec 23, 2026 · **Original Post:** ❤️ 0 · 👁️ 30
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `848x480` / 24fps · **Published (UTC):** 2026-12-23 · ❤️ 0 · 👁️ 30 · [↑ Top](#top)
 
 ---
 
@@ -3656,6 +3822,6 @@ In the Tarot, the Hermit is solitude, reflection and inner light. Some answers c
 
 <div align="center">
 
-**[← Back to Main Gallery](../README.md)** • **[⚡ Generate on Wizstar Kling 4.5](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
+**[↑ Back to Top](#top)** • **[← English README](../README.md)** • **[简体中文](../README_zh.md)** • **[日本語](../README_ja.md)** • **[한국어](../README_ko.md)** • **[⚡ Open Wizstar Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
 
 </div>

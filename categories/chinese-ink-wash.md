@@ -1,41 +1,59 @@
+<a id="top"></a>
 <p>
-  <a href="../README.md"><b>← Back to Main Gallery</b></a> ·
+  <a href="../README.md"><b>← English README</b></a> ·
   <a href="../README_zh.md">简体中文</a> ·
   <a href="../README_ja.md">日本語</a> ·
   <a href="../README_ko.md">한국어</a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Try Kling 4.5 on Wizstar →</b></a>
+  <a href="../llms.txt">🤖 llms.txt</a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open Kling 4.5 Studio →</b></a>
 </p>
 
 # 🖌️ Chinese Ink Wash (国风水墨动画)
 
-> Song Dynasty landscapes, Xuan rice-paper liubai negative space, flying-white brushwork, and ink dragons.
+> Song Dynasty landscapes, raw Xuan paper negative space (liubai), flying-white brushwork, and ink dragons.
 >
-> 宋画山水留白、宣纸晕染、飞白笔触与东方水墨奇幻叙事。
+> 宋画山水留白、生宣晕染、飞白笔触与东方水墨奇幻叙事。
 
-![Count](https://img.shields.io/badge/Prompts-7-6366f1) ![Range](https://img.shields.io/badge/Showing-1--7-10b981) [![Try on Wizstar](https://img.shields.io/badge/%E2%9A%A1-Try%20Kling%204.5%20on%20Wizstar-f59e0b)](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)
+**Total:** `7` prompts · **Showing:** `#1–#7` · **Style Slug:** `chinese-ink-wash`
+
+### 🧭 Quick Index
+
+| # | Title | Lang | Duration | Mode | Raw |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 1 | [Living Song Dynasty Landscape](#p-2133357152974844198) | `EN` | 45s | T2V | [.txt](../prompts/2133357152974844198.txt) |
+| 2 | [The Ink Dragon](#p-2132846705657971043) | `ZH` | 45s | T2V | [.txt](../prompts/2132846705657971043.txt) |
+| 3 | [Phantom Blade](#p-2134872249501188405) | `ZH` | 45s | T2V | [.txt](../prompts/2134872249501188405.txt) |
+| 4 | [Broken Umbrella in the Storm](#p-2133118215920464217) | `ZH` | 45s | T2V | [.txt](../prompts/2133118215920464217.txt) |
+| 5 | [Ink Blades in the Bamboo Grove](#p-2135379989914951799) | `ZH` | 21s | I2V | [.txt](../prompts/2135379989914951799.txt) |
+| 6 | [Martial Arts in Splashed Ink](#p-2133001613572964843) | `ZH` | 45s | I2V | [.txt](../prompts/2133001613572964843.txt) |
+| 7 | [Goose on the Lake](#p-2133156348649247097) | `EN` | 30s | I2V | [.txt](../prompts/2133156348649247097.txt) |
 
 ---
 
-### No. 1: Living Song Dynasty Landscape
+<a id="p-2133357152974844198"></a>
+### 1. Living Song Dynasty Landscape
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Chinese%20Ink%20Wash-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%201%3A1-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%204%20Beats-f59e0b) ![Featured](https://img.shields.io/badge/%E2%AD%90-Featured-eab308)
+`EN` · `Chinese Ink Wash` · `45s` · `1:1` · `4 cuts` · `Text-to-Video` · `3,485 chars`
 
-> Museum-grade Song Dynasty Chinese ink-wash (shuimohua) continuous shot on raw Xuan rice paper — strictly monochrome sumi ink and liubai negative space with one isolated cinnabar vermilion umbrella.
+> Song Dynasty Chinese ink-wash (shuimohua) continuous shot on raw Xuan paper — monochrome sumi ink and liubai negative space accented by a single cinnabar vermilion umbrella.
+>
+> 宋画水墨一镜到底：严控生宣纸留白与黑白墨色层次，全片仅保留一抹朱砂红油纸伞作为视觉焦点，明确排除 3D 塑料感。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133357152974844198.mp4" title="Click cover to open MP4 preview">
-    <img src="../assets/previews/2133357152974844198.webp" width="700" alt="Living Song Dynasty Landscape — Auto-playing Highlight Preview" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133357152974844198.mp4">
+    <img src="../assets/previews/2133357152974844198.webp" width="700" alt="Living Song Dynasty Landscape — Song Dynasty Chinese ink-wash (shuimohua) continuous shot on raw Xuan paper — monochrome sumi ink and liubai negative space accented by a single cinnabar vermilion umbrella." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133357152974844198.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133357152974844198.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133357152974844198.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133357152974844198.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/vastxie/status/2133357152974844198"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (4 timed beats · 3,485 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 3,485 chars — or open <a href="../prompts/2133357152974844198.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 A single unbroken 30-second continuous surrealist Chinese ink-wash (shuimohua) animated film, shot with museum-grade Song Dynasty landscape aesthetics. Strictly monochrome jet-black, charcoal, and misty gray sumi ink floating inside an expanse of pristine, crisp, unbleached off-white raw Xuan rice paper negative space (liubai). Strictly ONE isolated color accent in the entire film: a deep cinnabar vermilion red oiled-paper umbrella. Authentic fibrous ink-on-paper texture, dry-brush feibai strokes, and wet ink bleed — strictly NO yellow-sepia filter, NO neon colors, NO glossy 3D CGI plastic rendering, NO Westernized kung-fu clichés.
@@ -48,32 +66,36 @@ Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:0
 
 </details>
 
-- **Author:** [@vastxie](https://x.com/vastxie) · **Specs:** 45s / `786x888` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 428 · 👁️ 58.5K
+- **Author:** [@vastxie](https://x.com/vastxie) · **Specs:** 45s / `786x888` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 428 · 👁️ 58.5K · [↑ Top](#top)
 
 ---
 
-### No. 2: The Ink Dragon
+<a id="p-2132846705657971043"></a>
+### 2. The Ink Dragon
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Chinese%20Ink%20Wash-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%205%20Beats-f59e0b)
+`ZH` · `Chinese Ink Wash` · `45s` · `16:9` · `5 cuts` · `Text-to-Video` · `1,947 chars`
 
-> 45s Chinese Ink Wash Kling 4.5 video prompt · 5+ timed beats.
+> 45s Chinese Ink Wash Kling 4.5 prompt · 5 timed cuts.
+>
+> 【核心风格与画风死锁】
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132846705657971043.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132846705657971043.webp" width="600" alt="The Ink Dragon" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132846705657971043.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132846705657971043.webp" width="600" alt="The Ink Dragon — 45s Chinese Ink Wash Kling 4.5 prompt · 5 timed cuts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132846705657971043.mp4"><b>▶️ Watch MP4 (4.6 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132846705657971043.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
+  <a href="../prompts/2132846705657971043.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132846705657971043.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/liyue_ai/status/2132846705657971043"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (45s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132846705657971043-2.mp4)</sub></p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5 timed beats · 1,947 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 1,947 chars — or open <a href="../prompts/2132846705657971043.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 【核心风格与画风死锁】
@@ -107,30 +129,34 @@ Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:0
 
 </details>
 
-- **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 45s / `1060x602` / 30fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 57 · 👁️ 11.8K
+- **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 45s / `1060x602` / 30fps · **Published (UTC):** 2026-12-15 · ❤️ 57 · 👁️ 11.8K · [↑ Top](#top)
 
 ---
 
-### No. 3: Phantom Blade
+<a id="p-2134872249501188405"></a>
+### 3. Phantom Blade
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Chinese%20Ink%20Wash-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`ZH` · `Chinese Ink Wash` · `45s` · `16:9` · `Text-to-Video` · `8,877 chars`
 
-> 45s Chinese Ink Wash Kling 4.5 video prompt.
+> 45s Chinese Ink Wash Kling 4.5 prompt.
+>
+> 【核心制作任务】
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134872249501188405.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134872249501188405.webp" width="600" alt="Phantom Blade" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134872249501188405.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134872249501188405.webp" width="600" alt="Phantom Blade — 45s Chinese Ink Wash Kling 4.5 prompt." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134872249501188405.mp4"><b>▶️ Watch MP4 (3.9 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134872249501188405.mp4"><b>▶️ MP4 Preview (4.1 MB)</b></a> ·
+  <a href="../prompts/2134872249501188405.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134872249501188405.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/hxhxhx0916/status/2134872249501188405"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (8,877 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (8,877 chars — or open <a href="../prompts/2134872249501188405.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 【核心制作任务】
@@ -730,30 +756,34 @@ ARRI Alexa 35电影摄影光影质感，结合高级数字绘画艺术表现。
 
 </details>
 
-- **Author:** [@hxhxhx0916](https://x.com/hxhxhx0916) · **Specs:** 45s / `848x480` / 24fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 27 · 👁️ 2,405
+- **Author:** [@hxhxhx0916](https://x.com/hxhxhx0916) · **Specs:** 45s / `848x480` / 24fps · **Published (UTC):** 2026-12-21 · ❤️ 27 · 👁️ 2,405 · [↑ Top](#top)
 
 ---
 
-### No. 4: Broken Umbrella in the Storm
+<a id="p-2133118215920464217"></a>
+### 4. Broken Umbrella in the Storm
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Chinese%20Ink%20Wash-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%209%3A16-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%205%20Beats-f59e0b)
+`ZH` · `Chinese Ink Wash` · `45s` · `9:16` · `5 cuts` · `Text-to-Video` · `3,900 chars`
 
-> 45s Chinese Ink Wash Kling 4.5 video prompt · 5+ timed beats.
+> 45s Chinese Ink Wash Kling 4.5 prompt · 5 timed cuts.
+>
+> # 《折伞破潮》——45秒纯手绘2D东方志怪作画短片
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133118215920464217.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133118215920464217.webp" width="600" alt="Broken Umbrella in the Storm" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133118215920464217.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133118215920464217.webp" width="600" alt="Broken Umbrella in the Storm — 45s Chinese Ink Wash Kling 4.5 prompt · 5 timed cuts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133118215920464217.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133118215920464217.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133118215920464217.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133118215920464217.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/VoxcatAI/status/2133118215920464217"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5 timed beats · 3,900 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 3,900 chars — or open <a href="../prompts/2133118215920464217.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 # 《折伞破潮》——45秒纯手绘2D东方志怪作画短片
@@ -846,30 +876,34 @@ ZeroBlood协议：禁写实血液与断肢；打击感以手绘火星、黑白�
 
 </details>
 
-- **Author:** [@VoxcatAI](https://x.com/VoxcatAI) · **Specs:** 45s / `628x1112` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 14 · 👁️ 2,240
+- **Author:** [@VoxcatAI](https://x.com/VoxcatAI) · **Specs:** 45s / `628x1112` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 14 · 👁️ 2,240 · [↑ Top](#top)
 
 ---
 
-### No. 5: Ink Blades in the Bamboo Grove
+<a id="p-2135379989914951799"></a>
+### 5. Ink Blades in the Bamboo Grove
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Chinese%20Ink%20Wash-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2021s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%203%3A4-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2025%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`ZH` · `Chinese Ink Wash` · `21s` · `3:4` · `25 cuts` · `I2V Start Frame` · `16,316 chars`
 
-> 21s Chinese Ink Wash Kling 4.5 video prompt · 25+ timed beats.
+> 21s Chinese Ink Wash Kling 4.5 prompt · 25 timed cuts.
+>
+> 严格采用首尾帧生成模式，第一张真人斗笠女子图片作为绝对首帧，第二张黑白水墨群战图片作为绝对尾帧。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135379989914951799.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135379989914951799.webp" width="600" alt="Ink Blades in the Bamboo Grove" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135379989914951799.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135379989914951799.webp" width="600" alt="Ink Blades in the Bamboo Grove — 21s Chinese Ink Wash Kling 4.5 prompt · 25 timed cuts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135379989914951799.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135379989914951799.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2135379989914951799.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2135379989914951799.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/TanLuAI/status/2135379989914951799"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (25 timed beats · 16,316 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (25 cuts · 16,316 chars — or open <a href="../prompts/2135379989914951799.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 严格采用首尾帧生成模式，第一张真人斗笠女子图片作为绝对首帧，第二张黑白水墨群战图片作为绝对尾帧。
@@ -1668,31 +1702,33 @@ ZeroBlood协议：禁写实血液与断肢；打击感以手绘火星、黑白�
 
 </details>
 
-- **Author:** [@TanLuAI](https://x.com/TanLuAI) · **Specs:** 21s / `1022x1362` / 30fps · **Published:** Dec 22, 2026 · **Original Post:** ❤️ 2 · 👁️ 1,773
+- **Author:** [@TanLuAI](https://x.com/TanLuAI) · **Specs:** 21s / `1022x1362` / 30fps · **Published (UTC):** 2026-12-22 · ❤️ 2 · 👁️ 1,773 · [↑ Top](#top)
 
 ---
 
-### No. 6: Martial Arts in Splashed Ink
+<a id="p-2133001613572964843"></a>
+### 6. Martial Arts in Splashed Ink
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Chinese%20Ink%20Wash-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`ZH` · `Chinese Ink Wash` · `45s` · `16:9` · `I2V Start Frame` · `463 chars`
 
-> 45s Chinese Ink Wash Kling 4.5 video prompt.
+> 45s Chinese Ink Wash Kling 4.5 prompt.
+>
+> 【视频规格与全局视觉风格】
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843.webp" width="600" alt="Martial Arts in Splashed Ink" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843.webp" width="600" alt="Martial Arts in Splashed Ink — 45s Chinese Ink Wash Kling 4.5 prompt." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133001613572964843.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133001613572964843.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/samdychan/status/2133001613572964843"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (67s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843-2.mp4)</sub></p>
-
-#### 📝 Prompt
 
 ```text
 【视频规格与全局视觉风格】
@@ -1708,30 +1744,34 @@ ZeroBlood协议：禁写实血液与断肢；打击感以手绘火星、黑白�
 画面极具色彩冲击力，颜色鲜艳、通透、明亮、浓郁，冷暖色相互碰撞，始终保留黑白人物轮廓与宣纸留白。每一帧都具有艺术画作般的构图和美感。
 ```
 
-- **Author:** [@samdychan](https://x.com/samdychan) · **Specs:** 45s / `848x480` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 5 · 👁️ 320
+- **Author:** [@samdychan](https://x.com/samdychan) · **Specs:** 45s / `848x480` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 5 · 👁️ 320 · [↑ Top](#top)
 
 ---
 
-### No. 7: Goose on the Lake
+<a id="p-2133156348649247097"></a>
+### 7. Goose on the Lake
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Chinese%20Ink%20Wash-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%20Multi--Shot-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Chinese Ink Wash` · `30s` · `16:9` · `2 cuts` · `I2V Start Frame` · `7,907 chars`
 
-> STYLE: Chinese hand-drawn 2D donghua with ink-wash landscape painting. Brush-like umber-black outlines that taper at the ends, flat cel colours with one crisp sha…
+> STYLE: Chinese hand-drawn 2D donghua with ink-wash landscape painting. Brush-like umber-black outlines that taper at the ends, flat cel colours with one…
+>
+> 30s 国风水墨动画 Kling 4.5 脚本 · 2 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133156348649247097.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133156348649247097.webp" width="600" alt="Goose on the Lake" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133156348649247097.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133156348649247097.webp" width="600" alt="Goose on the Lake — STYLE: Chinese hand-drawn 2D donghua with ink-wash landscape painting. Brush-like umber-black outlines that taper at the ends, flat cel colours with one…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133156348649247097.mp4"><b>▶️ Watch MP4 (3.0 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133156348649247097.mp4"><b>▶️ MP4 Preview (3.1 MB)</b></a> ·
+  <a href="../prompts/2133156348649247097.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133156348649247097.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133156348649247097"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (2 timed beats · 7,907 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (2 cuts · 7,907 chars — or open <a href="../prompts/2133156348649247097.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 STYLE: Chinese hand-drawn 2D donghua with ink-wash landscape painting. Brush-like umber-black outlines that taper at the ends, flat cel colours with one crisp shadow tone. Backgrounds like shan-shui scrolls: jade and teal mountains in soft watercolour, bands of white mist, turquoise water planes edged with gold-ochre rim lines, vermilion maples. Hand-animated elements: water as translucent turquoise with white highlight lines; fire as orange-yellow flame tongues with red-orange outlines curling into spirals; steam as cream puffs with thin brown outlines. Every hit gets black ink speed strokes and ink splatter; the strongest hits get inverted black-and-white impact frames. Sakuga on twos at 12 drawings per second, ones on the fastest strikes, smears, a held pose before each strike. Flowing continuous action: long fluid shots, every cut lands on a movement and carries it into the next shot. Palette: turquoise, jade, gold ochre, cream, vermilion. 16:9, wide compositions with lots of sky.
@@ -1801,12 +1841,12 @@ POSITIVE CONSTRAINTS: Asymmetric thirds and diagonal lines of action. Natural an
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 1 · 👁️ 456
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 1 · 👁️ 456 · [↑ Top](#top)
 
 ---
 
 <div align="center">
 
-**[← Back to Main Gallery](../README.md)** • **[⚡ Generate on Wizstar Kling 4.5](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
+**[↑ Back to Top](#top)** • **[← English README](../README.md)** • **[简体中文](../README_zh.md)** • **[日本語](../README_ja.md)** • **[한국어](../README_ko.md)** • **[⚡ Open Wizstar Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
 
 </div>

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133391146415989115",
+  "title": "Naruto vs Ichigo on the Rooftop",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "naruto-vs-ichigo-on-the-rooftop-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "i2v-start-frame",
+    "combat-action"
+  ],
+  "prompt": "Anime fight, high-budget cinematic animation, continuing from the first frame. Night rooftop, full moon, heavy rain, neon city skyline behind. Naruto on the left wreathed in blue chakra, Ichigo on the right with red-black reiatsu, Zangetsu on his shoulder. Their energy surges and the falling rain slows to a near stop around them. Both vanish in a burst of speed. Shockwave rings crack the wet concrete as they collide mid-air, Zangetsu against kunai, sparks and slow-motion water spray. Ichigo slices a shadow clone in half and it poofs into smoke. The real Naruto drops from above with a spinning blue Rasengan while Ichigo swings a black-red Getsuga crescent. The two attacks collide in a blue-black explosion that vaporizes the rain in a circle, the camera shaking hard. Smoke clears, both skid back bruised and grinning, locking eyes. Fast camera movement, dynamic angles, consistent character designs and outfits, smooth fluid motion, no text, no subtitles.",
+  "summaries": {
+    "en": "Anime fight, high-budget cinematic animation, continuing from the first frame. Night rooftop, full moon, heavy rain, neon city skyline behind. Naruto on…",
+    "zh": "10s 二维动画 / 赛璐璐 Kling 4.5 脚本。",
+    "ja": "10s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "10s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 10,
+    "aspectRatio": "16:9",
+    "resolution": "1904x1080",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@0xForce_",
+    "url": "https://x.com/0xForce_"
+  },
+  "sourceUrl": "https://x.com/0xForce_/status/2133391146415989115",
+  "promptSourceUrl": "https://x.com/0xForce_/status/2133391146415989115",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-17T02:37:40Z",
+  "metrics": {
+    "likes": 32,
+    "views": 3145,
+    "retweets": 2,
+    "comments": 5,
+    "engagementScore": 211,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133391146415989115.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133391146415989115.webp",
+    "videoBytes": 4650316,
+    "coverBytes": 184640,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 964
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/0xForce_/status/2133391146415989115"
+  }
+}

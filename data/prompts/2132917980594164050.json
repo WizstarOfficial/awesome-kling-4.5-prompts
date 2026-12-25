@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132917980594164050",
+  "title": "The Rooftop Race",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-rooftop-race-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "audio-cues",
+    "camera-choreography",
+    "sports"
+  ],
+  "prompt": "15-second experimental hand-drawn Japanese urban anime sequence inspired by the visual language of Taiyo Matsumoto and early-2000s independent Japanese animated cinema.\n\nDistinctive imperfect hand-drawn linework, deliberately unconventional anatomy, angular expressive faces, elongated limbs, textured watercolor backgrounds, sketchy ink outlines, muted earthy colors, dense urban environmental detail, exaggerated fisheye perspective and emotionally poetic visual storytelling.\n\nA fictional Japanese working-class neighborhood during a hot summer afternoon.\n\nAn overwhelming labyrinth of old wooden houses, rusted metal rooftops, tangled electrical cables, narrow alleyways, rooftop water tanks, faded shop signs, satellite dishes, laundry hanging between buildings and distant industrial chimneys.\n\nTwo energetic neighborhood boys are racing across the rooftops.\n\nBOY A — A skinny 12-year-old boy with messy black hair, large expressive eyes, a loose red football jersey, oversized beige shorts and worn sneakers.\n\nBOY B — A slightly shorter boy with a shaved head, thick eyebrows, a faded turquoise tank top, dark blue shorts and yellow sneakers.\n\nMaintain the exact visual distinction between both boys throughout the sequence.\n\n[00:00–00:03]\n\nAn extreme wide fisheye shot looking down into a dense Japanese neighborhood.\n\nThe architecture curves dramatically around the edges of the frame.\n\nTwo tiny boys suddenly run into view across a rooftop.\n\nThe camera rapidly dives between tangled electrical cables and approaches them from behind.\n\n[00:03–00:06]\n\nClose lateral tracking shot.\n\nBoth boys sprint across uneven rusted metal rooftops, laughing and competing against each other.\n\nBoy A jumps over a collection of rooftop ventilation pipes.\n\nBoy B slides underneath a line of hanging laundry.\n\nA white bedsheet briefly wraps around his head.\n\nHe blindly continues running for several steps before tearing it away.\n\n[00:06–00:09]\n\nThe camera swings beneath the edge of a rooftop.\n\nBoy A leaps across a narrow alley directly above the camera.\n\nExtreme distorted perspective makes his sneaker appear enormous in the foreground.\n\nBoy B follows immediately afterward.\n\nThe camera rotates upward between the buildings, following their airborne movement.\n\nA flock of pigeons erupts from the opposite rooftop.\n\n[00:09–00:12]\n\nHandheld-style animated tracking shot from directly behind the boys.\n\nThey jump from one roof to another, pass through a maze of water tanks and climb onto the highest rooftop.\n\nBoy B suddenly overtakes Boy A.\n\nThey simultaneously reach the edge of the roof and abruptly stop.\n\n[00:12–00:15]\n\nThe camera continues moving forward between them.\n\nReveal an enormous panoramic view of the entire city stretching toward the distant ocean.\n\nA gigantic red summer sun hangs low over the horizon.\n\nThe boys stand silently beside each other, breathing heavily.\n\nOne gently nudges the other's shoulder.\n\nThey exchange a small exhausted smile.\n\nA distant train passes through the neighborhood below.\n\nThe animation shifts from chaotic youthful energy into a quiet moment of friendship.\n\nAuthentic expressive hand-drawn urban animation, deliberately irregular linework, organic perspective distortion, realistic momentum, beautifully animated clothing, overlapping environmental movement and unconventional cinematic compositions.\n\nSummer cicadas, distant trains, rattling metal rooftops, children's laughter and minimal experimental percussion.\n\nNo dialogue, no subtitles, no glossy modern anime aesthetic, no CGI, no photorealism, no existing anime characters.",
+  "summaries": {
+    "en": "15-second experimental hand-drawn Japanese urban anime sequence inspired by the visual language of Taiyo Matsumoto and early-2000s independent Japanese…",
+    "zh": "15s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 5 段分镜。",
+    "ja": "15s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "15s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 15,
+    "aspectRatio": "21:9",
+    "resolution": "1688x720",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2132917980594164050",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2132918143920353380",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T19:17:28Z",
+  "metrics": {
+    "likes": 0,
+    "views": 129,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 1,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132917980594164050.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132917980594164050.webp",
+    "videoBytes": 3546266,
+    "coverBytes": 190058,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 5,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3575
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2132917980594164050"
+  }
+}

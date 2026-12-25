@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132962137832321255",
+  "title": "The Conductor Appears",
+  "style": "2.5D / Hybrid",
+  "styleSlug": "2-5d-hybrid",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-conductor-appears-kling-4-5-prompt",
+  "tags": [
+    "2-5d-hybrid",
+    "multi-shot",
+    "sakuga"
+  ],
+  "prompt": "STYLE: painterly hybrid 2D/3D animation. 3D characters with realistic proportions and heavy physical motion, rendered as flat hand-painted colour shapes with no outlines. Light falls in hard-edged brush patches instead of smooth gradients, shadows are solid graphic shapes, faces are simplified into a few painted planes. Characters move on twos, 12 poses per second, while the camera moves smoothly at 24 frames per second. Painted bokeh discs, fine film grain, a thin colour fringe on bright edges. Night, strong rim light.\n\nTOMA: a 30-year-old office worker, 1.7 m, thin and small. Loose cheap grey suit, loosened dark tie, tired half-closed eyes, a can of coffee in his left hand. His power is gold-yellow lightning.\n\nTHE CONDUCTOR: a giant empty railway uniform with nobody inside, 5 m tall, about 3 times the height of Toma. A long pale-grey greatcoat, a peaked cap floating above an empty collar, two huge white gloves floating at the ends of empty sleeves, violet light pouring from the collar and cuffs, a silver whistle at the collar. It never speaks; the whistle blows for it.\n\nPLATFORM: an empty night subway platform, tiled pillars, a stopped train with dark windows, one moss-green bench.\n\nCOLOUR: gold-yellow belongs only to Toma. Violet belongs only to the Conductor. Everything else is charcoal grey with small muted accents of cream, moss-green and dusty brown.\n\nBLOOD: all blood is glossy ink-black liquid with a thin white highlight.\n\n0:00–0:02, PLATFORM, camera locked on the floor 0.3 m high, tilted up, 84° diagonal field of view, a blurred bench leg in the foreground. Toma stands small on the left third, the Conductor fills the right. A giant white glove swats down the diagonal and flattens Toma into a tiled pillar. Impact frame: black screen, one violet diagonal line.\n\n0:02–0:04, PLATFORM, camera at hip height on the right side of Toma, 47° diagonal field of view, slow and steady, a blurred hanging sign in the foreground. Toma peels off the pillar flat as paper, gold lightning pops him back into shape, his tie is gone. He sips the coffee and says: \"Overtime.\"\n\n0:04–0:06, PLATFORM, macro on the right fist of Toma, low angle. The shirt cuff smoulders, the knuckles glow dull amber, then gold, then white, steam rises, black lightning crackles, speed lines converge on the fist.\n\n0:06–0:07, PLATFORM, camera locked low beside the hem of the greatcoat, 107° diagonal field of view, a blurred rail in the foreground. Toma dashes in as a gold smear and punches up through the empty collar. Three impact frames: gold screen with black silhouettes, white negative, black screen with gold cracks. The cap spins away and the coat drops empty.\n\n0:07–0:09, PLATFORM, camera on the tracks, upshot tilted off-axis, 107° diagonal field of view, the blurred fallen cap in the foreground. One whistle blast. The coat fills again and rises through the ceiling, now 15 m tall, about 9 times the height of Toma, with six gloves.\n\n0:09–0:10, PLATFORM, camera at shoulder height, 1.5 m, tracking sideways along the tunnel, 84° diagonal field of view, blurred pillars streaking past the lens. Two gloves swing the whole train like a club and bat Toma down the tunnel through a row of pillars.\n\n0:10–0:12, tunnel, camera low on the rail, 0.3 m, 63° diagonal field of view, slow and steady, total silence, a blurred bent signal lamp in the foreground. Dust hangs still. Toma stands small on the right third and drinks the last drop of coffee.\n\n0:12–0:13, tunnel, camera low between the rails, looking along the diagonal of the track, 84° diagonal field of view, a blurred rail bolt in the foreground. Every lamp in the tunnel goes dark one after another as the light runs along the rails as gold lightning into the right fist of Toma.\n\n0:13–0:14, PLATFORM, camera locked under the floating cap, upshot, 107° diagonal field of view, a blurred white glove in the foreground. The gold fist of Toma hits the whistle. Five impact frames: white, gold, black, violet, white. One freeze-frame on the whistle shattering. Then a dome of white light bursts up through the street above.\n\n0:14–0:15, PLATFORM, now a crater open to the night sky, camera locked 0.3 m above the floor, tilted up, 84° diagonal field of view, slow and steady, the untouched moss-green bench blurred in the foreground. Toma stands small on the left third and crushes the empty can. One whistle blast, violet light rises behind him. He sighs: \"Overtime.\"",
+  "summaries": {
+    "en": "STYLE: painterly hybrid 2D/3D animation. 3D characters with realistic proportions and heavy physical motion, rendered as flat hand-painted colour shapes…",
+    "zh": "15s 2.5D 与混合画风 Kling 4.5 脚本 · 10 段分镜。",
+    "ja": "15s・2.5D・ハイブリッド表現 の Kling 4.5 プロンプト。",
+    "ko": "15s · 2.5D · 하이브리드 스타일 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 15,
+    "aspectRatio": "21:9",
+    "resolution": "1688x720",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2132962137832321255",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2132962300692930947",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T22:12:56Z",
+  "metrics": {
+    "likes": 0,
+    "views": 859,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 9,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132962137832321255.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132962137832321255.webp",
+    "videoBytes": 2910103,
+    "coverBytes": 103666,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 10,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 4430
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2132962137832321255"
+  }
+}

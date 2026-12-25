@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132877236353278294",
+  "title": "A Portrait in the Wind",
+  "style": "Pencil / Sketch",
+  "styleSlug": "pencil-sketch",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "a-portrait-in-the-wind-kling-4-5-prompt",
+  "tags": [
+    "pencil-sketch",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "dialogue"
+  ],
+  "prompt": "SCENE CONTEXT\n\n16-second hand-drawn chase in a rough sketch look with a boiling pencil line. The wind tears a portrait out of a young woman's hands and she runs after it across the rooftops; the faster she runs, the wilder the drawing becomes. One character: NAGI. Tone: raw, breathless, tender at the end.\n\nSTYLE\n\nRough sketch animation on textured cream paper: loose charcoal and pencil outlines that boil and shift from drawing to drawing, visible construction strokes, colour laid in as light watercolour washes that leave paper showing, backgrounds reduced to a few brushed shapes. As speed rises, the line breaks into raw slashing strokes and the colour drops to black charcoal; in calm moments the line settles and the washes return. Animated on twos at 12 drawings per second. Every action is fast and urgent.\n\nCHARACTERS\n\nNAGI: woman about 20, short choppy black hair, loose indigo work coat with paint stains, rolled trousers, bare feet, a flat wooden drawing board under one arm. PORTRAIT: a sheet of paper with a pencil drawing of a smiling old woman.\n\nLOCATION MAP\n\nA hillside town of tiled roofs above a river, in strong wind. A drying platform on a roof where she draws, a chain of roofs stepping downhill, a stone bridge, the wide river with reeds.\n\nFIRST FRAME\n\nCOMPOSITION: the message is that the wind takes what she loves. Camera at 1.2 m on the drying platform, 84° FOV, tilted 15°. The sheet of paper slaps flat against the lens and covers the right two thirds, the pencil portrait seen from behind through the paper; in the clear left third NAGI lunges with her hand outstretched, her coat blown sideways on a diagonal. Lit pocket: the sunlit paper. Contrast pair: big vs small.\n\nOPTICS\n\nRunning shots at 84°, low and shaking. Upshot at 107°. Final shot at 63°.\n\nSHOTS\n\n0:00–0:02 Camera on the drying platform. The portrait slaps against the lens, peels away and sails off over the roofs; NAGI lunges after it.\n\n0:02–0:07 Camera runs beside her along the roof ridges, low and shaking, 84°. She sprints barefoot from roof to roof; with every stride the outlines grow rougher, the colour drains, and the tiles and sky smear into long charcoal strokes.\n\n0:07–0:10 Camera ahead of her, running backward, three-quarter. Her face is a few furious black lines, mouth open, eyes fixed above the lens; the drawing board flies out from under her arm.\n\n0:10–0:13 Camera below the last roof edge, 107° upshot, static, total silence. She leaps off the edge over the river as pure black scribble against white paper, one hand stretched toward the small sheet turning in the air.\n\n0:13–0:16 Camera at reed height by the river, held still. She stands waist-deep in the water on the left third, soaked, holding the sheet above her head; the line settles, soft watercolour flows back into the picture, and on the paper the old woman still smiles. NAGI laughs and says in Japanese:「つかまえた。」\n\nPHYSICS\n\nThe wind drives everything from left to right: coat, hair, paper, reeds. The sheet tumbles and planes like real paper. Tiles rattle under her feet.\n\nLIGHTING\n\nLock: bright windy daylight shown as white paper, shadows as grey wash. During the run the image goes to black line on bare paper; at the end soft blue and green washes return.\n\nAUDIO\n\nThe only music is a solo cello: scratchy fast bowing that grows harsher through the run, cuts to total silence during the leap at 0:10–0:13, and resolves into one warm long note in the river. Roaring wind, bare feet on tiles, hard breathing, a splash.\n\nQUALITY\n\n4K. The described drawing style is held identically in every shot. Stable faces, hair and outfits from the first frame to the last, well-drawn hands, consistent colours, consistent screen direction.\n\nPOSITIVE CONSTRAINTS\n\nEvery frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.",
+  "summaries": {
+    "en": "SCENE CONTEXT",
+    "zh": "16s 铅笔与手绘草稿 Kling 4.5 脚本 · 5 段分镜。",
+    "ja": "16s・鉛筆・スケッチ作画 の Kling 4.5 プロンプト。",
+    "ko": "16s · 연필 · 스케치 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 16,
+    "aspectRatio": "16:9",
+    "resolution": "1268x720",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2132877236353278294",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2132877509951922645",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T16:35:34Z",
+  "metrics": {
+    "likes": 0,
+    "views": 195,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 2,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132877236353278294.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132877236353278294.webp",
+    "videoBytes": 2602749,
+    "coverBytes": 63580,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 5,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 4152
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2132877236353278294"
+  }
+}

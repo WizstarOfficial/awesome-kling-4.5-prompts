@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133121244732285409",
+  "title": "Shonen Anime Opening",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "ja",
+  "model": "Kling 4.5",
+  "seoSlug": "shonen-anime-opening-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "sakuga"
+  ],
+  "prompt": "日本のアニメ、高速なカット割り、作画枚数多め、24FPS、総制作費500億円、少年アニメOP、日本のフルカラーアニメ",
+  "summaries": {
+    "en": "45s 2D Anime / Cel Animation Kling 4.5 prompt · multi-shot.",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 多镜头。",
+    "ja": "日本のアニメ、高速なカット割り、作画枚数多め、24FPS、総制作費500億円、少年アニメOP、日本のフルカラーアニメ",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1060x602",
+    "fps": 30,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@pochire_ai5",
+    "url": "https://x.com/pochire_ai5"
+  },
+  "sourceUrl": "https://x.com/pochire_ai5/status/2133121244732285409",
+  "promptSourceUrl": "https://x.com/pochire_ai5/status/2133121244732285409",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-16T08:45:10Z",
+  "metrics": {
+    "likes": 27,
+    "views": 2455,
+    "retweets": 5,
+    "comments": 3,
+    "engagementScore": 210,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133121244732285409.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133121244732285409.webp",
+    "videoBytes": 4657810,
+    "coverBytes": 169778,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 58
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/pochire_ai5/status/2133121244732285409"
+  }
+}

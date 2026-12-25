@@ -1,0 +1,38 @@
+30-second hand-drawn 2D anime sequence set in a rainy neon megacity at night. A tired late-night radio host trapped in her high-rise studio must fight a swarm of living static entities that are trying to erase the city through radio waves. The sequence shifts from grounded tension, into chaotic glitch sakuga, then into soft analog-film beauty. Tone: lonely, electric, and strangely intimate.
+
+**LOCATION** 
+Top-floor radio studio with large floor-to-ceiling windows overlooking a dense neon city. Heavy rain on the glass. Cluttered radio desk with warm lamp, glowing equipment, and mixing board. Wet elevated trains and neon billboards visible outside.
+
+**FIRST FRAME** 
+Match the attached image exactly. Medium-wide shot from inside the studio. The Radio Host sits at the desk with one hand on the controls, looking toward the rain-streaked window. Multiple static figures are already on the glass. Warm lamp light contrasts with neon city glow. Stillness.
+
+**SHOTS** 
+0:00–0:05 
+She speaks softly into the mic. A low hum fills the room. More static figures press against the glass. One begins stretching an arm through the window like liquid interference. She slowly rises from her chair.
+
+0:05–0:10 
+She slams a button on the mixing board. A visible pulse of radio waves blasts outward. The static figures on the glass are thrown back and fracture into pixels. Camera crash-zooms on her face as the equipment lights flare. Hard cel shading with strong screen rim light.
+
+0:10–0:17 
+Full sakuga chaos. The static swarm floods into the studio. They swarm around her with aggressive jittering motion. She redirects them by spinning dials and slamming faders — each adjustment sends a new wave that tears holes through the swarm. Extreme motion blur, pure glitch impact frames, and rapid camera shakes. Some figures briefly form distorted shapes before shattering.
+
+0:17–0:23 
+Style shift into soft analog film look. Heavy grain, light leaks, and softer focus. She stops fighting and gently places her hand on the glass. The static figures slow and begin moving in rhythm with the faint music. Their edges soften. Rain becomes clearer. Color palette warms.
+
+0:23–0:30 
+Slow push-in. The swarm gradually dissolves into floating particles of light that drift with the rain. She sits back down, puts the headphones on, and leans toward the mic with a small, tired smile. Final shot holds on her reflection in the wet window as the city lights stabilize. One small static figure remains on the glass, no longer moving.
+
+**PHYSICS & MOTION** 
+Static entities move with digital jitter and can phase through objects until hit by radio waves. Radio pulses create clean, expanding rings with visible force. After 0:17, motion becomes slower and more organic. Rain has weight on the windows.
+
+**STYLE** 
+Modern 2D anime. Clean linework in the studio contrasted with aggressive glitch and distortion during the fight. Deliberate shift into soft, grainy analog film aesthetic in the final third. Color palette: deep blues, magenta neons, warm amber lamp light, and pure black-and-white static.
+
+**LIGHTING** 
+Primary sources are the neon city outside, warm desk lamp, and cold equipment glow. During the fight, screen light becomes harsh and flickering. Final section uses softer, diffused light.
+
+**AUDIO** 
+Low radio hum and distant city rain at the start. Sharp electronic distortion and impact sounds during the swarm attack. Quiet lo-fi instrumental fades in during the style shift. Final seconds are mostly rain and the faint sound of her breathing into the mic.
+
+**POSITIVE CONSTRAINTS** 
+Exactly one human character. Static swarm remains faceless and non-human. Studio remains the primary space. No dialogue subtitles. End on her reflection in the window. Preserve hand-drawn aesthetic with intentional glitch only during the fight. No logos or camera-facing stares.

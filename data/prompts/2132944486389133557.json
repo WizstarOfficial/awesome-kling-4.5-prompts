@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132944486389133557",
+  "title": "A Corridor of Changing Styles",
+  "style": "2.5D / Hybrid",
+  "styleSlug": "2-5d-hybrid",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "a-corridor-of-changing-styles-kling-4-5-prompt",
+  "tags": [
+    "2-5d-hybrid",
+    "audio-cues",
+    "sakuga",
+    "camera-choreography",
+    "sports",
+    "comedy-cute"
+  ],
+  "prompt": "Hyper-kinetic Spider-Verse drum-montage style animation in 2.39:1 widescreen starting from @图片 1, driven by raw energetic handheld camera work following the slim East Asian teenage boy with messy black hair striding left along an infinite bustling school hallway. Aggressive live handheld camera shake, heavy footsteps bounce, whip-tilts, sudden Dutch-angle rolls, and punchy snap-zooms on every comedic beat. Extreme rapid-fire stroboscopic multiverse style cycling—flashing through three distinct animation styles, lighting moods, color palettes, and outfits on every single stride in rapid multi-frame bursts without ever breaking his forward momentum.\n\nLaunching from @图片 1's pastel peach watercolor prep blazer, the frame immediately strobes mid-step through sunny halftone Ben-Day comic pop-art (red varsity jacket) -> gritty Xerox punk-zine collage (denim vest) -> glowing golden gouache (yellow tracksuit) as the handheld camera snap-zooms in with a sharp impact jolt on a crisp dap handshake and shoulder bump with his grinning best friend.\n\nCamera whips back with heavy handheld jitter, strobing rapidly across electric cyan ink cross-hatching (plaid flannel) -> stark black-and-white manga screentone (dark gakuran coat) -> toxic neon-green marker sketch (striped long-sleeve) as he casually hooks a foot out to trip a distracted teacher, sending test papers exploding across the shaking lens.\n\nPunchy snap-zoom onto a bulky bully's back as styles flicker fast through fiery crimson-violet charcoal -> retro 1960s four-color newsprint -> vibrant halftone orange while the boy in a leather biker jacket slaps a bold yellow \"KICK ME\" sticky note onto the bully's back and a passing student immediately boots the bully forward with a jarring camera thump.\n\nDutch-angle tilt as the world rapidly flashes through dripping rose-magenta wet watercolor (cream knit cardigan) -> glowing lavender shojo pastel (pink hoodie) -> warm oil-pastel impressionism (collared sweater) while a cute schoolgirl grabs his collar and kisses his cheek; quick handheld zoom onto his wide shy eyes and glowing red blush.\n\nViolent handheld camera shake and speed-ramped whip-tracking as styles strobe relentlessly multiple times per second—cobalt-and-orange street graffiti -> inverted neon silhouette flash -> polychromatic RGB glitch shards -> rough 2D pencil sakuga -> saturated cel-shaded anime—rapidly cycling his outfits from oversized black hoodie to vintage #23 jersey to skater streetwear as the padded football team stampedes past, he snags a flying football one-handed, tosses a no-look pass, kickflips onto a rolling skateboard over a mop bucket, snatches a brown lunch bag from his beaming sweater-vest stepdad giving double thumbs-up in a doorway, and keeps cruising down the endlessly flickering corridor.\n\nHigh-tempo rhythmic snare-and-cymbal drum-roll foley driving every rapid frame-flash, layered with lively hallway chatter, sneaker screeches, fluttering paper, slapstick kick thud, kiss pop, roaring football stampede, and skateboard clatter.",
+  "summaries": {
+    "en": "Hyper-kinetic Spider-Verse drum-montage style animation in 2.39:1 widescreen starting from @图片 1, driven by raw energetic handheld camera work following…",
+    "zh": "14s 2.5D 与混合画风 Kling 4.5 脚本。",
+    "ja": "14s・2.5D・ハイブリッド表現 の Kling 4.5 プロンプト。",
+    "ko": "14s · 2.5D · 하이브리드 스타일 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 14,
+    "aspectRatio": "16:9",
+    "resolution": "1268x720",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2132944486389133557",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2132944637082169435",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T21:02:48Z",
+  "metrics": {
+    "likes": 2,
+    "views": 370,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 14,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132944486389133557.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132944486389133557.webp",
+    "videoBytes": 3764417,
+    "coverBytes": 90772,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3047
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2132944486389133557"
+  }
+}

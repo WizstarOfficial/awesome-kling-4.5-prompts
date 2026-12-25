@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134182809262829827",
+  "title": "Radio Studio Glitch",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "radio-studio-glitch-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography"
+  ],
+  "prompt": "30-second hand-drawn 2D anime sequence set in a rainy neon megacity at night. A tired late-night radio host trapped in her high-rise studio must fight a swarm of living static entities that are trying to erase the city through radio waves. The sequence shifts from grounded tension, into chaotic glitch sakuga, then into soft analog-film beauty. Tone: lonely, electric, and strangely intimate.\n\n**LOCATION** \nTop-floor radio studio with large floor-to-ceiling windows overlooking a dense neon city. Heavy rain on the glass. Cluttered radio desk with warm lamp, glowing equipment, and mixing board. Wet elevated trains and neon billboards visible outside.\n\n**FIRST FRAME** \nMatch the attached image exactly. Medium-wide shot from inside the studio. The Radio Host sits at the desk with one hand on the controls, looking toward the rain-streaked window. Multiple static figures are already on the glass. Warm lamp light contrasts with neon city glow. Stillness.\n\n**SHOTS** \n0:00–0:05 \nShe speaks softly into the mic. A low hum fills the room. More static figures press against the glass. One begins stretching an arm through the window like liquid interference. She slowly rises from her chair.\n\n0:05–0:10 \nShe slams a button on the mixing board. A visible pulse of radio waves blasts outward. The static figures on the glass are thrown back and fracture into pixels. Camera crash-zooms on her face as the equipment lights flare. Hard cel shading with strong screen rim light.\n\n0:10–0:17 \nFull sakuga chaos. The static swarm floods into the studio. They swarm around her with aggressive jittering motion. She redirects them by spinning dials and slamming faders — each adjustment sends a new wave that tears holes through the swarm. Extreme motion blur, pure glitch impact frames, and rapid camera shakes. Some figures briefly form distorted shapes before shattering.\n\n0:17–0:23 \nStyle shift into soft analog film look. Heavy grain, light leaks, and softer focus. She stops fighting and gently places her hand on the glass. The static figures slow and begin moving in rhythm with the faint music. Their edges soften. Rain becomes clearer. Color palette warms.\n\n0:23–0:30 \nSlow push-in. The swarm gradually dissolves into floating particles of light that drift with the rain. She sits back down, puts the headphones on, and leans toward the mic with a small, tired smile. Final shot holds on her reflection in the wet window as the city lights stabilize. One small static figure remains on the glass, no longer moving.\n\n**PHYSICS & MOTION** \nStatic entities move with digital jitter and can phase through objects until hit by radio waves. Radio pulses create clean, expanding rings with visible force. After 0:17, motion becomes slower and more organic. Rain has weight on the windows.\n\n**STYLE** \nModern 2D anime. Clean linework in the studio contrasted with aggressive glitch and distortion during the fight. Deliberate shift into soft, grainy analog film aesthetic in the final third. Color palette: deep blues, magenta neons, warm amber lamp light, and pure black-and-white static.\n\n**LIGHTING** \nPrimary sources are the neon city outside, warm desk lamp, and cold equipment glow. During the fight, screen light becomes harsh and flickering. Final section uses softer, diffused light.\n\n**AUDIO** \nLow radio hum and distant city rain at the start. Sharp electronic distortion and impact sounds during the swarm attack. Quiet lo-fi instrumental fades in during the style shift. Final seconds are mostly rain and the faint sound of her breathing into the mic.\n\n**POSITIVE CONSTRAINTS** \nExactly one human character. Static swarm remains faceless and non-human. Studio remains the primary space. No dialogue subtitles. End on her reflection in the window. Preserve hand-drawn aesthetic with intentional glitch only during the fight. No logos or camera-facing stares.",
+  "summaries": {
+    "en": "30-second hand-drawn 2D anime sequence set in a rainy neon megacity at night. A tired late-night radio host trapped in her high-rise studio must fight a…",
+    "zh": "30s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 5 段分镜。",
+    "ja": "30s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "30s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 30,
+    "aspectRatio": "16:9",
+    "resolution": "1358x770",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@MrDasCreates",
+    "url": "https://x.com/MrDasCreates"
+  },
+  "sourceUrl": "https://x.com/MrDasCreates/status/2134182809262829827",
+  "promptSourceUrl": "https://x.com/MrDasCreates/status/2134183269675807145",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-19T07:03:27Z",
+  "metrics": {
+    "likes": 9,
+    "views": 367,
+    "retweets": 0,
+    "comments": 4,
+    "engagementScore": 49,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134182809262829827.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134182809262829827.webp",
+    "videoBytes": 4705217,
+    "coverBytes": 186518,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 5,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3863
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/MrDasCreates/status/2134182809262829827"
+  }
+}

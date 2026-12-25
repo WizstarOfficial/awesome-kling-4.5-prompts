@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2135962294442172746",
+  "title": "Somewhere With You",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "somewhere-with-you-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues"
+  ],
+  "prompt": "Create an extraordinary 45-second cinematic 2D anime romantic short film titled “Somewhere With You.”\n\nVisual Style: Premium hand-drawn theatrical anime, breathtaking landscapes, warm romantic lighting, expressive character animation, realistic environmental physics, and smooth cinematic camera movements.\n\nCharacters:\n\n* Boyfriend (25): Dark brown hair, amber eyes, olive-green jacket, white T-shirt, black jeans, brown boots, and dark-green helmet.\n\n* Girlfriend (23): Long chestnut-brown hair, hazel-green eyes, cream jacket, lavender scarf, light blue jeans, white sneakers, and ivory helmet.\n\n* Motorcycle: Vintage-inspired design with a cream fuel tank, dark green accents, silver mechanical components, brown leather seat, and leather travel bag.\n\nStory & Timeline:\n\n0–7s — The Adventure Begins: The boyfriend surprises his girlfriend outside her window with a motorcycle trip. They wear their helmets, embrace, and ride into the countryside.\n\n7–15s — Mountain Journey: They travel through spectacular mountain roads, green valleys, and snowy peaks. Cinematic aerial tracking shots capture their happiness and freedom.\n\n15–23s — Flower Fields: They park and explore colorful wildflower fields. She playfully places a yellow flower behind his ear. They laugh and walk hand in hand.\n\n23–31s — Waterfall Adventure: They discover a magnificent waterfall, playfully splash water at each other, and laugh amid sparkling mist and rainbow reflections.\n\n31–38s — Coastal Ride: They ride along dramatic coastal cliffs overlooking a turquoise ocean illuminated by golden sunset reflections.\n\n38–45s — Somewhere With You: They sit together on a peaceful beach, holding hands as she rests her head on his shoulder. The camera slowly pulls back, revealing their motorcycle, endless ocean, and breathtaking sunset.\n\nMusic & Sound: Original acoustic guitar, uplifting cinematic strings, emotional piano, realistic motorcycle sounds, flowing waterfalls, gentle wind, birds, and ocean waves. No dialogue.\n\nQuality Requirements: Maintain exact character appearances, outfits, and motorcycle design throughout. Both characters must wear helmets while riding. Ensure realistic movement, natural hair and scarf physics, seamless transitions, expressive emotions, and exceptional visual consistency. No morphing, flickering, distorted anatomy, logos, subtitles, or generated text.\n\nEnd with the feeling that the destination doesn't matter when you're traveling with someone you love.",
+  "summaries": {
+    "en": "Create an extraordinary 45-second cinematic 2D anime romantic short film titled “Somewhere With You.”",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 6 段分镜。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1108x630",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@saniaspeaks_",
+    "url": "https://x.com/saniaspeaks_"
+  },
+  "sourceUrl": "https://x.com/saniaspeaks_/status/2135962294442172746",
+  "promptSourceUrl": "https://x.com/saniaspeaks_/status/2135962294442172746",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-24T04:54:29Z",
+  "metrics": {
+    "likes": 2,
+    "views": 66,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 11,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135962294442172746.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135962294442172746.webp",
+    "videoBytes": 4683391,
+    "coverBytes": 152064,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 6,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 2468
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/saniaspeaks_/status/2135962294442172746"
+  }
+}

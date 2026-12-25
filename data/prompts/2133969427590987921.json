@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133969427590987921",
+  "title": "The Painter and the Blue Bird",
+  "style": "Painterly / Illustrated",
+  "styleSlug": "painterly-illustrated",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-painter-and-the-blue-bird-kling-4-5-prompt",
+  "tags": [
+    "painterly-illustrated",
+    "multi-shot",
+    "audio-cues"
+  ],
+  "prompt": "Continue seamlessly from the supplied image.\nAn intimate, mysterious moment between an ancient\ncreator and her newly born creation.\n0–3 seconds:\nThe tiny turquoise bird gently flutters its wings.\nInstead of flying towards the open window, it turns\naround and approaches the owl woman.\nShe slowly lowers the triangular magnifying glass.\nThe concentrated moonbeam gradually disappears.\n3–5 seconds:\nThe bird gently lands on the wooden table,\nvery close to her painting hand.\nIt takes two tiny curious steps towards her fingers\nand tilts its head to one side.\nThe owl woman becomes completely still.\n5–8 seconds:\nThe camera slowly moves closer to her face.\nFor the first time, her golden eyelids gradually\nopen, revealing beautiful, warm, honey-amber\nhuman-like eyes with delicate dark pupils.\nHer eyes are deeply expressive, intelligent,\nancient and vulnerable.\nShe looks down towards the little bird.\nHer facial expression reveals quiet astonishment,\nas though she is experiencing an unfamiliar emotion.\n8–10 seconds:\nThe bird mimics her head movement and looks\ndirectly into her eyes.\nShe slightly tilts her head in response.\nA moment of mutual recognition.\nNeither character looks at the camera.\nCINEMATOGRAPHY:\nA slow, intimate cinematic dolly-in.\nGradually transition from a medium composition\ntowards an emotional two-character close-up.\nPreserve both characters within the composition.\nART DIRECTION:\nMaintain the exact hand-painted surrealist aesthetic,\noriginal character identity, facial proportions,\ngolden feather textures and delicate human features.\nThe owl woman's face remains anatomically identical\nthroughout the opening of her eyes.\nSubtle, restrained emotional acting.\nNatural independent character movements.\nNo exaggerated expressions.\nNo smiling.\nNo facial transformation.\nNo additional characters.\nNo sudden cuts.\nNo magical explosions.\nSOUND DESIGN:\nGentle fluttering of tiny wings.\nTwo delicate footsteps on the wooden table.\nSoft breathing.\nThe background violin melody gradually fades.\nA moment of complete silence.\nThe bird releases one soft, questioning chirp.\nA single delicate piano note answers it.\nNo dialogue. No narration.",
+  "summaries": {
+    "en": "Continue seamlessly from the supplied image.",
+    "zh": "10s 水彩与绘本动画 Kling 4.5 脚本 · 4 段分镜。",
+    "ja": "10s・絵画調・絵本スタイル の Kling 4.5 プロンプト。",
+    "ko": "10s · 수채화 · 일러스트 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 10,
+    "aspectRatio": "16:9",
+    "resolution": "1888x1072",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2133969427590987921",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2133969542913437798",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-18T16:55:33Z",
+  "metrics": {
+    "likes": 0,
+    "views": 66,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 1,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133969427590987921.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133969427590987921.webp",
+    "videoBytes": 4613071,
+    "coverBytes": 188446,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 4,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 2156
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2133969427590987921"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2135194109706994092",
+  "title": "Moonlight at Lanruo Temple",
+  "style": "2.5D / Hybrid",
+  "styleSlug": "2-5d-hybrid",
+  "lang": "zh",
+  "model": "Kling 4.5",
+  "seoSlug": "moonlight-at-lanruo-temple-kling-4-5-prompt",
+  "tags": [
+    "2-5d-hybrid",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues",
+    "camera-choreography",
+    "dialogue",
+    "fantasy-magic"
+  ],
+  "prompt": "【全局画风与音频基调】\n45秒，16:9横屏，顶级新中式国漫 2D/3D 混合动画电影质感，衣袂飘逸，光影唯美空灵，清冷青蓝月色与柔和暖黄灯影交织。全程伴随婉转幽怨的古琴独奏，夜风与竹叶沙沙声真实细腻。\n\n【0-14秒：循声入画】\n镜头跟随书生宁采臣的背影穿过荒凉的兰若寺回廊，穿过垂落的枯藤，画面逐渐向前推进，远处的竹林凉亭在薄雾中显现。一袭素白轻纱长裙的绝美女子（聂小倩）正背对镜头坐于亭中，纤指拨动一架古琴。音效：古琴琴音由远及近，清脆空灵，伴随夜风吹过竹林的沙沙声。\n\n【14-30秒：回眸与初遇对白】\n镜头切为凉亭内侧近景。琴音骤停，聂小倩缓缓转过身来，乌发如瀑，眉眼间带着一丝清冷与哀愁，在月光下泛着微弱的灵光。她轻启朱唇，用温柔空灵的嗓音开口（中文对白）：“夜深露重，荒寺多魅，公子为何独行至此？”宁采臣站在亭外台阶下，微愣片刻，随即拱手作揖，眼神清澈真诚地回答（中文对白）：“小生赶考借宿，闻琴声清雅，特来一见，唐突姑娘了。”\n\n【30-45秒：风起魅影（伏笔收尾）】\n镜头缓缓拉远并环绕两人。一阵阴风突然吹过，亭中白色纱幔剧烈飞舞，几片枯叶卷入空中，树影化作张牙舞爪的鬼魅轮廓在月光下晃动。聂小倩神色微变，抬袖轻挥挡住扑面而来的落叶，发丝随风飘散，目光深邃地望向书生。音效：古琴弦音骤然紧绷，阴风呼啸声渐起，画面在纱幔遮挡中渐暗。",
+  "summaries": {
+    "en": "45s 2.5D / Hybrid Kling 4.5 prompt · 3 timed cuts.",
+    "zh": "45秒，16:9横屏，顶级新中式国漫 2D/3D 混合动画电影质感，衣袂飘逸，光影唯美空灵，清冷青蓝月色与柔和暖黄灯影交织。全程伴随婉转幽怨的古琴独奏，夜风与竹叶沙沙声真实细腻。",
+    "ja": "45s・2.5D・ハイブリッド表現 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2.5D · 하이브리드 스타일 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "848x480",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@Jackie1101081",
+    "url": "https://x.com/Jackie1101081"
+  },
+  "sourceUrl": "https://x.com/Jackie1101081/status/2135194109706994092",
+  "promptSourceUrl": "https://x.com/Jackie1101081/status/2135194109706994092",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-22T02:02:00Z",
+  "metrics": {
+    "likes": 32,
+    "views": 2207,
+    "retweets": 3,
+    "comments": 19,
+    "engagementScore": 212,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135194109706994092.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135194109706994092.webp",
+    "videoBytes": 3011615,
+    "coverBytes": 60522,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 3,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 574
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Jackie1101081/status/2135194109706994092"
+  }
+}

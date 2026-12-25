@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133934955957027278",
+  "title": "A Battle over a Rice Seed",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "zh",
+  "model": "Kling 4.5",
+  "seoSlug": "a-battle-over-a-rice-seed-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "dialogue"
+  ],
+  "prompt": "袁隆平大战达尔文。\n一只地雀叼走了袁隆平手中的一粒稻种，落在达尔文肩上，一场惊天动地的战斗由此展开。\n袁隆平拥有操控水稻无限生长的能力，达尔文拥有瞬间进化的能力，能够根据对手的攻击不断进化出新的动物特征。\n双方见招拆招，战斗规模不断升级，充满想象力的能力运用。\n日式二维手绘热血动画，原画感，细腻灵动的手绘线条，简洁平涂，少量阴影。顶级作画回，高速流畅的战斗运镜，极具张力的动态透视与打击感。\n快节奏电子音乐卡点，无对白、无旁白、无字幕。",
+  "summaries": {
+    "en": "45s 2D Anime / Cel Animation Kling 4.5 prompt.",
+    "zh": "袁隆平大战达尔文。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "848x480",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@lzzczcc",
+    "url": "https://x.com/lzzczcc"
+  },
+  "sourceUrl": "https://x.com/lzzczcc/status/2133934955957027278",
+  "promptSourceUrl": "https://x.com/lzzczcc/status/2133934955957027278",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-18T14:38:34Z",
+  "metrics": {
+    "likes": 0,
+    "views": 149,
+    "retweets": 0,
+    "comments": 0,
+    "engagementScore": 1,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133934955957027278.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133934955957027278.webp",
+    "videoBytes": 4686140,
+    "coverBytes": 84456,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 219
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/lzzczcc/status/2133934955957027278"
+  }
+}

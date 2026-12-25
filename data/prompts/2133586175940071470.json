@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133586175940071470",
+  "title": "Skyline Zero: Neon Shrine",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "skyline-zero-neon-shrine-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "no-music-sfx-only",
+    "sports"
+  ],
+  "prompt": "[ENGINE DIRECTIVE]\nGenerate a continuous, unbroken 45-second high-octane 2D anime rooftop duel in 16:9 widescreen format bridging seamlessly from the provided Start Frame (00:00 — intact vermilion torii gate, midnight thunderstorm, indigo/cyan neon lighting, Ren on the left, Kuroda on the right) to the provided End Frame (00:45 — split smoking vermilion torii gate, golden dawn sunrise through parted clouds, Kuroda kneeling defeated on the left, Ren standing low with drawn cyan katana on the right-center). Action moves in crisp 2-to-3 second kinetic beats featuring Iaido quick-draw swordsmanship, rooftop parkour wall-runs, explosive tonfa boxing, and lightning-charged aerial clashes.\n\n[AUDIO & SOUND DESIGN DIRECTIVE — STRICTLY NO MUSIC]\n\n- SOUND DESIGN: Crackling thunder, heavy pouring rain on slate tiles, crisp katana hilt pop and metallic unsheathe ring, electric cyan-vs-crimson spark bursts, ripping paper lantern, rapid whistling tonfa swings, hydroplaning slide across wet stone, shattering roof slates, rushing vertical sprint up wet wood, deep sub-bass slow-motion drop, colossal splitting timber crash, crackling embers, and quiet morning breeze as rain slows to mist.\n\n[45-SECOND SEQUENTIAL TIMELINE BREAKDOWN]\n\n00:00 - 00:03 | INSTANT HOOK — THUNDER & DRAW\n- VISUAL: Starting from the Start Frame, jagged lightning flashes overhead across the midnight storm sky; Ren’s thumb pops his katana hilt in a blinding cyan glint as falling raindrops hang suspended for a split second before Kuroda explodes forward.\n- SOUND: Deafening thunderclap, crisp metallic hilt POP, sudden silence before Kuroda’s explosive dash splash.\n\n00:03 - 00:06 | FIRST CLASH & LANTERN SHATTER\n- VISUAL: Kuroda blitzes across the wet slate tiles swinging both crackling crimson-gold tonfa; Ren draws in a fluid Iaido upward slash—clashing blade-on-tonfa in a white-hot monochrome impact frame that slices a nearby glowing paper lantern cleanly in half.\n- SOUND: Razor-sharp katana unsheathe RING, thunderous electric blade-on-tonfa CLASH, crisp tearing paper lantern.\n\n00:06 - 00:09 | RAPID TONFA FLURRY\n- VISUAL: Tight lateral tracking shot with kinetic smear lines; Kuroda unleashes a blistering four-hit tonfa boxing combo; Ren weaves backward with sharp head-slips and cyan blade parries, kicking up bright fans of rain-spray.\n- SOUND: Rapid-fire crackling electric impacts, sharp rushing wind of missed swings, splashing boots on wet slate.\n\n00:09 - 00:12 | SCARF-WHIP & TILE SLIDE\n- VISUAL: Ren ducks beneath a horizontal head-strike into a hydroplaning knee-slide across the wet slate roof, whipping his glowing cyan kinetic scarf straight into Kuroda’s face before slashing upward across Kuroda’s left shoulder armor in a shower of sparks.\n- SOUND: Gritty hydroplaning water-slide, crisp fabric whip-SNAP, sharp metallic scrape across lacquered armor.\n\n00:12 - 00:15 | PILLAR KICK & TORII ASCENT\n- VISUAL: Shaking off the slash, Kuroda slams a crimson shockwave punch directly into the roof tiles—launching shattered slates skyward; Ren kicks off a tumbling slate mid-air and sprints vertically straight up the left vermilion pillar of the torii gate.\n- SOUND: Bone-jarring stone-cracking SLAM, rattling tumbling slates, rapid thudding footsteps racing up wet wood.\n\n00:15 - 00:18 | AERIAL TONFA PURSUIT\n- VISUAL: Kuroda leaps skyward in a crackling crimson lightning streak, colliding with Ren mid-air directly beneath the massive torii crossbar—blinding sparks and bold black-and-white kinetic smear lines exploding against the dark indigo storm sky.\n- SOUND: Roaring lightning surge, high-impact mid-air metallic CLASH, whistling gale wind.\n\n00:18 - 00:21 | TOP-BEAM SPRINT DUEL\n- VISUAL: Both warriors land atop the narrow horizontal upper beam of the torii gate, trading lightning-fast back-and-forth katana slashes, tonfa blocks, and sharp elbow strikes at dizzying speed while rain whips sideways around them.\n- SOUND: Rapid high-pitched steel-on-steel clangs, fierce exertion grunts, whipping monsoon rain.\n\n00:21 - 00:24 | BULLET-TIME DISARM ATTEMPT\n- VISUAL: Brief 20% slow-motion close-up; Kuroda locks Ren’s glowing cyan katana between his crossed crimson-gold tonfa batons; intense amber vs. crimson eyes glare millimeters apart over spitting electric sparks.\n- SOUND: Deep cinematic sub-bass DROP, humming crackling electricity between locked blades.\n\n00:24 - 00:27 | EXPLOSIVE SEPARATION & SKY DIVE\n- VISUAL: Real-time snaps back; breaking the lock with a point-blank cyan shockwave palm, Ren blasts Kuroda downward onto the rooftop below, then flips inverted off the upper beam—diving headfirst with his katana blazing bright cyan.\n- SOUND: Punchy sub-bass shockwave BOOM, crashing armored landing on wet roof tiles, diving aerodynamic wind-roar.\n\n00:27 - 00:30 | THE TORII SPLITTING IMPACT\n- VISUAL: Ren strikes diagonally down across Kuroda’s crossed tonfa guard—the sheer residual cyan blade-wave tears backward through the massive vermilion torii gate behind them, splitting the giant wooden lintel cleanly in two with a sharp black-and-white monochrome impact frame.\n- SOUND: Colossal blade-wave WHOOSH, deafening crack of giant splitting timber, explosive spark burst.\n\n00:30 - 00:34 | SMOKING COLLAPSE\n- VISUAL: Full-speed roar resumes; the severed half of the vermilion torii gate tumbles downward in glowing embers and rising steam while Kuroda skids violently backward across the cracking wet slate tiles.\n- SOUND: Heavy booming collapse of giant wooden beam, sizzling steam and crackling embers, scraping armored skid on stone.\n\n00:34 - 00:38 | FINAL DESPERATE LUNGE\n- VISUAL: Refusing to fall, Kuroda roars and launches one last straight-line crimson lightning punch; Ren sidesteps cleanly with zero wasted motion, tapping the flat of his cyan katana across Kuroda’s wrist and sweeping his lead ankle.\n- SOUND: Guttural battle roar, rushing electric punch missing by inches, crisp wrist-tap and wet ankle-sweep.\n\n00:38 - 00:42 | CLOUD-BREAK & GOLDEN DAWN SHIFT\n- VISUAL: Kuroda drops heavily to one knee in the left foreground as his twin tonfa crack and clatter onto the roof tiles; overhead, the heavy indigo storm clouds part violently, letting blazing golden-amber sunrise beams flood the wet rooftop shrine as rain slows to sunlit mist.\n- SOUND: Heavy knee impact on wet stone, brittle metallic clatter of cracked tonfa, howling wind dropping into peaceful morning breeze.\n\n00:42 - 00:45 | SEAMLESS END-FRAME LOCK\n- VISUAL: Slow cinematic push-out settling cleanly into the exact composition of the End Frame: the split, smoking vermilion torii gate behind them, golden sunrise mist swirling around Ren’s glowing cyan katana and whipping scarf on the right-center, and Kuroda kneeling defeated on the cracked slate tiles in the left foreground.\n- SOUND: Gentle sunlit mist breeze, soft crackling embers, steady quiet breathing as the final frame locks cleanly at 00:45.",
+  "summaries": {
+    "en": "Generate a continuous, unbroken 45-second high-octane 2D anime rooftop duel in 16:9 widescreen format bridging seamlessly from the provided Start Frame…",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 14 段分镜。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1086x612",
+    "fps": 30,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@yourPlugAI",
+    "url": "https://x.com/yourPlugAI"
+  },
+  "sourceUrl": "https://x.com/yourPlugAI/status/2133586175940071470",
+  "promptSourceUrl": "https://x.com/yourPlugAI/status/2133586175940071470",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-17T15:32:39Z",
+  "metrics": {
+    "likes": 56,
+    "views": 1707,
+    "retweets": 5,
+    "comments": 50,
+    "engagementScore": 347,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133586175940071470.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133586175940071470.webp",
+    "videoBytes": 4820861,
+    "coverBytes": 185684,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 14,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 6904
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/yourPlugAI/status/2133586175940071470"
+  }
+}

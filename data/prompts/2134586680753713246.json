@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134586680753713246",
+  "title": "Green Lightning and Orange Fire",
+  "style": "Painterly / Illustrated",
+  "styleSlug": "painterly-illustrated",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "green-lightning-and-orange-fire-kling-4-5-prompt",
+  "tags": [
+    "painterly-illustrated",
+    "long-form-45s",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "no-music-sfx-only"
+  ],
+  "prompt": "45-second anime fight, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, glassy eyes, detailed hair, painted backgrounds, volumetric light, film grain. Muted teal-grey winter with vivid green lightning and orange fire.\n\n[CHARACTERS — identical throughout, match first frame]\n\nFEMALE - Japanese woman, early 20s, short green hair with black streaks, glowing green eyes, jagged lightning scar from left brow to cheek. Cold stare, chin lowered. Asymmetrical black high-collar battle coat with split tails and torn ash-grey lining, bare arm wrapped in dark cord, silver ear cuffs and neck ring, wide sash, loose trousers, strapped boots.\n\nMALE - Mid 20s, long white hair tied back with loose strands, sharp amber eyes, calm expression. Rust-red wrap coat off one shoulder, black high-neck top, ember-charred hem, blackened right forearm gauntlet, layered belts, wide dark trousers, wrapped boots.\n\n[LOCATION]\n\nWorn neighbourhood bar: tiled walls, wooden counter, stools, bottle shelves, large window overlooking a snowy street, pale afternoon light.\n\n[TIMELINE]\n\n[0:00-0:03] Waist-height wide shot: fighters stand at opposite ends of the bar. Ceiling lamp sways. Snow falls outside.\n\n[0:03-0:06] Extreme close-up of amber eyes. Embers rise from his gauntlet as he closes his fist.\n\n[0:06-0:09] Close-up of her face. Her scar ignites with green lightning. She raises her chin with a sinister smile.\n\n[0:09-0:12] Low lateral tracking: she launches forward, green electricity ripping through floorboards. Stools scatter behind her.\n\n[0:12-0:15] He intercepts her punch with his flaming gauntlet. Black-and-white ink impact frame. Shockwave shatters bottles.\n\n[0:15-0:18] Side view: she twists around his arm, delivers a spinning kick and lands against the counter. He slides backward, boots carving into the floor.\n\n[0:18-0:21] He sweeps his right arm horizontally. A crescent of orange fire races across the bar. She vaults over it in a twisting aerial movement.\n\n[0:21-0:24] Overhead: she descends with a lightning-charged heel strike. He blocks at the last instant. Green electrical branches spread across the floor.\n\n[0:24-0:27] Rapid close-range combat. Three choreographed exchanges of punches, blocks and evasions. Sharp speed lines, aggressive smears and hand-drawn impact frames.\n\n[0:27-0:30] Low angle: he drives his gauntlet into the floor. A towering spiral of orange fire erupts, tearing apart the counter.\n\n[0:30-0:33] She races along the tiled wall, surrounded by jagged green lightning, then launches through the fiery spiral, fist extended.\n\n[0:33-0:36] Extreme slow motion: charged fists collide. Green lightning and orange fire compress into a brilliant sphere. Glass fragments and snowflakes hang in midair.\n\n[0:36-0:37] High-contrast black-and-white impact frames, then violent whiteout.\n\n[0:37-0:40] Exterior wide: the window bursts outward as a green-and-orange shockwave scatters snow across the street.\n\n[0:40-0:43] Interior close-up: she rises from a crouch, breathing heavily. Green sparks crawl across her arm. He stands behind the ruined counter, gauntlet smoking.\n\n[0:43-0:45] Locked wide: both stand amid wreckage. Snow drifts through the shattered window. Their eyes illuminate simultaneously. Cut to black.\n\n[CAMERA]\n\nAtmospheric opening and ending; low tracking, lateral movement, overhead shots, dynamic fight angles. Hard cuts, speed lines, controlled smears and sakuga impact frames\n\n[SOUND]\n\nNo music or dialogue. Winter wind, creaking floorboards, electric crackles, roaring flames, physical impacts, shattering glass and thunderous explosion at 0:36. Near-silent ending.\n\n[RULES]\n\nConsistent faces, hairstyles, proportions, outfits and bar layout. Environmental damage accumulates without resetting. Clear choreography, believable momentum, accurate contact and natural reactions. Pure hand-drawn 2D anime. No 3D, morphing, excessive camera shake, text, logos or watermarks",
+  "summaries": {
+    "en": "45-second anime fight, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, glassy eyes, detailed hair, painted backgrounds, volumetric light…",
+    "zh": "45s 水彩与绘本动画 Kling 4.5 脚本 · 16 段分镜。",
+    "ja": "45s・絵画調・絵本スタイル の Kling 4.5 プロンプト。",
+    "ko": "45s · 수채화 · 일러스트 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1114x626",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@itxabdullaa",
+    "url": "https://x.com/itxabdullaa"
+  },
+  "sourceUrl": "https://x.com/itxabdullaa/status/2134586680753713246",
+  "promptSourceUrl": "https://x.com/itxabdullaa/status/2134586680753713246",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-20T09:48:18Z",
+  "metrics": {
+    "likes": 32,
+    "views": 1077,
+    "retweets": 0,
+    "comments": 25,
+    "engagementScore": 171,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134586680753713246.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134586680753713246.webp",
+    "videoBytes": 4661749,
+    "coverBytes": 191734,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 16,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3919
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/itxabdullaa/status/2134586680753713246"
+  }
+}

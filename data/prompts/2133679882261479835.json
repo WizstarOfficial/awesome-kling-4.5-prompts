@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133679882261479835",
+  "title": "A Christmas Greeting in Motion",
+  "style": "Cartoon / Flat Animation",
+  "styleSlug": "cartoon-flat",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "a-christmas-greeting-in-motion-kling-4-5-prompt",
+  "tags": [
+    "cartoon-flat",
+    "i2v-start-frame",
+    "audio-cues",
+    "dialogue",
+    "no-music-sfx-only",
+    "comedy-cute"
+  ],
+  "prompt": "Animate the supplied image from its very first frame. A playful Christmas greeting performed straight to ONE viewer, in wildly exaggerated hand-drawn 2D cartoon motion. Keep the same pink-haired girl, her berry eyes, burgundy bow, cable knit and the soft cel-painted linework.\n\nThe whole gag plays in a single stationary eye-level view. Her waist stays planted in one spot below frame. Her upper body is a coiled spring. She bends deeply at the waist, hurling her shoulders, chest and face right up to the lens, then recoiling way back. The tree on screen left and the snowy window on screen right stay the SAME size. Only she changes scale. Absolutely no camera zoom or edits.\n\nExplosive hand-drawn timing. Compress down tight, traverse most of the distance in a sudden 0.15-second burst, hit an outrageous crisp pose, overshoot and bounce once. At peak speed only, draw a fleeting one- or two-frame directional smear: the pink curl tips, the sweater outline and the moving sleeve pull into long tapered streaks against the direction of travel. Snap back to clean contours immediately on arrival. Her head stops first, curls whip past it, bow flutters last. No lingering blur. Change her whole silhouette WITHIN each spoken phrase.\n\n0–3.5 seconds. A single close bell ding from below frame. She rocks back, folds low, then on 「ねえ！」 shoots up and FORWARD at the viewer. For an instant her face fills the frame, crown and chin beyond the edges, both sparkling eyes nearly twice as far apart on screen as at the start. She eases back just enough for her left hand to cup her ear, still very close. She leans diagonally into our space with an impish raised brow on 「今の鈴、」 then springs backward to the opposite tilt on 「聞こえた？」 Her bow and both elbows come back into view. One quick listening beat.\n\n3.5–6.8 seconds. She scrunches both shoulders inward, ducks, then whips up diagonally on 「じゃーん！」 Her right hand sweeps one small golden handbell up from below frame by its handle and thrusts it almost into the lens. Huge foreshortened bell in the left foreground, mischievous grin peeking around it on the right. One wrist flick makes the same bright ding. Laughing, she pulls her arm back, arches proudly on 「わたしでしたー！」 and stills the bell against her sweater. It stays in that hand.\n\n6.8–11.1 seconds. After the ding dies, an entirely different cluster of distant sleigh bells jingles OUTSIDE the window. Show her quiet bell and face together. Her eyes go round, shoulders shoot up to her ears. 「えっ？」 Her eyes dart from her bell to the window, head and shoulders whip toward screen right, curls streak behind. She snaps back in a low sweeping arc and lunges close to us a second time. Both cheeks balloon comically for a beat, then deflate as she confides with wide innocent eyes, 「今の、わたしじゃないよ？」\n\n11.1–15 seconds. Realization! Her eyes sparkle and she rocks way back, exclaiming 「サンタさんだ！」 She folds so far down that for a split second only the top of her hair peeks over the bottom edge. In a pink and cream smear she springs up toward us, sweeping her empty left hand out into a big wave beside her face on screen right. Beaming into the lens, she calls 「メリークリスマス！」 Finish the words, wink, bounce gently back as her curls settle.\n\nOne bright, expressive Japanese anime voice, natural Tokyo Japanese, only the quoted words spoken once in order, precise mouth shapes. Playful question, gleeful reveal, startled hush, joyful greeting. Soft quick swishes punctuate the fastest moves. Keep the two kinds of bells audible. No music, other voices, text or subtitles.",
+  "summaries": {
+    "en": "Animate the supplied image from its very first frame. A playful Christmas greeting performed straight to ONE viewer, in wildly exaggerated hand-drawn 2D…",
+    "zh": "15s 平面卡通动画 Kling 4.5 脚本。",
+    "ja": "15s・カートゥーン・フラット作画 の Kling 4.5 プロンプト。",
+    "ko": "15s · 카툰 · 플랫 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 15,
+    "aspectRatio": "16:9",
+    "resolution": "1888x1072",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@AibeginnerR8",
+    "url": "https://x.com/AibeginnerR8"
+  },
+  "sourceUrl": "https://x.com/AibeginnerR8/status/2133679882261479835",
+  "promptSourceUrl": "https://x.com/AibeginnerR8/status/2133679883859444015",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-17T21:45:00Z",
+  "metrics": {
+    "likes": 8,
+    "views": 438,
+    "retweets": 1,
+    "comments": 1,
+    "engagementScore": 54,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835.webp",
+    "videoBytes": 4655544,
+    "coverBytes": 192830,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835-2.webp",
+        "durationSec": 15,
+        "resolution": "1888x1072",
+        "videoBytes": 4678608
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 1,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3556
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/AibeginnerR8/status/2133679882261479835"
+  }
+}

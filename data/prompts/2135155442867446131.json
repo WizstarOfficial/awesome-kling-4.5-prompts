@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2135155442867446131",
+  "title": "Watercolor Hand Dance",
+  "style": "Painterly / Illustrated",
+  "styleSlug": "painterly-illustrated",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "watercolor-hand-dance-kling-4-5-prompt",
+  "tags": [
+    "painterly-illustrated",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "camera-choreography"
+  ],
+  "prompt": "Use the reference image and precisely preserve the character design, facial features, outfit, and art style. Stylized 2D Japanese anime painterly animation with delicate dark ink outlines, soft textured watercolor and gouache brushwork, cool diffused lighting, crisp glossy highlights, and exquisite hand-drawn animation.\n\n​An ethereal, cool-toned girl performs an expressive TikTok-style hand dance and upper-body groove dance against a clean, soft pale off-white softly lit minimalist background, staying framed from the waist/chest up throughout. Throughout the clip, her iconic pale periwinkle-blue concentric spiral pupils, black blunt-bang bob with long pale ash-blonde streaks falling down her left side (viewer's right), vintage metallic hairpins, coral-red floral hair accents, floral ear cuff, translucent cream floral puffed-sleeve blouse with wide patterned cuffs, muted blue-grey ruffled collar trim, and sage-green chest strap remain completely consistent.\n\n​0-3s: Close-up shot with a subtle push-in, opening in the reference pose with her hand resting softly against her lips. She locks eyes with the camera, flicks her wrist open cleanly on the first beat, and snaps both hands into crisp L-shaped framing gestures on either side of her face with a slight head tilt and gentle shoulder pop.\n\n​3-6s: Camera pulses slightly inward with the beat as she transitions into clean geometric finger tutting. Her hands slide smoothly past each other across her chest and face, bending at sharp, crisp right angles at the wrists, followed by alternating shoulder pops and rhythmic head tilts while her translucent floral cuffs and long pale hair streaks sway softly.\n\n​6-9s: Camera glides gently closer into an expressive close-up of her eyes and slender fingers. She flows through a smooth continuous finger wave across the front of her face, then briefly covers one eye with splayed fingers before snapping her hand away to reveal her striking concentric spiral eyes, while her other hand hits a crisp snap in front of her chest on the beat.\n\n​9-12s: Smooth transition to a slightly wider centered upper-body shot as the beat lifts. She grooves fluidly with her shoulders and torso, lightly tapping both cheeks and near her floral ear cuff in rhythm, then sweeps both arms across her chest and outward in a clean, airy arc as her billowy sheer floral sleeves float with natural inertia and her hair bounces lightly.\n\n​12-15s: Punchy ending choreography as the camera pushes quickly into a dramatic close-up of her face and hands. Her right hand floats back up near her lips to echo the opening pose while her left hand gestures playfully toward the lens with a light finger tap, finishing with a subtle head tilt, a faint mysterious smile, and a soft wink.\n\n​Fluid snappy choreography, crisp clean finger articulation, expressive eye acting, natural sheer fabric physics, bouncy hair motion, seamless transitions, consistent anatomy and accurate five-finger hand structure. Upbeat dream-pop electronic TikTok dance beat with crisp percussion. No deformed or extra fingers, no dialogue, text, watermarks, CGI, or character duplication.",
+  "summaries": {
+    "en": "Use the reference image and precisely preserve the character design, facial features, outfit, and art style. Stylized 2D Japanese anime painterly animat…",
+    "zh": "15s 水彩与绘本动画 Kling 4.5 脚本 · 5 段分镜。",
+    "ja": "15s・絵画調・絵本スタイル の Kling 4.5 プロンプト。",
+    "ko": "15s · 수채화 · 일러스트 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 15,
+    "aspectRatio": "3:4",
+    "resolution": "560x704",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@N1n3VASthR33H",
+    "url": "https://x.com/N1n3VASthR33H"
+  },
+  "sourceUrl": "https://x.com/N1n3VASthR33H/status/2135155442867446131",
+  "promptSourceUrl": "https://x.com/N1n3VASthR33H/status/2135155884934500586",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-21T23:28:21Z",
+  "metrics": {
+    "likes": 8,
+    "views": 497,
+    "retweets": 0,
+    "comments": 3,
+    "engagementScore": 45,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135155442867446131.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135155442867446131.webp",
+    "videoBytes": 1342027,
+    "coverBytes": 68628,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 5,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3142
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/N1n3VASthR33H/status/2135155442867446131"
+  }
+}

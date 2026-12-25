@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132829918279159961",
+  "title": "The Bronze Giant",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-bronze-giant-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "i2v-start-frame",
+    "combat-action",
+    "sakuga"
+  ],
+  "prompt": "2D hand-drawn Japanese anime feature-film fight sequence. Flat cel shading with clean, confident ink lines of varying weight; painterly gouache backgrounds of a vast grassland with bright lime yellow-green grass and drifting cloud shadows. Cinematic TV-anime action editing: hard cuts every 1-2 seconds during the fighting, but deliberate stillness before the big moments. Smear frames, speed lines, flying grass blades and dirt chunks. All effects are drawn as flat 2D animation: the swordswoman's power is razor-thin golden sword light; the giant's power is glowing molten-orange cracks.\n\n[CHARACTERS - keep exactly the designs from the first frame in every shot]\nSWORDSWOMAN: slender young woman about twenty, very long snow-white hair in a high ponytail, amber-gold eyes, short deep-navy kimono jacket, pale grey sash, white hakama trousers, black arm guards, straw sandals; a very long thin katana in a black scabbard at her hip. She is tiny next to the giant.\nGIANT: an ancient colossal bronze guardian statue six metres tall, green patina and moss on its shoulders, faceless helmet with one narrow glowing orange slit, a huge bronze halberd. It moves slowly and with enormous weight.\n\n[SEQUENCE - 45 seconds]\n0-3s: Absolute stillness. The wind dies, the grass stops moving; only her white ponytail drifts. The storm wall creeps closer on the horizon.\n3-6s: Extreme close-up: her thumb pushes the sword guard and an inch of bright steel slides out of the scabbard. Cut: the orange slit in the giant's helmet flares bright.\n6-10s: The giant sweeps the halberd horizontally; she drops low and the blade passes millimetres above her head in slow motion, slicing off a few strands of white hair; behind her a whole sheet of turf is ripped into the air.\n10-15s: She counterattacks and slashes the giant's leg: only sparks, no damage. The giant backhands her: she is launched across the meadow, tumbles through the grass and skids, carving a long dirt furrow.\n15-19s: She rises on one knee and wipes dirt from her cheek, her face turning cold and serious. The storm clouds roll over the meadow and the whole scene darkens. Glowing molten-orange cracks spread across the giant's bronze body.\n19-25s: The giant slams the halberd into the ground: the earth splits in a long fissure racing toward her. She sprints head-on along the fissure toward the giant, leaps onto the halberd shaft and runs up the giant's arm.\n25-31s: On the giant's shoulder she trades rapid close-range slashes with it, sparks everywhere. The giant grabs her and closes its huge fist around her; golden light bursts out between its fingers and she slices the fingers apart and breaks free.\n31-35s: She falls from high in the air. Everything slows almost to a stop, sound drops away; she closes her eyes, slides the katana back into its scabbard and takes a drawing stance in mid-air.\n35-38s: A flash of pure white. One razor-thin golden line crosses the entire frame.\n38-42s: Extreme wide shot of the dark meadow: the giant stands perfectly still for a beat. Then a clean diagonal line appears across its body and the upper half slowly slides off. Behind it the storm clouds split open along the same diagonal line and bright sunlight pours down through the gap onto the meadow.\n42-45s: She lands on one knee, then stands; her ponytail settles; sunlight falls on her. Close-up of her amber-gold eyes and a small confident smile.\n\n[CONSTRAINTS]\nNo text, no subtitles, no logos, no watermark. Keep both character designs and colors consistent in every shot. The giant is bronze and stone: no blood, no gore.",
+  "summaries": {
+    "en": "2D hand-drawn Japanese anime feature-film fight sequence. Flat cel shading with clean, confident ink lines of varying weight; painterly gouache backgrou…",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 12 段分镜。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1108x630",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@Mayz1169",
+    "url": "https://x.com/Mayz1169"
+  },
+  "sourceUrl": "https://x.com/Mayz1169/status/2132829918279159961",
+  "promptSourceUrl": "https://x.com/Mayz1169/status/2132830264904826992",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T13:27:33Z",
+  "metrics": {
+    "likes": 35,
+    "views": 2804,
+    "retweets": 1,
+    "comments": 3,
+    "engagementScore": 213,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132829918279159961.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132829918279159961.webp",
+    "videoBytes": 4635349,
+    "coverBytes": 185058,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132829918279159961-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132829918279159961-2.webp",
+        "durationSec": 42,
+        "resolution": "1148x652",
+        "videoBytes": 4688699
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 12,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 3575
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Mayz1169/status/2132829918279159961"
+  }
+}

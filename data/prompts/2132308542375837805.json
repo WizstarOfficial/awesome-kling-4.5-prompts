@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132308542375837805",
+  "title": "Kitchen Chaos",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "kitchen-chaos-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "json-prompt",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "dialogue",
+    "comedy-cute"
+  ],
+  "prompt": "{\n \"meta\": {\n \"format\": \"Chaotic over-the-top 2D indie Japanese sakuga anime kitchen drama\",\n \"duration_seconds\": 45,\n \"aspect_ratio\": \"9:16\",\n \"fps\": 24,\n \"visual_style\": \"Loose expressive hand-drawn 2D Japanese anime matching the starting frame: thick dark ink outlines, warm flat-shaded cel colors, cross-hatched anime blush and tension lines, wild fisheye lens distortion, aggressive rubbery squash-and-stretch, rapid multi-frame smear arcs, and stark black-and-white sumi-e ink impact frames\"\n },\n \"characters\": {\n \"girl\": {\n \"role\": \"Dramatic protagonist (from starting frame)\",\n \"appearance\": \"Young Japanese girl with messy chin-length chestnut-brown bob hair, huge expressive brown eyes, hatched pink cheek blush, pale mint-teal collared top over mustard-yellow undershirt, holding the large speckled cream ceramic bowl piled high with steaming golden spaghetti, red meat sauce, crumbled white cheese, and chopped green herbs\",\n \"voice\": \"Energetic young female Japanese anime voice (spoken strictly in Japanese, zero English)\"\n },\n \"calico_cat\": {\n \"role\": \"Dead-serious tactical partner perched on the girl's head (from starting frame)\",\n \"appearance\": \"Chunky fluffy calico cat with white face, black-and-ginger-orange patched ears and forehead, enormous intense golden-yellow eyes, tiny pink nose, long black whiskers, intense frown, and fluffy white paws gripping her hair\",\n \"voice\": \"Fierce dramatic cat meows and triumphant purr-chirps only (never speaks human words)\"\n }\n },\n \"world\": {\n \"location\": \"Cozy, slightly cluttered warm-lit Japanese apartment kitchen from the starting frame\",\n \"elements\": \"Warm cream plaster kitchen wall, framed small wall picture, glowing overhead pendant lamp, steaming metal pasta pot on stove, wooden countertops, sage-green curtains, and the speckled ceramic bowl of golden spaghetti with red sauce and green herbs\",\n \"lighting\": \"Warm golden-amber indoor hand-drawn cel lighting matching the starting frame, shifting briefly into stark B&W ink impact frames and a radiant golden sunburst anime victory glow at the climax\"\n },\n \"shots\": [\n {\n \"time\": \"0-3s\",\n \"scale\": \"Tight close-up (exact starting frame)\",\n \"framing_and_motion\": \"Locked dead-still on the exact starting frame of the girl holding the steaming spaghetti bowl with the calico cat gripping the top of her head\",\n \"action\": \"Both the chestnut-haired girl and the calico cat stare forward in deadly anime silence as wisps of hot steam curl off the spaghetti and one cat whisker twitches. From 1.2-2.6s, the girl speaks on camera in an intense hushed Japanese whisper: \\\"今だ…勝負よ。\\\"\"\n },\n {\n \"time\": \"3-4s\",\n \"scale\": \"Extreme split close-up impact cut\",\n \"framing_and_motion\": \"1-second stark pure black-and-white high-contrast hand-drawn sumi-e ink flash\",\n \"action\": \"Both the girl's brown eye and the calico cat's golden eye snap terrifyingly wide with tiny pinpoint pupils and jagged black ink tension lines.\"\n },\n {\n \"time\": \"4-7s\",\n \"scale\": \"Extreme circular fisheye ceiling bird's-eye view\",\n \"framing_and_motion\": \"Looking straight down from the glowing ceiling lamp, warping the entire warm apartment kitchen into a dramatic round fishbowl\",\n \"action\": \"The girl whips her right hand into the steaming speckled bowl and yanks out one glistening yellow spaghetti strand like drawing a legendary katana, while the calico cat crouches low on her head glaring straight across the room at the blank cream plaster wall.\"\n },\n {\n \"time\": \"7-10s\",\n \"scale\": \"Extreme worm's-eye fisheye\",\n \"framing_and_motion\": \"Camera pressed flat on the wooden kitchen floor right under the girl's giant foreground sock-clad foot\",\n \"action\": \"The girl stomps down hard and coils her entire body impossibly far backward like an Olympic javelin thrower; the calico cat clings fiercely to her chestnut hair with ears pinned flat, pointing one white paw dramatically toward the wall. From 8.0-9.6s, the girl yells on camera in an explosive Japanese battle shout: \\\"いっけぇぇーっ！！\\\"\"\n },\n {\n \"time\": \"10-14s\",\n \"scale\": \"Macro noodle-mounted POV to deadpan flat side-view wide shot\",\n \"framing_and_motion\": \"Extreme macro camera locked onto the whipping spaghetti strand hurtling across the room (10-12s), smash-cutting to a locked-off deadpan flat shot of the cream kitchen wall (12-14s)\",\n \"action\": \"The spinning golden noodle rockets through flying red sauce droplets and rough black speed lines, then slams flat onto the blank cream plaster wall with a wet splat, pauses for half a second, and pathetically slides straight down onto the floor in a limp heap.\"\n },\n {\n \"time\": \"14-18s\",\n \"scale\": \"Inverted upside-down 160-degree Dutch angle to frantic Snorricam\",\n \"framing_and_motion\": \"Violent whip-pan into an upside-down tilted Dutch angle (14-16s), smash-cutting to a jittery Snorricam rigged to the girl's chest facing upward at her and the cat (16-18s)\",\n \"action\": \"Pure anime panic erupts: the girl grabs huge fistfuls of spaghetti from the bowl and hurls wild overlapping multi-arm smear arcs across the kitchen while the calico cat perched on her head frantically bats flying strands forward with both white paws like a rapid-fire turret. From 14.5-16.5s, the girl shouts frantically on camera in Japanese: \\\"まだよ！もっと投げるの！！\\\"\"\n },\n {\n \"time\": \"18-23s\",\n \"scale\": \"Wall-mounted extreme fisheye POV to tumbling upside-down chaos\",\n \"framing_and_motion\": \"Unconventional camera embedded inside the cream plaster wall looking straight out at the girl and cat in warped fisheye (18-21s), then wildly tumbling upside-down through flying pasta (21-23s)\",\n \"action\": \"Dozens of spinning golden spaghetti strands, red sauce flecks, and green basil leaves rocket directly at the lens, smacking against the glass and sliding miserably downward as the entire kitchen turns into a swirling cyclone of flying pasta ribbons and tumbling ink smear frames.\"\n },\n {\n \"time\": \"23-27s\",\n \"scale\": \"Extreme low-angle heroic silhouette to 1-second B&W sumi-e burst\",\n \"framing_and_motion\": \"Dramatic slow-motion low worm's-eye angle silhouetted against the glowing overhead kitchen lamp, snapping into a 1-second pure black-and-white sumi-e ink flash\",\n \"action\": \"The calico cat leaps off the girl's head in stark pitch-black shadow silhouette with blazing golden eyes, heroically catching ONE final gleaming spaghetti strand cleanly in its white paw mid-air with a fierce cat battle cry as jagged ink lightning crackles around it.\"\n },\n {\n \"time\": \"27-32s\",\n \"scale\": \"Continuous 360-degree tight fisheye wrap\",\n \"framing_and_motion\": \"Camera whips continuously around the girl and airborne calico cat synchronizing mid-kitchen as rough black speed lines tear the frame edges\",\n \"action\": \"The girl catches the airborne noodle from the calico cat's paw, stretching her arm like rubber in extreme squash-and-stretch as steam swirls like a hurricane around them, unleashing one ultimate full-power throw toward the wall. From 29.0-31.2s, the girl roars on camera in Japanese: \\\"これで決めるっ！！\\\"\"\n },\n {\n \"time\": \"32-36s\",\n \"scale\": \"Extreme macro wall impact to breathless frozen close-up\",\n \"framing_and_motion\": \"Extreme macro right against the sauce-splattered cream plaster wall with a 1-second diagonal B&W ink impact slash (32-33s), cutting to dead-still warm color macro (33-36s)\",\n \"action\": \"The single golden spaghetti strand slams hard against the cream plaster wall, ripples violently, slowly creeps one millimeter downward in agonizing suspense, trembles—and locks completely stuck to the wall without falling.\"\n },\n {\n \"time\": \"36-39s\",\n \"scale\": \"Deadpan locked-off close-up to blinding golden sunburst anime burst\",\n \"framing_and_motion\": \"Static deadpan close-up on the girl and calico cat back on her head (36-37.5s), exploding into a radiant golden sunburst anime reaction zoom (37.5-39s)\",\n \"action\": \"Both the chestnut-haired girl and the calico cat stare frozen with jaws dropped open in silent disbelief; then sparkling comedy waterfalls of happy tears burst from the girl's eyes while the cat's golden eyes transform into huge shimmering anime stars. From 37.5-39.0s, the girl shrieks tearfully on camera in Japanese: \\\"くっついたぁぁーっ！！\\\"\"\n },\n {\n \"time\": \"39-45s\",\n \"scale\": \"Spinning celebratory low-angle fisheye to dramatic triumph freeze-frame\",\n \"framing_and_motion\": \"Jubilant spinning low-angle fisheye chasing them dancing around the messy kitchen (39-43s), snap-cutting to a heroic low-angle victory pose framing both of them in front of the stuck noodle (43-45s)\",\n \"action\": \"The girl leaps wildly around the spaghetti-splattered kitchen throwing both arms skyward while the calico cat rides her shoulders raising both fluffy white paws in triumph amid raining green basil leaves and glittering golden anime sparkles; final heroic low-angle triumph pose of both striking victorious poses right in front of the one gleaming stuck spaghetti strand on the wall behind them. From 41.0-43.5s, the girl cheers joyfully on camera in Japanese: \\\"やったー！アルデンテ最高ーっ！！\\\"\"\n }\n ],\n \"camera\": {\n \"style\": \"Loose expressive hand-drawn 2D Japanese anime comedy-sakuga matching the starting frame's thick ink lines and warm flat cel palette, zero 3D CGI polish\",\n \"lens_and_motion\": \"Circular ceiling fisheye, giant-foot worm's-eye, macro noodle-mounted bullet-time, inverted 160-degree Dutch angle, frantic chest-mounted Snorricam, inside-the-wall fisheye POV, continuous 360-degree coiling wrap, contrasted with deadpan static wall wide shots and razor-sharp B&W sumi-e impact flashes\"\n },\n \"audio\": {\n \"dialogue\": \"Short energetic Japanese anime lines spoken strictly by the girl on camera with exact lip-sync, paired with expressive cat meows from the calico cat (zero English dialogue)\",\n \"timeline\": [\n {\n \"time\": \"0-3s\",\n \"sound\": \"Tense simmering pasta pot hiss, loud ticking kitchen clock, girl's hushed Japanese whisper \\\"今だ…勝負よ。\\\" (1.2-2.6s), ending on a sharp dramatic inhale at 3s on the B&W eye flash\"\n },\n {\n \"time\": \"4-14s\",\n \"sound\": \"Epic shonen orchestral brass and pounding taiko drums bursting in with a heavy wooden-floor stomp, girl's battle shout \\\"いっけぇぇーっ！！\\\" (8.0-9.6s), whistling wind-whoosh—then abrupt record-scratch silence into one pathetic wet noodle SPLAT and slow squeaky slide down the wall\"\n },\n {\n \"time\": \"14-32s\",\n \"sound\": \"Frantic hyper-tempo Japanese anime jazz-rock horns, rapid slap-bass, and wild snare drums kicking into overdrive, layered with rapid wet spaghetti SPLAT-SPLAT-SPLAT impacts, girl's frantic shouts \\\"まだよ！もっと投げるの！！\\\" (14.5-16.5s) and \\\"これで決めるっ！！\\\" (29.0-31.2s), a fierce heroic cat meow at 24s, and crackling ink-lightning booms\"\n },\n {\n \"time\": \"32-37.5s\",\n \"sound\": \"Thunderous B&W impact boom cutting instantly into absolute pin-drop silence; only one tiny tense wet noodle quiver-squelch and a single bright triumphant chime ding at 35.5s when it stays stuck\"\n },\n {\n \"time\": \"37.5-45s\",\n \"sound\": \"Explosive triumphant full-orchestra shonen victory fanfare with crashing cymbals, girl's ecstatic tearful Japanese cheers \\\"くっついたぁぁーっ！！\\\" (37.5-39.0s) and \\\"やったー！アルデンテ最高ーっ！！\\\" (41.0-43.5s), happy bouncing footsteps, and a joyful triumphant cat meow\"\n }\n ]\n },\n \"constraints\": [\n \"Preserve the exact warm hand-drawn 2D ink-and-cel anime aesthetic of the starting frame; zero 3D CGI conversion, zero glossy photoreal lighting, zero extra characters.\",\n \"Keep the chestnut-haired girl (mint-teal top, mustard undershirt, speckled ceramic spaghetti bowl) and the chunky calico cat (black-and-orange patches, huge yellow eyes, white paws) consistent throughout all 45 seconds.\",\n \"All spoken dialogue must be strictly in natural Japanese matching the scripted lines; no subtitles, no on-screen text, no manga sound-effect letters, no UI overlays, and no watermarks.\"\n ]\n}",
+  "summaries": {
+    "en": "Loose expressive hand-drawn 2D Japanese anime matching the starting frame: thick dark ink outlines, warm flat-shaded cel colors, cross-hatched anime blu…",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 26 段分镜。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "9:16",
+    "resolution": "638x1142",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@GlitterPixely",
+    "url": "https://x.com/GlitterPixely"
+  },
+  "sourceUrl": "https://x.com/GlitterPixely/status/2132308542375837805",
+  "promptSourceUrl": "https://x.com/GlitterPixely/status/2132308546289119370",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-14T02:55:47Z",
+  "metrics": {
+    "likes": 223,
+    "views": 11996,
+    "retweets": 16,
+    "comments": 23,
+    "engagementScore": 1395,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132308542375837805.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132308542375837805.webp",
+    "videoBytes": 4858734,
+    "coverBytes": 188348,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 26,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": true,
+    "hasAudioCue": true,
+    "promptChars": 11723
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/GlitterPixely/status/2132308542375837805"
+  }
+}

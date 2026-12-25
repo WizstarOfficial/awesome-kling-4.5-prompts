@@ -1,0 +1,67 @@
+SCENE CONTEXT
+
+30-second hand-drawn 2D anime fight that mixes martial arts with elemental magic: lightning palms against sweeping sand kicks under the roof of a sand depot, with glass as the third fighter: wherever lightning strikes sand, a branching glass shape is left standing. Exactly two characters: INA and SAJI. Tone: fierce, crackling, spectacular.
+
+CHARACTERS
+
+INA: woman about 24, pale, short violet-black hair that stands up with static, a cropped yellow track jacket, black fitted trousers, bare feet, thin white scars like branches along both forearms; her open palms strike with white-violet lightning. SAJI: man about 26, tanned, long sandy-brown hair in a loose tail, a sleeveless rust-coloured tunic with a wide cloth belt, loose pale trousers bound at the shin, bare feet; his sweeping kicks raise sand as walls, blades and waves.
+
+LOCATION MAP
+
+A construction sand depot at night under a huge tin roof on steel columns. Three sand hills 6 m high, a concrete floor between them, a conveyor belt on a gantry, a row of dusty skylights along one side of the roof, floodlights on the columns, puddles of rainwater.
+
+FIRST FRAME
+
+COMPOSITION: the message is that two opposites touch. Camera on the concrete floor at 0.1 m, 107° FOV, tilted 15°. A crackling open palm enters from the right and a sand-wrapped shin from the left; they meet on the left third a hand-width from the lens, and a knot of glowing molten glass is already swelling between them as the big mass; violet light paints the right of the frame and warm ochre the left; the conveyor gantry runs on a diagonal overhead. Lit pocket: the point of contact. Contrast pair: angular vs curved.
+
+OPTICS
+
+Ground and hill-run shots at 100° to 107°. Gantry shot crash-zooms from 84° to 47°. Inside the sandstorm: 63° with almost zero depth.
+
+CAMERA LIFE
+
+The camera is a living operator inside the fight: handheld shake in every shot, a hard jolt of the frame on every impact, whip pans that overshoot and snap back, crash zooms on reactions, late focus pulls, the lens getting splashed, dusted and knocked sideways. It runs, falls and flies with the fighters. Impact frames are the one moment it holds perfectly still.
+
+SHOTS
+
+0:00–0:02 Camera on the concrete floor, handheld. A lightning palm and a sand-wrapped shin collide a hand-width from the lens and a flash of white swallows the frame.
+
+0:02–0:06 Camera comes out of the flash and circles them, shaking. INA throws a three-palm combination that leaves violet branches hanging in the air; SAJI meets each palm with a kick that throws up a plate of sand, and each plate is left standing as a sheet of smoking glass that he shatters with the next kick.
+
+0:06–0:10 Camera races low beside SAJI. He surfs a wave of sand that rises under his feet, up the side of a sand hill and along its crest, while lightning bolts stab the slope behind his heels and leave a row of glass spikes, fragments rattling against the lens.
+
+0:10–0:13 Camera on the conveyor gantry looking down, crash zoom. He leaps off the crest into a downward kick, a 3 m blade of packed sand trailing from his heel; INA crosses her forearms and the scars on them blaze.
+
+0:13–0:16 Camera static at floor level. Three impact frames: ochre screen with black silhouettes, violet screen with black silhouettes, white negative. The sand blade is struck through and left standing as a curved wing of clear glass, which rings once and bursts.
+
+0:16–0:20 Camera inside a whirling sandstorm, handheld, two glowing silhouettes, violet on the right and ochre on the left, lit by flashes. Fast macro glimpses: sand grains climbing her ankle; a branching burn spreading on his sleeve; her palm charging, the fingertips glowing violet, then blue, then white.
+
+0:20–0:23 Camera at chest height, held still, total silence. The storm drops to the floor in a ring: both are in mid-lunge, face to face.
+
+0:23–0:27 Camera tracks sideways with the blow, shaking hard. Her white-hot palm meets his sand-armoured knee: every skylight in the roof blows outward in a row, lightning runs down every steel column at once, and the three sand hills flash into a forest of glass branches.
+
+0:27–0:30 Camera low and wide, dust settling through moonlight from the broken skylights, a glass shard blurred in the foreground. They stand back to back on opposite thirds among glass trees taller than they are. SAJI shades his eyes and says in Japanese: 「まぶしい。」 INA spits to the side and answers in Japanese: 「口に砂。」
+
+PHYSICS
+
+Wherever lightning meets sand, glass is left: branching, smoking, glowing orange for a moment and then clear. Sand flows like water under his feet and packs hard as stone when he strikes. Lightning leaves short-lived branches in the air. Glass rings before it breaks and falls in bright splinters.
+
+LIGHTING
+
+Lock: a dim ochre depot lit by two moving sources, white-violet from her palms and the warm floodlights on his sand, with glass catching both; moonlight breaks in when the skylights blow out and the glass forest scatters it.
+
+AUDIO
+
+The only music is a taiko drum with a struck metal bowl: single hits at first, a roll building through the sandstorm, total silence at 0:20–0:23, one huge hit on the collision. Cracking lightning, hissing sand, the high ring of new glass, shattering skylights, grains pattering down.
+
+STYLE
+
+Hand-drawn 2D anime action with clean confident line art, cel shading in two tones and painted backgrounds with real depth. Fight animation with bold smears, after-images, hand-drawn debris, dust and effects, strong poses and clear silhouettes. Animated on twos at 12 drawings per second with snappy timing. Every action is fast and decisive.
+
+QUALITY
+
+4K, crisp lines, stable faces, hair and outfits from the first frame to the last, well-drawn hands and feet, consistent colours, consistent screen direction, every hit readable.
+
+POSITIVE CONSTRAINTS
+
+Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All blood is glossy ink-black liquid with a thin white highlight. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.

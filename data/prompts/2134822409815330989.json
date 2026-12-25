@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134822409815330989",
+  "title": "Cross-Slash Impact",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "cross-slash-impact-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "dialogue"
+  ],
+  "prompt": "Pure 2D hand-drawn Japanese theatrical action anime cel animation. Thick tapered black ink lineart with dynamic pressure, crisp two-step matte cel shading, expressive smear frames, fine hair and fur strand rendering, solid angular rock shards and earth clods rotating in perspective. Strictly zero 3D CGI, zero split-screen, zero comic borders, zero text, letters, numbers, speech bubbles, subtitles, logos or watermarks.\n\nOne continuous 30-second 16:9 sequence at 24 fps from frame 0. Blistering high-tension aerial blade combat dominated by dynamic close-ups and extreme foreshortening across windswept golden-green reed plains beneath towering sunlit cumulus clouds. Bright backlit plumes of sunlit white steam stand out sharply against deep midnight-navy cloth and dark charcoal-brown beast fur. Smear the approach, draw every close-up impact razor sharp, whip-pan on recoil.\n\nThe nimble 1.62-meter anime swordswoman starts airborne at upper right: tousled sky-blue short bob hair with fine wind-whipped strands, sharp ice-blue eyes, billowing midnight-navy hooded cloak over a crisp white collared shirt with a crimson tie, dark pleated combat skirt, leather waist grapple-thruster harness, thigh scabbards, tall dark boots. Twin slim segmented silver-steel katana blades, right hand forward grip, left hand reverse grip throughout. Five fingers per hand. During high-speed tornado spins mask wrists with clean translucent silver-white circular slash rings. Only one straight taut silver grapple cable per shot, with crisp bursts of bright pressurized white gas.\nThe towering 16-meter horned charcoal-furred mountain behemoth fills the left foreground: massive muscular shoulders covered in dense coarse dark-brown fur and jagged cracked obsidian armor plates glowing faintly with amber heat, fierce blazing golden eyes.\n\n[0-0.5s] Launch in motion from frame 0. Tight over-the-shoulder close-up as the giant horned behemoth snaps its roaring head back toward screen right, coarse fur bristling in the wind. Upper right, the sky-blue short-haired swordswoman bursts out of a curling sunlit white steam vortex along one taut silver grapple cable, right blade raised overhead, pressurized white gas firing from her waist.\n\n[0.5-6.5s] High-speed tracking close-up plunging down the taut cable with her! Her midnight-navy cloak snaps flat and fine sky-blue hair whips back in extreme close-up before she tucks into a blistering tornado spin down the behemoth's massive furred right arm. Translucent silver-white slash rings and blazing amber-crimson blade arcs shatter the obsidian shoulder plates into rotating angular shards, erupting dense backlit white steam plumes.\n\n[6.5-12.0s] Extreme low-angle foreshortened close-up as the giant swings its colossal clawed left hand straight toward the camera! She detaches, fires two crisp white gas bursts to skim inches past the closing claws and coarse fur, anchors a single taut silver cable into the beast's collar ridge, and rockets head-on straight toward its enormous roaring face. Camera races backward inches ahead of her intense determined face.\n\n[12.0-13.8s] Instant 1.8s true acoustic vacuum! One sharp metallic cable-lock KLANK. Brake over five frames into near-freeze extreme close-up slow motion! Inches from the behemoth's dilated blazing golden eye and bristling fur, she crosses her twin segmented silver steel blades in an X-guard dead center. Push tight through the gleaming X-blades onto her razor-sharp ice-blue eyes and fluttering sky-blue hair strands as glowing ember flecks hang suspended in the air.\n\n[13.8-18.0s] Point-blank cross-slash! Hold dead center through eight crisp hand-drawn black-white-crimson polarity impact frames within 0.35s—stark black ink silhouettes on pure white, white line contours on pitch black, jagged starburst slash lines—then detonate back to full color! Blinding sunlit white steam and glowing sparks blast outward as the staggered behemoth reels backward roaring into the clouds.\n\n[18.0-25.0s] She cuts the cable and dives vertically! Tight low-angle tracking close-up skimming inches above the meadow as her boots and twin blade tips carve a high-speed wake through individual bending grass blades and kicking sparks. She whips twin horizontal slashes across the giant's massive ankles; both knees buckle and the 16-meter colossus crashes into the plain at 23s, sending a towering wave of upturned turf, angular earth clods and sunlit dust rolling toward the lens.\n\n[25.0-30.0s] Wind rips the white steam open at grass height into a locked, razor-sharp theatrical medium close-up. The sky-blue short-haired swordswoman drops cleanly into foreground on one knee, dark cloak settling in the breeze, twin silver blades gleaming cleanly as drifting golden embers and white steam curl against the sunlit clouds behind her. Hold her cold, unblinking close-up gaze for the final 2 seconds and cut cleanly at peak tension.\n\nAudio & Music:\nNative stereo. Strictly zero spoken dialogue, zero vocals or narration. High-tempo theatrical anime orchestral strings, urgent brass and taiko percussion. Crisp pressurized gas jets (PSSHT), taut cable locks (KLANK), metallic blade rings, and deep beast roars. At 12.0s cut all music and ambience to an instant 1.8s acoustic vacuum—only one dry metallic KLANK. At 13.8s razor blade snap followed 0.35s later by a massive shock-boom as strings surge back. Heavy earth-shattering sub-bass crash at 23.0s. At 25.5s drop music to wind, hissing steam and one clean steel blade ring through 30.0s.",
+  "summaries": {
+    "en": "Pure 2D hand-drawn Japanese theatrical action anime cel animation. Thick tapered black ink lineart with dynamic pressure, crisp two-step matte cel shadi…",
+    "zh": "30s 二维动画 / 赛璐璐 Kling 4.5 脚本。",
+    "ja": "30s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "30s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 30,
+    "aspectRatio": "3:4",
+    "resolution": "916x1144",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@CrazyKaomei",
+    "url": "https://x.com/CrazyKaomei"
+  },
+  "sourceUrl": "https://x.com/CrazyKaomei/status/2134822409815330989",
+  "promptSourceUrl": "https://x.com/CrazyKaomei/status/2134822411472134364\nhttps://x.com/CrazyKaomei/status/2134822412352979243",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-21T01:25:00Z",
+  "metrics": {
+    "likes": 16,
+    "views": 1944,
+    "retweets": 1,
+    "comments": 7,
+    "engagementScore": 109,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134822409815330989.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134822409815330989.webp",
+    "videoBytes": 4711622,
+    "coverBytes": 150616,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 5526
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/CrazyKaomei/status/2134822409815330989"
+  }
+}

@@ -1,0 +1,58 @@
+SCENE CONTEXT
+27-second hand-drawn 2D anime fight in a mountain valley, mixing epic martial arts, shonen power-ups, exaggerated anime comedy and kawaii animation. Two fighters, ZIO and BARNEY, an anime reimagining of the farmer from Pixels. BARNEY's secret technique unexpectedly unleashes hundreds of adorable hamsters. ZIO goes from fierce determination to complete affection. Tone: epic, absurd, charming.
+
+CHARACTERS
+ZIO: Latino man about 30, muscular, black buzz cut with fade, black rectangular glasses, thin mustache and small goatee, sleeveless mustard hoodie, yellow bandana with two long tails, small bronze bell on one drawstring, black joggers, white sneakers, white hand wraps with faded red stripes. Gold energy #D9A21B. Always screen left, facing right.
+BARNEY: giant muscular farmer about 45, shoulder-length chestnut hair, thick mustache and full beard, frayed straw hat with red band and pine sprig, sleeveless pine-green shirt, blue denim overalls with one loose strap, coiled rope, brown boots. Green energy #2E7D4F. Always screen right, facing left.
+HAMSTERS: tiny round golden-tan bodies, white bellies, black bead eyes, pink noses and paws. Identical adorable chibi design. All emerge from BARNEY's overalls pocket and remain unharmed.
+
+LOCATION MAP
+Cracked ochre earth in an open mountain valley, forested mountains, tree lines on both sides, blue sky and cumulus clouds. A collapsed wall of earth slabs with glowing green cracks, small crater and drifting dust between the fighters.
+
+FIRST FRAME
+Match the attached image exactly. Wide shot at knee height, slight low angle, 90° FOV. ZIO kneels on the left third, one hand on the ground; BARNEY crouches on the right third, one fist on the ground. Both panting, eyes locked. Broken wall and crater between them. One suspended snowflake at frame center. Lit pocket: sunlit ground between the fighters. Contrast pair: mustard gold vs pine green.
+
+OPTICS
+Wide action shots at 90°, medium shots at 50°, close-ups at 30°, extreme close-ups at 15°. Soft background separation in close-ups.
+
+CAMERA LIFE
+A living operator inside the fight: subtle handheld drift, hard impact jolts, whip pans that overshoot and settle, crash zooms on reactions, late focus pulls. Maintain the established action axis. Perfectly still during held drawings and impact frames.
+
+SHOTS
+0:00–0:03 Wide shot. Both fighters push off the ground and collide above the rubble. BARNEY's fist meets ZIO's crossed forearms. Two black-and-white ink impact frames, then a flat ring of dust bursts outward. The snowflake spins away.
+
+0:03–0:05 Crash zoom into BARNEY's face beneath his hat. Eyes narrow, a confident grin emerges. Hard cel shadows, radial focus lines and flickering green aura.
+
+0:05–0:07 Medium close-up of ZIO, confident half-smile, looking right. Freeze into a single held drawing against a painted golden background with thin speed lines. Only dust specks drift. One clear bell ding.
+
+0:07–0:10 Low angle. BARNEY says solemnly:「秘伝の奥義……見せてやる。」He rises into the air, arms spread, green aura roaring, pebbles and dust levitating around him.
+
+0:10–0:14 Wide shot. Hovering, BARNEY pulls one hamster from his overalls pocket and throws it toward ZIO. Then five, dozens, hundreds. His arms become rapid smear frames. Hamsters fly in curved arcs with white motion trails. BARNEY remains hilariously serious.
+
+0:14–0:17 Crash zoom into ZIO. Switch to simplified anime gag style: blank white oval eyes, impossibly dropped jaw, blue vertical shock lines, oversized sweat drop, tiny ghost escaping his mouth. Hamsters bounce harmlessly against his glasses and shoulders.
+
+0:17–0:19 Wide shot. A mountain of fluffy hamsters surrounds ZIO. Several climb onto his shoulders. The final hamster lands softly on his head with a comic boing.
+
+0:19–0:23 Gentle push-in. Transform into kawaii anime: pastel-pink background, sparkling stars, bubbles, flowers and floating hearts. ZIO's pupils become shining stars, cheeks blush. He cuddles a hamster against his face and gently stretches its fluffy cheeks like soft mochi. He whispers:「……かわいい。」
+
+0:23–0:25 Hard cut back to detailed cinematic anime. BARNEY descends, his green aura fades, boots land in a small puff of dust. He straightens and calmly adjusts his straw hat. All hamsters remain safe off-screen.
+
+0:25–0:27 Extreme close-up of BARNEY's eyes beneath his hat, three-quarter profile, looking left toward ZIO. Calm, intense, subtly amused. The pine sprig trembles in the wind. He says softly:「…やるな。」End on his gaze.
+
+PHYSICS
+Every combat impact transfers weight and displaces dust. Grounded footwork, natural inertia and follow-through. Hair, bandana tails, clothing and rope react to movement and wind. Only BARNEY levitates. Hamsters follow soft ballistic arcs, bounce gently, wobble and cling with tiny paws.
+
+LIGHTING
+Lock: mid-morning sunlight from screen left, hard two-tone cel shadows, warm ochre terrain and blue skies. Energy glow limited to gold on ZIO and green on BARNEY and wall cracks. Golden freeze-frame and pastel kawaii backgrounds are deliberate stylistic exceptions.
+
+AUDIO
+Epic taiko drums, cymbal accents, heavy impact thud. Silence during ZIO's held drawing except his bronze bell. Rising hamster squeaks, throwing whooshes and comic boing. Music-box twinkles during the kawaii beat. Return to natural wind and landing sounds. One low taiko hit on the final stare. Japanese dialogue only.
+
+STYLE
+Traditional hand-drawn 2D anime, confident fine cel line art, expressive 1990s fighting-anime anatomy, two-tone cel shading, hand-painted gouache backgrounds. Sakuga action, bold smears, ink impact frames, exaggerated gag expressions and kawaii transformations. Animated on twos at 12 drawings per second, with snappy timing and selective animation on ones.
+
+QUALITY
+1080p, cinematic 21:9, fine 35mm grain, subtle halation on energy only, crisp lines, stable faces, accurate anatomy, consistent costumes and colours. Clear silhouettes and readable action.
+
+POSITIVE CONSTRAINTS
+Exactly two fighters, consistent identities and screen positions. Asymmetric rule-of-thirds framing, diagonal action lines and occasional foreground depth. Hard cuts at the specified times. All hamsters remain safe and unharmed. After the kawaii moment, cut directly to BARNEY's descent and final stare. Preserve the hand-drawn aesthetic throughout. No ground punch, shockwave, animal harm, 3D rendering, duplicates, subtitles, logos or camera-facing gazes.

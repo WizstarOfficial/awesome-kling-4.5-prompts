@@ -1,0 +1,68 @@
+[Generation Goal]
+A fast-cut 3D animated gothic comedy: a race against the sunrise. Duchess Fang's carriage loses a wheel on a mountain road at the end of the night, and she has to cross a whole valley to her castle before the sunlight catches her, without once being seen to hurry. Fifty hard cuts in forty-five seconds, most of them under one second, every shot already in motion when it starts.
+[Characters and Scene]
+The attached image is the exact first frame; keep its stylised 3D animated feature-film look, fur detail, lens character, deep blue-violet shade and hard gold sunlight in every shot.
+Duchess Fang is the same small fluffy bat in every shot: she stands upright, charcoal-grey fur, enormous pointed ears with dark ribbed leathery insides, a wild ruff of long grey fur round her face, heavy-lidded violet eyes that look bored by everything, a short dark snout, two small white fangs over a rose lip with one tiny red drop at its corner, a floor-length crimson brocade gown with a high crimson fur collar, fur at the hem and a jet-and-ruby brooch at the throat, a huge wine-red satin bow at the back, dark clawed hands, small dark high-heeled shoes. Her own maroon leathery wings hang folded down her back like a cape, a small hook at each tip. Her voice is a low, dry, bored alto.
+The footman is the same small plump pale-grey moth in every shot: feathery cream antennae, round worried dark eyes, a tiny dark tailcoat with a bow tie, cream wings folded at his back. His voice is a quick, breathy, anxious tenor.
+The carriage is small and open with a tall padded back, dark lacquer with crimson cushions and two lit brass lanterns, pulled by two big glossy beetles with dark heads and maroon wing cases on pale reins.
+The valley: a mountain pass, a road down through a pine forest, a stone bridge over a gorge, a small village of crooked timber houses, then a long stone causeway to her castle, a cluster of thin dark spires on a crag. The villagers are a rooster and a round hedgehog baker in an apron. The castle household are bats in nightcaps.
+The sun line is the opponent: the sunrise comes down the mountainsides and across the valley floor as one hard edge of gold, like a tide. Everything behind the line blazes gold, everything ahead of it is blue shade, and it is closer to her in every shot. Sunlight on her only makes a wisp of smoke and a hiss.
+Action in three layers in every shot: dust, pine needles, feathers and drifting smoke in front of the lens, Duchess Fang in the middle, the gold line pouring over the landscape behind. The camera is never at rest: it tracks low beside her heels, whips back to the light, rushes in on faces and swings wide over the valley.
+Hard cuts only, on the exact times given. Lines are spoken in the scene in English, word for word, lips in sync; each line starts about 0.4 s after its cut and finishes before the next cut. Nobody looks into the lens.
+[Stage 1] 0.0-5.2 s. The wheel.
+[0.0-0.8] SHOT 1, the first frame: the carriage tears down the mountain road at full gallop, the beetles' legs a blur, the footman hauling on the reins; Duchess Fang sits bolt upright on the crimson cushions with her eyes half shut, not holding on. Behind them the highest peak catches the first gold light.
+[0.8-1.5] SHOT 2: close on the rear wheel: it wobbles, the pin jumps out, the wheel comes off the axle and overtakes the carriage.
+[1.5-2.7] SHOT 3: the footman watches the wheel bowl past him, both antennae shooting straight up: {The wheel!}
+[2.7-3.5] SHOT 4: wide. The axle digs into the road and the carriage goes end over end in a fountain of gravel and crimson cushions; the beetles snap free, open their wing cases and fly off.
+[3.5-4.3] SHOT 5: the carriage comes down upside down across the road, three wheels spinning in the air, dust rolling over the lens.
+[4.3-5.2] SHOT 6: low, under the wreck. She hangs upside down from the seat by her heels, hands folded, wings wrapped round her, entirely at ease; she lets go, turns over in the air and lands on both heels.
+[Stage 2] 5.2-14.7 s. A duchess walks.
+[5.2-6.4] SHOT 7: close. She flicks one speck of dust off the fur collar and looks down the valley at the far spires: {We walk.}
+[6.4-7.1] SHOT 8: the footman fights his way out from under a cushion with his tailcoat over his head.
+[7.1-7.9] SHOT 9: huge wide. The sun line pours over the pass behind them and slides down the mountainside, the pines lighting up row after row.
+[7.9-9.5] SHOT 10: the footman, pointing back up the road with both arms, his voice cracking: {The sun, madam!}
+[9.5-10.2] SHOT 11: tracking low beside her heels on the road: small, exact steps.
+[10.2-11.0] SHOT 12: behind them the line reaches the wrecked carriage; the lacquer flares gold and a spinning wheel throws spokes of light across the road.
+[11.0-11.7] SHOT 13: the edge of the light touches the trailing tip of one wing: a wisp of smoke.
+[11.7-12.6] SHOT 14: without looking back she pinches the wingtip out between two claws, and her heels go twice as fast.
+[12.6-13.8] SHOT 15: the footman, flapping along beside her ear: {Faster, madam?}
+[13.8-14.7] SHOT 16: close on her profile, ears streaming back, eyes half shut: {Briskly.}
+[Stage 3] 14.7-23.6 s. Briskly.
+[14.7-15.5] SHOT 17: the forest road. Ahead of the line, sunbeams stab down between the pine trunks one after another, like gold bars dropping across the road.
+[15.5-16.3] SHOT 18: she goes through them as if dancing: a side-step, a half turn, the gown swirling clear of each beam by a thread.
+[16.3-17.1] SHOT 19: the footman drifts off sideways toward a sunbeam, eyes wide and shining, arms out to it; her hand hooks his collar and tows him on without a break in her step.
+[17.1-17.8] SHOT 20: straight down from high above: the valley cut in two, half gold and half blue, the line sliding over the forest toward two specks hurrying along the road.
+[17.8-18.6] SHOT 21: wide. The stone bridge over the gorge, the sun line sweeping along the gorge wall toward it, two tiny figures hurrying across.
+[18.6-19.3] SHOT 22: close on the bridge: each stone turns gold the instant her heel leaves it.
+[19.3-20.5] SHOT 23: the village gate. A rooster on the gatepost fills his chest and opens his beak; her hand shuts it between two claws as she passes: {Not yet.}
+[20.5-21.2] SHOT 24: down the crooked street, shutters bang open one after another and each throws a bar of gold across the cobbles.
+[21.2-22.0] SHOT 25: she ducks under one bar, lifts her hem over the next and bends over backward beneath a third, ears flat, heels never slowing.
+[22.0-22.8] SHOT 26: the hedgehog baker opens his door with a tray of buns and a blaze of oven light; she steps over it, gives him one small nod and is gone. His mouth opens.
+[22.8-23.6] SHOT 27: wide down the street behind her. The sun line roars into the far end of the village, the rooftops going gold in a wave, the rooster crowing at last.
+[Stage 4] 23.6-35.2 s. A duchess runs.
+[23.6-24.4] SHOT 28: close on her face. A broad band of gold climbs her back, both ear tips start to smoke, and her eyes open all the way for the first time, huge and violet.
+[24.4-25.2] SHOT 29: she grabs two fistfuls of gown, hauls the hem up to her knees and runs, the heels a blur.
+[25.2-25.9] SHOT 30: the baker and the rooster turn their heads together as a crimson streak goes by; the buns lift off the tray in her wind.
+[25.9-26.6] SHOT 31: low on the causeway cobbles. One heel jams between two stones, her foot comes out, and the small dark shoe is left standing upright in the road.
+[26.6-27.3] SHOT 32: she runs on lopsided, one shoe and one stockinged foot.
+[27.3-28.1] SHOT 33: the footman, flying low behind her, snatches the shoe off the road a hand's width in front of the sun line.
+[28.1-29.0] SHOT 34: huge wide. The long causeway without a shadow on it, the line flooding across the valley floor from the right, one small crimson figure sprinting for the castle gate, where the iron portcullis is coming down for the day.
+[29.0-29.7] SHOT 35: up in the gatehouse an old doorkeeper bat in a nightcap winds the windlass with his eyes shut, yawning.
+[29.7-30.4] SHOT 36: she throws her wings open off her back, wide maroon sails with the light glowing through them, and leaves the ground.
+[30.4-31.2] SHOT 37: flying flat and fast an arm's length above the cobbles, gown streaming, ears laid back, her own shadow shrinking to a strip under her as the gold closes in.
+[31.2-32.0] SHOT 38: along a row of stone statues: stripes of shade and blazing gaps, and a puff of smoke comes off her in every gap.
+[32.0-33.0] SHOT 39: side on. She folds her wings and dives for the gap under the falling spikes. For this one shot only, the picture turns into a flat two-tone ink print, gold ground and deep violet shapes: the gate, the spikes, her stretched silhouette with its enormous ears, speed lines, every shape in its place, no lettering.
+[33.0-33.8] SHOT 40: full 3D again, from inside the gate. She slides under the spikes on her back along the flagstones, ears folded flat to clear them, and the portcullis slams down a whisker behind her.
+[33.8-34.5] SHOT 41: the sunlight hits the gate from outside and throws gold bars through the grille across the floor; they stop one finger short of her stockinged foot, and she draws it in.
+[34.5-35.2] SHOT 42: the great doors swing shut on the light, leaving the hall deep blue with one thin gold thread under the doors.
+[Stage 5] 35.2-45.0 s. Nobody saw.
+[35.2-36.1] SHOT 43: she gets to her feet in the blue gloom, smoking gently from both ears, lets the gown drop, smooths it, pats the ruff flat and pinches out one ear tip.
+[36.1-37.4] SHOT 44: close. Her eyes go back to half shut, her breathing not quite under control: {Nobody saw.}
+[37.4-38.2] SHOT 45: candles flare one after another down the length of the hall and warm light climbs the walls.
+[38.2-39.1] SHOT 46: tilt up fast. The vaulted ceiling is solid with bats in nightcaps hanging upside down, hundreds of round eyes all on her. One of them coughs.
+[39.1-40.7] SHOT 47: the letter flap in the door clacks and the footman squeezes in through it, out of breath, antennae bent, lifting the small shoe in both hands: {Your shoe, madam.}
+[40.7-42.0] SHOT 48: she takes it and steps into it without looking down, chin up: {I walked.}
+[42.0-42.8] SHOT 49: the ceiling. Hundreds of bats nod, very fast, all together.
+[42.8-45.0] SHOT 50: low wide. She climbs the grand staircase, the hem trailing a thin ribbon of smoke, while a patch of sunlight from one high window slides across the floor toward her heel. Without turning: {Curtains.} Every bat drops from the ceiling at once and the tall drapes sweep shut window after window in a wave down the hall, cutting the light off a finger's width from her heel; the hall glows amber with candlelight as she goes on up.
+[Maintain Consistency]
+One Duchess Fang, one footman, two beetles. In side views she always travels from right to left, and the sun line always comes from behind her, from the right of frame, and is nearer in every shot until the doors shut in shot 42. Her wings are folded down her back like a cape in every shot except shots 36 to 39, where they are open. She wears two shoes until shot 31, one shoe from shot 31 to shot 47, two again from shot 48; the footman carries the missing shoe from shot 33. Her gown, collar, brooch and bow are the same in every shot. The ink print happens once, in shot 39 only; every other shot is full 3D. Nobody is hurt: sunlight on her makes smoke and a hiss and nothing more. The picture is never fully dark: the hall is deep blue, then candlelit. Scene sound and the spoken lines only. Do not add narration, subtitles, on-screen text, lettering, crests with symbols or extra characters.

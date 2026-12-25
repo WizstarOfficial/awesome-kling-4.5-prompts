@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133103559634026663",
+  "title": "From Manga to the Soccer Field",
+  "style": "2.5D / Hybrid",
+  "styleSlug": "2-5d-hybrid",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "from-manga-to-the-soccer-field-kling-4-5-prompt",
+  "tags": [
+    "2-5d-hybrid",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "sports"
+  ],
+  "prompt": "15-second continuous 2D anime sports action sequence, 16:9, 24 fps. A one-on-one street football duel that never stops while the world is destroyed around it, switching between HYPER-SATURATED colour anime and a LIVING BLACK-AND-WHITE MANGA PAGE. In colour, the city collapses around the court: buildings fall, cars and a bus drop from the sky, the ground splits. On the manga page, a giant ink monster tears through the panels, chasing the players and flooding the page with black. The two players ignore it all and keep playing; every strike of the ball makes the destruction bigger. It opens cold on a flash-forward hook of the climax. Every switch between colour and manga is a seamless camera transition: pulling back until the colour frame becomes a manga panel, diving into a panel until it floods with colour, a page turn, or a push through the ball. Never a plain cut. Something epic is happening in every single shot. GEOGRAPHY LOCK: the striker always attacks LEFT TO RIGHT, the goal is always on the right, the ink monster always comes from the left.\n\nCOLOUR WORLD STYLE: hand-drawn 2D Japanese sports anime, sakuga-level key animation, webgen energy, UNREALISTICALLY SATURATED colour. Flat cel colour, no gradients: one base tone plus one hard-edged shadow tone, thin dark ink outlines on characters, the ball and falling vehicles; lineless flat painted backgrounds. A concrete street court at sunset in the middle of a city: blazing orange-and-magenta sky full of smoke, hot pink light on concrete, deep violet shadows, neon graffiti walls, a rusty red goal with a torn net, chain-link fence, apartment blocks all around. Collapsing buildings as flat jagged chunks, dust as solid cream blobs breaking into round puffs and small squares, glass as white triangles, leaves and newspapers always tumbling in the air. The ball leaves thick white-and-magenta curved trails; shockwaves as flat white rings.\n\nMANGA WORLD STYLE: a printed black-and-white manga page that is alive: bold black ink, crisp white paper with slight grain, grey screentone dot shading, hatching, speed lines and focus lines, sound-effect shapes as jagged black forms with no readable letters. Panels with thick black borders; the white gutters between them are paper roads the players run on and the ball bounces along. Only the ball's magenta trail, the striker's crimson shirt and the keeper's yellow shirt keep their colour. Panel borders snap, tear and shatter when anything breaks through them.\n\nTHE INK MONSTER: a colossal beast of liquid black ink and scribbled pen strokes, wolf-like jaws of white paper-cut teeth, dozens of white screentone eyes, splattering ink everywhere it moves. It exists only on the manga page.\n\nBOTH WORLDS: animated on ones for action, twos for holds; extreme smear frames, strong anticipation and overshoot, crisp key poses; hair and shirts lag behind the body. Impact frames of 1-2 frames in pure white, pure black or inverted negative. Hand-drawn camera: 360-degree orbits, barrel rolls, crash zooms, fisheye, extreme worm's-eye views, top-down glides over the page, 15-degree dutch roll. No 3D, no photorealism, no glow, no gore, no readable text, no logos, no numbers on shirts, no subtitles.\n\nTHE STRIKER: 17-year-old boy, wiry, spiky bleached-white hair, crimson football shirt with black trim, black shorts, black boots, white tape on his wrists, sharp focused eyes, totally unbothered.\n\nTHE GOALKEEPER: 18-year-old boy, huge and broad, short black dreadlocks tied back, electric-yellow keeper shirt, giant black gloves, calm heavy-lidded eyes.\n\nTIMELINE\n\n0-1s HOOK. Cold open on the very first frame: colour, extreme close-up, the ball rocketing straight into the lens as a white-and-magenta comet, the striker upside down behind it mid-bicycle-kick, a skyscraper falling behind him, a shockwave ring exploding outward. The ball hits the lens — pure white impact frame — the white becomes blank paper and a manga page draws itself in ink lines.\n\n1-3s MANGA: KICK-OFF. Top-down view of the full manga page. In the top-left panel the striker volleys the ball straight through the panel's right border, the frame line snapping like a ribbon. Behind him, a black ink blot spreads across the panel, opens dozens of white eyes and roars: the ink monster bursts out of the panel and chases him along the white gutter.\n\n3-5s MANGA: THE GUTTER RUN. Low camera behind the striker racing along the gutter, the ball at his feet, panels rising on both sides like walls. The monster's ink claws smash out of the panels on both sides; the goalkeeper's giant gloves burst from a panel ahead. The striker heel-flicks the ball over the gloves and slides under a claw — a claw slams the gutter, ink splash — black impact frame.\n\n5-7s MANGA → COLOUR: THE DIVE. He chips the ball into the next panel and dives in; the monster's jaws snap shut on the panel border behind him. The camera dives into the panel until it fills the frame — TRANSITION: the screentone bursts into blazing colour, the court at sunset with the city collapsing around it. Side tracking shot: he dribbles at full speed as a skyscraper behind the fence folds in half, glass and dust blasting across the court; a falling car smashes the pitch right behind him.\n\n7-9s COLOUR: THE CLASH. The goalkeeper charges in as a yellow school bus falls from the sky between them. The striker chips the ball over the bus; both players leap and spin past each other in mid-air above its roof, inches apart, the bus crashing down beneath them, the camera orbiting 360 degrees around them.\n\n9-10s COLOUR → MANGA: PAGE TURN. He lands as the ground splits open in a jagged crack racing toward the goal. The camera whips sideways — TRANSITION: the whole colour frame turns like a page, revealing a giant black-and-white splash panel, the striker leaping high into a sky of speed lines, and the ink monster rising behind him, filling the panel, jaws wide.\n\n10-13s MANGA: THE STRIKE. Hold on twos, near-freeze: the striker upside down in mid-air, the ball beside his boot, the monster's jaws closing around him from behind, ink droplets frozen — the exact moment from the hook. Anticipation wind-up. Then on ones: a bicycle kick, extreme smear, the ball leaves as a stretched magenta comet, blasting straight through the monster's head — the monster explodes into a storm of ink splashes — and the ball tears through the panel border and the page itself. White inverted negative frame.\n\n13-15s MANGA → COLOUR: GOAL. Camera chases the ball through the tear in the page — TRANSITION: full colour, the ball ripping into the rusty goal as the last building behind it collapses, the torn net bulging, the goalkeeper diving full stretch and missing by a fingertip. Final low wide shot: the striker standing on the cracked court with one fist raised against the blazing sunset, the destroyed city settling in dust behind him, black ink rain falling from the sky; the camera pulls back and the whole image shrinks into the last panel of a manga page — cut to black.\n\nAUDIO: opens instantly with a massive sonic boom on the hook, then a sharp pen-scratch as the page draws itself. In the manga: paper tearing and snapping, wet ink splashes, the monster's distorted roar; in colour: buildings groaning and crashing, glass shattering, metal slamming, ball thuds on concrete. Every transition is a deep reverse-whoosh or a page-turn rustle. Fast taiko, strings and trap drums building nonstop, a hard silence on the slow-motion wind-up, a huge bass drop on the bicycle kick, then the net's rattle as the final hit. No dialogue, no narration, no crowd.",
+  "summaries": {
+    "en": "15-second continuous 2D anime sports action sequence, 16:9, 24 fps. A one-on-one street football duel that never stops while the world is destroyed arou…",
+    "zh": "15s 2.5D 与混合画风 Kling 4.5 脚本 · 8 段分镜。",
+    "ja": "15s・2.5D・ハイブリッド表現 の Kling 4.5 プロンプト。",
+    "ko": "15s · 2.5D · 하이브리드 스타일 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 15,
+    "aspectRatio": "16:9",
+    "resolution": "1268x720",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2133103559634026663",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2133103792300445947",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T07:34:54Z",
+  "metrics": {
+    "likes": 0,
+    "views": 568,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 6,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133103559634026663.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133103559634026663.webp",
+    "videoBytes": 3635100,
+    "coverBytes": 103070,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 8,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 7592
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2133103559634026663"
+  }
+}

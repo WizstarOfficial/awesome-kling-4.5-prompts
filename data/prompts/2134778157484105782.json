@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134778157484105782",
+  "title": "Six Jizo and Five Hats",
+  "style": "Painterly / Illustrated",
+  "styleSlug": "painterly-illustrated",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "six-jizo-and-five-hats-kling-4-5-prompt",
+  "tags": [
+    "painterly-illustrated",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues"
+  ],
+  "prompt": "Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized sound effects. No dialogue, voiceover, lettering, captions, titles, logos or watermarks. Preserve the shot order, screen direction, prop count and final hold.\n\nA Japanese winter folktale in layered woodblock prints, warm amber interiors, snow in pale blue negative space. Poor elderly hat weaver in a patched navy coat and white head towel, wife in plum. Five woven sedge hats. Six gray stone Jizo standing shoulder to shoulder beside the same village road. Gentle koto and real winter ambience.\n\n0–6s At dawn the wife tilts the rice bin. The last grains roll into her palm. Her husband shoulders five woven hats and heads through snow towards town.\n\n6–12s Fixed market view. Crowds pass his stall. Dusk falls. He checks his empty purse and takes home the unsold stack. Footsteps crunch.\n\n12–18s On his return, he discovers six snow-covered stone figures. Close on his cold hands tenderly wiping snow off a small stone face with his towel.\n\n18–26s Wide horizontal composition. With five rhythmic cuts he gives a hat to each of the first five. Empty hands. The sixth stands uncovered. He smiles, wraps his own white head towel over the last statue's head and walks home bareheaded.\n\n26–32s His wife warms his hands beside a weak fire. Dissolve to them asleep. Distant synchronized heavy footfalls grow louder. Bowls rattle. A soft thump at the door.\n\n32–39s They slide the door open. Moonlight reveals a mound of rice sacks, vegetables and New Year food on the doorstep. They look up the road together.\n\n39–45s From their doorway see the six little stone backs recede through falling snow. Five hats and one unmistakable white towel. The elderly couple bow deeply in thanks. Hold in silence except for fading footsteps.",
+  "summaries": {
+    "en": "Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized…",
+    "zh": "45s 水彩与绘本动画 Kling 4.5 脚本 · 7 段分镜。",
+    "ja": "45s・絵画調・絵本スタイル の Kling 4.5 プロンプト。",
+    "ko": "45s · 수채화 · 일러스트 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1114x626",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2134778157484105782",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2134778259514761601",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-20T22:29:09Z",
+  "metrics": {
+    "likes": 0,
+    "views": 40,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 0,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134778157484105782.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134778157484105782.webp",
+    "videoBytes": 4696523,
+    "coverBytes": 154266,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 7,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 1870
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2134778157484105782"
+  }
+}

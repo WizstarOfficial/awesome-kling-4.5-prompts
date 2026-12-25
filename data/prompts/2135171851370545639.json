@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2135171851370545639",
+  "title": "Martial Arts in Half Speed",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "martial-arts-in-half-speed-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "audio-cues",
+    "combat-action",
+    "no-music-sfx-only"
+  ],
+  "prompt": "HALF-SPEED SLOW MOTION for all 15 seconds, from the very first drawing through the last. A single unbroken, ultra-fluid, hand-drawn Japanese anime martial arts shot. Imagine 7.5 seconds of real action photographed at 48 fps and projected at 24 fps. Everything lives on that same 0.5x clock, even the camera, the blows, gravity, fabric, spray and sound. No real-time bursts, speed ramps, freeze frames or cuts. Lavish, closely spaced drawings on ones. A continuous silky flow with beautifully exaggerated arcs and strong, asymmetrical easing inside the slow motion.\n\nThe reference shows two views of ONE adult martial artist. Use it only for his design and drawing style. Open inside the fight, full bleed. Match his dark tousled fringe, fierce low brows, angular cheekbones, lean sinewy build, golden yellow zip tracksuit with a single black stripe down each side, pushed-up sleeves and yellow trainers. His mastery shows in how little he moves. Two larger adult thugs, one in a black suit with a loose red tie, one in a slate suit with an open white collar.\n\nGritty theatrical 2D realism. Anatomically precise hands and weight shifts, expressive fine tapering ink, rough little dry-brush accents, incisive planes of cel shadow across the eyes, painted concrete and steel, restrained film grain. An open parking deck just after rain. Blinding sunset BEHIND the men, a razor of warm light tracing hair and shoulders against deep petrol-blue shadow. Shallow puddles mirror the sky. A full-frame 12 mm diagonal fisheye the entire time. Beams and white parking lines bow powerfully around the edges. Near objects loom enormous, faces stay beautifully drawn. The lens never stops moving. Sweep through constantly changing heights, banking and counter-rolling with their weight.\n\n0-4s. Skim backwards a finger above the wet ground as a yellow shoe plants, sole compressing, a crown of droplets peeling away in slow motion. Rise along the black stripe into the path of red tie's committed hook. The knuckles grow to half the frame. Our man sinks just enough for the fist to skim his fringe. See a hairline of hot sunlight between fist and brow. His eyes are already tracking the other man.\n\n4-8s. Corkscrew over the passing sleeve into a steep overhead angle. One relaxed palm guides the elbow along its own arc. Red tie stumbles past to the left, tie trailing behind his shoulder. Follow the curve down around the hero's planted left shoe. Its forefoot grips, heel turns out, his hips coil against the shoulders. Reveal slate suit closing from the right as the hero folds his right knee tight to his chest. Give that gathering of weight time to breathe.\n\n8-12s. From below his knee the foreshortened yellow sole grows immense. He uncoils ONE precise heel-first side kick. Tight spacing out of the chamber, a long accelerating sweep through space, then dense drawings as resistance builds. Bank out of the heel's path into a low broadside two-shot BEFORE contact. See the last inch of air close and the heel press into the jacket at the chest. Cloth dents, shoulder blades drive back, lapels flick forward a beat late. Keep both bodies and the planted foot clear. No flash hiding the contact.\n\n12-15s. Slate suit skids backwards through the water. The leg folds back under control. Glide beneath the receding shoe through an arc of luminous spray, climbing into the hero's calm three-quarter face as he exhales. Even the final frame is travelling.\n\nSound is intimate synchronized location effects only, the entire track at half-speed tape playback, exactly ONE OCTAVE DOWN (-12 semitones). Deep stretched rubber squeak, slow rush of sleeve past ear, low breath, one weighty padded thud and a long low splash. No music, speech, titles or text.",
+  "summaries": {
+    "en": "HALF-SPEED SLOW MOTION for all 15 seconds, from the very first drawing through the last. A single unbroken, ultra-fluid, hand-drawn Japanese anime marti…",
+    "zh": "14s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 4 段分镜。",
+    "ja": "14s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "14s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 14,
+    "aspectRatio": "16:9",
+    "resolution": "848x480",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@Skyebrows",
+    "url": "https://x.com/Skyebrows"
+  },
+  "sourceUrl": "https://x.com/Skyebrows/status/2135171851370545639",
+  "promptSourceUrl": "https://x.com/Skyebrows/status/2135171853455101992",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-22T00:33:33Z",
+  "metrics": {
+    "likes": 394,
+    "views": 9902,
+    "retweets": 32,
+    "comments": 35,
+    "engagementScore": 2389,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135171851370545639.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135171851370545639.webp",
+    "videoBytes": 1566117,
+    "coverBytes": 10358,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 4,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3735
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Skyebrows/status/2135171851370545639"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132824611330961606",
+  "title": "Megacity Chase",
+  "style": "Retro Cel / Vintage Anime",
+  "styleSlug": "retro-cel-vintage",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "megacity-chase-kling-4-5-prompt",
+  "tags": [
+    "retro-cel-vintage",
+    "multi-shot",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography"
+  ],
+  "prompt": "25-second cinematic dystopian chase sequence in the visual style of Katsuhiro Otomo's late-1980s animation, set in a Blade Runner-like megacity.\nAuthentic 1988 theatrical cel animation, hand-painted backgrounds, delicate ink outlines, traditional cel shading, subtle analog film grain, optical light effects, richly saturated nighttime colors, heavy atmospheric haze.\nSETTING: A vast, rain-soaked megacity at night. Towers of grey concrete and dark glass vanish into smog. Enormous vertical neon signs in amber, magenta and cyan climb the building faces. Flying traffic crisscrosses at multiple heights, spotlights sweep through the rain, and steam pours from ventilation shafts onto streets crowded with umbrellas and street vendors.\nPROTAGONIST: Noa Ferrin, a lean bounty courier in her late twenties. Cropped copper hair slick with rain, a long charcoal coat torn at the hem, a scarf wrapped over her mouth and nose, and a dented metal case strapped to her back. Her eyes are sharp and focused.\nVEHICLE: A low black hover-bike with a glowing blue light strip along its frame and a single hot-orange exhaust jet. Its chassis is scarred with old welds.\nPURSUERS: A grey police hover-cruiser with a rotating red beacon and a searchlight, plus a second, smaller pursuit bike with a spiked front guard.\n[00:00–00:04]\nExtreme close-up of the hover-bike's rear jet igniting. Rain vaporises into a shimmering shock ring. The camera pulls back into a low, fast tracking shot, racing beside the bike along a narrow street between vendor stalls and dripping cables.\n[00:04–00:09]\nFrontal shot of Noa leaning forward, her eyes flicking to the side mirror. The grey cruiser drops out of the smog above, its searchlight sweeping across the wet street. Her bike swerves hard into a gap between two flying trams, sparks scraping off the tram rails.\n[00:09–00:15]\nWide aerial shot following the chase as it dives between towers. The police cruiser fires a blue ion bolt that strikes a billboard and sends a cascade of glass and neon shards raining down. The second pursuit bike cuts across the frame, its spiked guard glinting.\n[00:15–00:20]\nGround-level shot. Noa drops under a collapsing scaffold and slides her bike sideways across a flooded intersection. Water sprays in a wide arc, lit by the neon signs above. The pursuit bike slams into the scaffold behind her and tumbles end over end.\n[00:20–00:23]\nOverhead shot. Noa launches off a ramp built from a broken billboard and sails across an open gap between towers. Below her, the glowing city stretches out, and the police cruiser turns into the gap after her.\n[00:23–00:25]\nSilhouette of the bike at the top of its arc, backlit by a towering neon sign. The searchlight hits her and then cuts out. Cut to black.\nMOTION AND CRAFT: Hand-drawn mechanical animation, realistic inertia and weight, complex perspective changes, sharp impact frames, cinematic motion blur created through traditional animation techniques, painted light and volumetric haze.\nSOUND: Roaring hover-engine whine, the pulse of spotlights, rain hammering on metal, distorted synth bass, sharp electrical crackle on each shot, distant sirens, a sudden hush at the moment of the jump.\nNEGATIVE: No dialogue, no subtitles, no CGI, no modern digital anime aesthetic, no photorealism, no existing film or anime characters, no existing franchise vehicles or logos.",
+  "summaries": {
+    "en": "25-second cinematic dystopian chase sequence in the visual style of Katsuhiro Otomo's late-1980s animation, set in a Blade Runner-like megacity.",
+    "zh": "25s 复古赛璐璐动画 Kling 4.5 脚本 · 6 段分镜。",
+    "ja": "25s・レトロセル・90年代アニメ の Kling 4.5 プロンプト。",
+    "ko": "25s · 레트로 셀 · 빈티지 애니 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 25,
+    "aspectRatio": "1:1",
+    "resolution": "1070x1070",
+    "fps": 30,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@ZanyToTheMax",
+    "url": "https://x.com/ZanyToTheMax"
+  },
+  "sourceUrl": "https://x.com/ZanyToTheMax/status/2132824611330961606",
+  "promptSourceUrl": "https://x.com/ZanyToTheMax/status/2132825655192510968",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T13:06:27Z",
+  "metrics": {
+    "likes": 3,
+    "views": 2047,
+    "retweets": 1,
+    "comments": 2,
+    "engagementScore": 45,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132824611330961606.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132824611330961606.webp",
+    "videoBytes": 4666938,
+    "coverBytes": 91174,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 6,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3371
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/ZanyToTheMax/status/2132824611330961606"
+  }
+}

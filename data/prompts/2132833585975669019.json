@@ -1,0 +1,83 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132833585975669019",
+  "title": "Bamboo Forest in Jade",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "bamboo-forest-in-jade-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "i2v-start-frame",
+    "combat-action",
+    "sakuga"
+  ],
+  "prompt": "2D hand-drawn Japanese anime feature-film style. Characters drawn with fine sketchy graphite-like hatching inside cloth folds and hair (many thin parallel pencil strokes, slightly rough, visible construction lines), soft blush on cheeks, flat cel colours. Backgrounds are hyper-detailed painterly gouache: dense bamboo leaves, ferns and moss rendered stroke by stroke, almost tactile. Saturated jade and emerald greens dominate, drifting white mist is the second colour, the only accent is vermilion orange (#E64B22). During the fastest motion, frames break into smear frames where the figure and the bamboo dissolve into flat painted leaf-shaped brush patches; speed-line motion blur streaks. The heaviest hits become a full-frame black-and-white manga ink-splash impact frame with radial speed lines. Shallow depth-of-field close-ups with soft bokeh. Rapid editing: about 35 cuts in the first 20 seconds (0.4-1.2s each): extreme close-ups of blades, sandals and gripping hands, low shots skimming the ground, high overhead wides with the hero tiny. Then pacing slows to long held close-ups and slow push-ins, and the light drains from bright noon to deep teal darkness.\n\n[CHARACTERS]\nHERO: a lean teenage boy with messy black wolf-cut hair, amber eyes, round human ears, sun-tanned skin; a dark charcoal-indigo short haori jacket tied with a vermilion sash, grey hakama trousers, straw-rope wraps on the forearms, straw sandals. He fights with twin hook swords that have vermilion tassels. Fully clothed.\nENEMIES: a pack of fox spirits made of liquid black ink, each wearing a cracked white paper mask, dripping ink as they move.\nBOSS: a colossal ink serpent hidden in the bamboo sea; only its eye is ever seen: a huge glowing golden eye with a slit pupil.\n\n[STORY & CAMERA, 30 seconds, head-on fighting from the first second]\n0-2s: start exactly from the first frame: misty bamboo forest at noon, the boy charges toward the camera between two masked ink foxes lunging at him from left and right, a third fox in the distance; he swings both hooks outward at the two foxes at once.\n2-4s: extreme close-up, a hook blade slices through bamboo leaves; full-frame black-and-white ink impact frame as the first fox is split into splashing ink.\n4-8s: quick cuts: he hooks one fox by the leg and hurls it into another; low skimming shot running beside him through the ferns; a fox lunges at the lens and he cuts it in half mid-air, ink spatters across the frame.\n8-12s: he locks the two hooks pommel to pommel into one spinning staff; bamboo stalks fall, cleanly cut on the diagonal; overhead shot of him ringed by six foxes; he sweeps through all of them in one spin.\n12-16s: smear frames as he runs up a leaning bamboo stalk and leaps; mid-air clash with the biggest fox, face to mask; close-up of his hand tightening on the grip; his sandal stamps into a puddle.\n16-20s: the last fox bursts into ink and a cloud of bamboo leaves; high overhead wide, he lands, tiny, in a clearing of fallen bamboo.\n20-24s: the pace slows: close-up of his face, breathing hard, amber eyes narrowed; medium shot of him standing with both hooks lowered as mist drifts between the stalks.\n24-26s: the light drains to deep teal darkness; wide shot, a tiny figure before a dark tunnel of bent bamboo.\n26-28s: deep in the darkness a huge glowing golden slit-pupil eye opens and fills the frame; extreme close-up of his eyes reflecting it, his hair lifted by a gust.\n28-30s: he spins both hooks, vermilion sparks trailing, and charges straight at the giant eye; hard cut to black on the moment of impact.\n\n[CONSTRAINTS]\nSame character designs in every shot. No gore, no blood (enemies burst into ink only). No text, no subtitles, no logo, no watermark.",
+  "summaries": {
+    "en": "2D hand-drawn Japanese anime feature-film style. Characters drawn with fine sketchy graphite-like hatching inside cloth folds and hair (many thin parall…",
+    "zh": "30s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 10 段分镜。",
+    "ja": "30s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "30s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 30,
+    "aspectRatio": "16:9",
+    "resolution": "1364x768",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@Mayz1169",
+    "url": "https://x.com/Mayz1169"
+  },
+  "sourceUrl": "https://x.com/Mayz1169/status/2132833585975669019",
+  "promptSourceUrl": "https://x.com/Mayz1169/status/2132834230661210316",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T13:42:07Z",
+  "metrics": {
+    "likes": 9,
+    "views": 1425,
+    "retweets": 1,
+    "comments": 1,
+    "engagementScore": 69,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132833585975669019.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132833585975669019.webp",
+    "videoBytes": 4587473,
+    "coverBytes": 187364,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132833585975669019-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132833585975669019-2.webp",
+        "durationSec": 45,
+        "resolution": "1108x630",
+        "videoBytes": 4635349
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 10,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 3724
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/Mayz1169/status/2132833585975669019"
+  }
+}

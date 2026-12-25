@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132909073549115633",
+  "title": "The Yellow Saxophone Ribbon",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-yellow-saxophone-ribbon-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "audio-cues"
+  ],
+  "prompt": "15-second wildly imaginative experimental Japanese anime musical sequence in the visual language of Masaaki Yuasa.\n\nFluid surrealist hand-drawn animation, unconventional anatomical proportions, elastic character movement, spontaneous imperfect outlines, flat saturated colors, exaggerated perspective, graphic composition, playful visual abstraction and psychedelic environmental transformations.\n\nAn ordinary crowded Japanese shopping street during a grey and miserable Monday morning.\n\nA tall, extremely skinny middle-aged street musician with wild curly black hair, enormous round orange glasses, a bright pink oversized suit, pointed green shoes and a shiny golden saxophone.\n\nHundreds of exhausted commuters wearing identical grey business suits move mechanically through the street.\n\nThe entire sequence unfolds as one continuous impossible camera movement.\n\nNo visible cuts.\n\n[00:00–00:03]\n\nThe camera travels through a monotonous crowd of expressionless commuters.\n\nThe crowd moves in perfectly synchronized mechanical steps.\n\nEverything is rendered in dull grey colors except the eccentric musician standing alone in his bright pink suit.\n\nHe takes an enormous breath.\n\nHis chest comically expands like a balloon.\n\nHe begins playing an energetic jazz melody.\n\n[00:03–00:06]\n\nThe first musical note physically emerges from the saxophone as a gigantic yellow ribbon of color.\n\nThe camera follows the ribbon as it snakes between commuters.\n\nEvery person touched by the ribbon suddenly becomes colorful and begins dancing uncontrollably.\n\nTheir arms stretch like rubber.\n\nTheir legs bend into exaggerated rhythmic shapes.\n\nBusiness briefcases open and transform into dancing mouths.\n\n[00:06–00:09]\n\nThe camera follows the yellow ribbon upward between the buildings.\n\nThe entire city begins responding to the rhythm of the music.\n\nWindows blink like enormous eyes.\n\nSkyscrapers bend sideways and bounce rhythmically.\n\nTraffic lights nod their heads.\n\nCrosswalk stripes detach from the asphalt and become enormous floating piano keys.\n\nA city bus stretches like an accordion with every musical beat.\n\n[00:09–00:12]\n\nThe camera dives back toward the musician.\n\nHis fingers move at impossible speed.\n\nHis entire body elongates, twists and curls around the saxophone.\n\nThe golden instrument expands into an enormous spiral tunnel.\n\nThe camera flies directly into the saxophone bell.\n\nInside is a psychedelic universe of dancing geometric shapes, floating fish, giant smiling faces and exploding primary colors.\n\n[00:12–00:14]\n\nThe camera shoots out of the other end of the saxophone into an extreme aerial view of the city.\n\nThe entire neighborhood has transformed into the shape of an enormous human face singing along to the jazz music.\n\nBuildings act as teeth.\n\nRoads form eyebrows.\n\nTwo circular parks become blinking eyes.\n\n[00:14–00:15]\n\nThe musician abruptly stops playing.\n\nThe city instantly snaps back into its ordinary grey appearance.\n\nEveryone stands completely still.\n\nOne exhausted businessman continues dancing for one awkward extra beat.\n\nThe musician raises a single eyebrow.\n\nCut to black.\n\nWildly expressive Japanese experimental animation, continuous organic transitions, unpredictable shape language, music-synchronized environmental movement, elastic anatomy, intentional perspective distortion and joyful visual absurdity.\n\nEnergetic bebop jazz soundtrack with expressive saxophone improvisation, walking bass, rapid percussion and precisely synchronized visual accents.\n\nNo dialogue, no subtitles, no realistic physics restrictions during surreal transformations, no photorealism, no CGI.",
+  "summaries": {
+    "en": "15-second wildly imaginative experimental Japanese anime musical sequence in the visual language of Masaaki Yuasa.",
+    "zh": "15s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 6 段分镜。",
+    "ja": "15s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "15s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 15,
+    "aspectRatio": "21:9",
+    "resolution": "1688x720",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2132909073549115633",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2132909419298250772",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T18:42:05Z",
+  "metrics": {
+    "likes": 1,
+    "views": 231,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 7,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132909073549115633.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132909073549115633.webp",
+    "videoBytes": 3713901,
+    "coverBytes": 110578,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 6,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3613
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2132909073549115633"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134624236287492391",
+  "title": "The Lost Wind Chime",
+  "style": "Stylized 3D / CGI",
+  "styleSlug": "stylized-3d-cgi",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-lost-wind-chime-kling-4-5-prompt",
+  "tags": [
+    "stylized-3d-cgi",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues"
+  ],
+  "prompt": "Create a 15-second horizontal landscape 16:9 video. TITLE: The Lost Wind Chime. REFERENCE: Begin directly from the uploaded first frame and preserve its exact visual identity throughout the entire sequence. Maintain consistent character designs, facial features, body proportions, clothing, kitten markings, wind chime design, architectural details and environmental geography across every shot. Create a continuous emotional story using multiple cinematic camera angles and natural cuts. SUBJECTS: The Girl: A cheerful 10-year-old girl with warm brown eyes, soft rounded cheeks, subtle freckles and black hair tied into a messy ponytail. She wears a pastel yellow summer dress, a small brown crossbody satchel, white ankle socks, brown shoes and a sunflower hair clip. Her facial expressions should feel spontaneous and believable. Include subtle eye movements, natural blinking, gentle breathing, small changes in posture and expressive eyebrows. The Kitten: A tiny fluffy gray-and-white kitten with expressive green eyes, a small pink nose, delicate whiskers, white paws and a gray tail with a white tip. Its movements should accurately capture natural kitten behavior. Include independent ear movements, subtle tail flicks, curious head tilts, cautious little steps and realistic paw movements. The kitten gradually becomes comfortable around the girl. The Wind Chime: A transparent Japanese glass wind chime with painted blue flowers, an internal clapper and a pale blue paper strip hanging underneath. The paper strip responds naturally to wind and physical contact. The glass produces delicate reflections and realistic refraction. ENVIRONMENT: A peaceful Japanese countryside during summer. An old wooden porch overlooking green fields, distant hills, sunflowers, tall grass and a clear blue sky. A gentle breeze moves the grass, flowers, loose strands of hair, fabric and the hanging paper strip. VISUAL STYLE: Premium cinematic 3D animated feature film quality. Beautifully stylized characters with believable physical movement. Detailed skin shading, soft subsurface scattering, individually groomed fur, realistic fabric simulation, physically accurate glass materials, detailed wooden surfaces and subtle environmental imperfections. Warm global illumination, soft contact shadows, golden rim lighting, volumetric sunlight, natural color grading and cinematic depth of field. Expressive character animation with realistic weight, balance, anticipation and follow-through. Every movement should feel intentionally animated. CAMERA: Professional cinematic animation cinematography. Natural lens perspective. Smooth camera tracking. Gentle dolly movements. Controlled focus transitions. Intimate close-ups. Low-angle shots from the kitten's perspective. One emotional wide ending shot. AUDIO: No background music. No dialogue or narration. Only natural environmental sounds, soft character sounds and synchronized sound effects. TIMELINE: 0:00-0:02 Opening discovery. Begin directly from the uploaded first frame. A warm summer breeze moves through the countryside. The glass wind chime sways gently as the camera slowly pushes toward the girl. Sunlight passing through the glass creates small moving patterns across her cheeks. She looks up and smiles. Sound: Summer breeze, distant cicadas and delicate glass ringing. 0:02-0:04 The unexpected visitor. Cut to a low-angle close-up through the sunflowers. A tiny fluffy kitten pushes its head through the leaves. Its ears twitch toward the ringing sound. It tilts its head and takes a cautious step forward. The girl notices it. Sound: Rustling leaves, a tiny meow and soft footsteps. 0:04-0:06 The magical detail. Extreme close-up of the glass wind chime. The camera follows the pale blue paper strip as it swings gently through warm sunlight. Shift focus from the glass to the kitten's curious eyes in the background. Its pupils follow the moving strip. Sound: A delicate glass chime and soft wind. 0:06-0:08 The first interaction. Medium side shot. The girl carefully lifts the wind chime from its hook and kneels beside the kitten. She lowers the hanging paper strip within its reach. The kitten leans forward, hesitates briefly and slowly raises its right paw. Sound: Soft fabric movement, wooden floor creaking and faint ringing. 0:08-0:10 The playful moment. Cut to an intimate low-angle close-up. The kitten taps the paper strip with its paw. The strip swings away and returns naturally. The kitten attempts to catch it again, loses its balance slightly and settles onto its hind legs. The girl breaks into a genuine little laugh. The kitten looks up at her. Sound: Paper flutter, delicate glass ringing, playful kitten sounds and natural laughter. 0:10-0:12 The emotional connection. Close-up of the kitten climbing into the girl's lap. She gently supports it with both hands. The kitten presses its forehead against her fingers, slowly closes its eyes and begins purring. The girl's expression changes from excitement to a quiet, affectionate smile. Warm sunlight illuminates the fine edges of the kitten's fur. Sound: Soft purring, gentle breathing and distant birds. 0:12-0:14 A quiet summer memory. A gentle cinematic cut to later in the afternoon. The wind chime is hanging from the porch again. The girl sits with her legs resting over the wooden edge while the kitten sleeps peacefully in her lap. She gently strokes its fur and looks toward the countryside. Sound: Soft wind, quiet purring and distant cicadas. 0:14-0:15 The final shot. Cut to a beautifully composed wide shot. The glass wind chime hangs in the foreground while the girl and sleeping kitten sit together overlooking glowing countryside hills. Golden sunlight fills the sky. The paper strip moves gently, producing one final delicate ring. Hold the final composition long enough for the emotional moment to register. FINAL REQUIREMENTS: Maintain consistent character identity throughout. Natural animal anatomy and believable physical contact. Smooth facial animation and subtle emotional acting. Realistic hair, fur, fabric and wind simulation. Clean cinematic transitions. Preserve the original 3D art direction from the first frame. No extra characters, subtitles, logos, watermarks or text overlays. The final animation should feel like a small childhood memory brought to life.",
+  "summaries": {
+    "en": "Create a 15-second horizontal landscape 16:9 video. TITLE: The Lost Wind Chime. REFERENCE: Begin directly from the uploaded first frame and preserve its…",
+    "zh": "15s 风格化三维动画 Kling 4.5 脚本 · 8 段分镜。",
+    "ja": "15s・スタイライズド3D・CGI の Kling 4.5 プロンプト。",
+    "ko": "15s · 스타일라이즈드 3D · CGI Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 15,
+    "aspectRatio": "16:9",
+    "resolution": "1916x1080",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@HeyAbhishek",
+    "url": "https://x.com/HeyAbhishek"
+  },
+  "sourceUrl": "https://x.com/HeyAbhishek/status/2134624236287492391",
+  "promptSourceUrl": "https://x.com/HeyAbhishek/status/2134624236287492391",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-20T12:17:31Z",
+  "metrics": {
+    "likes": 3,
+    "views": 1003,
+    "retweets": 1,
+    "comments": 0,
+    "engagementScore": 35,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134624236287492391.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134624236287492391.webp",
+    "videoBytes": 4842041,
+    "coverBytes": 187742,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 8,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 6325
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/HeyAbhishek/status/2134624236287492391"
+  }
+}

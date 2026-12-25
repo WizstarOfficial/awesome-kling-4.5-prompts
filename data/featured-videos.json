@@ -1,61 +1,54 @@
 {
-  "_instructions": "After pushing this repo to GitHub, drag the 8 local Featured MP4s into any GitHub Issue box to obtain https://github.com/user-attachments/assets/... links, paste them into `githubVideoUrl` below, and run `npm run all` to enable inline GitHub native video players. Alternatively, set `animatedPreviewUrl` to a looping WebP/GIF for scroll autoplay.",
+  "schemaVersion": "1.0.0",
+  "_note": "Top 4 featured works use lightweight (<500 KB) looping Animated WebP previews for instant auto-play without bloating page weight. Set githubVideoUrl to any GitHub user-attachments MP4 URL to switch an entry to an inline HTML5 player.",
   "entries": {
     "2133264283098362262": {
       "title": "An Eye for a Hawk",
       "style": "2D Anime / Cel Animation",
-      "localMp4": "Kling-4.5/videos/2133264283098362262.mp4",
       "githubVideoUrl": "",
       "animatedPreviewUrl": "assets/previews/2133264283098362262.webp"
     },
     "2132943787391615367": {
       "title": "Momo Lights the Town",
       "style": "Painterly / Illustrated",
-      "localMp4": "Kling-4.5/videos/2132943787391615367.mp4",
       "githubVideoUrl": "",
       "animatedPreviewUrl": "assets/previews/2132943787391615367.webp"
     },
     "2132268398503772345": {
       "title": "The Yellow Jacket and the Bat",
       "style": "Cartoon / Flat Animation",
-      "localMp4": "Kling-4.5/videos/2132268398503772345.mp4",
       "githubVideoUrl": "",
       "animatedPreviewUrl": "assets/previews/2132268398503772345.webp"
     },
     "2133357152974844198": {
       "title": "Living Song Dynasty Landscape",
       "style": "Chinese Ink Wash",
-      "localMp4": "Kling-4.5/videos/2133357152974844198.mp4",
       "githubVideoUrl": "",
       "animatedPreviewUrl": "assets/previews/2133357152974844198.webp"
     },
     "2131720079981310390": {
       "title": "Twilight Exorcist Kunoichi",
       "style": "2.5D / Hybrid",
-      "localMp4": "Kling-4.5/videos/2131720079981310390.mp4",
       "githubVideoUrl": "",
-      "animatedPreviewUrl": "assets/previews/2131720079981310390.webp"
+      "animatedPreviewUrl": ""
     },
     "2134064397677219878": {
       "title": "Flooded Server Cathedral",
       "style": "Stop-Motion / Puppets",
-      "localMp4": "Kling-4.5/videos/2134064397677219878.mp4",
       "githubVideoUrl": "",
-      "animatedPreviewUrl": "assets/previews/2134064397677219878.webp"
+      "animatedPreviewUrl": ""
     },
     "2132508645753803132": {
       "title": "Fast Break",
       "style": "Pencil / Sketch",
-      "localMp4": "Kling-4.5/videos/2132508645753803132.mp4",
       "githubVideoUrl": "",
-      "animatedPreviewUrl": "assets/previews/2132508645753803132.webp"
+      "animatedPreviewUrl": ""
     },
     "2133161774132101134": {
       "title": "Duchess Fang Races the Sunrise",
       "style": "Stylized 3D / CGI",
-      "localMp4": "Kling-4.5/videos/2133161774132101134.mp4",
       "githubVideoUrl": "",
-      "animatedPreviewUrl": "assets/previews/2133161774132101134.webp"
+      "animatedPreviewUrl": ""
     }
   }
 }

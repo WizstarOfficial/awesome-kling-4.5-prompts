@@ -1,0 +1,86 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133224033013596546",
+  "title": "Shrine at Midnight",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "zh",
+  "model": "Kling 4.5",
+  "seoSlug": "shrine-at-midnight-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "dialogue"
+  ],
+  "prompt": "日式二维赛璐璐动画，冷蓝雨夜神社，黑紫墨焰与金色火星，快慢交替，保持脸型、服饰和太刀轮廓一致。无对白、字幕、配乐，保留雨声与战斗音效。以 「参考图」为首帧，武士黑发红带白羽织，巨兽银鬃黑甲双角。\n0–3秒，开场十字斩只闪现一瞬，硬切巨爪迎面砸碎石阶，慢镜贴近武士亮紫的眼睛，他微微一笑，骤静后拔刀声划破雨幕。\n3–10秒，贴地跟拍武士连续瞬移，巨兽挥爪反击，镜头绕过飞溅的火星，紫黑残影接连消散。\n10–16秒，一字斩，一道横向月牙剑气分开雨幕，石阶崩裂，巨兽滑退。\n16–22秒，武士抬头，雨滴悬停、碎石升空，太刀涌出黑紫魔焰，紫电勾出巨大鬼神虚影。\n22–28秒，武士突进，两道斜向剑气交汇，重现开场左侧武士与右侧巨兽胸前的十字斩。短暂定格，闪过两帧黑白冲击画，能量爆发，冲击波卷起雨水，镜头迅速拉远。\n28–30秒，切至武士背影，收刀入鞘的清脆声响起，身后巨兽化为漫天紫色光粒，红发带飘起，切黑。",
+  "summaries": {
+    "en": "30s 2D Anime / Cel Animation Kling 4.5 prompt · 6 timed cuts.",
+    "zh": "日式二维赛璐璐动画，冷蓝雨夜神社，黑紫墨焰与金色火星，快慢交替，保持脸型、服饰和太刀轮廓一致。无对白、字幕、配乐，保留雨声与战斗音效。以 「参考图」为首帧，武士黑发红带白羽织，巨兽银鬃黑甲双角。",
+    "ja": "30s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "30s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 30,
+    "aspectRatio": "16:9",
+    "resolution": "1366x768",
+    "fps": 25,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@xueyu1125",
+    "url": "https://x.com/xueyu1125"
+  },
+  "sourceUrl": "https://x.com/xueyu1125/status/2133224033013596546",
+  "promptSourceUrl": "https://x.com/xueyu1125/status/2133224172096745481",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T15:33:37Z",
+  "metrics": {
+    "likes": 6,
+    "views": 1761,
+    "retweets": 0,
+    "comments": 4,
+    "engagementScore": 48,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133224033013596546.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133224033013596546.webp",
+    "videoBytes": 4639321,
+    "coverBytes": 185120,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133224033013596546-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133224033013596546-2.webp",
+        "durationSec": 30,
+        "resolution": "966x1086",
+        "videoBytes": 4644346
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 6,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 401
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/xueyu1125/status/2133224033013596546"
+  }
+}

@@ -1,0 +1,180 @@
+Cinematic timed multishot anime sequence, 45 seconds, exactly 13 shots, widescreen 16:9, hard cuts only at the specified timestamps, real-time combat speed, 24 fps hand-drawn animation aesthetic.
+Create an original, breathtaking supernatural martial arts duel between two legendary warriors fighting atop a colossal ancient bronze bell suspended thousands of feet above the clouds. Their battle gradually destroys its suspension system, sending the entire bell plummeting through the sky while they continue fighting.
+
+OPENING FRAME REFERENCE: [opening-frame reference image] — this is the exact first frame of the sequence: a low-angle view behind THE SCARLET HERON on the bronze bell crown, with THE THUNDER OX raising his hammer across the bell. Begin precisely from this frame and animate forward smoothly from it; never restage or reset the opening.
+
+ART STYLE — CONSISTENT THROUGHOUT
+Exceptional theatrical Japanese anime animation with expressive hand-drawn character acting, beautifully choreographed swordsmanship, dynamic sakuga action, traditional Japanese ink-brush effects and richly painted fantasy landscapes.
+Sharp controlled ink outlines, elegant angular facial features, detailed flowing hair, expressive eyes, dramatic cel shading, beautifully animated fabric, textured gouache backgrounds, subtle film grain and strong cinematic composition.
+Bright midday sunlight, brilliant turquoise skies, enormous white and peach cumulus clouds, distant emerald floating mountains, cascading waterfalls, weathered turquoise bronze, vermilion architecture and deep indigo shadows.
+Every frame should feel like a beautifully illustrated anime movie frame. Strong silhouettes, exaggerated perspective, fluid anatomical movement and spectacular environmental scale.
+Powerful attacks use hand-drawn motion smears, directional speed lines, distorted perspective and one or two frames of high-contrast black-and-white impact animation with selective crimson or electric-blue accents.
+Maintain a completely 2D illustrated appearance. No photorealism, no plastic 3D rendering, no video game interface.
+
+CHARACTERS — LOCKED DESIGNS
+THE SCARLET HERON
+A lean, athletic adult female warrior with sharp amber eyes, long jet-black hair tied into a high ponytail, loose strands framing her face and a small scar beneath her left eye.
+She wears a sleeveless vermilion-red battle coat with long flowing split tails, a fitted black inner garment, wide charcoal hakama trousers, ivory forearm wraps and dark traditional footwear.
+Her weapon is a long black-shafted naginata with a polished silver curved blade, a red tassel beneath the blade and a tiny golden bell attached to the base of the shaft.
+Her fighting technique combines extraordinary speed, precise sweeping attacks, aerial rotation, pole vaulting, elegant evasions and acrobatic footwork.
+Her blade movements produce sweeping crimson ink-brush arcs that briefly resemble the wings of a giant heron. Small red feathers scatter behind her strongest attacks.
+THE THUNDER OX
+A towering, heavily muscular adult male warrior with dark brown skin, sharp pale-blue eyes, short spiked white hair, thick eyebrows and a confident, intimidating expression.
+He wears a sleeveless deep-indigo battle robe, a thick golden rope belt, loose ivory trousers, dark metal forearm guards and reinforced black boots. His left shoulder carries a weathered bronze armour plate engraved with an ox emblem.
+His weapon is an enormous rectangular black-iron war hammer with bronze striking faces, a long reinforced handle and thin glowing cyan cracks across its surface.
+His fighting technique relies on explosive strength, grounded stances, powerful rotational swings, devastating counters and thunderous shockwaves.
+Every heavy hammer strike generates branching blue lightning and expanding circular pressure waves. His strongest attacks briefly form the silhouette of a charging ox through electricity and ink.
+Both fighters are equally skilled. Speed and precision against overwhelming physical strength.
+Exactly two human characters throughout. Preserve their faces, outfits, body proportions, weapons, colours and hairstyles in every shot. No additional fighters, transformations or duplicate characters.
+
+WORLD AND ENVIRONMENT
+An ancient abandoned kingdom floating above an endless ocean of clouds.
+At its centre hangs an enormous weathered bronze ceremonial bell approximately 70 metres tall and 60 metres wide. Its broad, nearly flat circular crown serves as the initial battlefield.
+Two gigantic iron suspension chains connect opposite sides of the bell's crown to enormous vermilion stone towers.
+The bronze surface features engraved circular patterns, ancient decorative motifs, turquoise oxidation and scattered fallen red leaves.
+Far beneath the clouds lies a vast circular stone courtyard covered by a thin layer of crystal-clear water, surrounded by ruined pillars and waterfalls.
+The bell is completely hollow, with thick bronze walls and an enormous suspended internal clapper.
+The environment changes permanently throughout the battle. Every crack, broken chain, damaged surface and missing piece remains consistent in subsequent shots.
+THE SCARLET HERON remains predominantly screen-left and THE THUNDER OX screen-right until their final aerial exchange.
+
+COMBAT AND DESTRUCTION PHYSICS
+Every attack must have clear intention, anticipation, acceleration, contact and follow-through.
+The naginata maintains its full length and solid structure. The hammer always retains its enormous weight and momentum.
+The warriors actively dodge, block, counterattack and exploit their surroundings.
+Bronze dents, fractures and splits along visible stress lines. Broken chains recoil violently. Massive fragments retain momentum and rotate naturally under gravity.
+The bell produces powerful visible resonance rings whenever struck. These rings distort the surrounding clouds and scatter loose debris.
+As the bell tilts, both warriors physically adjust their balance. During free fall, hair, clothing, loose chains and fragments react naturally to their changing momentum.
+Keep combat readable even at extreme speed. Every major impact must have a visible physical consequence.
+
+CAMERA DIRECTION
+Use cinematic anime cinematography with dramatic low angles, aggressive side tracking, overhead compositions, extreme facial close-ups and spectacular wide establishing shots.
+One controlled camera movement per shot. Brief camera shake only at genuine heavy impacts. Maintain clear spatial orientation.
+Alternate intimate combat shots with enormous environmental destruction shots to communicate scale.
+
+SHOT TIMELINE
+SHOT 1 — 0–3 SECONDS
+Low-angle over-the-shoulder shot behind THE SCARLET HERON, rapidly pushing forward across the enormous engraved bronze surface.
+Her red coat and ponytail whip violently in the mountain wind.
+Across the bell, THE THUNDER OX immediately swings his enormous hammer downward and strikes the bronze surface.
+A devastating metallic toll erupts.
+An electric-blue circular shockwave races toward the camera, lifting fragments of bronze, scattering red leaves and violently pushing surrounding clouds outward.
+The first impact happens within the opening two seconds.
+
+SHOT 2 — 3–6 SECONDS
+Low side-tracking camera racing alongside THE SCARLET HERON.
+She sprints directly toward the incoming shockwave, plants the base of her naginata into the bronze and vaults gracefully over the expanding ring.
+She rotates forward through the air, her blade drawing an enormous crimson crescent against the turquoise sky.
+She descends toward THE THUNDER OX with a powerful diagonal slash.
+
+SHOT 3 — 6–10 SECONDS
+Dynamic close-medium two-shot.
+THE THUNDER OX raises the reinforced hammer shaft and intercepts the descending blade.
+A single black-and-white impact frame explodes into crimson sparks.
+A rapid exchange follows. She attacks high, spins into a low sweeping strike, redirects his hammer with the shaft and thrusts toward his shoulder.
+He blocks, pivots and counters with a massive horizontal swing.
+Their weapons collide repeatedly with sharp metallic impacts. Their feet slide across the engraved bronze as sparks fly past the camera.
+
+SHOT 4 — 10–13 SECONDS
+Ground-level tracking shot following THE SCARLET HERON.
+THE THUNDER OX catches her naginata shaft with a devastating hammer strike and launches her backward.
+She lands on her feet, skidding rapidly across the bell's crown.
+She drives her curved blade into the bronze to slow herself, carving a long, deep diagonal fracture across the surface.
+A brilliant shower of orange sparks illuminates her determined expression.
+She stops inches from the enormous left suspension chain.
+
+SHOT 5 — 13–17 SECONDS
+Dramatic low-angle wide shot.
+THE THUNDER OX charges forward, leaps high into the sunlight and raises his hammer above his head with both hands.
+Blue lightning branches across the weapon.
+THE SCARLET HERON narrowly evades with a sideways aerial roll.
+The hammer crashes directly into the left suspension anchor.
+A violent black-and-cyan impact frame.
+The enormous iron link fractures, snaps and recoils upward through the clouds. Bronze chunks erupt into the sky.
+The entire left side of the colossal bell suddenly drops.
+
+SHOT 6 — 17–20 SECONDS
+Extreme wide aerial shot revealing the enormous scale of the floating kingdom.
+The bell swings violently beneath its single remaining chain like a gigantic pendulum.
+Its heavy bronze rim smashes through a nearby stone bridge, pulverising ancient arches and sending enormous blocks tumbling into the clouds.
+The deep bell toll rolls across the floating mountains.
+Both warriors appear as tiny moving silhouettes struggling to maintain their footing on the rapidly tilting surface.
+
+SHOT 7 — 20–24 SECONDS
+Fast side-tracking shot aligned with the steeply inclined bell.
+THE SCARLET HERON runs uphill across the bronze while THE THUNDER OX slides downward toward her, dragging his hammer behind him in a trail of electric sparks.
+They collide halfway along the slope.
+She hooks her curved blade around his hammer shaft, spins around his attack and delivers a powerful kick to his chest.
+He slides backward but immediately recovers, slamming his hammer into the bronze to arrest his fall.
+Crimson feathers and blue lightning spiral around them.
+
+SHOT 8 — 24–28 SECONDS
+Low-angle shot looking toward the final suspension chain.
+THE THUNDER OX swings his hammer upward, releasing a concentrated crescent of blue pressure.
+THE SCARLET HERON twists sideways through the air.
+The missed attack strikes the remaining chain, cracking several enormous iron links.
+She lands beside the fractured link, turns sharply and delivers one precise crimson slash through the weakened metal.
+A momentary white flash.
+The final chain separates.
+Both warriors briefly look upward as the enormous bell becomes completely weightless beneath them.
+
+SHOT 9 — 28–32 SECONDS
+Spectacular wide tracking shot descending alongside the falling bell.
+The colossal bronze structure plunges through thick layers of white clouds, slowly rotating as severed chains whip around it.
+The warriors push off opposite raised sections of the bell and meet in mid-air above its crown.
+She spins her naginata through a rapid sequence of sweeping attacks while he blocks with the hammer and counters with a powerful rising strike.
+They separate and land against opposite sections of the falling structure.
+The clouds suddenly open beneath them, revealing the enormous flooded stone courtyard far below.
+
+SHOT 10 — 32–36 SECONDS
+Epic low-angle two-shot with a controlled push-in.
+Both warriors prepare their ultimate attacks as the bell continues falling.
+THE SCARLET HERON lowers her stance, gripping her naginata with both hands. Crimson ink strokes expand behind her into the enormous winged silhouette of a heron.
+THE THUNDER OX draws his hammer backward. Powerful cyan lightning gathers around him, briefly forming the enormous silhouette of a charging ox.
+Both launch forward simultaneously.
+Their weapons collide directly above the deep fracture carved into the bell earlier.
+A spectacular full-screen black-and-white impact drawing with opposing crimson and cyan energy.
+Hold the impact for four animation frames.
+Complete silence.
+
+SHOT 11 — 36–40 SECONDS
+Extreme wide shot from beneath the descending bell.
+An enormous circular blast of crimson and electric-blue energy erupts across the sky.
+The earlier fracture spreads through the entire bronze structure.
+The colossal bell splits into two enormous halves, then breaks into several massive curved sections.
+Its internal clapper falls free.
+A gigantic pressure ring tears a perfectly circular opening through the surrounding clouds, revealing dazzling sunlight above.
+Both warriors are thrown clear of the exploding bronze structure.
+Huge fragments rotate through the sky around them, creating a breathtaking field of falling debris.
+
+SHOT 12 — 40–43 SECONDS
+Rapid descending camera following both warriors.
+THE SCARLET HERON kicks off a rotating bronze fragment.
+THE THUNDER OX pushes away from a falling iron chain.
+They launch toward each other for one final aerial exchange.
+Her naginata and his hammer collide in a brilliant burst of sparks as they pass each other, exchanging screen positions for the first time.
+They rotate into controlled landing positions and descend toward the reflective courtyard.
+
+SHOT 13 — 43–45 SECONDS
+Locked wide shot at water level.
+Both warriors land simultaneously in deep crouches several metres apart.
+Two enormous fans of water erupt around them.
+Behind them, the shattered halves of the colossal bell crash into the distant courtyard, sending towering curtains of water into the sunlight.
+They slowly raise their heads and exchange confident, exhausted smiles.
+As the thunderous destruction fades, the tiny golden bell attached to the naginata makes one delicate ringing sound.
+Cut to black.
+
+PACING
+Immediate action from the opening second.
+Constantly evolving choreography with escalating environmental destruction.
+Maintain real-time speed throughout, with brief dramatic impact frames and one extremely short suspended moment during the ultimate collision.
+The sequence must feel like one continuous, carefully choreographed battle with clear cause and effect.
+
+AUDIO DESIGN
+Powerful cinematic spatial sound design.
+Deep resonating bronze bell tolls, sharp blade whistles, heavy hammer impacts, metallic weapon clashes, cracking iron chains, electrical discharges, rushing mountain wind, fluttering fabric, collapsing stone, falling bronze debris, enormous water impacts and short wordless combat exertions.
+A brief moment of absolute silence during the ultimate collision, followed by a massive thunderous explosion and a long rolling echo.
+End with the isolated delicate chime of the tiny golden bell.
+No background music, no dialogue, no narration, no subtitles, no text, no logos and no watermarks.
+
+STRICT NEGATIVE CONSTRAINTS
+No character redesigns, no costume changes, no extra limbs, no duplicated weapons, no floating weapons, no inconsistent weapon sizes, no disappearing injuries or environmental damage, no teleportation, no random energy beams, no unnecessary camera spinning, no static slideshow animation, no excessive slow motion, no photorealism, no gore and no additional characters.

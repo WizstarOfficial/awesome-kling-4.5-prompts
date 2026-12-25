@@ -1,0 +1,110 @@
+{
+ "meta": {
+ "format": "Anime TV opening sequence for a trio of swordswomen, with title and character name cards",
+ "duration_seconds": 45,
+ "aspect_ratio": "16:9",
+ "fps": 24,
+ "visual_style": "Ultra-clean moody hand-drawn 2D Japanese anime matching the starting frame: crisp minimalist cel-shading, velvet pitch-black spotlight void, mirror-slick dark floor reflections, luminous glowing sword light-painting trails, fluid high-frame-rate acrobatics, bold anime-OP typography and graphic color panels"
+ },
+ "series": {
+ "title": "SANKEN",
+ "title_kanji": "三剣",
+ "typography_style": "Bold clean condensed sans-serif capitals for names and title, with brush-stroke kanji beside them; text is crisp, perfectly spelled, and only appears exactly as written below"
+ },
+ "characters": {
+ "kumo": {
+ "name_card": "KUMO",
+ "role": "Left swordswoman (from starting frame)",
+ "appearance": "Pale-skinned girl with crisp chin-length white-silver bob hair and a large sky-blue cloud-patterned hair bow, oversized cloud-blue-and-white kimono top, baggy cuffed white hakama pants, white socks, chunky white sneakers",
+ "weapon": "Straight glowing ice-white katana trailing cool white mist and frost-light ribbons",
+ "color": "ice-white and sky-blue"
+ },
+ "beni": {
+ "name_card": "BENI",
+ "role": "Center leader (from starting frame)",
+ "appearance": "Tan-skinned girl with pale mint-white blunt bob hair, two small glowing crimson-red oni horns, intense glowing red eyes, loose dappled sage-green short kimono with wooden scabbard, white calf wraps, strapped brown wooden sandals",
+ "weapon": "Glowing molten coral-orange flame-patterned katana trailing embers and blazing orange light arcs",
+ "color": "coral-orange and crimson"
+ },
+ "midori": {
+ "name_card": "MIDORI",
+ "role": "Right swordswoman (from starting frame)",
+ "appearance": "Girl with a long thick high-braided black ponytail and a lime-green headband with dark oval markings, sleeveless white cropped martial-arts vest, white forearm and shin bandages, chunky white-and-black high-tops, with a glowing translucent lime-green ghost-slime with two black eye-dots riding her hip",
+ "weapon": "Glowing pale ice-blue katana paired with her elastic lime-green ghost-slime",
+ "color": "ice-blue and lime-green",
+ "sidekick_name_card": "PUNI"
+ }
+ },
+ "shots": [
+ {
+ "time": "0-3s",
+ "section": "Cold open",
+ "camera": "Locked on the exact starting frame, then a sudden fast push-in",
+ "action": "Silence. The overhead spotlight snaps off. Only the three glowing blades, BENI's red horns and the lime slime light the darkness. On the first music hit the camera rushes forward."
+ },
+ {
+ "time": "3-8s",
+ "section": "Title drop",
+ "camera": "Extreme overhead 90-degree bird's-eye view looking down at the mirror floor",
+ "action": "All three dash outward in a triangle. Their white, coral-orange and ice-blue blade trails sweep through the air and paint the word \"SANKEN\" in huge glowing light-calligraphy letters across the dark floor, with the brush kanji \"三剣\" forming beside it. The title flares bright on the beat and holds for one second."
+ },
+ {
+ "time": "8-13s",
+ "section": "KUMO intro",
+ "camera": "Ultra-low 8mm fisheye skimming the mirror floor beside her white sneakers, then whipping up to her face",
+ "action": "KUMO skates across the floor leaving frost ripples, spins and slashes a ring of white mist. Freeze-frame on her mid-slash pose: the background splits into a diagonal sky-blue color panel and the name \"KUMO\" slams in beside her in bold white capitals."
+ },
+ {
+ "time": "13-18s",
+ "section": "BENI intro",
+ "camera": "Ground-level whip pan to her wooden sandals, then a fast tilt up her body to her red eyes",
+ "action": "BENI stomps, sending coral spark rings outward, vaults into a corkscrew spin with a blazing orange halo. Freeze-frame on her landing pose, horns glowing: a diagonal coral-orange color panel slices in and the name \"BENI\" slams in beside her in bold white capitals."
+ },
+ {
+ "time": "18-23s",
+ "section": "MIDORI and PUNI intro",
+ "camera": "Camera riding inside the flying lime-green slime, then snapping out to a mid shot",
+ "action": "MIDORI flings the slime like a slingshot, rides the rebound into an ice-blue slash. Freeze-frame mid-air: a diagonal lime-green color panel slices in, the name \"MIDORI\" slams in beside her, and a tiny \"PUNI\" label pops up next to the slime as it blinks at the camera."
+ },
+ {
+ "time": "23-28s",
+ "section": "Trio montage",
+ "camera": "Continuous ultra-tight macro gliding from blade to blade without cutting",
+ "action": "The lens races down KUMO's white blade reflecting BENI's red eyes, crosses onto BENI's coral blade, then onto MIDORI's ice-blue blade as all three sword tips meet in a spinning three-point star inches from the lens."
+ },
+ {
+ "time": "28-33s",
+ "section": "World flip",
+ "camera": "Continuous 180-degree barrel roll upside down",
+ "action": "The locked sword tips burst; a wave of cyan, coral and lime light turns the black void into a blinding stark-white horizon with sharp black shadows. Upside down, the three sprint in formation, ribbons, braid and slime streaming behind them."
+ },
+ {
+ "time": "33-37s",
+ "section": "Split-screen triptych",
+ "camera": "Screen divides into three vertical panels, one per girl, each with its own camera move",
+ "action": "Left panel: KUMO falling through cloud-mist. Center panel: BENI diving through orange sparks. Right panel: MIDORI bouncing off PUNI. All three slash on the same beat and the panel borders shatter into light."
+ },
+ {
+ "time": "37-41s",
+ "section": "Landing",
+ "camera": "Ankle-height horizontal tracking shot as the white world contracts back into the black void",
+ "action": "Three syncopated landings on the beat: KUMO silent on her sneakers, MIDORI on her high-tops as PUNI plops back on her hip, BENI sliding dead-center on her sandals, kicking up coral embers."
+ },
+ {
+ "time": "41-45s",
+ "section": "End card",
+ "camera": "Smooth slow pull-back settling into the exact starting frame composition",
+ "action": "The three stand in their original lineup. Behind them their blade trails rise and redraw the title \"SANKEN\" and \"三剣\" in glowing light above their heads. Final music hit; the title flares and holds as the frame settles."
+ }
+ ],
+ "audio": {
+ "dialogue": "No dialogue. On each name card, a short sharp shout of the name in Japanese: \"Kumo!\", \"Beni!\", \"Midori!\"",
+ "music": "High-energy anime opening theme: driving electronic rock with shamisen riffs, a big drum hit on the title drop, punchy accents on each freeze-frame name card, soaring chorus on the world flip, final cymbal hit on the end card",
+ "foley": "Blade hums, sneaker squeaks on wet glass, wooden sandal clacks, elastic slime boing, steel harmonics, wind in the free-fall"
+ },
+ "constraints": [
+ "Strictly clean 2D cel-shaded anime matching the starting frame; no 3D CGI, no strobe flashes.",
+ "The ONLY text allowed is exactly: \"SANKEN\", \"三剣\", \"KUMO\", \"BENI\", \"MIDORI\", \"PUNI\". Spell each exactly. No other words, no subtitles, no logos, no watermarks, no UI.",
+ "Preserve all three girls' exact designs, colors and weapons throughout all 45 seconds, and keep PUNI the same small lime-green slime with two black eye-dots."
+ ]
+}

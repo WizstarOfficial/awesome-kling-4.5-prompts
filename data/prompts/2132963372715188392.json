@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132963372715188392",
+  "title": "Fire Seeds",
+  "style": "Painterly / Illustrated",
+  "styleSlug": "painterly-illustrated",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "fire-seeds-kling-4-5-prompt",
+  "tags": [
+    "painterly-illustrated",
+    "long-form-45s",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "sakuga",
+    "camera-choreography"
+  ],
+  "prompt": "Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines, smear frames, fluid hair, skirt and coat, flying embers and leaves. Animate from the start frame to the end frame and keep both characters, the ancient forest and the art style exactly as in the frames. Elowen is the auburn-haired forest druid; Ashur is the cinder sorcerer with ember-tipped braids.\nKEY LIGHT, every shot: pale gold dawn light in shafts through the giant trees, orange firelight as the second source whenever fire is on screen.\nPERFORMANCE: big readable anime acting. Every face and body changes within its shot; nobody stands posed.\nSOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds scattering.\n[0-3s] Continue the clash: Ashur's fire wave rolls at Elowen; she spins and her vines whip up and slap the flames aside, splashing fire across the moss, where a black pinecone pops in the heat. SFX: roaring fire, vine crack, a sharp pop.\n[3-6s] Cut to a tracking shot. Ashur hurls three fireballs; Elowen vaults over a fallen log and a vine catches her mid-air and swings her clear. SFX: whooshing fireballs, explosions behind her.\n[6-9s] Cut to a medium shot. Her vines lash at Ashur and he burns them to ash mid-air. ACTING: he laughs, arms wide. Ashur, mocking: \"Everything you grow, I burn.\" SFX: hissing ash.\n[9-13s] Cut to a wide shot. He stamps the ground and a ring of fire races across the forest floor; Elowen is driven back against a giant trunk as her vines wither. ACTING: she shields her face, eyes squeezed shut. SFX: a rushing wall of flame.\n[13-16s] Cut to a low shot. A whip of fire knocks her off her feet and she lands hard on the scorched moss. SFX: a heavy thud, a gasp.\n[16-19s] Cut to a close-up at ground level beside her face. A blackened pinecone pops open in the heat, its scales flaring and glowing green seeds spilling out. ACTING: her pained face turns to realization, then a slow smile. SFX: a crisp pop, a soft chime.\n[19-22s] Cut to a medium shot. She rises and opens her arms toward him. ACTING: a calm, daring look. Elowen, softly: \"Then burn it all.\" SFX: fire crackle.\n[22-26s] Cut to a wide shot. Furious, Ashur unleashes his biggest firestorm and the whole forest floor goes up in flames around them. Camera orbits him a half turn. ACTING: he roars, braids blazing. SFX: a huge roar of fire.\n[26-30s] Cut to a top-down shot. Across the burning floor, thousands of pinecones crack open at once and glowing green seeds spray upward like sparks. SFX: a rapid chorus of pops.\n[30-34s] Cut to a low wide shot. Elowen slams both palms to the ground; green light surges outward and saplings shoot up through the flames everywhere, growing into young trees in seconds. SFX: deep creaking growth, wood groaning.\n[34-38s] Cut to a medium shot. Twisting young trunks wrap around Ashur and lift him high off the ground as his flames snuff out in hissing steam. ACTING: his face goes from rage to stunned disbelief. SFX: steam hiss, creaking wood.\n[38-45s] Cut to a low wide shot that pushes in slowly and settles on the end frame: smoke drifting through gold shafts of dawn, Ashur held high and bound in twisting trunks, Elowen standing on a root facing him, hair blowing. ACTING: she looks up at him with a small serene smile. Elowen, gently: \"Thank you for the fire.\" SFX: birds returning, a soft breeze, embers fading.",
+  "summaries": {
+    "en": "Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga…",
+    "zh": "45s 水彩与绘本动画 Kling 4.5 脚本 · 12 段分镜。",
+    "ja": "45s・絵画調・絵本スタイル の Kling 4.5 プロンプト。",
+    "ko": "45s · 수채화 · 일러스트 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1118x624",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@itsPixieVerse",
+    "url": "https://x.com/itsPixieVerse"
+  },
+  "sourceUrl": "https://x.com/itsPixieVerse/status/2132963372715188392",
+  "promptSourceUrl": "https://x.com/itsPixieVerse/status/2132963377429524949",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-15T22:17:51Z",
+  "metrics": {
+    "likes": 20,
+    "views": 794,
+    "retweets": 4,
+    "comments": 2,
+    "engagementScore": 148,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392.webp",
+    "videoBytes": 4737854,
+    "coverBytes": 187588,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392-2.webp",
+        "durationSec": 55,
+        "resolution": "1008x566",
+        "videoBytes": 4591969
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 12,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3473
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/itsPixieVerse/status/2132963372715188392"
+  }
+}

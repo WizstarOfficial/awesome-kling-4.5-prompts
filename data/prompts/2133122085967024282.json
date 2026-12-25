@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133122085967024282",
+  "title": "The Unfinished Fighter",
+  "style": "Pencil / Sketch",
+  "styleSlug": "pencil-sketch",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-unfinished-fighter-kling-4-5-prompt",
+  "tags": [
+    "pencil-sketch",
+    "multi-shot",
+    "audio-cues",
+    "combat-action"
+  ],
+  "prompt": "Create a groundbreaking 30-second experimental Japanese anime fight in which the entire animation production process becomes part of the physical world and combat choreography.\n\nVISUAL STYLE\n\nConstant controlled transitions between finished theatrical anime, rough graphite animation, blue construction sketches, red correction lines, unfinished in-betweens, onion-skin drawings, animation paper, clean line art, flat cel colors and fully composited final animation.\n\nCHARACTERS\n\nA young adult male fighter with messy black hair, an oversized orange hoodie, dark trousers and white sneakers.\n\nHis opponent is a tall elegant humanoid with a smooth white featureless face and perfectly animated black clothing.\n\nSEQUENCE\n\n00–02s — Begin during an explosive midair fight. The protagonist suddenly loses half of his finished coloring and linework while his opponent remains fully rendered.\n\n02–05s — He looks at his own hand. It consists only of rough blue pencil construction shapes and unfinished finger sketches.\n\n05–08s — His opponent attacks with beautifully fluid animation. The protagonist freezes inside a single unfinished keyframe.\n\n08–11s — The opponent passes through his abandoned drawing. The protagonist instantly appears several meters away in a completely different key pose.\n\n11–14s — He discovers that he can intentionally skip his own in-between drawings, moving through space in aggressive discontinuous jumps.\n\n14–17s — Multiple translucent onion-skin versions of his body remain suspended behind him, revealing the complete trajectory of his movements.\n\n17–20s — He grabs one of his own previous drawings and throws it toward the opponent. The abandoned sketch becomes independently animated.\n\n20–23s — The environment collapses into layered animation paper, exposed perspective grids, peg holes, timing charts and background paintings.\n\n23–26s — A gigantic graphite pencil enters the world. The protagonist grabs it and rapidly draws the missing final pose of his own movement.\n\n26–28s — Every unfinished drawing instantly receives clean linework, vibrant color, cinematic lighting and full compositing. A spectacular fully animated impact fills the screen.\n\n28–30s — The camera pulls backward through several animation sheets, revealing the entire scene on an animator's desk. The drawn protagonist slowly looks directly toward the animator.\n\nANIMATION RULES\n\nThe unfinished animation must be intentional and aesthetically controlled. Maintain character identity across every production stage. Use visible changes in animation timing as an actual storytelling device.\n\nAUDIO\n\nPencil scratches, paper flipping, mechanical animation desk sounds, rhythmic electronic music and overwhelming final impact.",
+  "summaries": {
+    "en": "Create a groundbreaking 30-second experimental Japanese anime fight in which the entire animation production process becomes part of the physical world…",
+    "zh": "30s 铅笔与手绘草稿 Kling 4.5 脚本 · 11 段分镜。",
+    "ja": "30s・鉛筆・スケッチ作画 の Kling 4.5 プロンプト。",
+    "ko": "30s · 연필 · 스케치 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 30,
+    "aspectRatio": "16:9",
+    "resolution": "952x540",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2133122085967024282",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2133122320944488715",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T08:48:31Z",
+  "metrics": {
+    "likes": 0,
+    "views": 95,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 1,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133122085967024282.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133122085967024282.webp",
+    "videoBytes": 3003223,
+    "coverBytes": 53392,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 11,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 2721
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2133122085967024282"
+  }
+}

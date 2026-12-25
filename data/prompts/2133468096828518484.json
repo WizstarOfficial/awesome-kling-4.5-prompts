@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133468096828518484",
+  "title": "Skyline Parry",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "skyline-parry-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "audio-cues",
+    "combat-action",
+    "camera-choreography",
+    "dialogue",
+    "no-music-sfx-only"
+  ],
+  "prompt": "6s, 16:9, high-budget theatrical Japanese anime (Makoto Shinkai sky luminosity meets ufotable action choreography), crisp dark ink linework & cel shading, raw diegetic audio (no music).\n\nCharacter: Sora, 22yo agile female fighter, sharp amber-gold anime eyes, choppy silver-white windswept hair, cropped cream-and-cobalt tactical jacket with gold trim over dark charcoal sleeveless mock-neck, long flowing crimson-scarlet scarf with two trailing tails, dark utility pants, black-and-cobalt combat boots, fingerless gloves.\n\nEnvironment: Expansive sunlit limestone-and-glass sky-tower rooftop plaza high above a coastal city, cracked glass skylights, chipped stone parapet ledge, monumental painted cumulus clouds in vivid cerulean sky.\n\nAsset: 95 cm rigid single-edged curved katana blade—matte-black spine, mirror-silver edge, thin luminous cyan inlay line, brushed-gold hexagonal guard, dark diamond-wrapped hilt.\n\nAction:\n• 0:00–0:01.8: Low-angle lateral tracking shot as Sora sprints across limestone tiles, scarlet scarf whipping, three crimson energy spears screaming down from the sky.\n• 0:01.8–0:03.8: Stomps down cracking the stone tile; acrobatic triple-parry deflects all three spears in cyan-and-crimson sparks as camera whips into a fast 180° orbital sweep.\n• 0:03.8–0:06.0: Vaults off the crumbling ledge straight toward camera in a foreshortened leap against the blue sky, blade cocked, shouting with exact lip-sync: \"Is that all?\"\n\nAudio: Rapid boot strikes on stone, wind rush, whistling projectiles, cracking tile, three ringing steel parries (\"CLANG—CLANG—SHING!\"), fierce anime voice line over wind. No music.",
+  "summaries": {
+    "en": "6s, 16:9, high-budget theatrical Japanese anime (Makoto Shinkai sky luminosity meets ufotable action choreography), crisp dark ink linework & cel shadin…",
+    "zh": "77s 二维动画 / 赛璐璐 Kling 4.5 脚本。",
+    "ja": "77s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "77s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 77,
+    "aspectRatio": "16:9",
+    "resolution": "832x468",
+    "fps": 30,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@AI_with_Antonio",
+    "url": "https://x.com/AI_with_Antonio"
+  },
+  "sourceUrl": "https://x.com/AI_with_Antonio/status/2133468096828518484",
+  "promptSourceUrl": "https://x.com/AI_with_Antonio/status/2133468180647424160",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-17T07:43:26Z",
+  "metrics": {
+    "likes": 354,
+    "views": 65041,
+    "retweets": 7,
+    "comments": 59,
+    "engagementScore": 2490,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133468096828518484.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133468096828518484.webp",
+    "videoBytes": 4874114,
+    "coverBytes": 185342,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": true,
+    "isMultiShot": false,
+    "cutCount": 1,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 1629
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/AI_with_Antonio/status/2133468096828518484"
+  }
+}

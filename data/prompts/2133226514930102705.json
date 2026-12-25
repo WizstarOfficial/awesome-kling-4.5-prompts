@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133226514930102705",
+  "title": "From the Kick to the Dryer",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "from-the-kick-to-the-dryer-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "audio-cues",
+    "comedy-cute"
+  ],
+  "prompt": "15s, 16:9. Start on the exact supplied kick. Hand-drawn 2D cel anime, crisp dark outlines, painted mint laundromat at night, yellow bench, fine grain. Left: older woman, swept silver hair, dark sunglasses, lavender tracksuit, long pearls. Right: big man, blue pompadour, green-white checks, blue sneakers, ONE lidded white coffee cup. Preserve both designs, weight and proportions in every shot.\n\n0-1s Her two fingertips flick his blue shoe aside. His whole body spins around the cup. Close on the dead-level lid. He takes a smug sip mid-turn.\n\n1-3.5s Track sideways down the aisle. She lunges twice for his coffee. He pulls it clear twice, ducks her heel and counters low. She vaults over him from the yellow bench. Her pearls swing a beat late.\n\n3.5-5.6s Blue sole whips past camera. Match its spin to a round dryer. Cut inside looking OUT through the glass. Two quick blocks rattle the window. Laundry blasts across the lens.\n\n5.6-8s Wide as white fabric clears. He kicks high, she slips under and taps the cup UP. He catches it upright after one tight spin. Flash of teeth. Her glasses tilt. Her eyes track only the cup.\n\n8-11s He charges behind a flurry of kicks. She dodges by inches. A white sheet drops between camera and fighters. Keep their moving shadows sharp on it. In silhouette her two fingers slide under the rim as his fist closes on air.\n\n11-13s The sheet snaps away. He finishes the turn, eyes shut in triumph, lifts his empty fist for a sip. One loud slurp comes from the LEFT. His eyes open one after the other.\n\n13-15s Snap wide. She sits on the bench sipping his coffee. His last frantic kick stops cold on the SAME two fingertips of her free hand. The dryer dings.\n\nFast physical comedy. Crisp contacts and recovery, elastic cloth, grounded feet. Shoe squeaks, rattling drums, one slurp. No words, music, captions, duplicate cups, slow motion or 3D.",
+  "summaries": {
+    "en": "15s, 16:9. Start on the exact supplied kick. Hand-drawn 2D cel anime, crisp dark outlines, painted mint laundromat at night, yellow bench, fine grain. L…",
+    "zh": "15s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 5 段分镜。",
+    "ja": "15s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "15s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 15,
+    "aspectRatio": "16:9",
+    "resolution": "1268x720",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2133226514930102705",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2133226681574068571",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T15:43:29Z",
+  "metrics": {
+    "likes": 0,
+    "views": 135,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 1,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133226514930102705.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133226514930102705.webp",
+    "videoBytes": 3092588,
+    "coverBytes": 112106,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 5,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 1873
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2133226514930102705"
+  }
+}

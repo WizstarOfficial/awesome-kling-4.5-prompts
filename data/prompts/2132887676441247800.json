@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132887676441247800",
+  "title": "Valen and the Griffin",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "valen-and-the-griffin-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "dialogue",
+    "fantasy-magic"
+  ],
+  "prompt": "LOOK, identical in every shot: 2D anime at theatrical-film quality. Thin precise line art, deep cel shadows, strong rim light, heavy bloom on every light source, fine film grain. Drifting ash and embers streak every shot. The whole picture lives in one hue, deep crimson-rust to black, and all light is pale rose-white. Skin, stone, steel, smoke and feathers are tinted crimson. Only cyan breaks it: her eyes, the griffin's eyes, and her arcane fire.\n\nVALEN: a striking woman in her late twenties. Sharp silver-white bob hair whipping in the wind, glowing cyan eyes with slit-like pupils, a thin arcane scar across the bridge of her nose. A tattered high-collared war-cloak over dark filigree armor, smudged with soot. Her expression stays eerily serene. THE GRIFFIN: a colossal war-griffin with jagged, soot-darkened plumage, scarred iron talons, massive wings trailing sparks, and two burning cyan eyes.\nWAVE ONE 0-1s: Front view of her head and shoulders, eyes closed, ash drifting past her face, a faint cold smile. Slow push-in. 1-1.8s: Extreme close-up. Her eyes open. 1.8-3s: Macro on one iris. A burning siege tower and volleys of arrows are reflected in it, then swallowed by cyan flame. 3-4s: Her gloved hand lifts from the griffin's saddle horn. Small arcs of cyan fire crawl between her fingers. 4-5.5s: Extreme wide. She and the griffin are tiny silhouettes high above a besieged stone castle surrounded by two clashing armies on a scarred valley floor. 5.5-7.5s: Fast tilt down. They plunge through thick battle smoke toward the siege lines below. 7.5-9s: A ring of cyan arcane runes forms around her outstretched hand and spins. 9-11s: Front view. Wind whips her hair back as her smile widens slightly. A whisper: \"消えろ。\"\n\nWAVE TWO 11-11.6s: Close. Her fingers clench into a fist. 11.6-12.2s: The griffin folds its wings and dives like a meteor, talons forward. 12.2-12.8s: Cyan shockwaves peel off the griffin's wingtips, tearing open the smoke. 12.8-13.4s: Wide. Spears of cyan fire rain down into the two fighting armies below, blasting entire formations into black silhouettes. 13.4-14s: Shockwaves flatten banners, siege towers, and catapults in expanding rings of dust. 14-14.6s: Close. She leans forward over the griffin's neck, laughing quietly as embers rush past her face. 14.6-15.2s: Impact frame. White background, black ink speed lines, the black silhouette of the diving griffin and wizard with one arm thrust out. 15.2-16.5s: Wide. The griffin skims low over the battlefield; a wake of cyan fire sweeps across both armies from flank to flank, obliterating them. 16.5-19s: Close on her face as they pull sharply upward. The laugh sinks to a breathless giggle. She raises two fingers to her lips to channel the final spell.\nWAVE THREE 19-20.5s: Top-down. A giant circle of cyan arcane script ignites across the valley floor, spanning the ruined armies and the entire castle. 20.5-21.5s: The circle's outer rings rise as pillars of cyan light into the smoke. 21.5-22.5s: Extreme close-up of both eyes. A ring of cyan runes spins in each iris. 22.5-23.5s: Her open hand points down. Blinding cyan light gathers beneath her palm. 23.5-25s: THE GRIFFIN flares its wings vertically against the sky and lets out a silent roar, cyan fire spilling from its beak. 25-26s: Straight down over her shoulder. The castle keep sits dead-center in the spinning magic circle below. 26-27s: She draws her hand back like an archer before the release. 27-27.5s: Complete stillness. Every ember and flying arrow hangs frozen in midair. A whisper: \"終わりだ。\" 27.5-28.2s: Impact frame. White background, black ink speed lines, her silhouette with one open palm thrust straight down. 28.2-29.5s: Side view. A column of cyan light as wide as a mountain pierces down from the sky straight through the castle keep. 29.5-31s: High wide. The castle walls and towers shatter into ash as a dome of cyan fire expands across the valley, swallowing the remaining armies whole. 31-32s: Lines of white-cyan light race outward across the scorched earth. 32-32.4s: Black frame with one cyan four-point star. 32.4-32.8s: Pure white frame.\nAFTERMATH 32.8-35.5s: Quiet. Extreme wide. A clear night sky full of stars above a glassed, smoking crater where the castle and armies stood. The griffin glides silently above the ruins. 35.5-38s: From behind. Wisps of smoke rise off her shoulders and the griffin's ruffled wings. 38-40s: Close. One last tiny cyan spark dances on her fingertip and she watches it drift away. 40-41.5s: Profile close-up. A soft, satisfied smile. A whisper: \"…静かだ。\" 41.5-43s: The spark goes out. 43-44.5s: Extreme close-up of her cyan eye with the stars reflected in it. 44.5-45s: Cut to black.\nAudio: Voice: a young woman, cool and breathy, very close. Whispers in Japanese. A quiet, breathless laugh at 16.5 seconds. Bed: roaring wind, distant war horns, clashing steel, and siege thunder through waves one to three. Effects: heavy wingbeats, a piercing griffin shriek, sharp arcane detonations on every blast, shattering stone. Silence: total silence from 27 to 27.5 seconds. From 32.8 seconds only high-altitude wind and settling ash.\nLeave out: subtitles, on-screen text, slow motion, fades other than the last cut to black, blood, any colour outside crimson and cyan.",
+  "summaries": {
+    "en": "LOOK, identical in every shot: 2D anime at theatrical-film quality. Thin precise line art, deep cel shadows, strong rim light, heavy bloom on every ligh…",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 16 段分镜。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1132x644",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@NigelWatsonTFTC",
+    "url": "https://x.com/NigelWatsonTFTC"
+  },
+  "sourceUrl": "https://x.com/NigelWatsonTFTC/status/2132887676441247800",
+  "promptSourceUrl": "https://x.com/NigelWatsonTFTC/status/2132887676441247800",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-15T17:17:03Z",
+  "metrics": {
+    "likes": 86,
+    "views": 4435,
+    "retweets": 6,
+    "comments": 2,
+    "engagementScore": 534,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132887676441247800.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132887676441247800.webp",
+    "videoBytes": 4850539,
+    "coverBytes": 109120,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 16,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 5279
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/NigelWatsonTFTC/status/2132887676441247800"
+  }
+}

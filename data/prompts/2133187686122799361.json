@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133187686122799361",
+  "title": "Under a Sulfur Sky",
+  "style": "Manga / Graphic Novel",
+  "styleSlug": "manga-graphic-novel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "under-a-sulfur-sky-kling-4-5-prompt",
+  "tags": [
+    "manga-graphic-novel",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "dialogue"
+  ],
+  "prompt": "STYLE & VISUAL LOCK: Gritty, high-contrast dark-fantasy graphic novel animation brought to life—preserving the exact heavy jagged ink linework, dense cross-hatched shadows, raw brushwork textures, toxic sulfuric-yellow backlit sky, crimson mist, and splatter accents of the starting frame. Blend tactile comic-book cel shading with explosive Madhouse Studio Sakuga choreography, violent smear frames, severe fisheye perspective distortion, and stark black-and-white / burnt-amber impact frames. Relentless 3D-space camera movement with zero static holds. No on-screen text, no captions, no subtitles.\n\nTIMELINE (00:00 – 00:45 | Image-to-Video Continuation):\n\n[00:00–00:07 | Living Stillness & Ominous Push-In]\nStart locked on the exact starting frame as the wasteland tears into motion. Howling gale winds whip the warrior's spiky electric-blue hair and dangling armor straps sharply to the right while ash, embers, and crimson haze swirl across the bone-strewn ridge. Thick drops of crimson blood detach from the jagged edge of her massive broadsword, falling in slow motion to splatter against the dark ground. The camera begins a creeping low-angle orbital push-in, parallax shifting past the weathered foreground skull as her glowing red eyes narrow and flare against her shadowed face.\n\n[00:07–00:15 | Awakening of the Monoliths]\nJagged lightning cracks across the sickly yellow horizon, strobing stark silhouettes behind the ruined spires and leaning crosses. A deep tectonic shudder rips through the valley as the two colossal, decaying stone heads in the background crack and grind awake, shedding cascades of dark dust and boulders into the red mist below. Hundreds of gaunt, smoke-wreathed shadow fiends surge up from the fog. The camera drops into an aggressive Dutch tilt and accelerates around her flank; her armored fingers tighten on the sword hilt with a sharp metallic scrape, and she murmurs in a cold, raspy whisper: \"Still not enough.\"\n\n[00:15–00:23 | Blade Whip & Explosive Charge]\nWith blistering speed, she slams her platform boot down—shattering a skull beneath her heel—and whips the colossal blood-soaked blade upward in a ferocious arc, slinging a razor-sharp spray of crimson ink droplets across the lens. She rockets forward down the ridge in a predatory sprint. The camera whip-pans furiously alongside her in fluid Sakuga smear frames as she crashes headlong into the front wave of shadow fiends, cleaving straight through them in a violent strobe of stark black-and-white ink impact frames and bursting crimson mist.\n\n[00:23–00:33 | Relentless 360-Degree Carnage]\nThe camera breaks into a sweeping, continuous 360-degree tracking shot weaving through shattered bone, flying ash, and torn dark silhouettes. She vaults off a leaning cross, twisting mid-air backlit like a dark comet against the blazing sulfuric sky before slamming her notched broadsword downward to split a towering armored monstrosity in two. Shockwaves rupture the cracked earth, throwing jagged debris into slow-motion hang-time as the camera crash-zooms onto her fierce, blood-spattered smirk.\n\n[00:33–00:40 | The Titan Unhinges]\nThe ground splits wide behind her. The camera snaps sharply upward in an extreme wide-angle fisheye tilt as the colossal decaying monolith head on the right tears free from the cliffs, dust exploding off its craggy brow. Its massive stone jaw unhinges in a deafening, earth-shaking roar while blinding crimson lightning erupts from its hollow eye sockets, drenching the entire battlefield in apocalyptic red-and-black contrast.\n\n[00:40–00:45 | Defiant Final Launch]\nCrash-zoom back to a dramatic low-angle close-up of the warrior standing amidst fresh carnage, gale winds whipping crimson fog past her silhouette. She rests the dripping jagged blade momentarily across her shoulder, glowing red eyes locked onto the roaring titan, lets out a fierce, feral snarl, and explodes skyward straight toward its open maw—cutting abruptly to black on a searing yellow-and-ink impact flash.\n\nAUDIO & SOUND DESIGN:\nHowling wasteland gales and the slow, wet drip of blood hitting stone; a bone-rattling sub-bass tectonic rumble as the monoliths crack; crisp leather creaking and the heavy metallic screech of a massive notched blade; crunching bone, roaring distortion, and violent slashes; dark industrial cello drones and pounding war drums swelling relentlessly toward a deafening thunderclap and abrupt silence on the final flash.",
+  "summaries": {
+    "en": "STYLE & VISUAL LOCK: Gritty, high-contrast dark-fantasy graphic novel animation brought to life—preserving the exact heavy jagged ink linework, dense cr…",
+    "zh": "45s 漫画与木刻版画 Kling 4.5 脚本 · 7 段分镜。",
+    "ja": "45s・漫画・グラフィックノベル の Kling 4.5 プロンプト。",
+    "ko": "45s · 만화 · 그래픽 노블 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1118x624",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@NigelWatsonTFTC",
+    "url": "https://x.com/NigelWatsonTFTC"
+  },
+  "sourceUrl": "https://x.com/NigelWatsonTFTC/status/2133187686122799361",
+  "promptSourceUrl": "https://x.com/NigelWatsonTFTC/status/2133187686122799361",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-16T13:09:11Z",
+  "metrics": {
+    "likes": 9,
+    "views": 821,
+    "retweets": 1,
+    "comments": 0,
+    "engagementScore": 63,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133187686122799361.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133187686122799361.webp",
+    "videoBytes": 4628128,
+    "coverBytes": 188452,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 7,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 4454
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/NigelWatsonTFTC/status/2133187686122799361"
+  }
+}

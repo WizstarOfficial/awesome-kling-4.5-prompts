@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133241992637288671",
+  "title": "Paper Plane over Cairo",
+  "style": "Stylized 3D / CGI",
+  "styleSlug": "stylized-3d-cgi",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "paper-plane-over-cairo-kling-4-5-prompt",
+  "tags": [
+    "stylized-3d-cgi",
+    "long-form-45s",
+    "i2v-start-frame",
+    "audio-cues",
+    "camera-choreography",
+    "dialogue"
+  ],
+  "prompt": "45-second seamless, unbroken single-take continuous floating tracking shot in modern Pixar 3D CGI animation style (Luca and Soul visual quality), following a crisp white folded paper airplane gliding effortlessly on a magical journey across Cairo, Egypt in warm golden afternoon sunlight. Ultra-detailed 3D stylized textures, lush global illumination, volumetric sunbeams, sparkling water reflections, rich cinematic depth of field, playful aerodynamic motion, strictly zero cuts, zero dialogue, zero on-screen text.\nKeep the exact white folded paper airplane with subtle paper texture locked to the Start Frame as the camera glides smoothly alongside and behind it throughout all 45 seconds:\n0.0-6.5s (Al-Azhar Park & Citadel Launch): Starting directly from the Start Frame, the white paper airplane glides smoothly forward off the lush Al-Azhar Park hilltop, weaving gracefully through sunlit palm fronds and fluttering leaves as the grand domes and minarets of the Citadel of Saladin gleam warmly in the golden sky behind it.\n6.5-14.5s (Historic Rooftops & Khan el-Khalili): The paper airplane dips playfully over sun-baked Islamic Cairo rooftops and wooden pigeon lofts—startling a flock of white pigeons into flight—before swooping down into the vibrant, bustling alleys of Khan el-Khalili! It weaves effortlessly past hanging glowing brass lanterns, colorful spice pyramids, and smiling stylized Pixar Egyptian male craftsmen and a cheerful tea-server carrying a gleaming brass tray of mint tea.\n14.5-22.5s (Downtown Cairo & Street Musicians): Banking gracefully upward out of the market, the paper airplane glides into historic sunlit Downtown Cairo past ornate Belle Époque balconies and palm-lined plazas. It floats smoothly over a lively traditional outdoor café where friendly elderly Egyptian men smile up from their tea glasses, and glides right past two joyful Egyptian street musicians playing a warm wooden oud and a ney flute beside a sparkling stone fountain.\n22.5-33.5s (The Nile River, Feluccas & Qasr El Nil Bridge): Sweeping out over the wide shimmering Nile River bathed in golden reflections, the paper airplane dives gracefully low—skimming just millimeters above the sparkling blue-gold water surface and leaving a delicate glowing trail of tiny ripples! It banks smoothly around the billowing white triangular sail of a traditional wooden felucca boat with a smiling Egyptian sailor waving up, then soars right over the historic arches and iconic bronze lions of Qasr El Nil Bridge as the towering lattice silhouette of Cairo Tower rises majestically ahead.\n33.5-45.0s (Palm Corniche & Pyramids Panorama Finale): Lifting effortlessly through the golden sunlit leaves of riverside palm trees along the Nile Corniche, the paper airplane climbs smoothly high into the vast radiant blue-and-gold sky filled with glowing clouds. The camera eases slightly behind the gliding paper airplane, revealing a breathtaking sweeping Pixar panorama of the entire city below—the sparkling winding Nile, Cairo Tower, and the Great Pyramids of Giza glowing majestically on the distant golden horizon as the airplane sails serenely into the warm sunset light.\nAUDIO & MUSIC: Heartwarming, uplifting Pixar-style cinematic orchestral score—soaring lush strings, delicate twinkling piano, and gentle warm Egyptian acoustic oud and ney flute melodies swelling naturally with the paper airplane's flight. Layered with soft, crisp ambient Foley: the gentle flutter and whoosh of the gliding paper airplane, soft fluttering pigeon wings, cheerful distant Khan el-Khalili chimes and warm bazaar ambience, soft Nile water ripples, and a gentle warm breeze. Strictly NO dialogue, NO spoken words, NO voices, NO subtitles or on-screen text.",
+  "summaries": {
+    "en": "45-second seamless, unbroken single-take continuous floating tracking shot in modern Pixar 3D CGI animation style (Luca and Soul visual quality), follow…",
+    "zh": "45s 风格化三维动画 Kling 4.5 脚本。",
+    "ja": "45s・スタイライズド3D・CGI の Kling 4.5 プロンプト。",
+    "ko": "45s · 스타일라이즈드 3D · CGI Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1108x630",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@BasetaTube",
+    "url": "https://x.com/BasetaTube"
+  },
+  "sourceUrl": "https://x.com/BasetaTube/status/2133241992637288671",
+  "promptSourceUrl": "https://x.com/BasetaTube/status/2133242001097191796",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T16:44:59Z",
+  "metrics": {
+    "likes": 3,
+    "views": 174,
+    "retweets": 1,
+    "comments": 1,
+    "engagementScore": 27,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133241992637288671.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133241992637288671.webp",
+    "videoBytes": 4692629,
+    "coverBytes": 186430,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3737
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/BasetaTube/status/2133241992637288671"
+  }
+}

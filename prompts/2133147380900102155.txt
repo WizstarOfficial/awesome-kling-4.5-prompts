@@ -1,0 +1,69 @@
+SCENE CONTEXT
+
+45-second hand-animated paint battle in the look of a fashion illustrator's digital painting. A graffiti girl and an old sign painter fight for one long wall, and the things they paint come alive on it and fight for them. Painted creatures live only on surfaces: they slide along the wall and the ground like moving stickers and never rise into the air. Exactly two characters: PIKA and GOZO. Tone: loud, colourful, proud, warm at the end.
+
+STYLE
+
+A fashion illustrator's digital painting brought to life. Figures are built from hard-edged, flat, faceted blocks of saturated colour laid side by side like cut paper: hot pink, cobalt blue, cyan, cream, with no gradients and no blending. Clothes are huge and geometric: oversized jackets and hoodies whose folds are single angular planes. Faces are small and painted with care inside the big shapes: dark tired eyes, a few soft skin tones, natural proportions. Over the colour sit a few loose black brush-pen accents: flying strands of hair, a zip, a seam, a fold. The background is flat pale grey with fine paper grain, and the place is indicated with only a few big simple shapes. Frame-by-frame animation on twos; the black brush accents are redrawn a little differently on every drawing, so they flicker. Every action is fast and decisive.
+
+CHARACTERS
+
+PIKA: girl about 17. A small sharp face almost hidden in clothes: a cream hoodie with the hood up over a purple fringe, a black mask pulled down under her chin, a huge windbreaker in blocks of hot pink and cobalt blue, cream track trousers, chunky white sneakers, a spray can in each hand and a belt of cans. Her creatures are soft neon spray paint: pink, cyan and acid yellow, with hazy edges and long drips. GOZO: sign painter about 70, tall and thin, a flat grey cap, a white moustache, a long indigo work coat that hangs like one rectangle, cream trousers, a tin of red enamel in the left hand, a long flat brush in the right, a wooden ladder. His creatures are flat glossy enamel: red, cream and deep green with a thin gold outline, like old shop signs.
+
+LOCATION MAP
+
+A concrete embankment wall 200 m long and 6 m high under a bright overcast sky: one flat pale grey plane with fine grain. A footpath runs along its base; a drainpipe, a steel door and a row of bollards break it up. PIKA works from the left end, GOZO from the right.
+
+FIRST FRAME
+
+COMPOSITION: the message is that the paint is alive. Camera half a metre from the wall, raking along it, 100° FOV, tilted 10°. On the grey concrete a neon-pink spray shark as long as a bus is already biting into a red enamel carp with gold outlines, flat splashes of both paints bursting across the wall: the big mass on the right two thirds. PIKA's arm in its pink and blue sleeve, with a hissing can, is the medium mass on the left third. Lit pocket: the white hiss of spray at the nozzle. Contrast pair: angular vs curved.
+
+OPTICS
+
+Wall-raking shots at 100°. Running shots at 63° and 84°. Macro at 47°.
+
+CAMERA LIFE
+
+The camera is a living operator inside the fight: handheld shake in every shot, a hard jolt of the frame on every impact, whip pans that overshoot and snap back, crash zooms on reactions, late focus pulls, the lens getting splashed, dusted and knocked sideways. It runs, falls and flies with the fighters, and every move it makes is aimed at a fighter or a blow. Impact frames are the one moment it holds perfectly still.
+
+SHOTS
+
+0:00–0:03 Camera raking along the wall. A neon-pink spray shark as long as a bus bites into a red enamel carp with gold outlines; flat splashes of pink and red burst across the concrete; PIKA's arm with a hissing can fills the near left.
+
+0:03–0:08 Camera runs beside PIKA at 63°, the wall rushing past. Three fast strokes of the can and a pack of acid-yellow wolves peels out of her line and gallops along the wall ahead of her, bending over the drainpipe and round the steel door like stickers.
+
+0:08–0:13 Camera low at GOZO's end, 84°. On top of his ladder he loads the flat brush and with one slow pull paints a cream-and-red tiger with gold stripes, three metres high. It steps off the brush, swats two wolves into yellow splashes and takes the third in its jaws. GOZO taps the tin and does not hurry.
+
+0:13–0:18 Camera tracks fast along the wall. PIKA slides on her knees with both cans crossed: a cyan octopus bursts out and wraps the tiger, and its enamel cracks. GOZO flicks the brush twice: two red-and-gold cranes dive and tear two arms off the octopus. What is left of it runs down the wall, slides across the ground as a cyan stain and knocks the legs of the ladder away; GOZO drops and lands on his feet, the brush still loaded.
+
+0:18–0:23 Close, both in frame, shoulder to shoulder at the same stretch of wall. She sprays, he paints over it with one stroke; he paints, she tags over it. Their creatures are born half finished and bite each other at once: a wolf's head on a crane's body. Her elbow knocks his tin; his brush leaves a red stripe across her cheek; she sprays a pink dot on the end of his nose.
+
+0:23–0:27 Camera low between them at 84°. They step apart, breathing hard, and both look at the last clean stretch: 40 m of empty grey wall. She shakes both cans; he dips the brush to the hilt. They run at it from opposite ends, painting as they run.
+
+0:27–0:29 Macro at 47°, held still, total silence. A drop of pink and a drop of red enamel run down the concrete side by side and are about to touch.
+
+0:29–0:36 The one wide shot of the film, 84°, the whole wall in frame. A neon dragon 40 m long, pink and cyan with a dripping yellow mane, and a red-and-gold phoenix with a tail of sign-painter's flourishes slam together in the middle. They coil, bite and claw; flat splashes of both paints rain down the wall. They twist into one knot and stop, locked together in a single picture.
+
+0:36–0:41 Camera at path level behind them, both small at the foot of the wall with their backs to us, looking up at the one mural: dragon and phoenix wound together, neon haze inside gold outline, the drips still running. He takes off his cap and wipes his face; she pulls her hood back.
+
+0:41–0:45 Close two-shot at 63°, PIKA on the left third, the mural behind them. Without looking at him she says: "Don't you dare paint over it, old man." Without looking at her he says: "Same to you." She tosses a can over her shoulder; he catches it without turning his head.
+
+PHYSICS
+
+Painted creatures are perfectly flat and stay on the surface: they bend round corners, pipes and doors like stickers. Spray creatures move fast and leave haze and long drips; enamel creatures move slowly and heavily and leave a glossy trail. A hit bursts a creature into flat splashes that run down the wall. Wet paint over wet paint mixes into a third colour.
+
+LIGHTING
+
+Lock: bright even overcast light with no hard shadows; the flat grey wall is a neutral ground for the colour. The brightest things in every frame are the neon spray and the thin gold outlines.
+
+AUDIO
+
+The only music is a breakbeat played with sticks on plastic buckets: fast rolls for her, slow heavy hits for him, total silence at 0:27–0:29, both patterns locked together at the end. The hiss and rattle of spray cans, the wet slap of a loaded brush, sneakers on concrete, a ladder falling, paint dripping.
+
+QUALITY
+
+4K. The described drawing style is held identically in every shot. Stable faces, hair and outfits from the first frame to the last, well-drawn hands, consistent colours, consistent screen direction.
+
+POSITIVE CONSTRAINTS
+
+The first two seconds are a complete hook: the opening blow is already landing in the very first frame. The drawing style described in STYLE is held in every single frame, from the first to the last: the same line, the same paint handling, the same palette, the same face design, the look of one illustrator's hand. Every frame is asymmetric: the subject sits on a third and the action line runs on a diagonal. Attacker and target share the frame on every blow, and both sides land blows. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in English. Shots are joined by hard cuts unless a move is described as continuous.

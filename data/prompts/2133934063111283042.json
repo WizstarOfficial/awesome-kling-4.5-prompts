@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133934063111283042",
+  "title": "Samurai Cat vs Ninja Raccoon",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "samurai-cat-vs-ninja-raccoon-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "combat-action",
+    "sakuga"
+  ],
+  "prompt": "30 seconds, 16:9. Hand-drawn 2D anime action with sakuga timing, smear frames, speed lines and impact frames on big hits.\nCharacters: Mochi, a fluffy white samurai cat with a blue kimono, a straw hat and a wooden bokken sword, calm and focused. Kage, a grey raccoon ninja in a black hood and scarf, with a striped tail and tiny shuriken, quick and sneaky.\nSetting: a moonlit Japanese rooftop village with curved tile roofs, paper lanterns, cherry blossom petals drifting, and a huge full moon.\n[0-2s] Wide shot under the moon. Mochi stands on one roof, Kage crouches on the opposite roof.\n[2-5s] Kage throws three shuriken. Mochi deflects them with quick bokken swings, sparks flying, snap zoom on each clash.\n[5-8s] Kage vanishes in a puff of smoke and reappears behind Mochi. Mochi spins and blocks, the camera whipping around with the turn.\n[8-11s] Fast exchange of strikes on the roof tiles, tiles cracking and sliding off. Rolling camera follows the fighters.\n[11-13s] Mochi lands a bokken strike that launches Kage across the gap to the next roof. Impact frame: inverted black-and-white.\n[13-16s] Kage flips mid-air, lands on all fours, and throws a smoke bomb. The rooftop fills with purple smoke.\n[16-19s] Silhouettes clash inside the smoke, lit by flashes. Petals swirl.\n[19-22s] Mochi uses a spinning sweep that clears the smoke and knocks Kage's hood off.\n[22-25s] Both leap into the air in front of the moon, weapons meeting. Slow motion, extreme close-up on their eyes.\n[25-27s] The clash sends a shockwave ring outward. Impact frame: red flash with scratchy lines.\n[27-30s] They land back to back on the roof. Kage's stomach growls loudly. Mochi sighs and offers a rice ball. Kage grabs it happily.\nLighting: cool blue moonlight with warm orange lantern accents. Sound: sword clacks, shuriken whistles, tile cracks, wind, Japanese drums.",
+  "summaries": {
+    "en": "30 seconds, 16:9. Hand-drawn 2D anime action with sakuga timing, smear frames, speed lines and impact frames on big hits.",
+    "zh": "30s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 11 段分镜。",
+    "ja": "30s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "30s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 30,
+    "aspectRatio": "16:9",
+    "resolution": "1120x630",
+    "fps": 60,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@awesome_visuals",
+    "url": "https://x.com/awesome_visuals"
+  },
+  "sourceUrl": "https://x.com/awesome_visuals/status/2133934063111283042",
+  "promptSourceUrl": "https://x.com/awesome_visuals/status/2133934133424398752",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-18T14:35:01Z",
+  "metrics": {
+    "likes": 47,
+    "views": 4091,
+    "retweets": 1,
+    "comments": 10,
+    "engagementScore": 286,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133934063111283042.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133934063111283042.webp",
+    "videoBytes": 4828923,
+    "coverBytes": 181124,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 11,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 1851
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/awesome_visuals/status/2133934063111283042"
+  }
+}

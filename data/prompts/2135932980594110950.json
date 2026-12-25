@@ -1,0 +1,88 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2135932980594110950",
+  "title": "Lightning in the City Plaza",
+  "style": "Manga / Graphic Novel",
+  "styleSlug": "manga-graphic-novel",
+  "lang": "zh",
+  "model": "Kling 4.5",
+  "seoSlug": "lightning-in-the-city-plaza-kling-4-5-prompt",
+  "tags": [
+    "manga-graphic-novel",
+    "long-form-45s",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "dialogue",
+    "sports"
+  ],
+  "prompt": "SOUND. 无音乐，无对白。CBD广场正午环境声与远处车流。推进器轰鸣、金属拳砸碎花岗岩、加特林等离子连射、玻璃幕墙整面崩落、电弧噼啪、巨兽低吼与岩石崩裂。第9镜雷柱落下前一瞬全部声音抽空，只剩心跳一拍，随后巨响。结尾只剩风声与碎石滚落。\n\nSTART FRAME. 从首帧姿势直接开始，不切镜：晴朗正午的CBD写字楼广场，蓝天白云、玻璃幕墙、花岗岩地面、绿植、中央一座银色螺旋金属雕塑。机械臂少年在画面左侧蹲伏，女主角在中央弓步出拳、面朝左侧的少年，召唤师在右后方托着魔导书、头顶金色法阵。\n\n45秒原创都市异能格斗动画。女主角先用“把雷电灌进金属”击败机械臂少年，又在石像巨兽面前用同一个规则，把天降雷柱灌进巨兽全身的金色裂纹，一击崩碎它。\n\nCHARACTERS. 画面中始终只有一个女主角，每个角色全程同一张脸、同一套服装，不分身、不复制。\n女主角：浅棕长卷发齐刘海，金色垂坠耳环，海军蓝米白横条纹无袖背心，米白高腰阔腿裤，白色运动鞋，双手空着，冷静凌厉，能力为电光蓝雷电。\n机械臂少年：反戴黑色棒球帽，黑色无右袖卫衣，橄榄绿工装裤，红白篮球鞋，右臂为巨大银灰重型机械臂，肩部有推进器，能量为橙黄色等离子；机械臂可变形为加特林、钻头、巨手、电磁炮。\n召唤师：深灰兜帽长斗篷，银白长发，手中悬浮的古旧魔导书，能量为金色符文光。\n石像巨兽：与三十层写字楼同高的远古石像，全身布满金色发光裂纹。\n\nEDITING. 严格保持10个镜头和写明的时间段，动作匹配剪辑，不加额外插入镜头，不淡入淡出，不留黑尾。第1–5镜：少年在左、女主角面朝左，从左向右的冲击方向不变。第6镜她当着镜头转身面向右侧的召唤师，之后召唤师与巨兽固定在右侧。螺旋金属雕塑作为全程的方位地标。\n\nLOOK. 少女漫画画风的都市战斗番：纤细流畅的墨线，大而有神的高光眼睛，飘逸分缕的长发，柔和的赛璐璐渐变阴影，打斗时背景偶尔闪过花瓣般的光点与网点。保留首帧的角色设计与服装。只用三种能量色：电光蓝、橙黄、金色，彼此不混。冲刺时拳头和机械臂向镜头拉伸，加Smear拖影，背景透视随冲刺弯曲；接触瞬间恢复清晰轮廓，镜头稳住，接触点始终可见。全片只在第5镜和第9镜各用两帧黑白高反差线稿冲击帧，然后恢复原色。地砖震碎、碎石掀起、玻璃幕墙崩裂要有重量和惯性。\n\nSHOTS.\n1 (0–4s) 从首帧开始。少年肩部推进器喷出橙黄火焰，从左向右正面冲向她，金属巨拳高举砸下。她重心压到右脚，向右侧身闪过，巨拳砸进地面炸出大坑，碎石飞溅。召唤师在右后方原地旁观。\n2 (4–9s) 低机位跟拍。她踩着陷进地面的机械臂跃上去，雷电膝撞命中少年下巴。少年后仰，机械臂变形成六管加特林，橙黄等离子弹暴雨般扫射；她在弹雨中Z字高速闪移，身后一排长椅和地砖被连续打穿爆开。\n3 (9–14s) 中近景。她闪到少年面前，雷电连拳快速命中他胸口，留下蓝色残影。机械臂变成巨型钻头刺向她的脸，她仰头躲过，钻头擦过发梢钻穿身后的玻璃幕墙，整面玻璃倾泻而下。她双手抓住钻头手臂，雷电顺着金属灌入，装甲缝隙迸出蓝色电火花，机械臂抽搐卡顿。\n4 (14–18s) 少年咬牙让机械臂巨大化，一把握住她整个人甩向空中。仰拍晴空：她在空中翻转，一道落雷击中她，她全身包裹雷光，头朝下俯冲。\n5 (18–23s) 广角。机械臂展开成电磁炮，橙黄光束轰出，擦着她身侧贯穿广场，在远处写字楼洞穿一个大洞。她顺着光束俯冲而下，雷电重拳正面砸进炮口。两帧黑白线稿冲击帧。机械臂整条炸裂，装甲碎片横飞，少年被轰飞，撞穿螺旋金属雕塑后倒地不起。\n6 (23–28s) 她落地单膝跪地，掌心电弧未散，当着镜头转身面向右侧。召唤师中景正面露脸：银发与斗篷被金色气流吹起，魔导书自动翻页，嘴角冷笑。他脚下的金色法阵瞬间扩大，铺满整个广场。\n7 (28–33s) 超广角仰拍。广场地面隆起崩裂，石像巨兽从地下站起，碎石如瀑布落下，阴影笼罩广场，她只有它脚趾大小。召唤师浮上巨兽肩头举起魔导书，巨兽双眼亮起金光仰天咆哮，周围玻璃幕墙全部震碎。巨兽一拳砸下，她向后急跃，地面伸出数只石手抓来，她用雷电连斩逐一劈碎。\n8 (33–38s) 巨兽张口喷出金色光炮扫过广场，留下熔化的沟壑。BODY CAMERA紧贴她肩后：她踩着飞散的碎石连跳，落上巨兽手臂一路向上狂奔，脚下雷电炸开石屑；另一只巨手从侧面拍来，她在掌心合拢前一瞬跃出。\n9 (38–41s) 召唤师双眼极近特写，瞳孔骤缩，倒映逼近的蓝光。切到仰拍：一道直径数十米的蓝色雷柱从天而降，落进她高举的拳头，她连人带雷一拳砸进巨兽头顶。两帧黑白线稿冲击帧。\n10 (41–45s) 超广角缓慢升高后拉：蓝色雷电沿巨兽全身的金色裂纹一路灌下，裂纹由金变蓝，巨兽轰然崩碎成漫天碎石，环形冲击波扫过CBD，玻璃幕墙依次映出蓝色波纹。召唤师被掀翻在前景跪地喘息，魔导书燃着蓝色电火，书页四散。她站在中景的石像碎块上俯视他，指尖残留电弧，金色法阵逐渐熄灭，阳光依旧明媚。\n\nTALK. 无对白，无字幕，无文字。\n\n避免：角色分身、同一角色重复出现、冲错方向、变脸、换装、多余肢体、手指畸形、人物融合、穿模、推进器火焰穿过人物、血迹、3D塑料感、真人摄影风格、Q版、夜晚、阴天、下雨、路人、水印。",
+  "summaries": {
+    "en": "45s Manga / Graphic Novel Kling 4.5 prompt · 10 timed cuts.",
+    "zh": "SOUND. 无音乐，无对白。CBD广场正午环境声与远处车流。推进器轰鸣、金属拳砸碎花岗岩、加特林等离子连射、玻璃幕墙整面崩落、电弧噼啪、巨兽低吼与岩石崩裂。第9镜雷柱落下前一瞬全部声音抽空，只剩心跳一拍，随后巨响。结尾只剩风声与碎石滚落。",
+    "ja": "45s・漫画・グラフィックノベル の Kling 4.5 プロンプト。",
+    "ko": "45s · 만화 · 그래픽 노블 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "1:1",
+    "resolution": "784x890",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@aehyok",
+    "url": "https://x.com/aehyok"
+  },
+  "sourceUrl": "https://x.com/aehyok/status/2135932980594110950",
+  "promptSourceUrl": "https://x.com/aehyok/status/2135932980594110950",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-24T02:58:00Z",
+  "metrics": {
+    "likes": 7,
+    "views": 701,
+    "retweets": 0,
+    "comments": 5,
+    "engagementScore": 42,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135932980594110950.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135932980594110950.webp",
+    "videoBytes": 4948504,
+    "coverBytes": 185476,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135932980594110950-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135932980594110950-2.webp",
+        "durationSec": 9,
+        "resolution": "1280x1440",
+        "videoBytes": 4688496
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 10,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 2171
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/aehyok/status/2135932980594110950"
+  }
+}

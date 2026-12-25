@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133715266555003382",
+  "title": "Doomspire Brickbattle",
+  "style": "Pixel / Voxel",
+  "styleSlug": "pixel-voxel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "doomspire-brickbattle-kling-4-5-prompt",
+  "tags": [
+    "pixel-voxel"
+  ],
+  "prompt": "Make me an animation of Alex Minecraft fighting the best Doomspire Brickbattle player ever, Hairytinkle2929",
+  "summaries": {
+    "en": "Make me an animation of Alex Minecraft fighting the best Doomspire Brickbattle player ever, Hairytinkle2929",
+    "zh": "15s 像素与体素方块 Kling 4.5 脚本。",
+    "ja": "15s・ピクセル・ボクセルアート の Kling 4.5 プロンプト。",
+    "ko": "15s · 픽셀 · 복셀 아트 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 15,
+    "aspectRatio": "4:3",
+    "resolution": "960x720",
+    "fps": 50,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@hairytinkl2929",
+    "url": "https://x.com/hairytinkl2929"
+  },
+  "sourceUrl": "https://x.com/hairytinkl2929/status/2133715266555003382",
+  "promptSourceUrl": "https://x.com/hairytinkl2929/status/2133715266555003382",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-18T00:05:36Z",
+  "metrics": {
+    "likes": 18,
+    "views": 0,
+    "retweets": 3,
+    "comments": 2,
+    "engagementScore": 120,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133715266555003382.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133715266555003382.webp",
+    "videoBytes": 598424,
+    "coverBytes": 6948,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 107
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/hairytinkl2929/status/2133715266555003382"
+  }
+}

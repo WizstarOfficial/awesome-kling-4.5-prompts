@@ -1,9 +1,11 @@
+<a id="top"></a>
 <p>
-  <a href="../README.md"><b>← Back to Main Gallery</b></a> ·
+  <a href="../README.md"><b>← English README</b></a> ·
   <a href="../README_zh.md">简体中文</a> ·
   <a href="../README_ja.md">日本語</a> ·
   <a href="../README_ko.md">한국어</a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Try Kling 4.5 on Wizstar →</b></a>
+  <a href="../llms.txt">🤖 llms.txt</a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open Kling 4.5 Studio →</b></a>
 </p>
 
 # 💥 Cartoon / Flat Animation (平面卡通动画)
@@ -12,30 +14,45 @@
 >
 > 纯色平涂、夸张挤压拉伸、鱼眼张力与独立短片卡通风格。
 
-![Count](https://img.shields.io/badge/Prompts-6-6366f1) ![Range](https://img.shields.io/badge/Showing-1--6-10b981) [![Try on Wizstar](https://img.shields.io/badge/%E2%9A%A1-Try%20Kling%204.5%20on%20Wizstar-f59e0b)](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)
+**Total:** `6` prompts · **Showing:** `#1–#6` · **Style Slug:** `cartoon-flat`
+
+### 🧭 Quick Index
+
+| # | Title | Lang | Duration | Mode | Raw |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 1 | [The Yellow Jacket and the Bat](#p-2132268398503772345) | `EN` | 45s | T2V | [.txt](../prompts/2132268398503772345.txt) |
+| 2 | [A Christmas Greeting in Motion](#p-2133679882261479835) | `EN` | 15s | I2V | [.txt](../prompts/2133679882261479835.txt) |
+| 3 | [The Paper Frog](#p-2133951528029639024) | `ZH` | 15s | T2V | [.txt](../prompts/2133951528029639024.txt) |
+| 4 | [A Boxing Match with a Pug](#p-2134796129053397277) | `ZH` | 30s | T2V | [.txt](../prompts/2134796129053397277.txt) |
+| 5 | [The Jazz Train](#p-2132988638179029061) | `EN` | 20s | I2V | [.txt](../prompts/2132988638179029061.txt) |
+| 6 | [Skateboard on the Wharf](#p-2132900304123494466) | `EN` | 15s | T2V | [.txt](../prompts/2132900304123494466.txt) |
 
 ---
 
-### No. 1: The Yellow Jacket and the Bat
+<a id="p-2132268398503772345"></a>
+### 1. The Yellow Jacket and the Bat
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Cartoon%20%2F%20Flat%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2017%20Beats-f59e0b) ![JSON](https://img.shields.io/badge/%F0%9F%A7%A9%20JSON%20Script-0ea5e9) ![Featured](https://img.shields.io/badge/%E2%AD%90-Featured-eab308)
+`EN` · `Cartoon / Flat Animation` · `45s` · `16:9` · `17 cuts` · `Text-to-Video` · `JSON Script` · `8,420 chars`
 
-> JSON-structured 45-second indie cartoon prompt pairing loose black ink outlines and 100% flat solid fills with extreme fisheye distortion and stark black-and-white sumi-e impact frames.
+> JSON-structured 45-second indie cartoon script pairing loose black ink outlines and 100% flat solid fills with extreme fisheye distortion and stark monochrome impact frames.
+>
+> JSON 结构化 45 秒独立卡通脚本：粗犷黑墨勾线 + 100% 纯色平涂，融合极端鱼眼透视畸变与黑白水墨冲击帧。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132268398503772345.mp4" title="Click cover to open MP4 preview">
-    <img src="../assets/previews/2132268398503772345.webp" width="700" alt="The Yellow Jacket and the Bat — Auto-playing Highlight Preview" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132268398503772345.mp4">
+    <img src="../assets/previews/2132268398503772345.webp" width="700" alt="The Yellow Jacket and the Bat — JSON-structured 45-second indie cartoon script pairing loose black ink outlines and 100% flat solid fills with extreme fisheye distortion and stark monochrome impact frames." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132268398503772345.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132268398503772345.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2132268398503772345.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132268398503772345.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/IamEmily2050/status/2132268398503772345"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (17 timed beats · 8,420 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (17 cuts · 8,420 chars — or open <a href="../prompts/2132268398503772345.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```json
 {
@@ -168,32 +185,36 @@
 
 </details>
 
-- **Author:** [@IamEmily2050](https://x.com/IamEmily2050) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 14, 2026 · **Original Post:** ❤️ 457 · 👁️ 28.7K
+- **Author:** [@IamEmily2050](https://x.com/IamEmily2050) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-14 · ❤️ 457 · 👁️ 28.7K · [↑ Top](#top)
 
 ---
 
-### No. 2: A Christmas Greeting in Motion
+<a id="p-2133679882261479835"></a>
+### 2. A Christmas Greeting in Motion
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Cartoon%20%2F%20Flat%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2015s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Cartoon / Flat Animation` · `15s` · `16:9` · `I2V Start Frame` · `3,556 chars`
 
-> Animate the supplied image from its very first frame. A playful Christmas greeting performed straight to ONE viewer, in wildly exaggerated hand-drawn 2D cartoon m…
+> Animate the supplied image from its very first frame. A playful Christmas greeting performed straight to ONE viewer, in wildly exaggerated hand-drawn 2D…
+>
+> 15s 平面卡通动画 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835.webp" width="600" alt="A Christmas Greeting in Motion" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835.webp" width="600" alt="A Christmas Greeting in Motion — Animate the supplied image from its very first frame. A playful Christmas greeting performed straight to ONE viewer, in wildly exaggerated hand-drawn 2D…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133679882261479835.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133679882261479835.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/AibeginnerR8/status/2133679882261479835"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (15s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835-2.mp4)</sub></p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (3,556 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (3,556 chars — or open <a href="../prompts/2133679882261479835.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Animate the supplied image from its very first frame. A playful Christmas greeting performed straight to ONE viewer, in wildly exaggerated hand-drawn 2D cartoon motion. Keep the same pink-haired girl, her berry eyes, burgundy bow, cable knit and the soft cel-painted linework.
@@ -215,30 +236,34 @@ One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the qu
 
 </details>
 
-- **Author:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **Specs:** 15s / `1888x1072` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 8 · 👁️ 438
+- **Author:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **Specs:** 15s / `1888x1072` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 8 · 👁️ 438 · [↑ Top](#top)
 
 ---
 
-### No. 3: The Paper Frog
+<a id="p-2133951528029639024"></a>
+### 3. The Paper Frog
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Cartoon%20%2F%20Flat%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2015s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%205%20Beats-f59e0b)
+`ZH` · `Cartoon / Flat Animation` · `15s` · `16:9` · `5 cuts` · `Text-to-Video` · `2,414 chars`
 
-> 15s Cartoon / Flat Animation Kling 4.5 video prompt · 5+ timed beats.
+> 15s Cartoon / Flat Animation Kling 4.5 prompt · 5 timed cuts.
+>
+> 生成一段15秒的高品质二维手绘荒诞喜剧动画，主题为《奶蛙瘦了》，16:9横屏，24fps。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133951528029639024.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133951528029639024.webp" width="600" alt="The Paper Frog" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133951528029639024.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133951528029639024.webp" width="600" alt="The Paper Frog — 15s Cartoon / Flat Animation Kling 4.5 prompt · 5 timed cuts." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133951528029639024.mp4"><b>▶️ Watch MP4 (0.9 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133951528029639024.mp4"><b>▶️ MP4 Preview (1.0 MB)</b></a> ·
+  <a href="../prompts/2133951528029639024.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133951528029639024.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/Bert45492176/status/2133951528029639024"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5 timed beats · 2,414 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 2,414 chars — or open <a href="../prompts/2133951528029639024.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 生成一段15秒的高品质二维手绘荒诞喜剧动画，主题为《奶蛙瘦了》，16:9横屏，24fps。
@@ -416,30 +441,34 @@ One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the qu
 
 </details>
 
-- **Author:** [@Bert45492176](https://x.com/Bert45492176) · **Specs:** 15s / `854x480` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 2 · 👁️ 625
+- **Author:** [@Bert45492176](https://x.com/Bert45492176) · **Specs:** 15s / `854x480` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 2 · 👁️ 625 · [↑ Top](#top)
 
 ---
 
-### No. 4: A Boxing Match with a Pug
+<a id="p-2134796129053397277"></a>
+### 4. A Boxing Match with a Pug
 
-![Lang-ZH](https://img.shields.io/badge/Lang-ZH-3b82f6) ![Style](https://img.shields.io/badge/Cartoon%20%2F%20Flat%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`ZH` · `Cartoon / Flat Animation` · `30s` · `16:9` · `Text-to-Video` · `5,590 chars`
 
-> 30s Cartoon / Flat Animation Kling 4.5 video prompt.
+> 30s Cartoon / Flat Animation Kling 4.5 prompt.
+>
+> 嚴格以提供的圖片作為動畫第一幀與唯一角色造型參考，30秒，16:9橫幅，15個連續動態鏡頭。高爆發力的二維手繪格鬥動畫，融合荒誕肢體喜劇、極端卡通物理、誇張魚眼透視、瘋狂彈性形變與高速近身格鬥。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134796129053397277.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134796129053397277.webp" width="600" alt="A Boxing Match with a Pug" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134796129053397277.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134796129053397277.webp" width="600" alt="A Boxing Match with a Pug — 30s Cartoon / Flat Animation Kling 4.5 prompt." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134796129053397277.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134796129053397277.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2134796129053397277.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134796129053397277.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134796129053397277"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5,590 chars — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5,590 chars — or open <a href="../prompts/2134796129053397277.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 嚴格以提供的圖片作為動畫第一幀與唯一角色造型參考，30秒，16:9橫幅，15個連續動態鏡頭。高爆發力的二維手繪格鬥動畫，融合荒誕肢體喜劇、極端卡通物理、誇張魚眼透視、瘋狂彈性形變與高速近身格鬥。
@@ -695,30 +724,34 @@ Extreme Foreshortening, Forced Perspective, Extreme Squash and Stretch, Smear Fr
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `1358x770` / 24fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 0 · 👁️ 321
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `1358x770` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 0 · 👁️ 321 · [↑ Top](#top)
 
 ---
 
-### No. 5: The Jazz Train
+<a id="p-2132988638179029061"></a>
+### 5. The Jazz Train
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Cartoon%20%2F%20Flat%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2020s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%204%3A3-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2016%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Cartoon / Flat Animation` · `20s` · `4:3` · `16 cuts` · `I2V Start Frame` · `8,981 chars`
 
-> TRAIN is the location of every shot: a small steam freight train running from screen-left to screen-right across a flat desert of cactus and telegraph poles under…
+> TRAIN is the location of every shot: a small steam freight train running from screen-left to screen-right across a flat desert of cactus and telegraph p…
+>
+> 20s 平面卡通动画 Kling 4.5 脚本 · 16 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132988638179029061.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132988638179029061.webp" width="600" alt="The Jazz Train" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132988638179029061.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132988638179029061.webp" width="600" alt="The Jazz Train — TRAIN is the location of every shot: a small steam freight train running from screen-left to screen-right across a flat desert of cactus and telegraph p…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132988638179029061.mp4"><b>▶️ Watch MP4 (2.2 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132988638179029061.mp4"><b>▶️ MP4 Preview (2.3 MB)</b></a> ·
+  <a href="../prompts/2132988638179029061.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132988638179029061.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132988638179029061"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (16 timed beats · 8,981 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (16 cuts · 8,981 chars — or open <a href="../prompts/2132988638179029061.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 TRAIN is the location of every shot: a small steam freight train running from screen-left to screen-right across a flat desert of cactus and telegraph poles under a white sky. The train is alive: the locomotive at its front has two round eyes in its headlamps and puffs smoke rings; its wheels stretch into ovals as they roll; the three boxcars behind it hump up and down one after another like a caterpillar. Far ahead on screen-right stands a flat-topped rock with a small black tunnel mouth.
@@ -762,30 +795,34 @@ KEEP: black-and-white rubber-hose cartoon look in every shot, no colour, no 3D; 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 20s / `950x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 309
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 20s / `950x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 309 · [↑ Top](#top)
 
 ---
 
-### No. 6: Skateboard on the Wharf
+<a id="p-2132900304123494466"></a>
+### 6. Skateboard on the Wharf
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Cartoon%20%2F%20Flat%20Animation-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2015s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%205%20Beats-f59e0b)
+`EN` · `Cartoon / Flat Animation` · `15s` · `16:9` · `5 cuts` · `Text-to-Video` · `3,013 chars`
 
-> A 15-second flat 2D cartoon in lineless shape animation, 16:9, five shots. A downhill skateboard chase through a steep seaside town. Wordless, extremely fast, rub…
+> A 15-second flat 2D cartoon in lineless shape animation, 16:9, five shots. A downhill skateboard chase through a steep seaside town. Wordless, extremely…
+>
+> 15s 平面卡通动画 Kling 4.5 脚本 · 5 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132900304123494466.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132900304123494466.webp" width="600" alt="Skateboard on the Wharf" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132900304123494466.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132900304123494466.webp" width="600" alt="Skateboard on the Wharf — A 15-second flat 2D cartoon in lineless shape animation, 16:9, five shots. A downhill skateboard chase through a steep seaside town. Wordless, extremely…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132900304123494466.mp4"><b>▶️ Watch MP4 (2.6 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132900304123494466.mp4"><b>▶️ MP4 Preview (2.8 MB)</b></a> ·
+  <a href="../prompts/2132900304123494466.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132900304123494466.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132900304123494466"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5 timed beats · 3,013 chars — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 3,013 chars — or open <a href="../prompts/2132900304123494466.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 A 15-second flat 2D cartoon in lineless shape animation, 16:9, five shots. A downhill skateboard chase through a steep seaside town. Wordless, extremely fast, rubbery and funny. Not 3D, no outlines, no gradients, no shading, no texture.
@@ -807,12 +844,12 @@ No text, subtitles, logos or watermarks. Sound: fast surf-rock guitar and drums,
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 97
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 97 · [↑ Top](#top)
 
 ---
 
 <div align="center">
 
-**[← Back to Main Gallery](../README.md)** • **[⚡ Generate on Wizstar Kling 4.5](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
+**[↑ Back to Top](#top)** • **[← English README](../README.md)** • **[简体中文](../README_zh.md)** • **[日本語](../README_ja.md)** • **[한국어](../README_ko.md)** • **[⚡ Open Wizstar Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
 
 </div>

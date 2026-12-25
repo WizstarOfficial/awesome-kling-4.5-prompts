@@ -1,0 +1,21 @@
+2D hand-drawn Japanese anime feature-film style. Characters drawn with fine sketchy graphite-like hatching inside cloth folds and hair (many thin parallel pencil strokes, slightly rough, visible construction lines), soft blush on cheeks, flat cel colours. Backgrounds are hyper-detailed painterly gouache: dense bamboo leaves, ferns and moss rendered stroke by stroke, almost tactile. Saturated jade and emerald greens dominate, drifting white mist is the second colour, the only accent is vermilion orange (#E64B22). During the fastest motion, frames break into smear frames where the figure and the bamboo dissolve into flat painted leaf-shaped brush patches; speed-line motion blur streaks. The heaviest hits become a full-frame black-and-white manga ink-splash impact frame with radial speed lines. Shallow depth-of-field close-ups with soft bokeh. Rapid editing: about 35 cuts in the first 20 seconds (0.4-1.2s each): extreme close-ups of blades, sandals and gripping hands, low shots skimming the ground, high overhead wides with the hero tiny. Then pacing slows to long held close-ups and slow push-ins, and the light drains from bright noon to deep teal darkness.
+
+[CHARACTERS]
+HERO: a lean teenage boy with messy black wolf-cut hair, amber eyes, round human ears, sun-tanned skin; a dark charcoal-indigo short haori jacket tied with a vermilion sash, grey hakama trousers, straw-rope wraps on the forearms, straw sandals. He fights with twin hook swords that have vermilion tassels. Fully clothed.
+ENEMIES: a pack of fox spirits made of liquid black ink, each wearing a cracked white paper mask, dripping ink as they move.
+BOSS: a colossal ink serpent hidden in the bamboo sea; only its eye is ever seen: a huge glowing golden eye with a slit pupil.
+
+[STORY & CAMERA, 30 seconds, head-on fighting from the first second]
+0-2s: start exactly from the first frame: misty bamboo forest at noon, the boy charges toward the camera between two masked ink foxes lunging at him from left and right, a third fox in the distance; he swings both hooks outward at the two foxes at once.
+2-4s: extreme close-up, a hook blade slices through bamboo leaves; full-frame black-and-white ink impact frame as the first fox is split into splashing ink.
+4-8s: quick cuts: he hooks one fox by the leg and hurls it into another; low skimming shot running beside him through the ferns; a fox lunges at the lens and he cuts it in half mid-air, ink spatters across the frame.
+8-12s: he locks the two hooks pommel to pommel into one spinning staff; bamboo stalks fall, cleanly cut on the diagonal; overhead shot of him ringed by six foxes; he sweeps through all of them in one spin.
+12-16s: smear frames as he runs up a leaning bamboo stalk and leaps; mid-air clash with the biggest fox, face to mask; close-up of his hand tightening on the grip; his sandal stamps into a puddle.
+16-20s: the last fox bursts into ink and a cloud of bamboo leaves; high overhead wide, he lands, tiny, in a clearing of fallen bamboo.
+20-24s: the pace slows: close-up of his face, breathing hard, amber eyes narrowed; medium shot of him standing with both hooks lowered as mist drifts between the stalks.
+24-26s: the light drains to deep teal darkness; wide shot, a tiny figure before a dark tunnel of bent bamboo.
+26-28s: deep in the darkness a huge glowing golden slit-pupil eye opens and fills the frame; extreme close-up of his eyes reflecting it, his hair lifted by a gust.
+28-30s: he spins both hooks, vermilion sparks trailing, and charges straight at the giant eye; hard cut to black on the moment of impact.
+
+[CONSTRAINTS]
+Same character designs in every shot. No gore, no blood (enemies burst into ink only). No text, no subtitles, no logo, no watermark.

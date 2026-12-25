@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133707275110142288",
+  "title": "Ramen Stand Showdown",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "ramen-stand-showdown-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "i2v-start-frame",
+    "audio-cues",
+    "sakuga",
+    "dialogue",
+    "no-music-sfx-only",
+    "fantasy-magic"
+  ],
+  "prompt": "An original 2D anime action scene, hand-drawn cel animation look like a high-budget Japanese action anime, starting exactly from the provided first frame. Night, heavy snow, a tiny ramen stand glowing under red paper lanterns in an empty mountain village. A short young woman ramen chef with a white headband, black hair tied back, rolled-up white sleeves, navy apron and a long wooden ladle stands behind the counter while a towering horned snow demon made of jagged blue ice and storm cloud leans over the stand. Both are in frame from the opening moment. In the first second she looks up, calm, and says clearly in English: \"Kitchen's closed.\" The demon roars and swings its claw, she vaults over the counter, blocks with the ladle, spins and flicks a ladle of hot broth that bursts into a cloud of steam, slides under its claw across the snow and strikes upward with the ladle in a flash of white light, and the demon shatters into falling snowflakes as the lanterns sway. She lands and rests the ladle on her shoulder. Hand-drawn smear frames, bright white impact frames, bold speed lines, a camera that swings and pushes in, painterly snowy background, crisp clean line art, sharp key poses. Her design and outfit never change. All limbs and the ladle stay clear and correct. Sound: her one spoken line, then wind, snow crunch, a deep roar, wooden ladle impacts, sizzling steam, shattering ice. No music, no other dialogue, no logos, no readable text, no subtitles, no existing franchise characters.",
+  "summaries": {
+    "en": "An original 2D anime action scene, hand-drawn cel animation look like a high-budget Japanese action anime, starting exactly from the provided first fram…",
+    "zh": "16s 二维动画 / 赛璐璐 Kling 4.5 脚本。",
+    "ja": "16s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "16s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 16,
+    "aspectRatio": "16:9",
+    "resolution": "1858x1056",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@PixelDojoAI",
+    "url": "https://x.com/PixelDojoAI"
+  },
+  "sourceUrl": "https://x.com/PixelDojoAI/status/2133707275110142288",
+  "promptSourceUrl": "https://x.com/PixelDojoAI/status/2133707370937393372",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-17T23:33:51Z",
+  "metrics": {
+    "likes": 0,
+    "views": 184,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 2,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133707275110142288.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133707275110142288.webp",
+    "videoBytes": 4482503,
+    "coverBytes": 184930,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 1505
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/PixelDojoAI/status/2133707275110142288"
+  }
+}

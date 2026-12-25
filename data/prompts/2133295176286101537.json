@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133295176286101537",
+  "title": "Boss Fight at Karnak",
+  "style": "Stylized 3D / CGI",
+  "styleSlug": "stylized-3d-cgi",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "boss-fight-at-karnak-kling-4-5-prompt",
+  "tags": [
+    "stylized-3d-cgi",
+    "long-form-45s",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "dialogue",
+    "fantasy-magic"
+  ],
+  "prompt": "45-second blistering, ultra-high-budget modern Pixar 3D CGI animated action boss battle (The Incredibles 2 and Coco cinematic animation quality) set in the sunlit Great Hypostyle Hall of Karnak Temple in Luxor, Egypt. Lush stylized 3D character animation, tactile sandstone and fabric textures, vivid midday blue sky with glowing volumetric clouds, hyper-dynamic 3D camera tracking, explosive 3D rubble and shattering hieroglyphic column physics, billowing golden desert dust, radiant volumetric cyan-blue and crimson-red energy VFX, crisp cinematic motion blur, zero gore. Dynamic multi-shot cuts with exact timecodes, native stereo sound and precise Egyptian Arabic lip-synced dialogue.\n\nKeep the elderly Egyptian man's exact Pixar 3D face, bald crown, grey side hair, long curved nose, and outfit locked to the Start Frame throughout all 45 seconds:\n\n0.0-5.5s (Colonnade Smash & Temple Collapse): Starting directly from the Start Frame, the colossal stone-winged Egyptian falcon beast whips its massive sculpted wing forward—launching the elderly Egyptian man tumbling violently backward across the Karnak courtyard! He smashes straight through a towering carved sandstone column, fracturing it in explosive 3D debris as a chain reaction brings an entire row of colossal Karnak columns and massive stone lintels crashing down on top of him in a thunderous cascade of sandstone rubble and billowing golden dust.\n\n5.5-8.5s (Close-up on Elderly Man — Rise from Rubble): Hard cut to a clear medium-close shot on the pile of carved sandstone rubble as the elderly man stands up calmly out of the settling dust, brushing off his slate-blue jacket and glaring up fiercely with his face fully visible. Elderly man speaks clearly in Egyptian Arabic: \"يا نهار اسود! كسرت المعبد!\"\n\n8.5-12.5s (Granite Armor Awakening): Cut to his feet planting firmly on the cracked temple floor; blazing volumetric icy-cyan energy cracks outward beneath him as jagged ancient granite slabs and gold-veined stone armor plates levitate from the ground and snap tightly around his legs, torso, and arms, glowing crimson-red energy veins pulsing down his left arm and fist.\n\n12.5-15.5s (Medium-Close on Elderly Hero): Camera pushes tight on the elderly hero's clear, uncovered expressive face as he clenches his glowing crimson fist confidently. Elderly hero says clearly in Egyptian Arabic: \"استنى بس.. انا جاهز!\" Right at 15.0s, a fierce horned ancient granite helmet snaps over his head with radiant volumetric cyan-blue flame trails streaming from his eyes.\n\n15.5-20.5s (Sandstorm Tornado & Red Lightning Clash): The colossal winged falcon beast hovers high above Karnak Temple, beating its massive wings to whip up a towering swirling golden sand-and-rubble vortex. Crackling volumetric crimson-magenta lightning arcs across its wingspan before it blasts a colossal red lightning beam straight down; the armored elderly warrior plants both feet, tanking the blinding crimson beam head-on as the stone floor shatters into a smoking 3D crater around him.\n\n20.5-23.0s (Close-up on Elderly Hero): Tight close-up as the lower stone faceplate retracts smoothly, revealing his smirking mouth clearly under his glowing cyan eyes. Elderly hero says confidently in Egyptian Arabic: \"ده اخرك يا وحش؟!\"\n\n23.0-30.5s (Tornado Ascent & Aerial Action Exchange): He rockets straight upward through the eye of the swirling golden sand tornado! Blistering high-speed 3D aerial choreography: he dodges giant swooping talons, leaps acrobatically off falling carved temple pillars mid-air, slams into the beast's wing, gets swatted crashing back down across the temple courtyard in a shower of sparks, and skids to a dramatic halt with one glowing fist carving a deep glowing trench through the stone floor.\n\n30.5-37.0s (Crimson Overdrive & Sky Launch): Tight dramatic close-up as his granite chest core glows blinding crimson-red—blasting his upper chest armor and helmet outward in floating shattered 3D fragments with swirling ribbons of cyan and red lightning, leaving his fierce face fully visible again! He launches off a rising chunk of Karnak rubble like a rocket straight into the vivid blue sky, tearing straight through the monster's massive branching red lightning bolt with his blazing crimson fists.\n\n37.0-40.0s (Close-up — Mid-Air Finisher): Tight mid-air close-up on the elderly hero's determined, uncovered face as he winds back a blinding crimson-charged right haymaker right in front of the colossal beast's chest. Elderly hero yells clearly in Egyptian Arabic: \"خد دي.. مع السلامة!\"\n\n40.0-45.0s (One-Punch Finisher & Superhero Landing): His fist slams dead-center into the monster—triggering a split-second high-contrast impact flash followed by a cataclysmic blinding white volumetric shockwave explosion blasting across the sunlit Luxor sky! At 42.5s, he crashes down into an iconic Pixar superhero three-point landing on the shattered temple floor as floating granite armor snaps back over his face with fierce glowing crimson eyes.\n\nAUDIO & SPEECH: Native stereo sound design—seismic collapsing stone temple columns, heavy snapping granite armor clanks, crackling high-voltage red lightning, roaring sand tornado wind, supersonic whooshes, and a deafening volumetric shockwave boom. Speak ONLY the four scripted Egyptian Arabic lines exactly as written with natural Egyptian voices and tight lip-sync; no other voices, no background music, no subtitles or on-screen text.",
+  "summaries": {
+    "en": "45-second blistering, ultra-high-budget modern Pixar 3D CGI animated action boss battle (The Incredibles 2 and Coco cinematic animation quality) set in…",
+    "zh": "45s 风格化三维动画 Kling 4.5 脚本 · 多镜头。",
+    "ja": "45s・スタイライズド3D・CGI の Kling 4.5 プロンプト。",
+    "ko": "45s · 스타일라이즈드 3D · CGI Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1108x630",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@BasetaTube",
+    "url": "https://x.com/BasetaTube"
+  },
+  "sourceUrl": "https://x.com/BasetaTube/status/2133295176286101537",
+  "promptSourceUrl": "https://x.com/BasetaTube/status/2133295179037614171",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T20:16:19Z",
+  "metrics": {
+    "likes": 2,
+    "views": 247,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 12,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133295176286101537.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133295176286101537.webp",
+    "videoBytes": 4658870,
+    "coverBytes": 161782,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 0,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 5450
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/BasetaTube/status/2133295176286101537"
+  }
+}

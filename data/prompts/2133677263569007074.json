@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133677263569007074",
+  "title": "Six Styles in Six Seconds",
+  "style": "Motion Graphics",
+  "styleSlug": "motion-graphics",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "six-styles-in-six-seconds-kling-4-5-prompt",
+  "tags": [
+    "motion-graphics",
+    "i2v-start-frame",
+    "audio-cues",
+    "sakuga",
+    "no-music-sfx-only"
+  ],
+  "prompt": "FORMAT\n\n6 seconds, 16:9. ONE CONTINUOUS SHOT, no cuts. Experimental 2D animation that BURSTS out of its own style: it starts as thin gold lines on black and bursts into wild colour, the drawing style changing again and again. There is no dialogue and no narration.\n\nFIRST FRAME\n\nThe start image is the first frame of this shot: on a black void, a thin young man drawn in fine gold lines looks up from the lower left, his round red nose bright. Above him a tall stalk wearing a red scarf bends a real photographic sunflower face down toward him.\n\nWHAT HAPPENS AND HOW THE CAMERA MOVES\n\nThe camera is moving from the very first frame. No slow start.\n\n0 to 1 second: he throws his head back and, in a flash, his head becomes a huge sunflower, opening all at once. The instant it opens, the whole picture explodes into colour.\n\n1 to 5 seconds: the camera spirals around the two sunflowers, his and hers, as they grow huge and lean together, petals and golden pollen flying at the lens. Every half second the whole picture changes how it is drawn: glowing neon outlines on black; flat pop-art colours with big halftone dots; loose wet watercolour; scratchy black ink on white paper; a cut-out photo collage; bright wax crayon. The two sunflowers stay together through every change.\n\n5 to 6 seconds: everything flares into pure bright white.\n\nHOW IT MOVES\n\nExplosive, joyful, rubbery 2D animation with smears, squash and stretch, and sudden changes of style, drawn on twos.\n\nSOUND\n\nNo music. No dialogue, no words, no narration. A deep whoomph as he blooms, a rising rush of wind and rustling petals, a bright shimmering swell, then a soft ring as it all goes white.\n\nDO NOT\n\nNo cut, no other people, no scenery, no text, no logos, no flags, no captions, no watermark, no 3D, no CGI, no glossy anime look, no music, no voice.\n\n6 seconds / 1 shot / 16:9",
+  "summaries": {
+    "en": "FORMAT",
+    "zh": "6s 动态图形设计 Kling 4.5 脚本。",
+    "ja": "6s・モーショングラフィックス の Kling 4.5 プロンプト。",
+    "ko": "6s · 모션 그래픽스 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 6,
+    "aspectRatio": "16:9",
+    "resolution": "1888x1072",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2133677263569007074",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2133677385056964872",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-17T21:34:36Z",
+  "metrics": {
+    "likes": 0,
+    "views": 71,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 1,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133677263569007074.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133677263569007074.webp",
+    "videoBytes": 4237448,
+    "coverBytes": 106060,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 1846
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2133677263569007074"
+  }
+}

@@ -1,0 +1,59 @@
+SCENE CONTEXT
+
+25-second hand-drawn 2D anime comedy played mostly through a door peephole. The fisheye lens stretches a visitor's face and body while he cycles between sweet and furious, then the door comes off. Characters: KUMA, YUI and a small white CAT. Tone: deadpan comedy with elastic acting.
+
+CHARACTERS
+
+KUMA: landlord, a huge man about 40, tall black pompadour, tiny round sunglasses, pastel-pink suit over a black turtleneck, one gold tooth, a small white CAT riding on his left shoulder. YUI: tenant, woman about 20, messy bun, oversized grey hoodie with the hood half up, checked pyjama trousers, fluffy slippers, a cup of instant noodles in one hand and chopsticks in her mouth.
+
+LOCATION MAP
+
+The inside and outside of one apartment door. Outside: a narrow corridor with a row of identical doors and one ceiling light. Inside: a tiny entrance hall with a shoe shelf, leading straight into a small cluttered room with a low table and a balcony window.
+
+FIRST FRAME
+
+Peephole view. COMPOSITION: the message is being watched from outside. 180° fisheye inside a round black vignette. A giant eyeball presses against the lens and fills the left two thirds, its pupil darting; the curved corridor and its ceiling light are squeezed into the right edge as the small mass. Lit pocket: the wet highlight on the eyeball. Contrast pair: big vs small.
+
+OPTICS
+
+Peephole shots: 180° circular fisheye with strong barrel distortion, anything close to the lens balloons. Interior shots: 84° at floor height.
+
+SHOTS
+
+0:00–0:02 Peephole view, fisheye. A giant eyeball presses to the lens, the pupil darting left and right.
+
+0:02–0:07 Peephole view. The eye pulls back and becomes KUMA with a huge head and tiny legs in the curved corridor, shifted to the left of the circle. He smooths his pompadour, puts on a sugary smile, lifts a cake box and sings in Japanese:「こんにちは～」
+
+0:07–0:11 Peephole view. He waits; the smile twitches and his face runs through sweet, strained, a vein popping on the forehead, and back to sweet. He leans in until his nose balloons across the lens and taps the door with one finger.
+
+0:11–0:14 Camera inside at 0.3 m, 84°, a slipper blurred in the foreground. YUI on the right third, frozen with noodles hanging from her mouth, slides the door chain shut with one fingertip.
+
+0:14–0:18 Peephole view. KUMA sighs, sets the cake box down neatly, folds his sunglasses and hands them to the CAT, then winds up a kick: his shoe sole grows until it fills the whole circle.
+
+0:18–0:21 Camera on the hall floor behind YUI's slippers. The door blasts off its hinges and sails over the lens with YUI flat on it like a surfboard, her noodles hanging in the air in slow motion for one beat.
+
+0:21–0:25 Camera low in the room, tilted, 84°. The door lands flat with YUI under it; KUMA steps onto it on the right third with the sweet smile back in place, the CAT sets the sunglasses on his nose, the noodles land on his pompadour. He holds out an open palm and says in Japanese:「家賃。」
+
+PHYSICS
+
+In the fisheye, objects swell as they approach the lens and shrink fast as they retreat. KUMA's pompadour wobbles like jelly. Noodles stretch and swing.
+
+LIGHTING
+
+Lock: the corridor has flat cold greenish ceiling light; the apartment has warm dim lamp light and a TV-blue glow from the room. The peephole circle is ringed by black.
+
+AUDIO
+
+The only music is a lazy solo tuba that plays one note per change of face, speeds up into the kick and ends on one flat note. A finger tapping the door, a sliding chain, a sigh, a flying door, a wet slap of noodles, one small meow.
+
+STYLE
+
+Hand-drawn 2D anime with clean confident line art, cel shading in two tones and painted backgrounds with real depth. Animated on twos at 12 drawings per second: sharp held poses, smears on the fastest moves, snappy timing. Every action is fast and decisive.
+
+QUALITY
+
+4K, crisp lines, stable faces, hair and outfits from the first frame to the last, clean hands with five fingers, consistent colours, consistent screen direction.
+
+POSITIVE CONSTRAINTS
+
+Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.

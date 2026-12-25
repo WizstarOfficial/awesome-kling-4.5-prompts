@@ -1,0 +1,200 @@
+SCENE CONTEXT
+45-second, widescreen 16:9 hand-drawn 2D Japanese anime bedtime comedy escalating into a room-wrecking supernatural pro-wrestling battle in a moonlit bedroom. A sleeping young man is accidentally knocked out by his Shiba's giant fist aimed at a cockroach. Both animals transform; the dog protects his unconscious owner, defeats the insect warrior with wrestling moves, hurls it into the night sky and returns to sleep beside him in the wreckage. After the first punch, the Shiba must win without waking his owner or letting the cockroach touch him again. Tone: sleepy peace, one catastrophic punch, roaring rage, total destruction, then deep, stupid, happy sleep. No dialogue.
+
+CHARACTERS
+
+THE SHIBA: initially a small, plump Shiba Inu, with a warm red-orange coat, cream-white markings and a thick tail curled over his back. Whenever he is awake his eyes are large, round, glossy dark eyes. Two cream eyebrow spots, triangular ears and a small black nose make him immediately recognizable. His right front leg transforms first, alone, into one colossal muscular arm; then the rest follows part by part, until he is a towering 2.8-meter-tall canine wrestler standing on two legs with a hyper-muscular bodybuilder physique: cannonball shoulders nearly two meters across, slab-like pectorals, a deeply carved eight-pack and tree-trunk thighs ending in huge padded hind paws. His original small round Shiba head remains unchanged above his enormous shoulders, the same two cream spots above his eyes. From the full transformation until the battle ends, the whites of his big round eyes are bloodshot with branching red veins; afterwards they return to clean, glossy dark eyes. He has one clear front and one clear back: the front is his muzzle, cream-white chest and carved abdomen; the back is solid red-orange fur with the curled tail above his hips.
+POWER: extraordinary strength and explosive acceleration. He crosses the room in a single step, punches craters into walls, and wrestles: he swings an opponent around him by its legs, bends it backward in a camel clutch and throws it over his head in a bridging German suplex. Once the two fighters grow, he aims every powerful movement away from the bed.
+
+THE COCKROACH: initially one ordinary small cockroach about four centimeters long, with a flat glossy mahogany-brown body, two long thin antennae and six spiny legs. When its intelligence explodes it becomes a towering 3-meter-tall insect warrior standing upright on its two hind legs: glossy mahogany-black armour with hard white highlights, four spiny arms, a small triangular head with two narrow glowing gold eyes, and two whip-like antennae as long as its body. It has one clear front and one clear back: the front is its pale cream belly with the gold eyes above it; the back is one broad glossy dark shield with two long wing cases. It carries itself like a bored genius, its upper hands clasped behind its back.
+POWER: impossible speed and cold intelligence. It moves faster than the eye, leaving rows of glossy afterimages. Thin golden lines flick from its antennae to read every attack an instant before it happens. Its spiny forearms cut like blades: each slash leaves a white crescent of light in the air and a red spark where it lands. It opens long translucent amber wings to fly straight at a face. Its soft pale belly is its only vulnerable point: on its back it is helpless, its six limbs kicking at the air.
+
+THE YOUNG MAN: a young adult man with tousled dark hair, wearing plain blue pajamas with white piping. He begins asleep on his back under a navy blanket, a small snot bubble at his nose. When his eyes are open they are narrow, heavy-lidded, half-closed dark eyes with small dull pupils and a tired, bored look. The first punch knocks him out cold: from then until the final frame his eyes are rolled back to solid white, his mouth hangs open with his tongue lolling out, a glowing red paw print stays on his cheek, and he lies limp on his back on the pillow, snoring. His limp body bounces on the mattress with every shockwave, protected by his dog and completely unharmed by the cockroach.
+
+LOCATION MAP
+A bedroom in a small single-storey Japanese house at midnight. Far wall: the bed on the left with its head against the wall; above it a large closed window of clear glass showing a full moon, framed by long translucent curtains; to its right a study desk with a black gap of shadow beneath it.
+Right wall: a tall wooden wardrobe at the near end and a white wall-mounted air conditioner high at the far end. Near wall, opposite the desk: a plain wooden door to the hallway, closed. The open floor between the bed and the right wall, about four meters across, is the combat area.
+The hallway is a narrow straight corridor with a wooden floor and white walls under one warm ceiling lamp, leading to the front door. Outside is a quiet moonlit residential street with one street lamp under a huge starry sky.
+
+RULE: During the bedroom fight, THE SHIBA fights to stay between THE COCKROACH and the bed. Pinning him under the wardrobe briefly opens a direct path to his owner. Once he drives THE COCKROACH into the hallway, the sleeping area stays behind them. The bed, pillows and desk keep their original positions throughout the scene. Whenever the bed is in view, THE YOUNG MAN is on it.
+
+DAMAGE ORDER: craters in the right wall; the wardrobe folded in half; the air conditioner torn off the wall, hanging by its pipe and hissing cold mist; the window glass shattered, jagged teeth of glass left in the empty frame; a deep crater in the bedroom floor; the door blown off its hinges, lying in the hallway; a crater in the hallway floor. Each one stays exactly as it broke in every later shot.
+
+FIRST FRAME
+COMPOSITION: peaceful, silly sleep before a tiny intruder ruins the night.
+Compose the opening shot in a horizontal 16:9 frame and hold this composition for three seconds. Medium close shot from slightly above the pillows, about 50° FOV, tilted 3 degrees: the small Shiba asleep in the left foreground against the young man's shoulder, the young man filling the right half, asleep on his back, the moonlit window behind them.
+Lit pocket: a thin streak of moonlight catches the Shiba's cream muzzle and the curve of the snot bubble at his owner's nose.
+Contrast pair: two tiny, bobbing bubbles in the warm foreground against a huge, cold full moon in the window.
+
+CAMERA AND FRAMING
+The camera behaves like a skilled anime action cinematographer: locked, low observation in the quiet opening; locked close-ups with violent recoil during the transformation; and in combat, whip pans following attack trajectories, sideways tracking beside the fighters, a hard impact shake on every heavy blow and hard cuts between steep opposite angles. The camera holds still unless a shot says it moves.
+For every standing exchange the camera stays on one side of the room: THE SHIBA on screen left facing right with the bed behind him, THE COCKROACH on screen right facing left. While either of them is growing, the camera stays locked on that one side and the body keeps facing the same way from the first surge to the last.
+Each exchange is one continuous readable action before the cut. The camera holds perfectly still during impact frames.
+Combat is fast, heavy and precise: chains of six to eight strikes inside two seconds, slashes that cross the whole frame, wrestling holds and throws shown from wind-up to landing. Every heavy blow sends a body the full width of the room and breaks whatever it lands on.
+
+SHOTS
+
+0:00–0:03
+Camera holds locked on the opening composition, a medium close-up from slightly above the pillows.
+
+Hold their peaceful sleep on the same pillow.
+
+Both snot bubbles swell and shrink with their breathing, and the Shiba's cream chest rises and falls.
+
+In the last second, somewhere in the dark of the room, a faint dry skittering begins: tiny legs on wood.
+
+0:03–0:06
+Macro shot at floor level beneath the desk: one small glossy cockroach walks out of the black gap, skitters to the bed in three quick bursts and disappears up its leg.
+
+Close-up from a low angle at pillow level, the young man's face in profile: the cockroach walks over his collar onto his cheek and stops, its antennae tickling his nose.
+
+Extreme close-up from a low angle on the small Shiba's head: both ears snap bolt upright with a sharp twang, his snot bubble pops, and his big round eyes fly wide open.
+
+His eyes slide sideways and lock onto the cockroach on his owner's cheek.
+
+0:06–0:10
+Tight close-up from a low side angle on the small Shiba's right front leg, resting on the pillow: with one deep heartbeat boom it cracks and bulges in violent surges, a colossal bicep and forearm swelling out of the fur, until one enormous muscular arm hangs from the shoulder of a small, plump dog.
+
+He draws the huge fist far behind his ear, his little body tilting under the weight. The tickling drags THE YOUNG MAN half awake: his narrow, heavy-lidded eyes open halfway, dull and bored. The cockroach calmly steps off his cheek onto the pillow.
+
+Camera low beside the pillow, beneath the punching arm, looking up along the forearm in side view, tilted 20 degrees: the colossal fist slams into his cheek. His cheek squashes like rubber around the knuckles, rippling out in three big waves. His mouth stretches sideways, his hair springs straight up, his snot bubble pops and both eyes roll up until only the whites show.
+
+Single impact frame: pure white, a distorted black silhouette of the squashed face and the giant fist, radial ink strokes bursting from the contact.
+
+The fist lifts away. He drops back onto the pillow, knocked out cold: eyes solid white, mouth hanging open, tongue lolling out, a glowing red paw print on his cheek. The cockroach hops down to the floor.
+
+0:10–0:13
+Camera locked in side view at floor level across the combat area, the bed at the left edge of the frame, staying on this one side for the whole growth: the small cockroach stands in a patch of moonlight on the right, facing left toward the bed. It rises onto its two hind legs, folds its front legs like crossed arms, and its tiny eyes light up gold.
+
+Thin golden lines shoot from the tips of its antennae across the whole room.
+
+With a deep, dry cracking its body swells in three violent surges, armour plates splitting and growing, until a towering three-meter insect warrior stands in the moonlight. From the first surge to the last it keeps facing left: gold eyes and pale cream belly toward the bed, glossy shield and wing cases toward the right wall.
+
+It clasps its upper hands behind its back, and its shadow falls across the knocked-out young man and the small Shiba baring his teeth beside him.
+
+0:13–0:18
+Camera locked low in three-quarter view from his chest side, and every shot of the transformation is taken from this same side: the small Shiba with one giant arm drops from the bed and lands between the bed and THE COCKROACH, facing right toward it, muzzle and cream chest toward the cockroach, red-orange back and curled tail toward the bed. He holds this facing through every surge. With a second heartbeat boom his left front leg cracks and explodes outward to match the right.
+
+Extreme close-up on one big round eye beneath a cream eyebrow spot: branching red veins race across the white like lightning, and the whole eye floods bloodshot red.
+
+Close-up from the same side on his hind legs: with a cracking crunch they burst into colossal tree-trunk thighs and calves, thrusting his body up onto two huge hind paws, and the floorboards crack into a star.
+
+Camera locked low, same side: his cream chest swells into two colossal slabs, his abdomen cracks into a deep eight-pack, his shoulders and back erupt into mountains of muscle, and he rises to 2.8 meters, hot white steam pouring off his shoulders. On top sits his original small round Shiba head, unchanged, ears still upright.
+
+Camera low and diagonal below his chin: he throws back his head and roars, fangs bared; the window glass rattles and the limp young man bounces once on the mattress.
+
+Single impact frame: black background, a brilliant ivory silhouette of the giant roaring body, one big bloodshot Shiba eye.
+
+0:18–0:21
+Wide shot from a low corner of the combat area, tilted 10 degrees, the bed small in the far left background: THE SHIBA launches across the floor in a red-orange streak and drives his right fist at THE COCKROACH's head.
+
+With one dry click the cockroach is gone, and the fist blows a round crater into the right wall.
+
+Seven glossy afterimages skitter across the walls and ceiling at once, joined by long smear trails and speed lines.
+
+Camera locked at waist height in side view: he fires six punches inside two seconds, his cream chest twisting sharply from side to side. Every punch bursts an afterimage into brown smoke and punches another crater into the right wall.
+
+The real cockroach stands directly behind him, hands clasped behind its back, and taps him twice on the shoulder with one antenna. He whirls to face it.
+
+0:21–0:25
+Camera locked low in side view across the combat area, THE SHIBA on the left with the bed behind him, THE COCKROACH on the right: golden lines flick from the antennae to each of his fists an instant before it moves. He fires a chain of seven strikes, and the cockroach leans a hair's breadth aside from every one.
+
+Then it attacks. It vanishes and reappears at his left, at his right, then above him: three lightning slashes of its spiny forearms, two quick and one long, each a huge white crescent of light that crosses the whole frame.
+
+Extreme close-up from a low side angle on his chest and shoulder: three bright red zigzags flash across the fur, one after another. Each one throws a fan of angular red sparks across the frame. The sparks go out, leaving three dark streaks of soot on his fur. He staggers back one step, fangs clenched.
+
+The cockroach catches his wrist with all four arms and throws him over its shoulder with his own weight; the camera whip-pans with his huge body as it flies the full width of the room and crashes into the tall wardrobe, which folds in half and collapses on top of him.
+
+Two consecutive impact frames: a white negative silhouette of the giant dog upside down in mid-air, then splinters exploding across a pure white screen.
+
+0:25–0:28
+Total silence. The music cuts off. After a beat, a slow, dry rattle breaks the silence.
+
+Camera low on the floor of the combat area, looking up at THE COCKROACH in three-quarter back view: it slowly turns its small head toward the bed. The two glossy wing cases on its back lift apart, and long translucent amber wings unfold and begin to tremble.
+
+Close-up from a low diagonal at mattress height on THE YOUNG MAN in profile: out cold, eyes white, tongue out, the red paw print glowing on his cheek, a new snot bubble swelling at his nose.
+
+Cut to the collapsed wardrobe: THE SHIBA lies pinned beneath the broken doors, three soot marks across his chest, and slowly turns his bloodshot eyes toward the bed.
+
+0:28–0:32
+Camera locked at mattress height beside the bed, looking across the limp young man toward the combat area: THE COCKROACH leaps into the air and flies head-first straight at his face, its wings a roaring amber blur.
+
+Extreme close-up from below on THE SHIBA's face: his mouth tears open into an enormous howling roar, bloodshot eyes blazing; the music crashes back in at full force and the wardrobe explodes into flying planks.
+
+Camera low beside the bed in side view, tilted 15 degrees: both enormous paws clamp around the cockroach's two hind legs and stop it dead in the air, the tips of its antennae a hand-width from the young man's nose.
+
+Giant swing. Wide shot from a low corner of the room, tilted 20 degrees: THE SHIBA spins on the spot and whirls the whole three-meter cockroach around him by its legs, faster with every turn. On the first turn its head smashes the air conditioner off the right wall; the white casing bursts apart and the unit hangs by its pipe, hissing cold mist.
+
+On the second turn its wing cases sweep across the window above the bed. For two drawings a white web of cracks races across the pane; then the glass bursts outward into the night in hundreds of sharp, flat, triangular shards, each flashing silver in the moonlight as it tumbles, and the curtains billow in the sudden night air.
+
+He swings it up over his head and slams it down flat on its belly in the centre of the combat area.
+
+0:32–0:36
+Camera locked low in side view beside the fallen cockroach, tilted 10 degrees: camel clutch. THE SHIBA drops astride its glossy back shield, hooks both huge hands under its small triangular head and hauls its upper body backward into a deep arch. Its armour plates creak and split with loud cracks, its golden lines flicker out, and one spiny arm slaps the floorboards three times in frantic surrender.
+
+He ignores it. He hauls the cockroach upright and locks both arms around its waist from behind, his cream chest tight against its glossy back shield, hind paws planted wide.
+
+German suplex. Camera locked low in side view, the whole arc inside the frame: he arches his entire body backward into a high bridge, heaves the three-meter insect up and over his head in one huge curve and drives its head and shoulders straight down into the floor behind him.
+
+The floor explodes into a deep crater, planks standing on end; the camera shakes hard, and on the bed the limp young man bounces a hand-width off the mattress and lands in the same pose. The Shiba's small head is upside down in the bridge, his ears flattened against the floor.
+
+Two silent impact frames: a black inverted silhouette of the bridge against pure white, then white cracks exploding across a black screen.
+
+0:36–0:39
+Camera locked at floor level inside the bedroom in side view, the closed door at the right edge of the frame: the cockroach staggers up out of the crater, dizzy, and stumbles toward the door. THE SHIBA lowers his shoulder and charges.
+
+He drives it backward straight through the door: the door bursts off its hinges and both crash out into the lit hallway in a storm of splinters. The cockroach lands on its back on the fallen door, pale cream belly up, six limbs kicking at the air.
+
+Camera low on the hallway floor in side view, tilted 25 degrees, the warm lamp swinging above: he draws his right fist far behind his shoulder, bloodshot eyes locked on the belly, and brings it down with a bang that craters the hallway floor.
+
+Three silent impact frames: pure white, inverted black silhouettes of the fist and the insect, then a single big bloodshot Shiba eye, suspended in darkness.
+
+The cockroach goes completely limp, its limbs folded neatly on its chest.
+
+0:39–0:42
+Camera tracks sideways at knee height along the hallway beside THE SHIBA: he hoists the limp three-meter cockroach across his right shoulder like a sack and strides out through the front door, his curled tail bouncing with every step.
+
+Wide shot from a low diagonal on the moonlit street outside, the open front door glowing warm behind him: he plants his hind paws on the asphalt, which cracks under his weight, grips the cockroach by both antennae and winds his whole body far back.
+
+With the loudest roar of the film he hurls it into the sky. The throw blasts a ring of dust along the street and bends the street lamp; the cockroach shoots upward in a long white streak, shrinks to a tiny glint beside the full moon and twinkles out.
+
+He stands in the moonlight for one beat, chest heaving, three soot marks across his chest, and the music settles into one warm, gentle chord.
+
+0:42–0:45
+Close-up from slightly above at a diagonal on the bed, close to the opening composition, the wrecked room behind it: the folded wardrobe, the cratered wall and floor, the air conditioner hanging by its pipe, the empty window frame with its jagged teeth of glass and the full moon beyond, the open doorway glowing with hallway light.
+
+Still in his giant hyper-muscular form, THE SHIBA carefully lies down on his side beside THE YOUNG MAN; the bed frame creaks and sags deep beneath him and his huge legs hang off the end. He tucks one massive arm under the young man's head like a pillow and settles.
+
+THE YOUNG MAN is exactly as the punch left him: out cold, eyes solid white, tongue out, the red paw print glowing on his cheek, a snot bubble swelling at his nose.
+
+THE SHIBA's bloodshot eyes soften back into clean, glossy dark eyes. He yawns once, closes them and surrenders to sleep, a tiny snot bubble swelling at his black nose in time with his owner's. Hold this absurdly peaceful pose for the last beat. One giant paw hangs limply over the edge of the mattress.
+
+Hard cut to black.
+
+PHYSICS
+THE SHIBA has enormous weight: each part of his body transforms in its own violent surge, throwing out a ring of air and cracking the floor.
+Under the first punch THE YOUNG MAN's face squashes and springs back like soft rubber, leaving only a cartoon paw print on his cheek. From then on his body is completely limp: every shockwave bounces it on the mattress and it lands in the same pose.
+THE COCKROACH is hard, glossy and light. Its slashes are faster than sight: white crescent trails mark their paths. Red sparks scatter on contact and die in midair. Three matching soot marks remain on the Shiba's fur.
+The window breaks as real glass: cracks first, then sharp flat shards that spin, flash and fall with a bright tinkling.
+The snot bubbles are thin glossy soap film that swells with each sleeping breath.
+Every collision has recoil and follow-through, and everything broken stays where it falls.
+
+LIGHTING
+Lock: cold midnight-blue bedroom interior, silver moonlight from the full moon in the window falling across the pillows and the wooden floor, soft violet shadows.
+The hallway is lit by one warm amber ceiling lamp; once the door is gone, a long warm rectangle of hallway light lies across the bedroom floor. The street outside is silver moonlight with one pale street lamp.
+Punches create brief white flashes across the whole room.
+
+AUDIO
+No dialogue. No narration. THE YOUNG MAN makes one squashed, spluttering grunt under the punch, then only snores.
+The quiet opening has only sleeping breaths and the cockroach's faint, dry skittering.
+The only music is an original, high-octane battle action score. It enters as a cold low string tremolo when the cockroach rises onto its hind legs, then explodes with the Shiba's transformation into a thunderous battle theme at about 170 BPM: pounding taiko, heavy distorted electric guitar riffs, a huge brass section and racing staccato strings. It cuts out for every impact frame. During 0:25–0:28 the music drops out completely. A beat of silence gives way to the dry rattle of the opening wings. The score crashes back in with the roar at 0:28 and builds through the wrestling moves to a towering climax on the final punch. After the throw into the sky it resolves into one warm, gentle chord that fades under the snoring.
+Sound effects are huge and physical: a rubbery smack and a tiny bubble pop on the first punch, three ringing blade slices, two quick and one long, each with a shower of crackling sparks, an air conditioner bursting, a bright real glass shatter — one sharp crack, then a long cascade of tinkling shards — three frantic slaps on the floor, a colossal floor-breaking slam and a door blown off its hinges.
+THE SHIBA roars loudly and often, half wolf howl and half lion roar.
+The final sound is two snores in perfect time, one small and whistling, one enormous.
+
+STYLE
+Keep one drawing style throughout: modern premium Japanese 2D anime with clean, confident outlines, soft cel shading with subtle painted gradients, a moonlit blue-violet palette and painted backgrounds. The transformation and the battle are richly detailed sakuga animation.
+Action is drawn with heavy anticipation and explosive release: a held wind-up pose, the strike in a single long smear, then debris, dust rings, flying planks and a hard shake.
+THE YOUNG MAN has narrow, heavy-lidded, bored eyes; his punched face is the most exaggerated rubber-faced gag drawing in the film.
+Extreme perspective foreshortening, multiple afterimages, white crescent slash trails, angular red sparks, hand-drawn radial speed lines, single-frame impact drawings and inverted monochrome frames.
+Animated primarily on twos at 12 unique drawings per second, switching to ones at 24 unique drawings per second during the first punch, the transformation, the slashes, the wrestling moves and critical impacts.

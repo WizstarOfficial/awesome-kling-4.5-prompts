@@ -1,0 +1,69 @@
+SCENE CONTEXT
+
+45-second hand-animated fight in the look of a rough pencil test on white paper: a noodle cook against a walking food truck. One rule: every time MEI folds and pulls her dough the strands double, 1, 2, 4, 8 and on up to 256, and they are as strong as steel cable and obey her hands. Exactly two characters: MEI and BARON, who sits inside the CRUSHER. Tone: fast, elastic, funny.
+
+STYLE
+
+A rough animator's pencil test on white paper, brought to life with colour. Loose graphite and black brush-pen lines with the construction lines left in; the line boils, redrawn a little differently on every drawing. Caricature proportions: long necks, sloping shoulders, long noses, heavy eyelids, big knuckly hands. Colour is laid in flat with the side of a crayon, olive green, slate blue, rust brown and warm peach, and does not quite reach the lines, leaving white gaps. The background is bare white paper; the place is suggested by a few grey pencil lines and a little flat colour. Steam, smoke, flour and dust are grey pencil scribble. Animated on twos and threes with strong, loose, elastic poses. Every action is fast and decisive.
+
+CHARACTERS
+
+MEI: noodle cook about 25, tall and bony, a long neck, a long nose, sleepy heavy eyelids, brown hair in a messy knot with a pencil stuck through it, an olive-green jumper with the sleeves pushed up, a rust-brown apron, slate-blue trousers, flour up to her elbows. BARON: man about 50, pear-shaped, a tiny head with a huge moustache, a slate-blue chef's jacket, a tall leaning chef's hat. CRUSHER: a walking machine 6 m tall made from a dented food truck on two piston legs, with two long arms that end in giant waffle-iron clamps glowing rust-orange, a crooked chimney, and a small cockpit window where BARON sits. Her noodle strands are drawn as long clean pencil lines with a cream fill.
+
+LOCATION MAP
+
+An open-air food market at dusk, drawn as a few grey pencil lines on white paper: a cobbled lane, two rows of stalls, strings of lanterns as rust-red dots, curls of pencil steam. In the middle stands MEI's stall: a floured wooden board and beside it a stockpot 3 m wide over a fire. MEI is on the left; the CRUSHER comes from the right.
+
+FIRST FRAME
+
+COMPOSITION: the message is that her only weapon is a line. Camera at 0.3 m beside the board, 100° FOV, tilted 12°. A waffle-iron clamp is already smashing through the wooden board, splinters and a white burst of flour filling the right two thirds as the big mass; MEI on the left third leans away from it with one thick rope of dough stretched between her fists, the rope running on a diagonal across the frame. Lit pocket: the orange glow inside the clamp. Contrast pair: complex vs simple.
+
+OPTICS
+
+Ground-level upshots at 100° to 107°. Fight tracking at 63° and 84°. Macro at 47°.
+
+CAMERA LIFE
+
+The camera is a living operator inside the fight: handheld shake in every shot, a hard jolt of the frame on every impact, whip pans that overshoot and snap back, crash zooms on reactions, late focus pulls, the lens getting splashed, dusted and knocked sideways. It runs, falls and flies with the fighters, and every move it makes is aimed at a fighter or a blow. Impact frames are the one moment it holds perfectly still.
+
+SHOTS
+
+0:00–0:03 Camera low by the stall. A glowing waffle-iron clamp smashes MEI's board in a burst of flour; she spins away from it with one thick rope of dough stretched between her fists.
+
+0:03–0:08 Camera tracks with her at 63°. She folds and pulls: two strands. She cracks them like whips across the cockpit window. She folds again: four. They lash round the right arm of the CRUSHER, she hauls, and the machine staggers a step and breaks the cobbles.
+
+0:08–0:13 BARON pulls a lever. The clamp goes white hot and shears through the four strands in a puff of steam; the other arm backhands her through a string of lanterns into a stall of steamed buns, and baskets fly. She walks out of the steam with a bun in her teeth and dough in her hands, folding twice: sixteen.
+
+0:13–0:18 Camera low under the machine, 107°. Sixteen strands fan out as she runs between its legs and snag both knees; she slides, pulls, and the CRUSHER drops onto one knee with a dent. The chimney swings down and blasts steam at her; she spins the strands into a round woven shield and the steam splits around it.
+
+0:18–0:23 The machine is up. Both clamps hammer down at her again and again; the camera backs away with her at 84°. She folds in time between the blows, one fold on every dodge: thirty-two, sixty-four, a hundred and twenty-eight. The last clamp catches the hem of her apron and pins her to the cobbles; the other clamp rises, glowing.
+
+0:23–0:27 Close on MEI on the left third, pinned, her arms above her head: she makes one last fold. Cut close on BARON grinning behind the cockpit glass, orange light on his moustache.
+
+0:27–0:29 Macro at 47°, held still, total silence. 256 hair-thin strands hang in the air like a curtain of pencil lines; specks of flour float; the glowing clamp has stopped at the top of its swing.
+
+0:29–0:35 Camera low, 107° upshot, one continuous move. The strands shoot out in a white fan and wrap every joint of the CRUSHER: arms, legs, chimney. She rolls free, plants her feet, turns and pulls the whole skein over her shoulder like a baker throwing dough: 6 m of machine rises, swings over her in an arc and drops into the giant stockpot. A wave of broth goes up.
+
+0:35–0:40 Camera low by the pot, 84°. The CRUSHER sits in the pot up to its waist with its arms tied behind it in a neat bow of noodles, steam curling. MEI dusts the flour off her hands, drops a handful of chopped spring onion on the cockpit, bangs the rim of the pot with a ladle and says: "Order up."
+
+0:40–0:45 Close on the cockpit, 63°. The window slides open. BARON, hat soaked, broth dripping from his moustache, sucks in one noodle that hangs across his face, chews, thinks, raises one weak finger and says: "…Seconds, please." At the edge of the frame MEI sighs and reaches for the dough.
+
+PHYSICS
+
+Dough stretches like rubber while she pulls it and holds like steel cable once it is taut. The CRUSHER is heavy: every step cracks cobbles and rattles the stalls, and its clamps leave a waffle pattern wherever they land. Flour hangs in the air after every impact. Broth moves like a slow heavy wave.
+
+LIGHTING
+
+Lock: the white paper is the light. There are no cast shadows, only a few strokes of grey crayon under feet and wheels; the only glowing things are the rust-orange clamps, the lantern dots and the fire under the pot.
+
+AUDIO
+
+The only music is kitchen percussion: a ladle on a wok and chopsticks on bowls, one hit on every fold, getting faster as the numbers double, total silence at 0:27–0:29, one huge wok crash when the machine lands in the pot. Hissing clamps, pistons, cracking cobbles, the slap and snap of dough, steam, broth, one slurp.
+
+QUALITY
+
+4K. The described drawing style is held identically in every shot. Stable faces, hair and outfits from the first frame to the last, well-drawn hands, consistent colours, consistent screen direction.
+
+POSITIVE CONSTRAINTS
+
+The first two seconds are a complete hook: the opening blow is already landing in the very first frame. The drawing style described in STYLE is held in every single frame, from the first to the last: the same line, the same paint handling, the same palette, the same face design, the look of one illustrator's hand. Every frame is asymmetric: the subject sits on a third and the action line runs on a diagonal. Attacker and target share the frame on every blow, and both sides land blows. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in English. Shots are joined by hard cuts unless a move is described as continuous.

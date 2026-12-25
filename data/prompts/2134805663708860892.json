@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134805663708860892",
+  "title": "The High Whistle",
+  "style": "Painterly / Illustrated",
+  "styleSlug": "painterly-illustrated",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-high-whistle-kling-4-5-prompt",
+  "tags": [
+    "painterly-illustrated",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues",
+    "sakuga"
+  ],
+  "prompt": "THE HIGH WHISTLE | 45 seconds | 16:9 | Audio on\n\nA dark Scottish Highlands folktale in Studio Ghibli-inspired hand-drawn 2D animation. Expressive ink contours, watercolour hills receding into mist, soft cel shadows, richly observed animal movement. Warm honey evening turns to cold indigo moonlight, then pale green dawn. Let the uncanny details emerge inside still, beautiful compositions. No speech, narration, titles or subtitles.\n\nThe shepherd is a tall, stocky man with tousled ginger hair, a thick copper beard, rolled shirtsleeves, a moss-green wool waistcoat and muddy boots. Two black-and-white border collies. One enormous charcoal wolf disguised among the sheep. One giant living falcon, beautifully detailed tawny-gold and umber feathers, dark cheek stripes, barred cream chest and pointed wings. Its feathers catch the light like old honey. Keep it a natural bird with no metallic or glowing body.\n\n0–7s | Last light\n\nSkim purple heather at sheep height. Two collies race in opposite arcs, guiding the flock through a wooden gate into a hillside paddock. A ewe with one black ear pauses to chew, a stem sticking out sideways. The shepherd waves her through, wipes his forehead and shuts the gate. A lilting fiddle phrase ends on the latch clicking home. Hold that composition as the sun slips behind the ridge and the farmhouse window goes dark.\n\n7–16s | One too many\n\nMoonlit wide shot. Sheep doze standing together. In the stillness, one head rises against the rhythm of all the others. Two pointed black ears prick up through the wool. Push in very slowly. The sheep's shadow stretches into a wolf's profile before its body changes. The fleece puckers, slips sideways like an empty cardigan and folds down around four impossibly long dark legs. A huge hunched wolf straightens out of the discarded disguise. A wet black nose tests the air. One amber eye turns towards the nearest ewe. A single bell trembles. The flock erupts in alarm.\n\n16–22s | The call\n\nCut on the first bleat to the shepherd jolting upright in bed. He throws open the cottage door. Over his shoulder, sheep scatter like white foam around a black shape tearing across the distant paddock. He takes one breath and gives a piercing two-note whistle. Cut the music. Follow the echo up an empty mountainside. High above the ridge, an enormous pair of wings opens against the moon.\n\n22–32s | The dive\n\nThe falcon tips over the summit, folds its wings close and drops. Start wide with the bird a speck above the valley. Slip behind its shoulder as the rock face streaks upwards and mist peels past its feathers. Cut to the wolf looking up. A tiny silhouette expands in its amber eye. Back beside the diving falcon, fence posts rushing closer, then drop to grass level as its shadow overtakes the fleeing flock. Fast bowed strings and deep drums build under a rising whistle of air.\n\n32–38s | The instant\n\nThe falcon flares both wings to brake. Show the long flight feathers bowing independently under the pressure. Brief slow motion. Extreme close-up of curled talons opening, one pinpoint of moonlight skating across a polished tip. A single clear chime. The wolf springs upwards, jaws wide, strands of saliva catching the moonlight. Side profile against the pale sky, both silhouettes converging. Snap back to full speed. One bold black-and-ivory ink impact frame at contact, feathers and grass radiating outwards. A single thunderous drum stroke. Hard cut directly to morning.\n\n38–45s | Breakfast\n\nExactly the same framing, now filled by the black-eared ewe's face. She gives a muffled bleat through a mouthful of green grass and keeps chewing. Hold long enough for the joke. Pull back. The flock grazes peacefully and the wolf is nowhere in sight. The shepherd rests on the closed gate and looks up. The tawny falcon glides away over the sunlit ridge. A small smile disappears into his beard. End on the distant bird as a fiddle quietly repeats the two notes of his whistle.\n\nSound follows distance. Close pawbeats, wool brushing wood, sheep bells and Highland wind. Strip the night scene down to breathing and one low bowed drone. Keep the alarm cries and whistle clear. Save the sole slow-motion beat for the flared wings and talon glint. No aftermath shot between the ink frame and the chewing ewe.",
+  "summaries": {
+    "en": "THE HIGH WHISTLE | 45 seconds | 16:9 | Audio on",
+    "zh": "45s 水彩与绘本动画 Kling 4.5 脚本 · 6 段分镜。",
+    "ja": "45s・絵画調・絵本スタイル の Kling 4.5 プロンプト。",
+    "ko": "45s · 수채화 · 일러스트 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1114x626",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2134805663708860892",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2134806012301619410",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-21T00:18:27Z",
+  "metrics": {
+    "likes": 0,
+    "views": 95,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 1,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134805663708860892.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134805663708860892.webp",
+    "videoBytes": 4868276,
+    "coverBytes": 185130,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 6,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 4284
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2134805663708860892"
+  }
+}

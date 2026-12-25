@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133886894555779500",
+  "title": "Space Opera Dogfight",
+  "style": "Retro Cel / Vintage Anime",
+  "styleSlug": "retro-cel-vintage",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "space-opera-dogfight-kling-4-5-prompt",
+  "tags": [
+    "retro-cel-vintage",
+    "long-form-45s",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "sci-fi-cyberpunk"
+  ],
+  "prompt": "A 45-second widescreen original hand-drawn animation: a space-opera fleet dogfight. From the very first frame, pursuing cannon fire streaks across the cockpit, setting up a closing payoff planted in the opening second. No subtitles, no title cards, no dialogue. Keep the sense of speed and spatial clarity razor-sharp—strictly hand-drawn 2D animation, zero 3D game rendering or photorealistic CGI.\n\nLate-90s theatrical Japanese sci-fi anime mechanical animation: ultra-fine pencil hatching, heavy three-tone cel shading, worn metallic edges, dense rivets and access panels, and backlit hand-painted thruster plumes. A deep purple gas giant fills the lower frame while a golden planetary ring of countless ice shards slashes diagonally across the sky. Foreground ice fragments burst past both sides of the camera as the ships fly, while the distant planet barely shifts. Animate on twos for normal motion, switching to on ones for close passes and hard turns. At top speed, only the wingtips and exhaust stretch into hand-drawn color smears; on impact, flash rapidly expanding shockwave rings, inverted-color silhouettes, and jagged debris, snapping straight back to full color for the recoil.\n\nThe sole protagonist is an adult female pilot with short, curly black hair, wearing an ochre pressure suit and a clear spherical helmet visor. She flies a compact orange-red crescent-shaped rescue craft with a single cyan-blue thruster, trailing a silver tow cable with a glowing cyan magnetic grapple from its belly. She is towing a powerless white spindle-shaped passenger liner with three rows of square portholes along its flank. Pursuing them is an ink-purple mechanical manta-ray warship with a single rotating magenta cannon eye under its belly. Keep all three vessels visually distinct in every shot. The liner and rescue craft push toward a gap in the golden ice ring on the right. The tow cable stays locked onto the liner from the opening shot until the climax, tracing their path through space like a brushstroke.\n\n0–4s: Front-on cockpit shot—a magenta beam slices across her visor, violently tilting the frame. She slams the control stick down. Cut to the belly tow cable pulled taut, steel strands snapping one by one. Fast pull-back to a wide shot: the tiny orange craft strains to haul a passenger ship a hundred times its size, while the manta warship's dark silhouette swallows the starlight behind them.\n\n4–10s: The warship's rotating ventral cannon flares and sweeps fire from the left. The rescue craft rolls hard into the ice ring; the liner follows a beat late, getting a chunk sheared off its tail as white hull plating whips past the lens. Cut to a passenger porthole—a hand presses an orange paper airplane against the glass. Cut to the pilot's pupil as the paper plane's reflection glides across her eye.\n\n10–16s: Two massive ice slabs close in ahead. The rescue craft banks 90 degrees vertical to squeeze through, belly skimming crystal spikes as sparks skip left to right. Cut to an extreme wide: the liner is too wide to make the gap. The pilot whips her head back, eyes shifting from the magenta cannon reflected in her visor to the closing wall ahead. Suddenly, she kills the throttle.\n\n16–23s: Hard brake. The rescue craft slides back along the silver cable beside the liner. Pursuing cannon fire chews right behind its thruster, grazing the white hull. She yanks the stick sideways—her cyan exhaust whips into an upward brushstroke. The beam misses and slams dead-center into the closing ice slabs. Impact holds for a single inverted black-and-purple frame, then peels outward from the fracture line, punching a glowing circular tunnel straight through the ice wall. The camera glides through spinning ice crystals toward the sun waiting on the other side.\n\n23–30s: The rescue craft whips back to the right; the slack cable snaps razor-taut, yanking the liner cleanly through the tunnel edge. Cut to an overhead shot: the manta warship folds its wings and jams into the hole right behind them, scraping ice off its flanks as it closes in. Red cockpit warning lights wash over the pilot's forehead. One strand left on the cable. Magenta light floods her visor.\n\n30–38s: She pops the magnetic grapple. The silver cable releases, letting the liner glide safely clear on momentum. Instantly, the rescue craft dives under the warship's belly. The cyan grapple whips past the lens in a sweeping arc and latches onto the warship's wingtip; she slings the other end deep into a crevice on a massive spinning ice boulder. A clean wide shot: the silver cable snaps tight, wrenching the warship sideways off the liner's tail as its cannon sprays a wide fan of magenta ice mist. Its wing slams the ice wall—a brief two-tone impact silhouette—and the ice tunnel zippers shut behind it.\n\n38–43s: Scattered cyan sparks glint through the drifting ice. The spinning rescue craft tumbles out of the ice cascade, right wingtip sheared off, nearly clipping the liner before three short thruster bursts steady it alongside. Along the white liner's flank, the three rows of square windows light up one by one.\n\n43–45s: Back to the passenger porthole: a pair of hands folds down one wingtip on the orange paper airplane, matching the damaged rescue craft flying right beside it. Cut to the pilot smiling softly behind her visor. End.\n\nAudio: a tight, driving string score, close-up cockpit resonance, metallic cable strands snapping under tension, and crystalline ice shattering—dropping to dead silence for half a beat as they shoot through the tunnel, ending on nothing but her quiet breathing.",
+  "summaries": {
+    "en": "A 45-second widescreen original hand-drawn animation: a space-opera fleet dogfight. From the very first frame, pursuing cannon fire streaks across the c…",
+    "zh": "45s 复古赛璐璐动画 Kling 4.5 脚本 · 8 段分镜。",
+    "ja": "45s・レトロセル・90年代アニメ の Kling 4.5 プロンプト。",
+    "ko": "45s · 레트로 셀 · 빈티지 애니 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1060x602",
+    "fps": 30,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@TopviewAIhq",
+    "url": "https://x.com/TopviewAIhq"
+  },
+  "sourceUrl": "https://x.com/TopviewAIhq/status/2133886894555779500",
+  "promptSourceUrl": "https://x.com/TopviewAIhq/status/2133887035614371859",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-18T11:27:36Z",
+  "metrics": {
+    "likes": 17,
+    "views": 1181,
+    "retweets": 2,
+    "comments": 3,
+    "engagementScore": 117,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133886894555779500.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133886894555779500.webp",
+    "videoBytes": 4696971,
+    "coverBytes": 185006,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 8,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 5601
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/TopviewAIhq/status/2133886894555779500"
+  }
+}

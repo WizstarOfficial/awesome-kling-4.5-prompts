@@ -1,0 +1,65 @@
+SCENE CONTEXT
+
+30-second hand-drawn 2D anime duel of pure magic in a night city square: flat golden geometry against living water, fought entirely at range. Exactly two characters: IORI and NAMI. Tone: elegant, bright, escalating.
+
+CHARACTERS
+
+IORI: mage, man about 27, long straight white hair, narrow black glasses, black high-collared long coat with gold buttons, white gloves; with finger gestures he casts flat golden panels: hexagon shields and thin spears of light. NAMI: mage, woman about 26, brown skin, short wet-look teal hair, sleeveless white wrap top, wide teal trousers, bare feet, silver anklets; she commands water as ropes, whips, discs and spheres.
+
+LOCATION MAP
+
+A paved city square at night. A large round fountain in the middle, wet paving stones, eight lamp posts, a clock tower with a face of plain marks, stacked café chairs.
+
+FIRST FRAME
+
+COMPOSITION: the message is that the first shot was a warning. Camera on the paving at 0.1 m, 100° FOV, tilted 15°. A golden spear of light is planted in the stone on the right third a hand from the lens, chips flying as the big mass; down the diagonal of the spear's path, small on the upper left third, IORI stands with two fingers still extended; the fountain glitters behind him. Lit pocket: the spear. Contrast pair: angular vs curved.
+
+OPTICS
+
+Ground shots at 100°. Over-shoulder shots at 63°. Spear-ride at 84°. Final pull-back widens from 63° to 107°.
+
+CAMERA LIFE
+
+The camera is a living operator inside the fight: handheld shake in every shot, a hard jolt of the frame on every impact, whip pans that overshoot and snap back, crash zooms on reactions, late focus pulls, the lens getting splashed, dusted and knocked sideways. It runs, falls and flies with the fighters. Impact frames are the one moment it holds perfectly still.
+
+SHOTS
+
+0:00–0:02 Camera on the paving, handheld. A golden spear of light hits the stone a hand from the lens and the paving erupts; far behind, IORI's two fingers are still pointing.
+
+0:02–0:06 Camera sweeps low around NAMI, getting sprayed. She spins once, anklets flashing; the whole fountain lifts into a spiral ribbon around her and lashes out as three water whips.
+
+0:06–0:10 Camera behind IORI's shoulder, shaking. He snaps his fingers and hexagon shields tile into a wall; the whips burst against it into mist; he flicks his wrist and twenty spears form in the air and launch.
+
+0:10–0:14 Camera flies with the spears, then whip-pans to NAMI. She pulls a sphere of water around herself; the spears slow inside it as if in gel and split the lamp light into rainbows; she turns her hands and the sphere breaks into a dozen spinning discs that slice lamp posts in half on their way back.
+
+0:14–0:18 A burst of five micro-shots, each from a new tilted position: a water disc cutting a hexagon in two; IORI sliding backward on a floating shield like a board; a stack of café chairs falling in neat halves; golden rings turning in the lenses of his glasses; her heel stamping and paving stones lifting on jets of water.
+
+0:18–0:20 Camera low and wide, held still, total silence. Above IORI a golden ring of geometry 20 m across finishes assembling; above NAMI all the water of the square gathers into one giant hand.
+
+0:20–0:26 Camera pulls back and up fast, shaking. The water hand comes down as the golden ring fires a pillar of light. Four impact frames with a still camera: gold screen with black silhouettes, teal screen with black silhouettes, white negative, black screen with gold cracks. A ring of steam rolls across the square, every lamp bursts and the hands of the clock spin.
+
+0:26–0:30 Camera at ground level in a drizzle of falling water, a fallen chair blurred in the foreground. Both stand soaked on opposite thirds; NAMI flicks one drop that taps his glasses and says in Japanese:「引き分け？」IORI answers in Japanese:「まだだ。」
+
+PHYSICS
+
+Golden panels are rigid and weightless: they hold, crack and break into sharp flat pieces. Water is heavy: it coils, stretches into ropes and crashes down. Where light meets water, steam flashes and rainbows appear.
+
+LIGHTING
+
+Lock: deep blue night with warm lamp pools, IORI's magic as hard gold light, NAMI's water glowing teal from inside; after the lamps burst, the two magics are the only light.
+
+AUDIO
+
+The only music is a pipe organ arpeggio that climbs one step with every exchange, cuts to total silence at 0:18–0:20 and returns as one full chord on the collision. Glassy chimes for the golden panels, rushing and cracking water, a roar of steam, falling rain.
+
+STYLE
+
+Hand-drawn 2D anime action with clean confident line art, cel shading in two tones and painted backgrounds with real depth. Fight animation with bold smears, after-images, hand-drawn debris, dust and effects, strong poses and clear silhouettes. Animated on twos at 12 drawings per second with snappy timing. Every action is fast and decisive.
+
+QUALITY
+
+4K, crisp lines, stable faces, hair and outfits from the first frame to the last, well-drawn hands and feet, consistent colours, consistent screen direction, every hit readable.
+
+POSITIVE CONSTRAINTS
+
+Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All blood is glossy ink-black liquid with a thin white highlight. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.

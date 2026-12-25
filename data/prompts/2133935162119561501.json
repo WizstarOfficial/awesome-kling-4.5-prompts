@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133935162119561501",
+  "title": "The Catch at the Fence",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-catch-at-the-fence-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues"
+  ],
+  "prompt": "Original hand-drawn 2D Japanese sports animation, loose scratchy ink contours, flat graphic cel shadows, textured painted backgrounds, bold color blocking. Animate from frame one. No opening establishing shot, no titles or dialogue. Use extreme wide-angle foreshortening, brief hand-drawn smear poses at peak speed and crisp readable silhouettes. Hard cuts on movement. No 3D rendering, text, logos or slow intro.\n\n0–2s: On the FIRST FRAME a wooden bat is already crushing a baseball in extreme close-up. CRACK! A two-frame black ink impact burst. The ball springs off the bat toward deep center field in blazing afternoon sun.\n\n2–4s: Chase inches behind the spinning red stitches. The curved stadium streaks past. Ahead, one outfielder in a white uniform and red cap, brown glove on LEFT hand, pivots into a sprint toward a teal padded wall.\n\n4–7s: Grass-level fisheye tracking at his heels, cleats tear up turf, face straining as he looks over his shoulder. His red cap blows off and stays behind.\n\n7–10s: Travel with the descending ball. The yellow rim of the wall rushes closer, the runner just beneath us losing ground. Cut wide side-on so we see the ball about to clear the fence.\n\n10–13s: He plants one cleat against the padding and springs up. The camera barrel rolls once around his leap, horizon settling as his left glove reaches above the yellow rim. Only the final hand span slows down.\n\n13–15s: The ball barely clears the rim and slams deep inside the glove. Leather folds shut. Sharp heavy POP, camera jolts.\n\n15–18s: He tumbles back onto the field in a cloud of red dirt, rolls onto his back and thrusts his closed glove up. Reveal the ball nestled inside. Crowd explodes. One continuous play, one baseball.",
+  "summaries": {
+    "en": "Original hand-drawn 2D Japanese sports animation, loose scratchy ink contours, flat graphic cel shadows, textured painted backgrounds, bold color blocki…",
+    "zh": "18s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 7 段分镜。",
+    "ja": "18s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "18s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 18,
+    "aspectRatio": "3:4",
+    "resolution": "1080x1440",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@itsPolloAI",
+    "url": "https://x.com/itsPolloAI"
+  },
+  "sourceUrl": "https://x.com/itsPolloAI/status/2133935162119561501",
+  "promptSourceUrl": "https://x.com/itsPolloAI/status/2133935165944775088",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-18T14:39:23Z",
+  "metrics": {
+    "likes": 22,
+    "views": 4617,
+    "retweets": 2,
+    "comments": 4,
+    "engagementScore": 176,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133935162119561501.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133935162119561501.webp",
+    "videoBytes": 4705251,
+    "coverBytes": 147174,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 7,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 1723
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/itsPolloAI/status/2133935162119561501"
+  }
+}

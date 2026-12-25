@@ -1,0 +1,77 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2135254015067758775",
+  "title": "The Red Wedding",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-red-wedding-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "sakuga",
+    "camera-choreography",
+    "noir-horror"
+  ],
+  "prompt": "intense high-end Japanese anime sequence of the Red Wedding, perfectly matching the provided reference image style: warm candlelit feast hall with cool blue moonlight through tall gothic windows, Stark direwolf banners and Frey twin-tower banners hanging, long wooden tables loaded with roasted meats, bread, goblets and dozens of thick dripping candles, chandeliers, armored soldiers in blue, highly detailed anime faces with large expressive eyes, sharp linework, cinematic lighting and polished finishes. \nStarts with an exact wide cinematic establishing shot matching the reference image: right foreground close profile of a young woman with long orange-red hair and large anime eyes looking left into the hall (Talisa Stark), just behind her Robb Stark clearly visible with a golden crown on his dark hair, dark fur collar, black armor with metal plates, looking left with a slight smile. Midground long tables full of food and candles. Background high table with Walder Frey (old man in red and gold) raising a cup, Roslin Frey and others seated, blue windows, hanging banners.\n0-2 seconds: Catelyn Stark (auburn hair, dark elegant gown) is seated further down the table looking tense. Slow subtle push-in.\n2-8 seconds: Hard cut to medium close-up on Walder Frey at the high table. He raises his goblet higher, face twisted in a cold smile. He speaks clearly: “The Lannisters send their regards.” Music cuts abruptly. All faces in the hall freeze. Extreme close-up on Robb’s eyes (crown still clearly visible) widening in shock.\n8-15 seconds: Explosive low-angle shot from table level. Frey soldiers in blue tunics burst from the sides and behind pillars, crossbows raised. Multiple arrows fly across the frame with strong anime speed lines and impact flashes. Robb is hit in the chest and shoulder, staggers backward still wearing the crown, fur collar flying. Talisa screams. Dynamic Toriyama-style impact frames and motion blur on the arrows.\n15-23 seconds: Fast tracking shot following Catelyn as she lunges across the table, grabs a young Frey woman by the hair and presses a knife to her throat. She screams “Robb!” with pure despair. Extreme close-ups of faces: Robb falling to his knees (crown still on head), blood effects in classic stylized anime red, soldiers charging. Speed lines, dramatic angles, heavy contrast lighting.\n23-31 seconds: Overhead wide chaotic shot of the entire hall matching the original composition but now in full violence. Tables overturned, candles falling and setting small fires, Stark bannermen being cut down, Roose Bolton walking calmly through the middle of the chaos toward Robb with a knife in hand. Strong depth, banners swaying, cool blue light from windows cutting through the warm chaos.\n31-40 seconds: Final dramatic sequence of tight shots. Close-up on Robb’s face (crown slightly tilted on his head) as he collapses to the floor looking at Catelyn. Cut to Catelyn’s devastated expression, tears and rage. Slow zoom out to the wide hall now silent except for distant screams and the sound of rain starting outside the blue windows. Fade to near-black with only a few remaining candle flames. Very intense, highly detailed, cinematic, polished anime finishes, no comedy, pure dark tension and emotional impact.",
+  "summaries": {
+    "en": "intense high-end Japanese anime sequence of the Red Wedding, perfectly matching the provided reference image style: warm candlelit feast hall with cool…",
+    "zh": "39s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 6 段分镜。",
+    "ja": "39s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "39s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 39,
+    "aspectRatio": "16:9",
+    "resolution": "1216x690",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@techhalla",
+    "url": "https://x.com/techhalla"
+  },
+  "sourceUrl": "https://x.com/techhalla/status/2135254015067758775",
+  "promptSourceUrl": "https://x.com/techhalla/status/2135254015067758775",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-22T06:00:02Z",
+  "metrics": {
+    "likes": 638,
+    "views": 26828,
+    "retweets": 64,
+    "comments": 12,
+    "engagementScore": 4098,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135254015067758775.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135254015067758775.webp",
+    "videoBytes": 4892349,
+    "coverBytes": 111214,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 6,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 3265
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/techhalla/status/2135254015067758775"
+  }
+}

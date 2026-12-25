@@ -1,0 +1,227 @@
+A 45-second 2.5D Japanese anime martial-arts story: 36 shots joined by hard cuts. An adult woman, the head of an old and powerful clan, is alone in her office at night when a rival clan's men break in; she outfights them all with a black iron war fan and wins. Clean, stylized action, like a martial-arts dance.
+
+CHARACTERS (each keeps exactly this design in every shot; the names below are used throughout):
+- Reiko: an adult woman in her early thirties, the head of the clan, with a mature, composed face. Pale skin; straight jet-black hair hanging long past her shoulder blades, with heavy blunt bangs just above her eyes; pale gray eyes with sharp black winged eyeliner, soft red blush under the eyes, glossy red lips, a small beauty mark beside her left eye; gold drop earrings. Under an open black satin kimono-style robe with wide sleeves she wears a plain white sleeveless top with a high round neckline, black wide-leg trousers and black tabi boots; the robe hangs open at her right shoulder, leaving that shoulder and upper arm uncovered so the tattoo shows. Tattoo: a black-and-gray snake coiled through large red peony flowers covering her right shoulder and upper arm, the snake's open-mouthed head reaching toward her collarbone. A pale green jade bangle and a red silk cord around her left wrist. Her hair hangs loose until 0:12; from 0:14 it is tied in a high ponytail with the red silk cord. Her lit cigarette is held in her right hand at the start; from 0:11 it stays between her lips through the whole fight, its ember glowing; at 0:41 she takes it out with her left hand.
+- Goto: the rival clan's head, a broad man in his forties. Slicked-back black hair with gray streaks, a vertical scar through his left eyebrow, thin mustache, black double-breasted suit over an open dark-red shirt, a gold chain. He carries a heavy black wooden staff as tall as he is, with iron end caps.
+- The Men: Goto's ten men, all in black suits, white shirts and black ties, buzz cuts or slicked hair, some in sunglasses, every one carrying a long plain wooden staff.
+- Reiko's war fan: a black lacquered iron folding fan as long as her forearm, its ribs painted with gold peonies and a coiled silver snake, a red silk tassel hanging from its end. It rests on a black lacquered stand with gold floral inlay at the west end of her desk. Closed, it is a hard black baton; snapped open, it is a wide black-and-gold shield.
+
+THE ROOM: Reiko's private office in an old traditional building, at night. A wide carved rosewood desk at the NORTH end with a carved wooden chair behind it; on the desk an open ledger, brushes in a holder, a bronze ashtray and the fan on its stand. Behind the chair a six-panel folding screen painted with misty mountain landscapes; tall hanging calligraphy scrolls on both sides and a wide horizontal calligraphy banner above (brush strokes only, no readable characters). Heavy dark brocade curtains, tall wooden lattice windows on the EAST and WEST walls with rain streaking outside, standing paper lanterns glowing warm amber, blue-and-white porcelain vases, a tall bookshelf on the west wall, a bronze incense burner smoking on a side table, a cream patterned rug on a dark polished wooden floor. Double wooden doors with paper panels in the SOUTH wall open onto a dark wooden corridor. Lighting: warm lantern light inside, cool blue moonlight through the lattice windows, cigarette smoke and incense haze hanging in the light beams.
+
+COMPASS: Reiko's desk is at the NORTH end of the room and she faces SOUTH toward the doors; the Men enter from the SOUTH. Every shot names where the camera stands (compass direction from its subject) and which side of the screen each character is on.
+
+STYLE: 2.5D Japanese anime. Cel-shaded 3D characters with hand-painted textures, crisp clean linework, soft painterly shading, cinematic noir lighting with warm lanterns against cool moonlight, glowing ember highlights, smoke rendered as soft volumetric wisps, anime smear frames on fast swings, speed lines, brief black-and-white impact frames on the biggest hits, high-end anime game cinematic. The same look in every shot.
+
+ANIME DIRECTION RULES:
+- Multi-shot from many compass directions. CALM shots use semi-extreme angles: 30-45 degree low or high angles, 15 degree dutch, close-ups at 50-100mm. ACTION shots use extreme angles: floor-level worm's-eye, straight-down top view, straight-up view from below, 30-40 degree dutch, 12-14mm wide lenses, macro extreme close-ups.
+- Every camera move is motivated by the action in frame. CALM shots move semi-extreme: slow slides, push-ins, arcs, slow rotations. ACTION shots move extreme: whip pans, crash zooms, 180-360 degree orbits, swooping drops, impact shake, speed ramps.
+- Every shot starts already in motion on its first frame and keeps moving to its last frame: the camera is always travelling, smoke is always drifting, and every character keeps moving.
+- Every clash of fan against staff glances off and slides away in a burst of sparks and wood splinters; the two never rest pressed together.
+- Every second carries 4 actions, 4 facial expressions and 4 body-language beats, one every quarter second, listed below in order as a > b > c > d.
+- Reiko fights in turns of attack and defense, in stylized martial arts: blocks with the open fan, strikes with the closed fan, sweeps, kicks and throws. Beaten men drop dazed, roll away and stay down, and everyone stays unhurt; nobody lands a clean hit on Reiko.
+
+AUDIO: rain on the paper windows throughout. 0:00-0:07: a single shamisen pluck, a slow deep bass pulse, the crackle of burning cigarette paper, footsteps closing in along the corridor. 0:07: the doors crash in. 0:10: Goto's single shouted line, the only words in the video: "Kakare!" (Japanese for "Attack!", said kah-kah-REH). From 0:11: an instrumental score of heavy taiko drums, deep bass and fast shamisen, with no singing and no lyrics; the iron fan snapping open and shut, wood cracking against iron, staffs whooshing, furniture breaking, porcelain shattering, men thudding onto the floor. 0:34: a half-second of silence for the crossing strike, then one taiko hit as Goto's staff breaks. 0:39-0:45: rain, the ember crackling, a long exhale, one fading shakuhachi note.
+No song and no singing anywhere; Goto's shout is the only voice. No on-screen text, no subtitles, no logos.
+
+=== SCENE 1: SMOKE (0:00-0:07) ===
+
+SHOT 01 | 0:00-0:02 | CALM
+CAMERA: west of Reiko, macro extreme close-up of her lips and the cigarette in right profile, low angle 30 degrees, 100mm. She faces screen-right; the red peonies of her shoulder tattoo glow out of focus in the lower frame; lantern light behind her.
+MOVE: already sliding slowly along her profile from the cigarette tip to her lips and up to her eyes, motivated by the rising smoke.
+0:00-0:01 | ACT: she draws on the cigarette held between two fingers of her right hand > the ember flares bright orange > the paper crackles and burns back > a thread of smoke curls off the tip | FACE: her lips close around the filter > cheeks hollow slightly > eyelids lower halfway > lips part a little to keep the smoke in | BODY: fingers tilt the cigarette > wrist turns gently > shoulders settle > chin lifts a fraction
+0:01-0:02 | ACT: she lowers the cigarette from her lips > a slow ribbon of smoke slips out between her lips > the smoke drifts through a beam of lantern light > ash gathers at the tip | FACE: lips round as she exhales > eyes half-lidded and calm > brows relaxed > a faint bored curve of the mouth | BODY: hand drifts down beside her chin > elbow settles on the desk > head tilts back slightly > neck lengthens
+
+SHOT 02 | 0:02-0:03 | CALM
+CAMERA: straight down above the desk, top view, 35mm, north at the top of frame: Reiko's hands at the top of frame, the fan on its stand screen-left.
+MOVE: slow 45 degree rotation, motivated by the smoke spiralling up toward the lens.
+0:02-0:03 | ACT: she taps ash into the bronze ashtray > her left hand turns a page of the ledger > smoke spirals up toward the lens > lantern light trembles across the gold peonies of the closed fan | FACE: her lowered gaze runs down the page > eyelashes flicker > lips purse > the corner of her mouth twitches | BODY: right wrist flicks the ash > left fingers smooth the page > her bangs sway > shoulders lean over the desk
+
+SHOT 03 | 0:03-0:04 | CALM
+CAMERA: in the dark corridor outside her doors, on the floor, low angle 30 degrees, 24mm, ahead of the Men as they walk toward the doors.
+MOVE: steady backward track low along the floorboards, motivated by their advance.
+0:03-0:04 | ACT: polished black shoes stride past the lens > the ends of long wooden staffs swing at their sides > rain streaks the corridor's paper windows > a floorboard creaks under a heavy step | FACE: a man's jaw clenches > another man's eyes narrow behind sunglasses > Goto's lips curl into a grin > a man wets his lips | BODY: shoulders squared > hands gripping their staffs > strides in step > Goto rolls his neck
+
+SHOT 04 | 0:04-0:05 | CALM
+CAMERA: outside the east lattice window, looking west at Reiko through the wooden bars and the rain, medium shot, 50mm. She faces screen-left.
+MOVE: slow lateral slide past the lattice bars, motivated by the falling rain.
+0:04-0:05 | ACT: rain runs down the lattice > she exhales smoke that drifts into a beam of moonlight > the incense smoke behind her twists with it > a lantern flame flickers | FACE: eyes lift from the ledger > eyes slide toward the doors > brows lower slightly > lips press together | BODY: she straightens in her chair > fingers stop on the page > head turns a few degrees > shoulders tense
+
+SHOT 05 | 0:05-0:06 | CALM
+CAMERA: in the corridor between the doors and Goto, low angle 35 degrees, 35mm. Goto faces the camera with his ten men stacked behind him.
+MOVE: slow push-in toward his hands on the staff, motivated by his grip tightening.
+0:05-0:06 | ACT: Goto stops at the doors > he spins his heavy staff once > he plants its iron cap on the floorboards with a thud > behind him the Men raise their staffs together | FACE: Goto's eyes narrow > his scarred eyebrow lifts > a grin spreads > his nostrils flare | BODY: he plants his feet > his shoulders roll forward > he shifts his weight back to kick > his men lean in
+
+SHOT 06 | 0:06-0:07 | CALM
+CAMERA: south of Reiko, extreme close-up of her eyes, low angle 30 degrees, 85mm. She faces the camera; smoke drifts across the lens.
+MOVE: slow push-in, motivated by her eyes lifting to the doors.
+0:06-0:07 | ACT: shadows of feet pass the gap under the doors > the cigarette ember glows at the edge of frame > smoke crosses her face > a lantern flame bends toward the doors | FACE: eyes lift to the doors > pupils sharpen > eyelids narrow > a tiny smirk tugs at her lips | BODY: head stays level > chin lowers slightly > shoulders square > she raises the cigarette toward her lips
+
+=== SCENE 2: THE RAID (0:07-0:12) ===
+
+SHOT 07 | 0:07-0:08 | ACTION
+CAMERA: in the corridor behind Goto, floor level, 14mm, looking north at the doors.
+MOVE: the camera surges forward through the bursting doors right behind his kick.
+0:07-0:08 | ACT: Goto's boot slams into the double doors > the doors burst inward off their hinges > paper panels shred and wood splinters fly > rain and wind gust in behind him | FACE: Goto bares his teeth > his eyes go wide > a man behind him grins > another man's eyes blaze | BODY: his leg fully extended > his coat flares > the Men surge forward > shoulders hunched for the charge
+
+SHOT 08 | 0:08-0:10 | ACTION
+CAMERA: Reiko's point of view from her chair, looking south across the desk at the doorway, 24mm: the desk edge and her right hand holding the cigarette at the bottom of frame, smoke rising across the view.
+MOVE: a slight drift back as she leans back in her chair, motivated by the gust of wind from the doors.
+0:08-0:09 | ACT: splinters and torn paper fly toward the lens > the doors crash onto the floor > the Men flood through the doorway > the lanterns swing in the wind | FACE: a man snarls > another man's eyes lock on her > a man grins > a man's jaw sets | BODY: the Men fan out across the rug > staffs raised > knees bent > her hand with the cigarette stays steady in the foreground
+0:09-0:10 | ACT: Goto steps through the middle of them > he points his staff at the lens > rain sprays through the open doorway > smoke from her cigarette crosses the frame | FACE: Goto's grin widens > his eyes narrow > his scar twitches > his lips part to shout | BODY: he squares his shoulders > rolls his neck > the Men tighten into a half circle > her hand lifts the cigarette out of frame toward her lips
+
+SHOT 09 | 0:10-0:11 | ACTION
+CAMERA: north of Goto, between him and the desk, extreme worm's-eye, 18mm, 30 degree dutch. He faces the camera.
+MOVE: crash zoom into his shouting mouth, motivated by his shout.
+0:10-0:11 | ACT: Goto thrusts his staff forward > he shouts "Kakare!" > his voice booms through the room > behind him the Men raise their staffs | FACE: mouth wide in the shout > eyes bulge > the tendons of his neck tighten > the scar pulls tight | BODY: chest thrust forward > arm locked straight > free hand clenched > the Men lean into a charge
+
+SHOT 10 | 0:11-0:12 | ACTION
+CAMERA: high in the north-east corner of the ceiling, high angle 60 degrees, 24mm: Reiko seated at the desk in the foreground, the Men charging toward her across the rug.
+MOVE: fast swooping descent toward the desk, motivated by the charge.
+0:11-0:12 | ACT: the Men charge across the rug > a side table is kicked over > a porcelain vase smashes > Reiko, still seated, places the cigarette between her lips | FACE: the Men's mouths open in wordless battle cries > Reiko's lips close around the cigarette > her eyes stay calm > a faint smirk | BODY: the Men sprint shoulder to shoulder > staffs raised high > Reiko's hands rise to the back of her head > her elbows lift
+
+=== SCENE 3: HAIR AND IRON (0:12-0:17) ===
+
+SHOT 11 | 0:12-0:14 | CALM
+CAMERA: east of Reiko, medium close-up, low angle 30 degrees, 50mm. She faces screen-left; the charging Men blur in the background, screen-left.
+MOVE: 90 degree arc from her left side around to her front, motivated by her arms rising to tie her hair.
+0:12-0:13 | ACT: she gathers her long black hair with both hands > sweeps it up into a high ponytail > slips the red silk cord off her left wrist > the cigarette hangs from her lips, smoke trailing past her eye | FACE: eyes half-closed, unbothered > lips hold the cigarette at an angle > brows relaxed > a slow blink | BODY: elbows raised high > back arched > robe sleeves slide down her forearms > the jade bangle slides down her wrist
+0:13-0:14 | ACT: she wraps the red cord twice around the ponytail > pulls it tight > her bangs swing back into place > ash falls from the cigarette | FACE: eyes open cold and sharp > the cigarette tilts up as she smirks > lips tighten around the filter > the ember flares as she breathes in | BODY: hands drop from her hair > shoulders roll back > she rises from the chair > her right hand reaches for the fan on its stand
+
+SHOT 12 | 0:14-0:15 | ACTION
+CAMERA: macro extreme close-up of the fan on its stand, low angle, 100mm.
+MOVE: crash zoom into the gold painting as the fan snaps open.
+0:14-0:15 | ACT: her right hand lifts the closed iron fan from the stand > her thumb pushes the first rib > the fan snaps open in one flick with a sharp metallic clack > the gold peonies flash in the lantern light | FACE: her eyes narrow over the fan's edge > lips grip the cigarette > the ember glows > a faint smile | BODY: fingers close around the fan's handle > wrist cocks > the red tassel swings > shoulders turn toward the doors
+
+SHOT 13 | 0:15-0:16 | ACTION
+CAMERA: south of Reiko, low angle, 35 degree dutch, 24mm. She faces the camera.
+MOVE: whip tilt following the arc of the fan.
+0:15-0:16 | ACT: she sweeps the open fan in one fast arc > the iron ribs ring > the wind of the swing bends the lantern flames > she snaps the fan shut | FACE: eyes snap wide open > brows drop low > lips press on the cigarette > nostrils flare | BODY: arm sweeps out full length > hips twist > robe flares > ponytail whips sideways
+
+SHOT 14 | 0:16-0:17 | ACTION
+CAMERA: on the desk surface, extreme worm's-eye, 12mm, looking up.
+MOVE: fast tilt up following her launch.
+0:16-0:17 | ACT: she steps onto her chair > her black boot slams onto the desk beside the lens > the ledger and papers blast upward and the ashtray flips > she launches off the desk toward the Men | FACE: eyes lock on the Men > lips tight around the cigarette > the ember streaks > a fierce grin | BODY: knee drives up > body springs forward > closed fan held back low > robe and ponytail stream behind her
+
+=== SCENE 4: THE FIRST WAVE (0:17-0:25) ===
+
+SHOT 15 | 0:17-0:18 | ACTION
+CAMERA: straight down from the ceiling above the rug, top view, 18mm, north at the top: Reiko flying in from the top of frame, the Men charging from the bottom.
+MOVE: the camera drops toward them with her.
+0:17-0:18 | ACT: she soars over the Men's raised staffs > the Men look up > two staffs jab up at her > she spins in mid-air | FACE: the Men's eyes go wide > their mouths drop open > Reiko's eyes narrow > her smirk widens | BODY: her body twists horizontally > fan arm extends > robe opens like wings > ponytail whips
+
+SHOT 16 | 0:18-0:19 | ACTION
+CAMERA: south-east of Reiko, floor level, 14mm.
+MOVE: fast 180 degree orbit around her landing, motivated by her spin.
+0:18-0:19 | ACT: she lands in a crouch among them > a spinning swing of the closed fan leaves a black-and-gold arc of light > two men are swept off their feet together > their staffs clatter across the floor | FACE: the two men's faces twist in shock > their eyes squeeze shut > Reiko's eyes stay calm > smoke streams from her lips | BODY: the two men spin and fall > she rises out of the crouch > fan held low behind her > ponytail swings back
+
+SHOT 17 | 0:19-0:20 | ACTION
+CAMERA: straight down from above, top view, 18mm.
+MOVE: 90 degree spin matching her rotation.
+0:19-0:20 | ACT: three men strike from three sides > she blocks the first with the open fan, his staff glancing off in a burst of splinters > she ducks the second > she deflects the third | FACE: Reiko's eyes dart left > then right > brows furrow > lips tighten on the cigarette | BODY: she pivots on one heel > drops low > the fan sweeps overhead > the men stagger past her
+
+SHOT 18 | 0:20-0:21 | ACTION
+CAMERA: south of the desk, low angle, 18mm, looking north toward the folding screen.
+MOVE: whip pan following the flying man.
+0:20-0:21 | ACT: she spins and kicks a man in the chest > he flies backward over the desk > he crashes into the folding screen > the screen panels topple like dominoes | FACE: the man's eyes bulge > Reiko's eyes follow him > a smirk > the ember flares | BODY: her leg fully extended > robe swings open > she lands balanced > the fan turns toward the next man
+
+SHOT 19 | 0:21-0:22 | ACTION
+CAMERA: east of the clash, extreme close-up, 50mm, Reiko's face and a man's face on either side of her open fan and his staff.
+MOVE: slide along the staff toward the fan, following the sliding contact.
+0:21-0:22 | ACT: a man's overhead strike crashes onto her open fan > his staff skids along the iron ribs in a spray of splinters > it slides off the fan's edge > she exhales a cloud of smoke into his face | FACE: the man grimaces > his eyes squeeze shut in the smoke > Reiko's eyes stay cold > her lips curl around the cigarette | BODY: her knees bend under the weight > both hands brace the fan > she shoves upward > he recoils
+
+SHOT 20 | 0:22-0:23 | ACTION
+CAMERA: on the floor, extreme low angle, 12mm.
+MOVE: fast tilt down with his fall, ending in an impact shake.
+0:22-0:23 | ACT: she hooks his staff with the closed fan and rips it from his hands > his staff spins away > she sweeps his legs > he crashes down toward the lens | FACE: his mouth drops open > his eyes blink, dazed > Reiko's brows lift slightly > the ember glows | BODY: her body drops into a low spin > her leg sweeps in an arc > he flips flat > she rises
+
+SHOT 21 | 0:23-0:25 | ACTION
+CAMERA: chase camera behind Reiko, 14mm, following her toward the west wall.
+MOVE: continuous 270 degree arc around her as she runs up the wall, motivated by her path.
+0:23-0:24 | ACT: she sprints at the west wall > runs three steps up the tall bookshelf > books spill out > she kicks off it into the air | FACE: eyes locked on two men below > lips tight > the ember streaks > a sharp breath through the nose | BODY: body almost horizontal against the shelf > ponytail swings > robe flares > fan drawn back
+0:24-0:25 | ACT: she flies over two men > knocks both down with one mid-air sweep of the closed fan > a paper lantern bursts into sparks > she lands rolling | FACE: the two men's eyes widen > their faces go blank > Reiko's eyes calm > smoke trails from her lips | BODY: her body twists in mid-air > the fan sweeps a full circle > the two men drop > she rolls up onto one knee
+
+=== SCENE 5: THE CLOSE CALL (0:25-0:30) ===
+
+SHOT 22 | 0:25-0:26 | ACTION
+CAMERA: below Reiko, looking straight up, 12mm.
+MOVE: snap 90 degree roll as the chair splits.
+0:25-0:26 | ACT: a man swings a heavy wooden chair down at her > she splits the chair in half above her head with the closed iron fan > the two halves fly apart past the lens > she kicks him away | FACE: the man's eyes bulge > Reiko's lips press > her eyes narrow > the ember flares | BODY: she rises from her knee > the fan arcs overhead > leg snaps out > he flies back
+
+SHOT 23 | 0:26-0:27 | ACTION
+CAMERA: east of Reiko, low angle, 30 degree dutch, 24mm.
+MOVE: crash zoom into the ash cloud.
+0:26-0:27 | ACT: she kicks the bronze incense burner off its table > it flips through the air > a cloud of gray ash and incense smoke bursts over two men > they stagger blind | FACE: the men squeeze their eyes shut > they cough > Reiko's eyes gleam through the haze > she smirks | BODY: her kick follows through > she pivots > the fan low and ready > she steps into the haze
+
+SHOT 24 | 0:27-0:28 | ACTION
+CAMERA: east of Reiko, macro extreme close-up of her left profile, 100mm. She faces screen-left, toward the haze.
+MOVE: half-second extreme slow-motion speed ramp as the staff passes, then a snap back to full speed.
+0:27-0:28 | ACT: Goto's heavy staff bursts out of the ash cloud toward her face > she leans back > the iron cap whips past a finger's width from her cheek > its wind smears a streak of gray ash across her left cheek | FACE: her eyes widen for the first time > lips hold the cigarette > the ember flares > her eyes narrow again | BODY: her spine bends back > her ponytail swings past the lens > her fan hand drops low > she steps back
+
+SHOT 25 | 0:28-0:29 | CALM
+CAMERA: south of Reiko, extreme close-up of her face, low angle 30 degrees, 85mm. She faces the camera, a streak of gray ash on her left cheek.
+MOVE: slow push-in, motivated by her drawing on the cigarette.
+0:28-0:29 | ACT: ash drifts down past her face > she draws on the cigarette > the ember flares bright > smoke leaks from her lips | FACE: eyes cold > a slow smile > brows lower > lips tighten | BODY: chin lowers > shoulders square > her grip tightens on the fan > she rolls her neck
+
+SHOT 26 | 0:29-0:30 | ACTION
+CAMERA: south of Goto, over his right shoulder (screen-right), low angle, 30 degree dutch, 24mm. Reiko faces the camera.
+MOVE: fast push forward with Goto's advance, a shake on every clash.
+0:29-0:30 | ACT: Goto attacks with four fast staff strikes > she blocks each one with the open fan, wood glancing off iron in sparks > she gives ground toward her desk > her back meets the desk edge | FACE: Goto snarls > Reiko's eyes track every strike > Goto's eyes bulge > Reiko's lips tighten | BODY: Goto drives forward > she retreats step by step > her fan flicks left and right > she braces against the desk
+
+=== SCENE 6: THE LAST WAVE (0:30-0:39) ===
+
+SHOT 27 | 0:30-0:31 | ACTION
+CAMERA: straight down from above the desk, top view, 16mm.
+MOVE: fast 360 degree spin, motivated by the Men closing the circle.
+0:30-0:31 | ACT: the last three men and Goto close in around the desk > four staffs swing in at once > she vaults backward onto the desk > the staffs crack together where she stood | FACE: the Men's mouths open in battle cries > Goto's eyes widen > Reiko's eyes glint > the ember flares | BODY: the Men lunge > she springs up > her body flips backward > she lands crouched on the desk
+
+SHOT 28 | 0:31-0:33 | ACTION
+CAMERA: south of the desk, floor level, 14mm.
+MOVE: continuous 360 degree orbit around the desk, motivated by her spinning swing.
+0:31-0:32 | ACT: she spins on the desk in a full circle > her iron fan snaps three staffs in half > the broken pieces fly into the walls > lantern light strobes across the gold-painted ribs | FACE: three men stare at their broken staffs > Reiko's eyes calm > her smirk > smoke trails in a ring from her lips | BODY: her body turns like a top > ponytail flies straight out > robe spreads into a circle > the fan level at shoulder height
+0:32-0:33 | ACT: she kicks the first man off the desk edge > she taps the second on the shoulder with the closed fan and he topples > the third falls back over a chair > all three crash to the floor | FACE: the men's faces twist > their eyes squeeze shut > Reiko's eyes turn to Goto > lips tighten on the cigarette | BODY: leg snaps out > the fan swings flat > she lands on the desk edge > she crouches facing Goto
+
+SHOT 29 | 0:33-0:34 | ACTION
+CAMERA: east of the room's center, side view, 35mm, the whole length of the room: Reiko on the desk screen-right, Goto near the doorway screen-left.
+MOVE: fast lateral track following them as they charge.
+0:33-0:34 | ACT: Reiko leaps down off the desk > Goto charges from the doorway > they dash straight at each other > the rug ripples under their feet | FACE: Reiko's eyes lock on him > Goto roars > Reiko's lips tight > Goto's eyes blaze | BODY: both lean forward > her fan and his staff drawn back low > strides lengthen > the gap closes
+
+SHOT 30 | 0:34-0:35 | ACTION
+CAMERA: straight down from the ceiling, top view, 24mm.
+MOVE: fast whip rotation following their crossing.
+0:34-0:35 | ACT: they pass each other in a single crossing strike, fan against staff > a streak of white light and splinters flashes where they meet > Reiko slides to a stop on one knee > Goto runs two more steps | FACE: Reiko's eyes close briefly > Goto's mouth hangs open > Reiko exhales smoke > Goto's eyes go blank | BODY: her fan swept out to her side > his staff still raised > her knee skids on the rug > his steps falter
+
+SHOT 31 | 0:35-0:36 | ACTION
+CAMERA: low behind Goto, worm's-eye, 18mm.
+MOVE: fast crane up as he sinks down.
+0:35-0:36 | ACT: Goto's heavy staff breaks in two where her fan met it > the broken half spins through the air > it clatters and rolls to a stop beside Reiko > Goto drops to his knees, beaten | FACE: Goto stares at his broken staff > his jaw goes slack > Reiko does not look back > her lips hold the cigarette | BODY: his shoulders sag > the broken staff slips from his hand > Reiko rises from her knee > she straightens her back
+
+SHOT 32 | 0:36-0:37 | ACTION
+CAMERA: south of Reiko, low angle, 24mm. She faces the camera.
+MOVE: quick push-in on the flourish.
+0:36-0:37 | ACT: she snaps the iron fan open and shut once in a clean flourish > splinters and dust fly off the ribs > lantern light runs across the gold peonies > the broken staff beside her stops rocking | FACE: eyes calm > lips relaxed around the cigarette > the ember glows > a small exhale | BODY: wrist snaps > the closed fan stops at her side > shoulders drop > ponytail settles
+
+SHOT 33 | 0:37-0:39 | ACTION
+CAMERA: high in the north-west corner of the ceiling, high angle 50 degrees, 16mm, the whole wrecked room below.
+MOVE: steady pull-back and crane up, motivated by the settling dust.
+0:37-0:38 | ACT: papers flutter down through the lantern light > the fallen Men lie dazed on the floor > a lantern swings on its hook > rain blows in through the broken doors | FACE: a man winces on the floor > another tries to lift his head > Reiko's gaze sweeps the room > Goto kneels with his head bowed | BODY: a man rolls onto his back > another drops his head > Reiko stands in the middle of the room > the closed fan hangs from her right hand
+0:38-0:39 | ACT: smoke and incense haze drift across the room > the toppled screen rocks and settles > her ponytail sways > the ember glows in the dim room | FACE: Reiko's eyes lower > her lips purse on the cigarette > brows ease > a faint breath out | BODY: she turns her head > shoulders relax > her left hand rises toward her face > her right hand keeps the fan low
+
+=== SCENE 7: THE ENDING (0:39-0:45) ===
+
+SHOT 34 | 0:39-0:41 | CALM
+CAMERA: south of Reiko, medium close-up, low angle 30 degrees, 50mm. She faces the camera: the closed fan in her right hand at her side, the streak of gray ash on her left cheek.
+MOVE: slow push-in toward her face, motivated by her drawing on the cigarette.
+0:39-0:40 | ACT: her right hand holds the closed iron fan low at her side > her left hand rises to her face > she wipes the streak of ash off her left cheek with the back of her fingers > the gray smudge comes away on her knuckles | FACE: eyes cold and steady > lips grip the cigarette > brows level > nostrils flare slightly | BODY: right arm hangs loose with the fan > left elbow lifts > fingers drag across her cheek > shoulders square
+0:40-0:41 | ACT: she draws deeply on the cigarette > the ember flares bright orange > the paper crackles back > smoke curls up past her eyes | FACE: cheeks hollow slightly > eyelids lower halfway > lips close around the filter > a faint satisfied curve of the mouth | BODY: left hand lowers from her cheek > her fingertips rub the ash away > chin lifts > the fan's red tassel sways
+
+SHOT 35 | 0:41-0:43 | CALM
+CAMERA: east of Reiko, macro extreme close-up of her lips and the cigarette in left profile, low angle 30 degrees, 100mm, mirroring the opening shot. She faces screen-left; her cheek now clean; lantern light behind her.
+MOVE: slides slowly along her profile from her eyes down to her lips and the cigarette, the reverse of the opening move.
+0:41-0:42 | ACT: the ember glows on her last draw > she takes the cigarette from her lips with two fingers of her left hand > smoke slips out between her lips > lantern light glows along her cheekbone | FACE: lips part slowly > eyes look straight ahead > lashes lower > the corner of her mouth lifts | BODY: fingers hold the cigarette beside her chin > wrist turns > shoulders settle > head tilts slightly back
+0:42-0:43 | ACT: she flicks ash off the tip > the ash drifts down past the lens > she turns her head toward the camera > her eyes meet the lens | FACE: eyes cold > a slow smirk > brows lift slightly > lips purse to blow | BODY: head turns > chin lowers > chest rises with a breath > the cigarette lowers out of frame
+
+SHOT 36 | 0:43-0:45 | CALM
+CAMERA: south of Reiko, close-up, eye level, 35mm. She faces the camera.
+MOVE: continuous pull-back through the smoke she blows at the lens, revealing her full figure in the wrecked lantern-lit room.
+0:43-0:44 | ACT: she blows a long stream of smoke straight at the lens > the smoke fills the frame > the camera pulls back through it > lantern light glows through the haze | FACE: lips round as she exhales > eyes half-lidded > brows relaxed > a faint smile through the smoke | BODY: shoulders relax > the closed fan hangs in her right hand > the cigarette held low in her left hand > ponytail sways
+0:44-0:45 | ACT: the smoke thins around her silhouette in the middle of the wrecked room > the fallen Men lie around her feet > the ember glows at her side > smoke keeps drifting across the frame | FACE: her eyes glint through the haze > lips close > the smirk settles into calm > a slow blink | BODY: she turns away toward her desk > ponytail swings > the fan's red tassel swings at her side > she walks into the haze

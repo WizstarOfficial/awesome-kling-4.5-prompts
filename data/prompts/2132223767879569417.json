@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2132223767879569417",
+  "title": "Hotaru at the Temple",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "hotaru-at-the-temple-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "multi-shot",
+    "json-prompt",
+    "audio-cues",
+    "combat-action",
+    "camera-choreography",
+    "dialogue",
+    "fantasy-magic"
+  ],
+  "prompt": "{\n \"meta\": {\n \"format\": \"Theatrical high-budget 2D Japanese anime film sequence\",\n \"duration_seconds\": 45,\n \"aspect_ratio\": \"16:9\",\n \"fps\": 24,\n \"visual_style\": \"Crisp hand-drawn 2D character animation with clean cel shading over rich painted 3D-perspective Japanese temple architecture and subtle 35mm film grain\",\n \"language\": \"Japanese\"\n },\n \"hero\": {\n \"hotaru\": {\n \"role\": \"Protagonist (original Japanese character)\",\n \"appearance\": \"18-year-old Japanese female shrine-blade apprentice with messy chin-length jet-black hair, sharp dark-amber eyes, a smudge of ash, and a thin cut across her cheekbone\",\n \"initial_state\": \"Torn dark-indigo linen haori and mud-stained white battle hakama, clutching the snapped cedar shaft of a broken naginata\",\n \"transformed_state_after_15s\": \"Sleek, solid white-lacquered and brushed-gold Japanese samurai shoulder and chest armor plates (sode and do) over her indigo tunic, a long crimson-and-white cloth sash snapping in the wind, wielding a single slender forged-steel naginata coiled with tight ribbons of white wind and pale-gold sparks\"\n },\n \"kurogane\": {\n \"role\": \"Antagonist (original Japanese character)\",\n \"appearance\": \"Towering, gaunt Japanese armored demon-general in charred black lacquered o-yoroi armor and a frayed dark-crimson jinbaori, face hidden behind a cracked black-iron Noh-inspired demon mask with a single dim vertical violet eye-slit\",\n \"stance_and_weapon\": \"Grounded on the stone courtyard, wielding a massive curved black-steel nodachi trailing dark violet smoke and faint embers\"\n }\n },\n \"world\": {\n \"location\": \"Vast ruined mountain-top Japanese shrine courtyard at night during a dry gale, featuring weathered cedar pillars, a fractured vermilion torii gate, cracked wet flagstones covered in grey ash and fallen leaves, surrounded by dark cedar silhouettes under a deep indigo night sky\",\n \"lighting_arc\": \"Starts dim and cold under slate-blue moonlight with faint violet embers along Kurogane's nodachi; when Hotaru transforms, warm pale-gold light from her wind-sparks illuminates the vermilion torii gate and swirling ash from below, creating strong warm-against-cold contrast while keeping the night sky unchanged\"\n },\n \"shots\": [\n {\n \"time\": \"0-5s\",\n \"scale\": \"Vast wide shot\",\n \"framing_and_motion\": \"Viewed from beneath the fractured vermilion torii gate; slow, steady push-in\",\n \"action\": \"The ruined shrine courtyard lies in cold blue moonlight and drifting ash. Hotaru kneels small on the cracked flagstones on the left, clutching her snapped wooden shaft. Across the open courtyard, the tall armored Kurogane walks slowly toward her, dragging his smoking black nodachi across the stone and scraping a thin trail of violet sparks.\"\n },\n {\n \"time\": \"5-10s\",\n \"scale\": \"Extreme close-up\",\n \"framing_and_motion\": \"On Hotaru's face, very shallow depth of field, almost no camera movement\",\n \"action\": \"Wind whips strands of jet-black hair across her bruised cheek and dark-amber eyes. She looks up steadily, catches her breath, and speaks with quiet resolve in Japanese: 「……もう、誰にも奪わせない。」 A pale-gold spark reflects in her eyes.\"\n },\n {\n \"time\": \"10-15s\",\n \"scale\": \"Low-angle medium shot\",\n \"framing_and_motion\": \"From behind Hotaru's waraji boots, tilting steadily upward to frame her rising figure\",\n \"action\": \"She plants both feet firmly into the ash and stands upright. Grey ash and torn white paper talismans pull violently inward around her; a tight pillar of white wind and pale-gold lightning climbs her silhouette as solid white-lacquered and gold samurai armor plates lock cleanly over her shoulders and chest.\"\n },\n {\n \"time\": \"15-20s\",\n \"scale\": \"Frontal medium-wide shot\",\n \"framing_and_motion\": \"Slow, steady push-in\",\n \"action\": \"The white wind pillar bursts outward in a clean horizontal ring, sweeping ash and leaves across the courtyard. Hotaru stands fully transformed in white-and-gold lacquer armor, her long crimson-and-white sash snapping violently in the gale, holding her slender forged-steel naginata coiled with white wind and pale-gold sparks as she lowers the blade toward Kurogane.\"\n },\n {\n \"time\": \"20-25s\",\n \"scale\": \"Wide low-angle lateral tracking shot\",\n \"framing_and_motion\": \"Fast lateral tracking along the courtyard floor\",\n \"action\": \"Hotaru kicks off the wet stone and sprints low and fast across the courtyard, leaving a trail of kicked-up ash and gold sparks. Kurogane brings his massive black nodachi down in a heavy vertical cleave; Hotaru intercepts the blade head-on with her naginata, locking steel against steel in a sharp burst of gold and violet sparks.\"\n },\n {\n \"time\": \"25-30s\",\n \"scale\": \"Tight over-the-shoulder close-up\",\n \"framing_and_motion\": \"Intense gold-and-violet cross-lighting, steady tight push-in toward Hotaru's amber eyes\",\n \"action\": \"The locked blades tremble inches from their faces while wind-blown sparks streak across the soft-focus foreground. Hotaru grits her teeth, shifts her back foot, and shouts one fierce Japanese battle cry: 「断ち切れ！！」\"\n },\n {\n \"time\": \"30-36s\",\n \"scale\": \"High-angle rising crane shot\",\n \"framing_and_motion\": \"Rising above the shattered torii gate in slow motion\",\n \"action\": \"Hotaru drives forward in one unbroken physical lunge, her naginata wrapped in a sculptural spiral of white wind and pale-gold sparks. Her thrust physically shatters Kurogane's black nodachi into flying steel shards and carries her body cleanly past his shoulder across the courtyard, carving a glowing wake through the swirling ash.\"\n },\n {\n \"time\": \"36-41s\",\n \"scale\": \"Wide low-angle shot\",\n \"framing_and_motion\": \"Normal speed, slow dolly backward across the ruined flagstones\",\n \"action\": \"Hotaru skids to a controlled stop on one knee in the foreground, naginata angled down, crimson-and-white sash settling. In the soft-focus background, Kurogane's cracked black armor breaks apart quietly into rising grey ash and fading violet embers drifting toward the night sky.\"\n },\n {\n \"time\": \"41-45s\",\n \"scale\": \"Locked-off intimate close-up\",\n \"framing_and_motion\": \"Completely static camera on Hotaru's face until the final frame\",\n \"action\": \"The gale dies to a gentle mountain breeze and the pale-gold sparks fade back to quiet blue moonlight. Ash drifts slowly down through the air; she exhales a quiet breath, eyes tired and calm.\"\n }\n ],\n \"camera\": {\n \"movement_style\": \"Deliberate, weighty theatrical camera work: slow push-ins, one low tracking sprint, one rising crane shot, and a locked final shot\",\n \"scale_rhythm\": \"Every cut alternates scale between vast wide, human medium, and extreme close-up\",\n \"slow_motion_window\": \"30-36s only; natural motion speed everywhere else\",\n \"forbidden_moves\": [\n \"No erratic handheld shake\",\n \"No 360-degree orbits\",\n \"No crash zooms\"\n ]\n },\n \"audio\": {\n \"voice_language\": \"Native Japanese seiyuu voice acting\",\n \"timeline\": [\n {\n \"time\": \"0-10s\",\n \"music_and_sfx\": \"Howling mountain wind through cedar trees, distant low temple bell, heavy iron blade scraping flagstones, quiet breathing\",\n \"dialogue\": [\n {\n \"at\": \"2s\",\n \"speaker\": \"Kurogane (deep, raspy male Japanese voice)\",\n \"line\": \"「その程度で、何を守れる。」\"\n },\n {\n \"at\": \"6s\",\n \"speaker\": \"Hotaru (trembling yet resolute young female Japanese voice)\",\n \"line\": \"「……もう、誰にも奪わせない。」\"\n }\n ]\n },\n {\n \"time\": \"10-15s\",\n \"music_and_sfx\": \"Deep taiko drum pulse and sharp shakuhachi flute enter as the wind vortex builds\"\n },\n {\n \"time\": \"15-20s\",\n \"music_and_sfx\": \"Fast Tsugaru shamisen riff, full Japanese orchestral strings, and crisp rock percussion swell cleanly on the armor reveal\"\n },\n {\n \"time\": \"20-30s\",\n \"music_and_sfx\": \"Driving shamisen-and-orchestra Japanese anime battle score with ringing steel clangs and rushing wind\",\n \"dialogue\": [\n {\n \"at\": \"27s\",\n \"speaker\": \"Hotaru (raw, fierce Japanese battle cry)\",\n \"line\": \"「断ち切れ！！」\"\n }\n ]\n },\n {\n \"time\": \"30-36s\",\n \"music_and_sfx\": \"Brief 0.3-second complete silence right on impact at 30s, followed by shattering black steel and a soaring full-orchestra and taiko climax\"\n },\n {\n \"time\": \"36-45s\",\n \"music_and_sfx\": \"Drums and shamisen cut out completely, leaving a single melancholic koto pluck, faint wind chimes, dying mountain wind, and quiet breathing\"\n }\n ]\n },\n \"constraints\": [\n \"Both characters, their armor, and their weapons are completely original and must not resemble any existing anime, film, or game character.\",\n \"Keep Hotaru's chin-length jet-black hair, matte white-and-gold lacquer samurai armor, crimson-and-white sash, and slender steel naginata consistent in every shot after 15s.\",\n \"Both fighters remain grounded on the stone courtyard; the climax at 30-36s is a physical naginata lunge, not a stationary energy beam.\",\n \"No readable text, subtitles, logos, or watermarks anywhere.\",\n \"No morphing faces, no extra fingers, no warped hands, no duplicated figures.\"\n ]\n}",
+  "summaries": {
+    "en": "Crisp hand-drawn 2D character animation with clean cel shading over rich painted 3D-perspective Japanese temple architecture and subtle 35mm film grain",
+    "zh": "45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 12 段分镜。",
+    "ja": "45s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "45s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1138x640",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@IamEmily2050",
+    "url": "https://x.com/IamEmily2050"
+  },
+  "sourceUrl": "https://x.com/IamEmily2050/status/2132223767879569417",
+  "promptSourceUrl": "https://x.com/IamEmily2050/status/2132223767879569417",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-13T21:18:55Z",
+  "metrics": {
+    "likes": 381,
+    "views": 18601,
+    "retweets": 26,
+    "comments": 16,
+    "engagementScore": 2351,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132223767879569417.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132223767879569417.webp",
+    "videoBytes": 4885294,
+    "coverBytes": 186690,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 12,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": true,
+    "hasAudioCue": true,
+    "promptChars": 8802
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/IamEmily2050/status/2132223767879569417"
+  }
+}

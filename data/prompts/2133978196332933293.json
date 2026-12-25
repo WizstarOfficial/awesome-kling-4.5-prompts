@@ -1,0 +1,73 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133978196332933293",
+  "title": "The Domino Door",
+  "style": "Painterly / Illustrated",
+  "styleSlug": "painterly-illustrated",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "the-domino-door-kling-4-5-prompt",
+  "tags": [
+    "painterly-illustrated",
+    "long-form-45s",
+    "multi-shot",
+    "audio-cues"
+  ],
+  "prompt": "Create a complete original 45-second widescreen 16:9 hand-painted anime short called The Other Side of the Domino. Wholesome all-ages original visual storytelling. 0–3 seconds: A giant wooden domino tile tips sideways and opens a doorway instead of knocking the next tile. 3–34 seconds: In a spacious orange exhibition hall, two adult craftspeople follow a geometric chain of tilting doorways, orbits and overhead shots showing the corridors line up. When the expanding chain reaches a stack of chairs, they rotate just one tile ninety degrees so the wave loops back into the hall. 34–45 seconds: The last tile returns upright and reveals the two craftspeople looking at each other through square doorways across the entire room. Fast purposeful changes of viewpoint, around 26 distinct shots, clearly readable action, pay off with a quiet hold. Native sound effects, no lyrics or recognizable song, no on-screen titles, no brands or other media reference.",
+  "summaries": {
+    "en": "Create a complete original 45-second widescreen 16:9 hand-painted anime short called The Other Side of the Domino. Wholesome all-ages original visual st…",
+    "zh": "45s 水彩与绘本动画 Kling 4.5 脚本 · 3 段分镜。",
+    "ja": "45s・絵画調・絵本スタイル の Kling 4.5 プロンプト。",
+    "ko": "45s · 수채화 · 일러스트 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 45,
+    "aspectRatio": "16:9",
+    "resolution": "1108x630",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2133978196332933293",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2133978493130244370",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-18T17:30:24Z",
+  "metrics": {
+    "likes": 0,
+    "views": 45,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 0,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133978196332933293.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133978196332933293.webp",
+    "videoBytes": 4597933,
+    "coverBytes": 171514,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 3,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 956
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2133978196332933293"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133360391346626831",
+  "title": "Nika vs Imu",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "nika-vs-imu-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "combat-action"
+  ],
+  "prompt": "Epic TOEI Anime Fight between 'Monkey D Luffy' in his Nika God Form vs 'Imu' the king of the world government. Nika is evil and Imu is Stoic, and Nika Makes Monkey like smiles \"Uki ki ki\" when he attacks.",
+  "summaries": {
+    "en": "Epic TOEI Anime Fight between 'Monkey D Luffy' in his Nika God Form vs 'Imu' the king of the world government. Nika is evil and Imu is Stoic, and Nika M…",
+    "zh": "90s 二维动画 / 赛璐璐 Kling 4.5 脚本。",
+    "ja": "90s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "90s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 90,
+    "aspectRatio": "9:16",
+    "resolution": "424x756",
+    "fps": 30,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@AIWhispererLab",
+    "url": "https://x.com/AIWhispererLab"
+  },
+  "sourceUrl": "https://x.com/AIWhispererLab/status/2133360391346626831",
+  "promptSourceUrl": "https://x.com/AIWhispererLab/status/2133360519922790912",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-17T00:35:27Z",
+  "metrics": {
+    "likes": 1,
+    "views": 364,
+    "retweets": 0,
+    "comments": 1,
+    "engagementScore": 9,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133360391346626831.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133360391346626831.webp",
+    "videoBytes": 4637616,
+    "coverBytes": 187374,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": true,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 204
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/AIWhispererLab/status/2133360391346626831"
+  }
+}

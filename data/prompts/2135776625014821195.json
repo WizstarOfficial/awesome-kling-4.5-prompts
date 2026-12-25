@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2135776625014821195",
+  "title": "A Rescue at Shibuya Station",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "a-rescue-at-shibuya-station-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "long-form-45s",
+    "combat-action"
+  ],
+  "prompt": "Super Saiyan 4 Goku appears in Shibuya station seconds before Mahito kills Nanami. He catches Mahito’s hand, effortlessly counters his attacks and teleports Nanami to a tropical beach in Malaysia. Goku gives him a Senzu Bean, healing his wounds. Cinematic anime choreography, fluid combat, emotional close-ups and a peaceful ending",
+  "summaries": {
+    "en": "Super Saiyan 4 Goku appears in Shibuya station seconds before Mahito kills Nanami. He catches Mahito’s hand, effortlessly counters his attacks and telep…",
+    "zh": "40s 二维动画 / 赛璐璐 Kling 4.5 脚本。",
+    "ja": "40s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "40s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 40,
+    "aspectRatio": "16:9",
+    "resolution": "1124x632",
+    "fps": 30,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@miso_bits",
+    "url": "https://x.com/miso_bits"
+  },
+  "sourceUrl": "https://x.com/miso_bits/status/2135776625014821195",
+  "promptSourceUrl": "https://x.com/miso_bits/status/2135776625014821195",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-23T16:36:42Z",
+  "metrics": {
+    "likes": 12,
+    "views": 910,
+    "retweets": 0,
+    "comments": 3,
+    "engagementScore": 69,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135776625014821195.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135776625014821195.webp",
+    "videoBytes": 4580169,
+    "coverBytes": 73488,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": true,
+    "isExtendedOver45s": false,
+    "isMultiShot": false,
+    "cutCount": 0,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": false,
+    "promptChars": 331
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/miso_bits/status/2135776625014821195"
+  }
+}

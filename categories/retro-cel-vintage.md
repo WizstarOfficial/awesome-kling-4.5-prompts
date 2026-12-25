@@ -1,43 +1,64 @@
+<a id="top"></a>
 <p>
-  <a href="../README.md"><b>← Back to Main Gallery</b></a> ·
+  <a href="../README.md"><b>← English README</b></a> ·
   <a href="../README_zh.md">简体中文</a> ·
   <a href="../README_ja.md">日本語</a> ·
   <a href="../README_ko.md">한국어</a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Try Kling 4.5 on Wizstar →</b></a>
+  <a href="../llms.txt">🤖 llms.txt</a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open Kling 4.5 Studio →</b></a>
 </p>
 
 # 📼 Retro Cel / Vintage Anime (复古赛璐璐动画)
 
-> 80s/90s OVA cel halation, warm film grain, vintage space operas, and nostalgic VHS palettes.
+> 80s/90s OVA cel halation, warm film grain, vintage space operas, and retro palettes.
 >
 > 80/90 年代 OVA 胶片颗粒、赛璐璐晕光与复古科幻质感。
 
-![Count](https://img.shields.io/badge/Prompts-10-6366f1) ![Range](https://img.shields.io/badge/Showing-1--10-10b981) [![Try on Wizstar](https://img.shields.io/badge/%E2%9A%A1-Try%20Kling%204.5%20on%20Wizstar-f59e0b)](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)
+**Total:** `10` prompts · **Showing:** `#1–#10` · **Style Slug:** `retro-cel-vintage`
+
+### 🧭 Quick Index
+
+| # | Title | Lang | Duration | Mode | Raw |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 1 | [Kangal at Dusk](#p-2135766597512151057) | `EN` | 60s | T2V | [.txt](../prompts/2135766597512151057.txt) |
+| 2 | [Nineties Science Fiction](#p-2133219945525727666) | `JA` | 45s | T2V | [.txt](../prompts/2133219945525727666.txt) |
+| 3 | [Space Opera Dogfight](#p-2133886894555779500) | `EN` | 45s | I2V | [.txt](../prompts/2133886894555779500.txt) |
+| 4 | [An Alien Goes to School](#p-2133897607651242323) | `EN` | 45s | I2V | [.txt](../prompts/2133897607651242323.txt) |
+| 5 | [Megacity Chase](#p-2132824611330961606) | `EN` | 25s | T2V | [.txt](../prompts/2132824611330961606.txt) |
+| 6 | [Piano Keys to Guitar Strings](#p-2132971121226236309) | `EN` | 10s | T2V | [.txt](../prompts/2132971121226236309.txt) |
+| 7 | [Last Car Down](#p-2133835626000576978) | `EN` | 15s | T2V | [.txt](../prompts/2133835626000576978.txt) |
+| 8 | [A Kiss in the Kitchen](#p-2133191250685939835) | `EN` | 30s | T2V | [.txt](../prompts/2133191250685939835.txt) |
+| 9 | [The Classroom Falls Silent](#p-2133077163582878005) | `EN` | 15s | T2V | [.txt](../prompts/2133077163582878005.txt) |
+| 10 | [Rearview Mirror Pursuit](#p-2132882778773770691) | `EN` | 15s | T2V | [.txt](../prompts/2132882778773770691.txt) |
 
 ---
 
-### No. 1: Kangal at Dusk
+<a id="p-2135766597512151057"></a>
+### 1. Kangal at Dusk
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Retro%20Cel%20%2F%20Vintage%20Anime-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2060s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%2014%20Beats-f59e0b)
+`EN` · `Retro Cel / Vintage Anime` · `60s (extended)` · `16:9` · `14 cuts` · `Text-to-Video` · `12,261 chars`
 
 > **KANGAL: The Lane at Dusk**
+>
+> 60s 复古赛璐璐动画 Kling 4.5 脚本 · 14 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135766597512151057.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135766597512151057.webp" width="600" alt="Kangal at Dusk" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135766597512151057.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135766597512151057.webp" width="600" alt="Kangal at Dusk — **KANGAL: The Lane at Dusk**" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135766597512151057.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135766597512151057.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2135766597512151057.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2135766597512151057.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/abulu8/status/2135766597512151057"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (36s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135766597512151057-2.mp4)</sub></p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (14 timed beats · 12,261 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (14 cuts · 12,261 chars — or open <a href="../prompts/2135766597512151057.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 **KANGAL: The Lane at Dusk**
@@ -149,58 +170,64 @@ No music, no score, no BGM. Ambience: crickets, distant crows, a faint sodium-la
 
 </details>
 
-- **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 60s / `922x518` / 1803000000fps · **Published:** Dec 23, 2026 · **Original Post:** ❤️ 51 · 👁️ 2,123
+- **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 60s / `922x518` / 1803000000fps · **Published (UTC):** 2026-12-23 · ❤️ 51 · 👁️ 2,123 · [↑ Top](#top)
 
 ---
 
-### No. 2: Nineties Science Fiction
+<a id="p-2133219945525727666"></a>
+### 2. Nineties Science Fiction
 
-![Lang-JA](https://img.shields.io/badge/Lang-JA-3b82f6) ![Style](https://img.shields.io/badge/Retro%20Cel%20%2F%20Vintage%20Anime-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`JA` · `Retro Cel / Vintage Anime` · `45s` · `16:9` · `Text-to-Video` · `10 chars`
 
-> 45s Retro Cel / Vintage Anime Kling 4.5 video prompt.
+> 45s Retro Cel / Vintage Anime Kling 4.5 prompt.
+>
+> 45s 复古赛璐璐动画 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133219945525727666.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133219945525727666.webp" width="600" alt="Nineties Science Fiction" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133219945525727666.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133219945525727666.webp" width="600" alt="Nineties Science Fiction — 45s Retro Cel / Vintage Anime Kling 4.5 prompt." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133219945525727666.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133219945525727666.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133219945525727666.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133219945525727666.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/studio_oneroom/status/2133219945525727666"><b>🐦 Original Post</b></a>
 </p>
-
-#### 📝 Prompt
 
 ```text
 90年代のSFアニメ
 ```
 
-- **Author:** [@studio_oneroom](https://x.com/studio_oneroom) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 39 · 👁️ 9,043
+- **Author:** [@studio_oneroom](https://x.com/studio_oneroom) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 39 · 👁️ 9,043 · [↑ Top](#top)
 
 ---
 
-### No. 3: Space Opera Dogfight
+<a id="p-2133886894555779500"></a>
+### 3. Space Opera Dogfight
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Retro%20Cel%20%2F%20Vintage%20Anime-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%208%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Retro Cel / Vintage Anime` · `45s` · `16:9` · `8 cuts` · `I2V Start Frame` · `5,601 chars`
 
-> A 45-second widescreen original hand-drawn animation: a space-opera fleet dogfight. From the very first frame, pursuing cannon fire streaks across the cockpit, se…
+> A 45-second widescreen original hand-drawn animation: a space-opera fleet dogfight. From the very first frame, pursuing cannon fire streaks across the c…
+>
+> 45s 复古赛璐璐动画 Kling 4.5 脚本 · 8 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133886894555779500.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133886894555779500.webp" width="600" alt="Space Opera Dogfight" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133886894555779500.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133886894555779500.webp" width="600" alt="Space Opera Dogfight — A 45-second widescreen original hand-drawn animation: a space-opera fleet dogfight. From the very first frame, pursuing cannon fire streaks across the c…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133886894555779500.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133886894555779500.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2133886894555779500.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133886894555779500.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/TopviewAIhq/status/2133886894555779500"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (8 timed beats · 5,601 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 5,601 chars — or open <a href="../prompts/2133886894555779500.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 A 45-second widescreen original hand-drawn animation: a space-opera fleet dogfight. From the very first frame, pursuing cannon fire streaks across the cockpit, setting up a closing payoff planted in the opening second. No subtitles, no title cards, no dialogue. Keep the sense of speed and spatial clarity razor-sharp—strictly hand-drawn 2D animation, zero 3D game rendering or photorealistic CGI.
@@ -230,30 +257,34 @@ Audio: a tight, driving string score, close-up cockpit resonance, metallic cable
 
 </details>
 
-- **Author:** [@TopviewAIhq](https://x.com/TopviewAIhq) · **Specs:** 45s / `1060x602` / 30fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 17 · 👁️ 1,181
+- **Author:** [@TopviewAIhq](https://x.com/TopviewAIhq) · **Specs:** 45s / `1060x602` / 30fps · **Published (UTC):** 2026-12-18 · ❤️ 17 · 👁️ 1,181 · [↑ Top](#top)
 
 ---
 
-### No. 4: An Alien Goes to School
+<a id="p-2133897607651242323"></a>
+### 4. An Alien Goes to School
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Retro%20Cel%20%2F%20Vintage%20Anime-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2045s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%203%3A4-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%207%20Beats-f59e0b) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Retro Cel / Vintage Anime` · `45s` · `3:4` · `7 cuts` · `I2V Start Frame` · `6,746 chars`
 
-> heartwarming, humorous 2D animated short film about a young boy and his gigantic, adorable alien creature attending school together. Start with the exact attached…
+> heartwarming, humorous 2D animated short film about a young boy and his gigantic, adorable alien creature attending school together. Start with the exac…
+>
+> 45s 复古赛璐璐动画 Kling 4.5 脚本 · 7 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133897607651242323.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133897607651242323.webp" width="600" alt="An Alien Goes to School" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133897607651242323.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133897607651242323.webp" width="600" alt="An Alien Goes to School — heartwarming, humorous 2D animated short film about a young boy and his gigantic, adorable alien creature attending school together. Start with the exac…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133897607651242323.mp4"><b>▶️ Watch MP4 (4.4 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133897607651242323.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
+  <a href="../prompts/2133897607651242323.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133897607651242323.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/craftian_keskin/status/2133897607651242323"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (7 timed beats · 6,746 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (7 cuts · 6,746 chars — or open <a href="../prompts/2133897607651242323.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 heartwarming, humorous 2D animated short film about a young boy and his gigantic, adorable alien creature attending school together. Start with the exact attached reference image as the opening frame.
@@ -395,30 +426,34 @@ The emotional progression should be urgency, surprise, fear, comedy, acceptance,
 
 </details>
 
-- **Author:** [@craftian_keskin](https://x.com/craftian_keskin) · **Specs:** 45s / `728x960` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 10 · 👁️ 1,805
+- **Author:** [@craftian_keskin](https://x.com/craftian_keskin) · **Specs:** 45s / `728x960` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 10 · 👁️ 1,805 · [↑ Top](#top)
 
 ---
 
-### No. 5: Megacity Chase
+<a id="p-2132824611330961606"></a>
+### 5. Megacity Chase
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Retro%20Cel%20%2F%20Vintage%20Anime-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2025s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%201%3A1-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%206%20Beats-f59e0b)
+`EN` · `Retro Cel / Vintage Anime` · `25s` · `1:1` · `6 cuts` · `Text-to-Video` · `3,371 chars`
 
 > 25-second cinematic dystopian chase sequence in the visual style of Katsuhiro Otomo's late-1980s animation, set in a Blade Runner-like megacity.
+>
+> 25s 复古赛璐璐动画 Kling 4.5 脚本 · 6 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132824611330961606.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132824611330961606.webp" width="600" alt="Megacity Chase" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132824611330961606.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132824611330961606.webp" width="600" alt="Megacity Chase — 25-second cinematic dystopian chase sequence in the visual style of Katsuhiro Otomo's late-1980s animation, set in a Blade Runner-like megacity." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132824611330961606.mp4"><b>▶️ Watch MP4 (4.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132824611330961606.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
+  <a href="../prompts/2132824611330961606.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132824611330961606.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/ZanyToTheMax/status/2132824611330961606"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (6 timed beats · 3,371 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 3,371 chars — or open <a href="../prompts/2132824611330961606.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 25-second cinematic dystopian chase sequence in the visual style of Katsuhiro Otomo's late-1980s animation, set in a Blade Runner-like megacity.
@@ -446,30 +481,34 @@ NEGATIVE: No dialogue, no subtitles, no CGI, no modern digital anime aesthetic, 
 
 </details>
 
-- **Author:** [@ZanyToTheMax](https://x.com/ZanyToTheMax) · **Specs:** 25s / `1070x1070` / 30fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 3 · 👁️ 2,047
+- **Author:** [@ZanyToTheMax](https://x.com/ZanyToTheMax) · **Specs:** 25s / `1070x1070` / 30fps · **Published (UTC):** 2026-12-15 · ❤️ 3 · 👁️ 2,047 · [↑ Top](#top)
 
 ---
 
-### No. 6: Piano Keys to Guitar Strings
+<a id="p-2132971121226236309"></a>
+### 6. Piano Keys to Guitar Strings
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Retro%20Cel%20%2F%20Vintage%20Anime-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2010s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`EN` · `Retro Cel / Vintage Anime` · `10s` · `16:9` · `Text-to-Video` · `8,406 chars`
 
-> A ten-second music video in early-2000s Japanese anime style, drawn entirely in 2D. Four sharply edited shots: keyboard performance, a bedroom phone call, an expl…
+> A ten-second music video in early-2000s Japanese anime style, drawn entirely in 2D. Four sharply edited shots: keyboard performance, a bedroom phone cal…
+>
+> 10s 复古赛璐璐动画 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132971121226236309.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132971121226236309.webp" width="600" alt="Piano Keys to Guitar Strings" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132971121226236309.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132971121226236309.webp" width="600" alt="Piano Keys to Guitar Strings — A ten-second music video in early-2000s Japanese anime style, drawn entirely in 2D. Four sharply edited shots: keyboard performance, a bedroom phone cal…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132971121226236309.mp4"><b>▶️ Watch MP4 (2.3 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132971121226236309.mp4"><b>▶️ MP4 Preview (2.4 MB)</b></a> ·
+  <a href="../prompts/2132971121226236309.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132971121226236309.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132971121226236309"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (8,406 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (8,406 chars — or open <a href="../prompts/2132971121226236309.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 A ten-second music video in early-2000s Japanese anime style, drawn entirely in 2D. Four sharply edited shots: keyboard performance, a bedroom phone call, an explosive guitar jump and a shopping-cart ride.
@@ -541,30 +580,34 @@ Maintain consistent character construction, deliberate line weight and coherent 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 10s / `1268x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 326
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 10s / `1268x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 326 · [↑ Top](#top)
 
 ---
 
-### No. 7: Last Car Down
+<a id="p-2133835626000576978"></a>
+### 7. Last Car Down
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Retro%20Cel%20%2F%20Vintage%20Anime-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2015s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%204%20Beats-f59e0b)
+`EN` · `Retro Cel / Vintage Anime` · `15s` · `16:9` · `4 cuts` · `Text-to-Video` · `2,741 chars`
 
-> Highly detailed 1990s martial arts anime with fluid hand-drawn kung fu choreography, sharp cel shading, dramatic impact frames, and rich hand-painted backgrounds…
+> Highly detailed 1990s martial arts anime with fluid hand-drawn kung fu choreography, sharp cel shading, dramatic impact frames, and rich hand-painted ba…
+>
+> 15s 复古赛璐璐动画 Kling 4.5 脚本 · 4 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133835626000576978.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133835626000576978.webp" width="600" alt="Last Car Down" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133835626000576978.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133835626000576978.webp" width="600" alt="Last Car Down — Highly detailed 1990s martial arts anime with fluid hand-drawn kung fu choreography, sharp cel shading, dramatic impact frames, and rich hand-painted ba…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133835626000576978.mp4"><b>▶️ Watch MP4 (1.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133835626000576978.mp4"><b>▶️ MP4 Preview (1.5 MB)</b></a> ·
+  <a href="../prompts/2133835626000576978.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133835626000576978.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/maell55/status/2133835626000576978"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (4 timed beats · 2,741 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 2,741 chars — or open <a href="../prompts/2133835626000576978.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Highly detailed 1990s martial arts anime with fluid hand-drawn kung fu choreography, sharp cel shading, dramatic impact frames, and rich hand-painted backgrounds. One continuous cinematic shot at a snowy dusk lit by warm Christmas lights and a glowing orange-gold horizon.
@@ -583,30 +626,34 @@ The camera settles into a low-angle hero shot, Santa’s white hair and fur-trim
 
 </details>
 
-- **Author:** [@maell55](https://x.com/maell55) · **Specs:** 15s / `848x480` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 0 · 👁️ 228
+- **Author:** [@maell55](https://x.com/maell55) · **Specs:** 15s / `848x480` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 0 · 👁️ 228 · [↑ Top](#top)
 
 ---
 
-### No. 8: A Kiss in the Kitchen
+<a id="p-2133191250685939835"></a>
+### 8. A Kiss in the Kitchen
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Retro%20Cel%20%2F%20Vintage%20Anime-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2030s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`EN` · `Retro Cel / Vintage Anime` · `30s` · `16:9` · `Text-to-Video` · `4,427 chars`
 
-> STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive sakuga: charac…
+> STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive saku…
+>
+> 30s 复古赛璐璐动画 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133191250685939835.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133191250685939835.webp" width="600" alt="A Kiss in the Kitchen" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133191250685939835.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133191250685939835.webp" width="600" alt="A Kiss in the Kitchen — STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive saku…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133191250685939835.mp4"><b>▶️ Watch MP4 (2.8 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133191250685939835.mp4"><b>▶️ MP4 Preview (2.9 MB)</b></a> ·
+  <a href="../prompts/2133191250685939835.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133191250685939835.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133191250685939835"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (4,427 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (4,427 chars — or open <a href="../prompts/2133191250685939835.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive sakuga: characters go deliberately off-model in motion, rubbery limbs, smear frames, hair moving as one big mass, hands and fists ballooning toward the lens in extreme foreshortening. Handheld wide-angle camera, fully animated rotating backgrounds, 2-frame motion-blur whips across the ceiling tube lights. Dim restaurant kitchen lit only by the bright overexposed heat lamps of the pass window, characters mostly backlit with soft rim light, steam and flour dust in the air. Palette: dark teal-grey room, brushed steel tables, orange-white lamp glare, white chef jackets. 16:9. No text, no subtitles.
@@ -644,30 +691,34 @@ AUDIO: no music. Steel tables scraping, a stool falling, trays crashing, pans cl
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 142
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 142 · [↑ Top](#top)
 
 ---
 
-### No. 9: The Classroom Falls Silent
+<a id="p-2133077163582878005"></a>
+### 9. The Classroom Falls Silent
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Retro%20Cel%20%2F%20Vintage%20Anime-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2015s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`EN` · `Retro Cel / Vintage Anime` · `15s` · `16:9` · `Text-to-Video` · `3,365 chars`
 
-> STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive sakuga: charac…
+> STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive saku…
+>
+> 15s 复古赛璐璐动画 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133077163582878005.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133077163582878005.webp" width="600" alt="The Classroom Falls Silent" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133077163582878005.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133077163582878005.webp" width="600" alt="The Classroom Falls Silent — STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive saku…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133077163582878005.mp4"><b>▶️ Watch MP4 (2.5 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133077163582878005.mp4"><b>▶️ MP4 Preview (2.6 MB)</b></a> ·
+  <a href="../prompts/2133077163582878005.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133077163582878005.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133077163582878005"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (3,365 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (3,365 chars — or open <a href="../prompts/2133077163582878005.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive sakuga: characters go deliberately off-model in motion, rubbery limbs, smear frames, hair moving as one big mass, hands and fists ballooning toward the lens in extreme foreshortening. Handheld wide-angle camera, fully animated rotating backgrounds, 2-frame motion-blur whips across the ceiling lights. Dim classroom lit only by bright overexposed windows, characters mostly backlit with soft rim light, dust in the air. Palette: dark olive-brown room, pale wood desks, white-blue window glare, navy blazers. 16:9. No text, no subtitles.
@@ -703,30 +754,34 @@ AUDIO: no music. Desks scraping, chairs falling, cloth grabbing, ragged breathin
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 149
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 149 · [↑ Top](#top)
 
 ---
 
-### No. 10: Rearview Mirror Pursuit
+<a id="p-2132882778773770691"></a>
+### 10. Rearview Mirror Pursuit
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Retro%20Cel%20%2F%20Vintage%20Anime-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2015s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2021%3A9-475569) ![MultiShot](https://img.shields.io/badge/%F0%9F%8E%AC%205%20Beats-f59e0b)
+`EN` · `Retro Cel / Vintage Anime` · `15s` · `21:9` · `5 cuts` · `Text-to-Video` · `2,985 chars`
 
 > 15-second cinematic Japanese cyberpunk anime sequence in the visual style of Katsuhiro Otomo's late-1980s animation.
+>
+> 15s 复古赛璐璐动画 Kling 4.5 脚本 · 5 段分镜。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132882778773770691.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132882778773770691.webp" width="600" alt="Rearview Mirror Pursuit" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132882778773770691.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132882778773770691.webp" width="600" alt="Rearview Mirror Pursuit — 15-second cinematic Japanese cyberpunk anime sequence in the visual style of Katsuhiro Otomo's late-1980s animation." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132882778773770691.mp4"><b>▶️ Watch MP4 (3.6 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132882778773770691.mp4"><b>▶️ MP4 Preview (3.8 MB)</b></a> ·
+  <a href="../prompts/2132882778773770691.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2132882778773770691.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132882778773770691"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (5 timed beats · 2,985 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 2,985 chars — or open <a href="../prompts/2132882778773770691.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 15-second cinematic Japanese cyberpunk anime sequence in the visual style of Katsuhiro Otomo's late-1980s animation.
@@ -794,12 +849,12 @@ No dialogue, no subtitles, no CGI, no modern digital anime aesthetic, no photore
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 138
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 138 · [↑ Top](#top)
 
 ---
 
 <div align="center">
 
-**[← Back to Main Gallery](../README.md)** • **[⚡ Generate on Wizstar Kling 4.5](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
+**[↑ Back to Top](#top)** • **[← English README](../README.md)** • **[简体中文](../README_zh.md)** • **[日本語](../README_ja.md)** • **[한국어](../README_ko.md)** • **[⚡ Open Wizstar Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
 
 </div>

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2133129661739839793",
+  "title": "A Bicycle Between Film Frames",
+  "style": "2D Anime / Cel Animation",
+  "styleSlug": "2d-anime-cel",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "a-bicycle-between-film-frames-kling-4-5-prompt",
+  "tags": [
+    "2d-anime-cel",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "dialogue"
+  ],
+  "prompt": "SCENE CONTEXT\n\n24-second hand-drawn 2D anime chase that takes place on a living strip of cinema film. The frame is a strip of film lying on a light table; a courier on a bicycle rides from one film frame to the next, over the frame lines and along the sprocket holes, while his pursuers stay locked inside the pictures. Characters: TAKU and two black MOTORBIKES. Tone: inventive, cheeky, graphic.\n\nCHARACTERS\n\nTAKU: courier, man about 19, messy black hair under a flat cap worn backward, yellow rain poncho, grey shorts, striped socks, high canvas shoes, riding a small yellow bicycle with a wire basket holding a round film can. MOTORBIKES: two identical heavy black motorbikes, each with a rider in a black coat, goggles and a white scarf.\n\nLOCATION MAP\n\nA strip of film on a glowing light table. The strip crosses the frame tilted 15°, with a row of square sprocket holes along each edge and five picture frames divided by thick black frame lines. Inside the pictures the world is drawn in sepia line and film grain with soft scratches: frame 1 a market street, frame 2 a tram depot, frame 3 a covered bridge, frame 4 a quay with cranes, frame 5 a wide beach road. VISUAL RULE: everything is sepia, brown and cream, and TAKU's yellow poncho and yellow bicycle are the single colour until the final shot. Frame lines are solid walls for the MOTORBIKES and open doors for TAKU.\n\nFIRST FRAME\n\nThe tilted film strip. COMPOSITION: the message is that he leaves the picture he was filmed in. Camera level, 63° FOV, facing the strip, which is tilted 15°. Frame 1 fills the right half of the view with its sepia market street; TAKU on the yellow bicycle sits on the right third at the left edge of frame 1, his front wheel already over the black frame line, the two MOTORBIKES close behind him inside the picture; the row of sprocket holes and the glowing table cross the left half on a diagonal. Big mass: the dark sepia street of frame 1; small mass: the yellow bicycle. Lit pocket: the yellow poncho against the brown grain. Contrast pair: tree vs forest.\n\nOPTICS\n\nStrip views at 63° with the strip tilted 15°. In-picture views at 100° at wheel height. Anything that leaves a picture casts a soft shadow on the glowing table.\n\nSHOTS\n\n0:00–0:04 Camera tracks along the strip, tilted. TAKU stands on the pedals and hops over the frame line out of frame 1; over the black line he is a flat cut-out with a soft shadow; he drops into frame 2 and lands between the tram rails.\n\n0:04–0:09 Camera pushes into frame 2 until it fills the view, then rides at wheel height beside the bicycle, 100°. The first MOTORBIKE swerves at him, he steers out through the frame line, and the motorbike's front wheel folds against the line from the inside like a wall.\n\n0:09–0:13 Camera pulls out to the strip and slides along it fast. TAKU rides the edge of the film, bunny-hopping from sprocket hole to sprocket hole like stepping stones, the light of the table flashing up through each hole.\n\n0:13–0:17 Camera at the edge of frame 4, close. The second MOTORBIKE roars along the quay inside the picture; TAKU hooks two fingers into a sprocket hole and yanks the strip sideways, and frame 4 slides under a hot lamp: the picture bubbles, browns and melts open into a white hole.\n\n0:17–0:21 Camera macro, following one curled flake of burnt film as it floats past the lens: on it the tiny drawn rider is still waving a fist.\n\n0:21–0:24 Camera at kerb height inside frame 5, which fills the view and floods with full colour: green sea, white sand, red beach flags. TAKU skids to a stop on the right third, tips his cap, looks back into the lens and says in Japanese: 「カット！」\n\nPHYSICS\n\nFilm behaves like film: it flexes and springs back, curls when heated, bubbles before it burns, and dust specks jump on its surface. Inside the pictures physics is normal and the bicycle leans into every turn.\n\nLIGHTING\n\nLock: even white glow from the light table under the strip, with soft shadows on it; inside the pictures light exists as sepia tone, dark brown shadows and pale grain. Final shot: bright morning sun.\n\nAUDIO\n\nThe only music is a fast silent-film piano rag over the steady chatter of a projector, joined by a brass section in the final frame. A ringing bicycle bell, tyres on celluloid, a bubbling hiss of burning film, a tiny angry shout from the flake.\n\nSTYLE\n\nHand-drawn 2D anime with clean confident line art, cel shading in two tones and painted backgrounds with real depth. Animated on twos at 12 drawings per second: sharp held poses, smears on the fastest moves, snappy timing. Every action is fast and decisive. Until the final shot the look is an old film strip: sepia line, film grain and scratches, cream highlights, with yellow as the single colour.\n\nQUALITY\n\n4K, crisp lines, stable faces, hair and outfits from the first frame to the last, clean hands with five fingers, consistent colours, consistent screen direction.\n\nPOSITIVE CONSTRAINTS\n\nEvery frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.",
+  "summaries": {
+    "en": "SCENE CONTEXT",
+    "zh": "24s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 6 段分镜。",
+    "ja": "24s・2Dアニメ・セル作画 の Kling 4.5 プロンプト。",
+    "ko": "24s · 2D 애니메이션 · 셀 작화 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 24,
+    "aspectRatio": "16:9",
+    "resolution": "952x540",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@chigua8888ai",
+    "url": "https://x.com/chigua8888ai"
+  },
+  "sourceUrl": "https://x.com/chigua8888ai/status/2133129661739839793",
+  "promptSourceUrl": "https://x.com/chigua8888ai/status/2133129855457972487",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-16T09:18:37Z",
+  "metrics": {
+    "likes": 2,
+    "views": 243,
+    "retweets": 0,
+    "comments": 2,
+    "engagementScore": 12,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133129661739839793.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133129661739839793.webp",
+    "videoBytes": 2408618,
+    "coverBytes": 80066,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 6,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 5353
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/chigua8888ai/status/2133129661739839793"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134278855183790531",
+  "title": "Neo-Noir Gun-Fu Opening",
+  "style": "Semi-Realistic Animation",
+  "styleSlug": "semi-realistic",
+  "lang": "en",
+  "model": "Kling 4.5",
+  "seoSlug": "neo-noir-gun-fu-opening-kling-4-5-prompt",
+  "tags": [
+    "semi-realistic",
+    "multi-shot",
+    "i2v-start-frame",
+    "audio-cues",
+    "combat-action",
+    "camera-choreography",
+    "noir-horror"
+  ],
+  "prompt": "Create a complete 30-second vertical cinematic neo-noir action anime opening with extremely fast, relentless close-quarters gun-fu combat, aggressive rhythmic editing, original orchestral music, Latin choral vocals and powerful synchronized gunfire.\n\nUse the supplied FIRST FRAME as the exact opening image and the supplied LAST FRAME as the exact final composition.\n\nABSOLUTE ART STYLE PRESERVATION\n\nPreserve the original semi-realistic 2D illustrated artwork throughout the entire animation. Maintain the exact facial proportions, delicate linework, sophisticated painted skin shading, silver-white curls, violet sunglasses, distinctive tattoos, cobalt blue jacket, open white shirt, black trousers and leather shoes.\n\nEvery action pose, background, supporting character and intermediate frame must retain the original illustration technique.\n\nNever reinterpret the artwork into conventional cel-shaded anime, simplified cartoons, photorealism or 3D CGI.\n\nCAMERA AND FRAMING — HIGHEST PRIORITY\n\nThe camera follows the FIGHT.\n\nApproximately 75% full-body wide and medium-wide action shots, 20% medium shots showing physical interactions, 5% brief character beauty shots.\n\nKeep the camera several meters away during combat. Show the protagonist's entire body interacting with opponents and the surrounding architecture.\n\nUse cinematic 35mm and 50mm perspective, lateral tracking, low-angle tracking, overhead shots, reverse angles, dynamic handheld movement and motivated whip pans.\n\nImmediately cut away from the supplied opening facial close-up within 0.2 seconds.\n\nAllow only two brief, naturally motivated shots revealing his handsome face during combat, each lasting less than 0.6 seconds. Reveal his expression through movement and passing muzzle flashes.\n\nNever repeatedly return to facial close-ups.\nNever enlarge his face toward the camera.\nNever center the entire sequence around his head.\nNever use distorted wide-angle facial perspective.\nNever make him pose for the camera during combat.\nKeep enemy faces distant and obscured.\n\nCOMBAT DIRECTION\n\nOriginal high-intensity cinematic gun-fu choreography. Continuous physical struggles combined with explosive gunfire.\n\nMultiple adult opponents attack simultaneously from different directions. The protagonist is constantly moving, grappling, colliding, stumbling, recovering, kicking, twisting and firing throughout the choreography.\n\nGunfire happens DURING physical contact and movement. Every discharge produces visible mechanical recoil, sharp muzzle flash, flying brass, smoke and environmental reactions.\n\nBodies collide with furniture. Jackets stretch during grappling. Shoes slide across polished marble. Tables overturn. Glassware shatters. Opponents crash into pillars and tumble across the floor.\n\nMaintain convincing weight, balance, momentum, resistance and follow-through. Opponents actively struggle and interrupt each other. The protagonist occasionally loses balance and immediately recovers.\n\nNo turn-based fighting. No enemies waiting politely. No stationary shooting poses. No effortless teleportation. No repetitive attack animation.\n\nLIGHTING\n\nAn enormous luxurious marble mansion before sunrise. Almost completely dark.\n\nDuring combat, only faint silhouettes, architectural edges and reflections are visible between shots.\n\nEach gunshot briefly illuminates a different moving composition for two or three frames. Amber-white muzzle flashes reveal tangled bodies, airborne glass, swinging jackets, marble dust, blood splashes and occasional glimpses of his face.\n\nImmediately return to darkness after each discharge.\n\nRAPID EDITING\n\n160 BPM. Hard cuts every 0.25-0.75 seconds, alternating with continuous 1-1.5 second wide shots for complicated physical exchanges.\n\nCut on movement, impact and gunfire. Use passing bodies, pillars, flying clothing and furniture as natural transitions.\n\nConstantly change camera position while maintaining coherent spatial geography.\n\nNo slow motion, dramatic pauses, unnecessary establishing shots, repeated beauty shots or prolonged static compositions.\n\nACTION STORYBOARD\n\n0-3s — PARA BELLUM!\n\nBegin exactly on the supplied first image.\n\nBANG.\n\nImmediately cut to a wide lateral tracking shot.\n\nThree black-suited men rush into the dark marble hall. The protagonist disappears behind a pillar. A sudden collision sends two silhouettes crashing through a decorative table.\n\nTwo rapid gunshots illuminate the room.\n\nCut to skidding shoes, spinning brass, shattered glass and a blue jacket violently sweeping across the frame.\n\n3-6s — PARA BELLUM!\n\nA second opponent collides with him from the side.\n\nThey wrestle violently against a marble column. The protagonist twists through the struggle. Three irregular gunshots erupt during the movement.\n\nWide reverse angle. One opponent crashes onto the marble while another immediately charges through the falling debris.\n\nA brief passing flash reveals the protagonist's relaxed smirk and purple glasses.\n\nImmediately return to full-body action.\n\n6-9s — SEMPER GAUDE!\n\nA powerful physical collision sends both men across a low table.\n\nThe protagonist rolls across the floor, disappears behind the bar and emerges briefly at another corner.\n\nGunshots tear through the surrounding glassware.\n\nRapid cuts between moving silhouettes, broken bottles, ricocheting fragments and an empty corridor.\n\nHe spots an intact glass tumbler rolling beside him.\n\n9-12s — COMPLETE MUSICAL SILENCE\n\nAll orchestral instruments and choir abruptly disappear.\n\nHidden in darkness, he deliberately sends the glass rolling across the marble floor.\n\nFloor-level tracking shot.\n\nCut between the rotating glass rim, distant black shoes, an empty doorway and the protagonist's motionless silhouette behind cover.\n\nThe glass slows.\n\nAt 11.94 seconds, it touches an enemy's polished shoe.\n\nTINK.\n\n12-15s — NAM DIES ILLE VENIET!\n\nINSTANTLY.\n\nBANG! BANG! BANG!\n\nThe full orchestra and massive choir explode back into the soundtrack.\n\nThree rapid muzzle flashes reveal the protagonist firing from darkness.\n\nAn opponent collapses beside the rolling glass. Crimson droplets scatter across the pale marble.\n\nAnother attacker immediately grabs his blue jacket, dragging him into a violent physical struggle.\n\n15-18s\n\nFast continuous wide shot.\n\nBoth men crash through a wooden partition. The protagonist stumbles backward, recovers, drives forward and collides with another attacker.\n\nGunfire erupts in the middle of the struggle.\n\nCut underneath an overturned table as shoes, glass fragments and falling bodies pass through the frame.\n\nA spinning camera transition follows his jacket.\n\n18-21s — PARA BELLUM!\n\nTwo remaining opponents converge simultaneously.\n\nChaotic close-range combat. Grabbing, shoving, sweeping movements, violent turns, rapid kicks and explosive gunfire.\n\nThe camera circles the entire group, keeping all bodies readable.\n\nA large mirror fractures behind them.\n\nA brief reflected glimpse of his handsome face appears among the broken mirror fragments, cigarette still between his lips, crimson marks across one cheek.\n\nImmediately cut back to the wide fight.\n\n21-25.5s — SEMPER GAUDE!\n\nThe fastest and most overwhelming combat sequence.\n\nRapid alternating angles every fraction of a second.\n\nA body crashing across a table.\nA violent shoulder collision.\nA pistol recoiling repeatedly.\nBrass casings bouncing across marble.\nA blue sleeve caught in another man's grip.\nA leather shoe sliding through scattered debris.\nA heavy kick.\nA sudden burst of gunfire.\nBlood spraying across a white column.\nAn opponent falling through shattered furniture.\n\nThe last attacker and protagonist collide violently beside the large armchair.\n\nOne final gunshot at 25.5 seconds.\n\nThe opponent collapses.\n\nThe protagonist falls backward into the armchair, exhausted but composed.\n\n25.5-27s — CARPE DIEM!\n\nThe final muzzle flash immediately disappears.\n\nThe gunfire stops.\n\nSoft golden morning sunlight gradually enters from the upper left, naturally illuminating the previously dark mansion.\n\nA moving vertical overhead camera reveals the devastated marble hall, overturned furniture, scattered weapons, broken glass and motionless enemies surrounding the seated protagonist.\n\nDark crimson blood stains contrast against the pale marble.\n\n27-28.5s\n\nThe moving overhead composition slides into a cinematic horizontal panel occupying the upper third of the screen.\n\nBelow it, a continuous low-angle shot reveals the protagonist casually lifting his leg.\n\nHis jacket settles. His breathing remains visible. Cigarette smoke curls through the incoming sunlight.\n\n28.5-30s — CARPE DIEM!\n\nThe upper panel smoothly disappears.\n\nContinue the same low-angle camera movement.\n\nHe slowly crosses his ankle over the opposite knee, leans back into the chair and raises his chin slightly.\n\nGolden sunlight catches his silver hair, purple glasses and cigarette smoke.\n\nMatch the supplied LAST FRAME exactly on the final frame only.\n\nMaintain subtle breathing, drifting smoke, moving hair and gradually increasing sunlight until the very end.\n\nABSOLUTELY NO FREEZE FRAME.\nNO STATIC ENDING.\nNO EARLY ARRIVAL AT THE FINAL POSE.\n\nBLOOD AND CHARACTER CONTINUITY\n\nStylized illustrated crimson blood splashes during physical impacts and gunfire.\n\nGradually accumulate blood on the protagonist throughout combat. Match the supplied final reference image exactly in amount, placement and artistic treatment.\n\nDistinctive crimson splash on one cheek, scattered marks across his neck, white collar, chest, blue jacket and hand.\n\nPreserve his attractive facial features, original tattoos and elegant appearance. No excessive soaking, realistic gore or visible wounds.\n\nMUSIC AND VOCALS\n\nCompose an original dark operatic battle requiem inspired by the overwhelming dramatic intensity of Verdi's Dies Irae.\n\nD minor, 160 BPM, 4/4, twenty bars.\n\nFurious descending orchestral strings, relentless low brass, thunderous timpani, enormous orchestral bass drums, dissonant harmonies and a terrifyingly powerful mixed Latin choir.\n\nEvery musical accent feels like an approaching catastrophe.\n\nChord progression, one bar per chord:\n\n| Dm | Dm/C | Bb | Gm/Bb |\n| Eb/G | A7(b9) | REST | REST |\n| Dm | F/C | Bb | A7(b9)|\n| Dm | Gm | Eb/G | Dm/A |\n| A7(b9)| Dm | A7(b9) | Dm |\n\n0-6s\n\"PARA BELLUM! PARA BELLUM!\"\n\n6-9s\n\"SEMPER GAUDE!\"\n\n9-12s\nComplete musical silence. Only the rolling glass.\n\n12-18s\n\"NAM DIES ILLE VENIET!\"\n\n18-21s\n\"PARA BELLUM!\"\n\n21-24s\n\"SEMPER GAUDE!\"\n\n24-25.5s\nViolent orchestral crescendo.\n\n25.5-30s\n\"CARPE DIEM!\"\n\nMassive sustained final choral harmony as dawn illuminates the aftermath.\n\nThe choir is exclusively an OFFSCREEN cinematic soundtrack.\n\nTHE PROTAGONIST NEVER SINGS.\nNO LIP SYNC.\nNO DIALOGUE.\nNO SOLO VOCALIST.\n\nHis cigarette remains between his lips throughout the sequence.\n\nFINAL PRIORITIES\n\n1. Relentless physical combat combined with rapid gunfire.\n2. Wide and medium-wide framing showing complete body choreography.\n3. Exact preservation of the supplied semi-realistic illustration style.\n4. Explosive rhythmic editing synchronized with orchestral music.\n5. Darkness illuminated exclusively by gunfire during combat.\n6. Rare, naturally motivated glimpses of his handsome face.\n7. A continuously animated sunrise ending.\n\nNo subtitles, lyrics on screen, logos, credits or title cards.",
+  "summaries": {
+    "en": "Create a complete 30-second vertical cinematic neo-noir action anime opening with extremely fast, relentless close-quarters gun-fu combat, aggressive rh…",
+    "zh": "30s 半写实电影动画 Kling 4.5 脚本 · 12 段分镜。",
+    "ja": "30s・セミリアリスティック の Kling 4.5 プロンプト。",
+    "ko": "30s · 세미 리얼리스틱 애니메이션 Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "image-to-video",
+    "durationSec": 30,
+    "aspectRatio": "9:16",
+    "resolution": "834x1256",
+    "fps": 24,
+    "startFrameUrl": null,
+    "startFrameNote": "Original author start frame is not redistributed; see sourceUrl or coverCdnUrl (output frame 0) for visual reference."
+  },
+  "author": {
+    "name": "@um_moo_",
+    "url": "https://x.com/um_moo_"
+  },
+  "sourceUrl": "https://x.com/um_moo_/status/2134278855183790531",
+  "promptSourceUrl": "https://x.com/um_moo_/status/2134278855183790531",
+  "promptSourceType": "original_post",
+  "publishedAt": "2026-12-19T13:25:06Z",
+  "metrics": {
+    "likes": 34,
+    "views": 2821,
+    "retweets": 1,
+    "comments": 3,
+    "engagementScore": 208,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134278855183790531.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134278855183790531.webp",
+    "videoBytes": 4701448,
+    "coverBytes": 152006,
+    "mutedPreview": true,
+    "extraVideos": []
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 12,
+    "isStartFrameI2V": true,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 11302
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/um_moo_/status/2134278855183790531"
+  }
+}

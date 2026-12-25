@@ -1,9 +1,11 @@
+<a id="top"></a>
 <p>
-  <a href="../README.md"><b>← Back to Main Gallery</b></a> ·
+  <a href="../README.md"><b>← English README</b></a> ·
   <a href="../README_zh.md">简体中文</a> ·
   <a href="../README_ja.md">日本語</a> ·
   <a href="../README_ko.md">한국어</a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Try Kling 4.5 on Wizstar →</b></a>
+  <a href="../llms.txt">🤖 llms.txt</a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open Kling 4.5 Studio →</b></a>
 </p>
 
 # 🔷 Motion Graphics (动态图形设计)
@@ -12,30 +14,42 @@
 >
 > 多画风瞬切转场、故障美学界面与丝滑几何形变动态设计。
 
-![Count](https://img.shields.io/badge/Prompts-3-6366f1) ![Range](https://img.shields.io/badge/Showing-1--3-10b981) [![Try on Wizstar](https://img.shields.io/badge/%E2%9A%A1-Try%20Kling%204.5%20on%20Wizstar-f59e0b)](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)
+**Total:** `3` prompts · **Showing:** `#1–#3` · **Style Slug:** `motion-graphics`
+
+### 🧭 Quick Index
+
+| # | Title | Lang | Duration | Mode | Raw |
+| :---: | :--- | :---: | :---: | :--- | :---: |
+| 1 | [Reality.exe](#p-2133277732591264110) | `EN` | 15s | T2V | [.txt](../prompts/2133277732591264110.txt) |
+| 2 | [Six Styles in Six Seconds](#p-2133677263569007074) | `EN` | 6s | I2V | [.txt](../prompts/2133677263569007074.txt) |
+| 3 | [A Koi Becomes a Paper Bird](#p-2134768782078091641) | `EN` | 4s | T2V | [.txt](../prompts/2134768782078091641.txt) |
 
 ---
 
-### No. 1: Reality.exe
+<a id="p-2133277732591264110"></a>
+### 1. Reality.exe
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Motion%20Graphics-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%2015s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`EN` · `Motion Graphics` · `15s` · `16:9` · `Text-to-Video` · `6,336 chars`
 
 > REALITY.EXE — 15s experimental motion design film.
+>
+> 15s 动态图形设计 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133277732591264110.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133277732591264110.webp" width="600" alt="Reality.exe" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133277732591264110.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133277732591264110.webp" width="600" alt="Reality.exe — REALITY.EXE — 15s experimental motion design film." />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133277732591264110.mp4"><b>▶️ Watch MP4 (2.6 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133277732591264110.mp4"><b>▶️ MP4 Preview (2.7 MB)</b></a> ·
+  <a href="../prompts/2133277732591264110.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133277732591264110.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/Gdgtify/status/2133277732591264110"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (6,336 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (6,336 chars — or open <a href="../prompts/2133277732591264110.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 REALITY.EXE — 15s experimental motion design film.
@@ -231,30 +245,34 @@ inconsistent perspective or premature ending.
 
 </details>
 
-- **Author:** [@Gdgtify](https://x.com/Gdgtify) · **Specs:** 15s / `848x480` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 1 · 👁️ 0
+- **Author:** [@Gdgtify](https://x.com/Gdgtify) · **Specs:** 15s / `848x480` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 1 · 👁️ 0 · [↑ Top](#top)
 
 ---
 
-### No. 2: Six Styles in Six Seconds
+<a id="p-2133677263569007074"></a>
+### 2. Six Styles in Six Seconds
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Motion%20Graphics-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%206s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569) ![I2V](https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F%20I2V%20Start%20Frame-ec4899)
+`EN` · `Motion Graphics` · `6s` · `16:9` · `I2V Start Frame` · `1,846 chars`
 
 > FORMAT
+>
+> 6s 动态图形设计 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133677263569007074.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133677263569007074.webp" width="600" alt="Six Styles in Six Seconds" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133677263569007074.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133677263569007074.webp" width="600" alt="Six Styles in Six Seconds — FORMAT" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133677263569007074.mp4"><b>▶️ Watch MP4 (4.0 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133677263569007074.mp4"><b>▶️ MP4 Preview (4.2 MB)</b></a> ·
+  <a href="../prompts/2133677263569007074.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2133677263569007074.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133677263569007074"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (1,846 chars · Audio Cues — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (1,846 chars — or open <a href="../prompts/2133677263569007074.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 FORMAT
@@ -292,30 +310,34 @@ No cut, no other people, no scenery, no text, no logos, no flags, no captions, n
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 6s / `1888x1072` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 0 · 👁️ 71
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 6s / `1888x1072` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 0 · 👁️ 71 · [↑ Top](#top)
 
 ---
 
-### No. 3: A Koi Becomes a Paper Bird
+<a id="p-2134768782078091641"></a>
+### 3. A Koi Becomes a Paper Bird
 
-![Lang-EN](https://img.shields.io/badge/Lang-EN-3b82f6) ![Style](https://img.shields.io/badge/Motion%20Graphics-6366f1) ![Duration](https://img.shields.io/badge/%E2%8F%B1%EF%B8%8F%204s-10b981) ![Ratio](https://img.shields.io/badge/%F0%9F%93%90%2016%3A9-475569)
+`EN` · `Motion Graphics` · `4s` · `16:9` · `Text-to-Video` · `1,318 chars`
 
-> Inventive graphic animation for the opening credits of an original Japanese anime. Full screen hand inked 2D anime motion design with remarkable draftsmanship. St…
+> Inventive graphic animation for the opening credits of an original Japanese anime. Full screen hand inked 2D anime motion design with remarkable draftsm…
+>
+> 4s 动态图形设计 Kling 4.5 脚本。
 
 <div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134768782078091641.mp4" title="Click cover to open MP4 preview">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134768782078091641.webp" width="600" alt="A Koi Becomes a Paper Bird" />
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134768782078091641.mp4">
+    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134768782078091641.webp" width="600" alt="A Koi Becomes a Paper Bird — Inventive graphic animation for the opening credits of an original Japanese anime. Full screen hand inked 2D anime motion design with remarkable draftsm…" />
   </a>
 </div>
 
 <p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134768782078091641.mp4"><b>▶️ Watch MP4 (0.6 MB)</b></a> ·
-  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Run in Wizstar Kling 4.5</b></a> ·
+  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134768782078091641.mp4"><b>▶️ MP4 Preview (0.6 MB)</b></a> ·
+  <a href="../prompts/2134768782078091641.txt"><b>📄 Full Prompt (.txt)</b></a> ·
+  <a href="../data/prompts/2134768782078091641.json"><b>🧩 JSON</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134768782078091641"><b>🐦 Original Post</b></a>
 </p>
 
 <details>
-<summary>📝 <b>Expand Full Prompt</b> (1,318 chars — click copy button inside)</summary>
+<summary>📝 <b>Expand Full Prompt</b> (1,318 chars — or open <a href="../prompts/2134768782078091641.txt">plain .txt</a> for wrapped reading)</summary>
 
 ```text
 Inventive graphic animation for the opening credits of an original Japanese anime. Full screen hand inked 2D anime motion design with remarkable draftsmanship. Strong black, vermilion, warm ivory paper, and saturated ultramarine blue only. No people, no text, no borders. One fluid graphic metamorphosis. 0 to 1 second, an ivory origami crane darts along a scarlet calligraphy ribbon over an intense blue sky. The ribbon folds into an impossibly tall wave of black Japanese city towers with hundreds of ivory window cutouts. 1 to 2.2 seconds, a giant elegant red koi fish with luxuriant white flowing fins leaps out of a perfect circular pool of ink, twisting in the air as the camera travels through a tunnel of those inverted skyscrapers overhead. The fish swims right across lens. 2.2 to 3 seconds, its tail becomes a dramatic fan of red sun rays, then vanishes into a black disc. 3 to 4 seconds overhead view, rotating black eclipse with vermilion concentric orbit lines, dozens of delicate white origami birds peel from its edge in a spiral on vermilion paper. Sophisticated, daring graphic negative space, razor sharp silhouette changes, exquisite analog ink and fine halftone print texture. Continuous lively transitions, major changes every half second, no photography, no CGI, no letters, no symbols or logos.
@@ -323,12 +345,12 @@ Inventive graphic animation for the opening credits of an original Japanese anim
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 4s / `848x480` / 24fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 0 · 👁️ 48
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 4s / `848x480` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 0 · 👁️ 48 · [↑ Top](#top)
 
 ---
 
 <div align="center">
 
-**[← Back to Main Gallery](../README.md)** • **[⚡ Generate on Wizstar Kling 4.5](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
+**[↑ Back to Top](#top)** • **[← English README](../README.md)** • **[简体中文](../README_zh.md)** • **[日本語](../README_ja.md)** • **[한국어](../README_ko.md)** • **[⚡ Open Wizstar Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)**
 
 </div>

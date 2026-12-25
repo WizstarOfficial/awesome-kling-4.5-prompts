@@ -1,0 +1,85 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "2134283196586168785",
+  "title": "Wrong Girl to Save",
+  "style": "Stylized 3D / CGI",
+  "styleSlug": "stylized-3d-cgi",
+  "lang": "zh",
+  "model": "Kling 4.5",
+  "seoSlug": "wrong-girl-to-save-kling-4-5-prompt",
+  "tags": [
+    "stylized-3d-cgi",
+    "multi-shot",
+    "audio-cues",
+    "combat-action",
+    "camera-choreography",
+    "sports",
+    "comedy-cute"
+  ],
+  "prompt": "【核心制作要求】\n生成一部时长严格为30秒、16:9横屏、24FPS的高品质美式3D卡通动作喜剧短片。\n\n故事发生在美国纽约曼哈顿街头，融合经典好莱坞英雄主义电影的出场仪式感、紧张刺激的动作格斗、夸张的卡通物理效果、美式冷幽默以及出人意料的喜剧反转。\n\n前18秒让观众相信这是一场经典的英雄救美故事，最后12秒彻底颠覆观众的预期。\n【角色身份与视觉锁定】\n\n角色A：疯狂反派（@图1）\n\n严格锁定图1人物的绿色卷发、白色小丑妆容、黑色眼妆、红色嘴角、紫色长风衣、绿色马甲及夸张的大头小身体比例。\n\n性格疯狂、狡猾、浮夸，具有街头表演者般的戏剧性，擅长冷嘲热讽。\n\n角色B：反派女粉丝（@图2）\n\n严格锁定图2成年女性的酒红色头巾、黑框眼镜、棕色大眼睛、黑色服装、腕表及身体比例。\n\n表面文静无辜，实际是疯狂反派的忠实粉丝，具有犀利、直接、毫不客气的美式幽默感。\n\n角色C：冷酷英雄（@图3）\n\n严格锁定图3人物的黑色短发、飞行员墨镜、面部特征、胡茬、蓝色西装、白衬衫、领带、棕色皮鞋及大头小身体比例。\n\n性格沉默寡言、身手敏捷、自信冷酷，具有强烈的正义感和经典美国动作电影孤胆英雄的气质。\n\n实际视频生成必须以用户上传的三张原始参考图片为唯一角色身份依据，禁止根据其他图像重新设计角色。\n【统一视觉风格】\n超精细3D CGI卡通电影风格，Chibi大头小身体造型，PBR物理材质渲染，结合高精度收藏级人物模型与好莱坞动画电影的角色表演。\n\n真实细腻的皮肤纹理、毛孔、发丝、织物纤维、皮革纹理、玻璃反射、环境光遮蔽、全局光照、次表面散射、电影级体积光和粒子特效。\n\n三个角色的头身比例、材质精度、渲染方式及动画表现必须始终统一。\n\n允许夸张的面部表情、眉毛运动、眼球转动和具有喜剧效果的身体惯性，但不得改变人物原有身份特征。\n二、30秒精确分镜与剧情时间轴\nSHOT 01｜00:00至00:02｜纽约街头陷入混乱\n24mm广角镜头，纽约曼哈顿街头，黄色出租车、热狗摊、消防栓、街边商铺、高楼大厦。\n\n画面深处突然发生极具卡通电影效果的爆炸，橙色火球、浓烟、纸屑和汽车警报瞬间打破街头的平静。\n\n行人惊慌撤离，镜头受到轻微冲击震动。\n\n极具冲击力的管弦乐与重型打击乐瞬间响起。\nSHOT 02｜00:02至00:04｜疯狂反派登场\n低角度35mm镜头。\n\n角色A从翻滚的烟雾中悠然走出，紫色风衣随风摆动，双手向两侧张开，仿佛正在进行一场盛大的舞台演出。\n\n他欣赏着混乱的街景，露出得意的笑容。\n\n反派A：\n\n“Now THAT'S urban renewal!”\n\n（这才叫城市改造！）\nSHOT 03｜00:04至00:06｜无辜女孩陷入危险\n角色B站在街边，手中拿着智能手机，惊讶地望向爆炸方向。\n\n一块松脱的广告招牌从上方坠落。\n\n她抬头瞪大眼睛，身体瞬间僵住，眼镜中倒映出正在接近的招牌。\n\n镜头快速切换至她惊恐的面部特写。\nSHOT 04｜00:06至00:08｜英雄闪电登场\n角色C突然从画面侧面高速冲入。\n\n他抱住角色B，迅速带她脱离危险区域。\n\n广告牌在他们身后重重砸落，扬起一片灰尘。\n\n镜头短暂减速至40%速度，蓝色西装衣角、红色头巾和飞扬的尘埃形成极具电影感的画面。\n\n英雄救美的标志性镜头。\nSHOT 05｜00:08至00:10｜经典英雄主义时刻\n角色C将角色B平稳放下，冷酷地整理领带，扶正墨镜。\n\n角色B欲言又止，试图开口。\n\n英雄却已经转身望向反派。\n\n英雄C：\n\n“Stay back. I've got this.”\n\n（往后站，交给我。）\n\n角色B困惑地眨了眨眼睛。\nSHOT 06｜00:10至00:12｜正邪对峙\n低机位横向移动镜头。\n\n角色A与角色C在街道中央正面相对，烟雾从两人之间缓缓穿过。\n\n反派歪着脑袋打量英雄的蓝色西装。\n\n反派A：\n\n“Nice suit. Terrible timing.”\n\n（西装不错，来得真不是时候。）\n\n英雄面无表情，握紧拳头。\nSHOT 07｜00:12至00:14｜高速格斗爆发\n角色A与角色C同时冲向对方。\n\n爆发出高速、连续、富有重量感的近身格斗。\n\n快速拳击、闪避、格挡、旋身反击与身体碰撞自然衔接。\n\n35mm侧向跟拍，保持双人动作完整可见。\n\n拳脚接触产生轻微卡通冲击波、空气扰动和夸张的表情变化。\n\n动作保持正常速度，避免拖沓的慢动作。\nSHOT 08｜00:14至00:16｜激烈动作与美式喜剧\n两人在连续搏斗中撞到街边的热狗餐车。\n\n番茄酱瓶和芥末酱瓶弹向空中。\n\n反派的脸上意外溅到一团黄色芥末酱。\n\n他短暂愣住，露出极度嫌弃的表情。\n\n英雄趁机将反派击倒在一堆柔软的纸箱中。\n\n整个动作流畅快速，保持非血腥的卡通喜剧表现。\nSHOT 09｜00:16至00:18｜英雄的胜利\n英雄C站在倒下的反派面前，缓缓整理西装袖口。\n\n低角度仰拍，阳光穿过烟雾，勾勒出英雄的身体轮廓。\n\n宏伟的铜管乐与弦乐达到高潮，营造经典好莱坞英雄胜利的仪式感。\n\n他自信地转身，走向角色B。\nSHOT 10｜00:18至00:21｜等待感谢的英雄\n英雄摘下墨镜，露出自信而略带得意的表情。\n\n英雄C：\n\n“You're safe now, ma'am.”\n\n（女士，你现在安全了。）\n\n角色B面无表情地盯着他。\n\n短暂沉默。\n\n英雄主义背景音乐突然停止，响起唱片急停的滑稽音效。\nSHOT 11｜00:21至00:24｜剧情惊天反转\n角色B突然双手叉腰，愤怒地瞪着英雄。\n\n女粉丝B：\n\n“Dude! I waited six hours for his autograph!”\n\n（老兄！为了他的签名，我排了六个小时的队！）\n\n她极其嫌弃地推开挡在面前的英雄，急匆匆朝反派跑去。\n\n英雄的笑容瞬间凝固。\nSHOT 12｜00:24至00:27｜反派与粉丝的快乐合影\n角色B来到反派身边，将他从纸箱中扶起。\n\n她的愤怒表情瞬间变成兴奋的笑容，开心地拿出手机，亲昵地凑到反派身旁自拍。\n\n女粉丝B：\n\n“Oh my God! Huge fan!”\n\n（天哪！我是你的超级粉丝！）\n\n反派迅速整理头发，摆出一个优雅又疯狂的自拍姿势。\n\n反派A：\n\n“Finally, someone with taste.”\n\n（总算遇到个有品位的人。）\n\n手机发出清脆的拍照声。\nSHOT 13｜00:27至00:30｜英雄彻底怀疑人生\n镜头缓缓推向英雄C的面部。\n\n英雄目瞪口呆，眉毛高高抬起，下巴缓缓张开，手中的墨镜滑落到鼻尖，整个人彻底陷入自我怀疑。\n\n他望了望正在开心自拍的两人，又望了望满目狼藉的纽约街头。\n\n沉默片刻，缓缓直视镜头。\n\n英雄C：\n\n“I should've called in sick.”\n\n（我今天真该请病假。）\n\n远处突然传来一声滑稽的汽车喇叭声。\n\n英雄无奈地闭上眼睛。\n\n画面切黑，伴随简短的爵士铜管喜剧尾奏结束。",
+  "summaries": {
+    "en": "31s Stylized 3D / CGI Kling 4.5 prompt · 13 timed cuts.",
+    "zh": "【核心制作要求】",
+    "ja": "31s・スタイライズド3D・CGI の Kling 4.5 プロンプト。",
+    "ko": "31s · 스타일라이즈드 3D · CGI Kling 4.5 프롬프트."
+  },
+  "featured": false,
+  "featuredRank": null,
+  "generation": {
+    "mode": "text-to-video",
+    "durationSec": 31,
+    "aspectRatio": "16:9",
+    "resolution": "1278x724",
+    "fps": 30,
+    "startFrameUrl": null,
+    "startFrameNote": "Pure text-to-video prompt (no start frame reference detected)."
+  },
+  "author": {
+    "name": "@hxhxhx0916",
+    "url": "https://x.com/hxhxhx0916"
+  },
+  "sourceUrl": "https://x.com/hxhxhx0916/status/2134283196586168785",
+  "promptSourceUrl": "https://x.com/hxhxhx0916/status/2134283201807815078",
+  "promptSourceType": "author_reply",
+  "publishedAt": "2026-12-19T13:42:21Z",
+  "metrics": {
+    "likes": 15,
+    "views": 2289,
+    "retweets": 0,
+    "comments": 4,
+    "engagementScore": 98,
+    "capturedAt": "2026-12-24"
+  },
+  "media": {
+    "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134283196586168785.mp4",
+    "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134283196586168785.webp",
+    "videoBytes": 4583092,
+    "coverBytes": 188064,
+    "mutedPreview": true,
+    "extraVideos": [
+      {
+        "item": 2,
+        "videoCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134283196586168785-2.mp4",
+        "coverCdnUrl": "https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134283196586168785-2.webp",
+        "durationSec": 31,
+        "resolution": "848x480",
+        "videoBytes": 2062282
+      }
+    ]
+  },
+  "features": {
+    "isLongForm": false,
+    "isExtendedOver45s": false,
+    "isMultiShot": true,
+    "cutCount": 13,
+    "isStartFrameI2V": false,
+    "isJsonPrompt": false,
+    "hasAudioCue": true,
+    "promptChars": 2857
+  },
+  "rights": {
+    "promptOwner": "original_creator",
+    "attributionRequired": true,
+    "sourceUrl": "https://x.com/hxhxhx0916/status/2134283196586168785"
+  }
+}
