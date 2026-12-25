@@ -18,14 +18,14 @@
 
 ### 🧭 Quick Index
 
-| # | Title | Lang | Duration | Mode | Raw |
+| # | Title | Lang | Duration | Mode | Length |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 1 | [Flooded Server Cathedral](#p-2134064397677219878) | `EN` | 48s | I2V | [.txt](../prompts/2134064397677219878.txt) |
-| 2 | [Brickstreet Burn](#p-2134273613725667623) | `EN` | 45s | T2V | [.txt](../prompts/2134273613725667623.txt) |
-| 3 | [The Hollow Drop](#p-2132817039484235870) | `EN` | 45s | I2V | [.txt](../prompts/2132817039484235870.txt) |
-| 4 | [The Stolen Pizza](#p-2132520055258902958) | `EN` | 45s | T2V | [.txt](../prompts/2132520055258902958.txt) |
-| 5 | [Felt and Brass Miniatures](#p-2133142088019566858) | `ZH` | 45s | T2V | [.txt](../prompts/2133142088019566858.txt) |
-| 6 | [A Porter on the Pier](#p-2132856256323076269) | `ZH` | 45s | I2V | [.txt](../prompts/2132856256323076269.txt) |
+| 1 | [Flooded Server Cathedral](#p-2134064397677219878) | `EN` | 48s | I2V | 10,961 chars |
+| 2 | [Brickstreet Burn](#p-2134273613725667623) | `EN` | 45s | T2V | 10,987 chars |
+| 3 | [The Hollow Drop](#p-2132817039484235870) | `EN` | 45s | I2V | 9,912 chars |
+| 4 | [The Stolen Pizza](#p-2132520055258902958) | `EN` | 45s | T2V | 4,448 chars |
+| 5 | [Felt and Brass Miniatures](#p-2133142088019566858) | `ZH` | 45s | T2V | 1,694 chars |
+| 6 | [A Porter on the Pier](#p-2132856256323076269) | `ZH` | 45s | I2V | 653 chars |
 
 ---
 
@@ -46,13 +46,11 @@
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134064397677219878.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2134064397677219878.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134064397677219878.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/abulu8/status/2134064397677219878"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (18 cuts · 10,961 chars — or open <a href="../prompts/2134064397677219878.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 FLOODED SERVER CATHEDRAL — BRICK PROTOCOL
@@ -161,8 +159,6 @@ Brickfilm stop-motion with deliberate frame-stutter on impacts, glossy ABS specu
 No music. Ambience: constant low server hum, dripping water, faint electrical crackle, distant alarm. Effects: stud-cannon snap-clacks, plastic bursts, splashes, blade ratchets, crashing bricks, glass chimes. Neo-Brick's voice sounds close and dry; the Warden produces only static hiss and metallic screams, heavy and near.
 ```
 
-</details>
-
 - **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 48s / `1032x580` / 479000000fps · **Published (UTC):** 2026-12-18 · ❤️ 178 · 👁️ 20.2K · [↑ Top](#top)
 
 ---
@@ -184,13 +180,11 @@ No music. Ambience: constant low server hum, dripping water, faint electrical cr
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134273613725667623.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2134273613725667623.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134273613725667623.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/abulu8/status/2134273613725667623"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (15 cuts · 10,987 chars — or open <a href="../prompts/2134273613725667623.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 BRICKSTREET BURN
@@ -289,8 +283,6 @@ Battered consumer camcorder with a clip-on macro lens, held by a running operato
 No music. Ambience: roaring fire, crumbling brick, distant sirens that never arrive, wind through smoke. Effects: plastic clack and clatter, glass tinkle, metal scrape, engine growl, shotgun blasts, explosion. Drifter sounds close, breathing rough; the Sheriff and deputies sound closer when in frame, muffled when not.
 ```
 
-</details>
-
 - **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 45s / `1060x596` / 1364000000fps · **Published (UTC):** 2026-12-19 · ❤️ 140 · 👁️ 14.3K · [↑ Top](#top)
 
 ---
@@ -312,13 +304,11 @@ No music. Ambience: roaring fire, crumbling brick, distant sirens that never arr
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132817039484235870.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2132817039484235870.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132817039484235870.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/abulu8/status/2132817039484235870"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (18 cuts · 9,912 chars — or open <a href="../prompts/2132817039484235870.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Title: THE HOLLOW DROP
@@ -428,8 +418,6 @@ SFX: roar of collapse fading into wind.
  No music, no score. Ambience: dripping water, distant waterfall roar, cavern echo, wind through gaps. Effects: brick clatter, plate crumble, chain whip cracks, claw scrapes, ragged breathing, rock cracking, a final collapse thunder. No dialogue. Stalker roars are close and wet; the waterfall stays distant and constant.
 ```
 
-</details>
-
 - **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 45s / `1058x600` / 1355000000fps · **Published (UTC):** 2026-12-15 · ❤️ 121 · 👁️ 9,015 · [↑ Top](#top)
 
 ---
@@ -451,13 +439,11 @@ SFX: roar of collapse fading into wind.
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132520055258902958.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2132520055258902958.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132520055258902958.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Diplomeme/status/2132520055258902958"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 4,448 chars — or open <a href="../prompts/2132520055258902958.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Create an EXACTLY 45-second cinematic, high-end stop-motion claymation dark comedy titled “THE MISSING PIZZA,” inspired by the intense desert crime-thriller atmosphere of Breaking Bad. Vertical 9:16 composition, designed for viral YouTube Shorts, TikTok and Instagram Reels.
@@ -508,8 +494,6 @@ NEGATIVE PROMPT: Generic CGI, smooth computer animation, glossy plastic characte
 OUTPUT: Exactly 45 seconds, 4K, vertical 9:16, premium theatrical stop-motion quality, fast-paced visual storytelling, strong opening hook, escalating absurdity and a seamless replay loop.
 ```
 
-</details>
-
 - **Author:** [@Diplomeme](https://x.com/Diplomeme) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-14 · ❤️ 21 · 👁️ 1,822 · [↑ Top](#top)
 
 ---
@@ -531,15 +515,13 @@ OUTPUT: Exactly 45 seconds, 4K, vertical 9:16, premium theatrical stop-motion qu
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133142088019566858.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133142088019566858.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133142088019566858.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/liyue_ai/status/2133142088019566858"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (67s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133142088019566858-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 1,694 chars — or open <a href="../prompts/2133142088019566858.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 【核心设定与规格】
@@ -566,8 +548,6 @@ OUTPUT: Exactly 45 seconds, 4K, vertical 9:16, premium theatrical stop-motion qu
 全程严守手工定格羊毛毡与旧金属材质质感，绝不漂移为光滑CG。音乐随四幕情绪自然推进：第一幕轻快俏皮的手工八音盒与木琴拨弦；第二幕节奏加快的滑稽弦乐；第三幕跌落瞬间的紧绷停顿与灯光熄灭后的轻微低落寂静；第四幕胖飞蛾点亮瞬间缓缓升起的温暖治愈钢琴与大提琴旋律。搭配发条轻微滴答声、木梯吱呀声、翅膀扑棱声、木头断裂声、落叶沙沙声与灯泡轻滋熄灭声，无任何水印或无关文字。
 ```
 
-</details>
-
 - **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 45s / `1060x602` / 30fps · **Published (UTC):** 2026-12-16 · ❤️ 13 · 👁️ 4,020 · [↑ Top](#top)
 
 ---
@@ -589,13 +569,11 @@ OUTPUT: Exactly 45 seconds, 4K, vertical 9:16, premium theatrical stop-motion qu
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132856256323076269.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
-  <a href="../prompts/2132856256323076269.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132856256323076269.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Adam38363368936/status/2132856256323076269"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 653 chars — or open <a href="../prompts/2132856256323076269.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。
@@ -610,8 +588,6 @@ OUTPUT: Exactly 45 seconds, 4K, vertical 9:16, premium theatrical stop-motion qu
 38–45秒，她笑眯眯地把铜币塞进他胸前口袋。固定全景，壮汉笔直沉进木板，直到只剩圆帽。停半拍，一只手伸出来，用手帕擦了擦帽檐。
 原创低音管配乐，每次他恢复体面时奏同一小句。最后铜币轻响之后完全安静，只听见手帕摩擦。
 ```
-
-</details>
 
 - **Author:** [@Adam38363368936](https://x.com/Adam38363368936) · **Specs:** 45s / `1060x602` / 30fps · **Published (UTC):** 2026-12-15 · ❤️ 6 · 👁️ 825 · [↑ Top](#top)
 

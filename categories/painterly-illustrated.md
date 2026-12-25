@@ -18,23 +18,23 @@
 
 ### 🧭 Quick Index
 
-| # | Title | Lang | Duration | Mode | Raw |
+| # | Title | Lang | Duration | Mode | Length |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 1 | [Momo Lights the Town](#p-2132943787391615367) | `JA` | 45s | I2V | [.txt](../prompts/2132943787391615367.txt) |
-| 2 | [A Crayon Crush](#p-2132751070543925684) | `EN` | 45s | I2V | [.txt](../prompts/2132751070543925684.txt) |
-| 3 | [Green Lightning and Orange Fire](#p-2134586680753713246) | `EN` | 45s | I2V | [.txt](../prompts/2134586680753713246.txt) |
-| 4 | [Fire Seeds](#p-2132963372715188392) | `EN` | 45s | I2V | [.txt](../prompts/2132963372715188392.txt) |
-| 5 | [Mia and the Little Cloud](#p-2133087312791982447) | `ZH` | 45s | I2V | [.txt](../prompts/2133087312791982447.txt) |
-| 6 | [Winter Duel in Teal and Orange](#p-2133571254758396269) | `EN` | 31s | I2V | [.txt](../prompts/2133571254758396269.txt) |
-| 7 | [Watercolor Hand Dance](#p-2135155442867446131) | `EN` | 15s | I2V | [.txt](../prompts/2135155442867446131.txt) |
-| 8 | [The Graffiti Wall](#p-2133147380900102155) | `EN` | 45s | I2V | [.txt](../prompts/2133147380900102155.txt) |
-| 9 | [Headphones in the City](#p-2133447213359767863) | `EN` | 25s | I2V | [.txt](../prompts/2133447213359767863.txt) |
-| 10 | [The High Whistle](#p-2134805663708860892) | `EN` | 45s | T2V | [.txt](../prompts/2134805663708860892.txt) |
-| 11 | [The Painter and the Blue Bird](#p-2133969427590987921) | `EN` | 10s | T2V | [.txt](../prompts/2133969427590987921.txt) |
-| 12 | [Falcon at the Aqueduct](#p-2135527719760965766) | `EN` | 9s | T2V | [.txt](../prompts/2135527719760965766.txt) |
-| 13 | [Six Jizo and Five Hats](#p-2134778157484105782) | `EN` | 45s | T2V | [.txt](../prompts/2134778157484105782.txt) |
-| 14 | [The Two Baskets](#p-2134752054178648205) | `EN` | 45s | T2V | [.txt](../prompts/2134752054178648205.txt) |
-| 15 | [The Domino Door](#p-2133978196332933293) | `EN` | 45s | T2V | [.txt](../prompts/2133978196332933293.txt) |
+| 1 | [Momo Lights the Town](#p-2132943787391615367) | `JA` | 45s | I2V | 9,986 chars |
+| 2 | [A Crayon Crush](#p-2132751070543925684) | `EN` | 45s | I2V | 7,692 chars |
+| 3 | [Green Lightning and Orange Fire](#p-2134586680753713246) | `EN` | 45s | I2V | 3,919 chars |
+| 4 | [Fire Seeds](#p-2132963372715188392) | `EN` | 45s | I2V | 3,473 chars |
+| 5 | [Mia and the Little Cloud](#p-2133087312791982447) | `ZH` | 45s | I2V | 759 chars |
+| 6 | [Winter Duel in Teal and Orange](#p-2133571254758396269) | `EN` | 31s | I2V | 2,814 chars |
+| 7 | [Watercolor Hand Dance](#p-2135155442867446131) | `EN` | 15s | I2V | 3,142 chars |
+| 8 | [The Graffiti Wall](#p-2133147380900102155) | `EN` | 45s | I2V | 8,262 chars |
+| 9 | [Headphones in the City](#p-2133447213359767863) | `EN` | 25s | I2V | 4,447 chars |
+| 10 | [The High Whistle](#p-2134805663708860892) | `EN` | 45s | T2V | 4,284 chars |
+| 11 | [The Painter and the Blue Bird](#p-2133969427590987921) | `EN` | 10s | T2V | 2,156 chars |
+| 12 | [Falcon at the Aqueduct](#p-2135527719760965766) | `EN` | 9s | T2V | 1,228 chars |
+| 13 | [Six Jizo and Five Hats](#p-2134778157484105782) | `EN` | 45s | T2V | 1,870 chars |
+| 14 | [The Two Baskets](#p-2134752054178648205) | `EN` | 45s | T2V | 2,268 chars |
+| 15 | [The Domino Door](#p-2133978196332933293) | `EN` | 45s | T2V | 956 chars |
 
 ---
 
@@ -55,15 +55,13 @@
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132943787391615367.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2132943787391615367.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132943787391615367.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/craftcapitallab/status/2132943787391615367"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (45s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132943787391615367-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (15 cuts · 9,986 chars — or open <a href="../prompts/2132943787391615367.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 冬の短編アニメーション。45秒、横長。開始画像の絵を第一画として、同じ絵本作家が最後まで一枚ずつ描く。台詞のない冬の物語。気乗りしない小人のモモがサンタに頼まれ、街にクリスマスの灯りをともす。仕事を終えたあと、自分の意志でもう一度だけ子のために魔法を使う。喜ぶ父子を見て、モモもようやくクリスマスが楽しみになる。感情は口元だけに出す。
@@ -204,8 +202,6 @@
 台詞、歌詞、ナレーション、字幕、ロゴ、読める文字なし。閉じた本から漏れるサンタの低い鼻声は言葉として聞き取れない。紙の擦れと小さな鈴から始まり、夜の街で木琴と弦の短いワルツ。四軒のリースに一音ずつ。大きな星の直前に静寂。大きな星に澄んだ和音。子の空振りは無音。小さな星には同じ和音のいちばん高い音を一つだけ、そっと鳴らす。子の笑いに父の低く柔らかな笑い声が重なり、モモの横顔まで残る。最後は鈴の二音。音を消しても指の動きと目線で因果がわかる。
 ```
 
-</details>
-
 - **Author:** [@craftcapitallab](https://x.com/craftcapitallab) · **Specs:** 45s / `788x886` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 2,292 · 👁️ 120.8K · [↑ Top](#top)
 
 ---
@@ -227,13 +223,11 @@
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132751070543925684.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2132751070543925684.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132751070543925684.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/imhealmachine/status/2132751070543925684"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 7,692 chars — or open <a href="../prompts/2132751070543925684.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Create a 45-second exceptionally expressive, visually inventive romantic comedy short animation using the uploaded image as the exact character and artistic style reference.
@@ -391,8 +385,6 @@ No subtitles, no typography, no logos, no watermarks, no realistic rendering, no
 The final result should feel like an extraordinarily imaginative handmade animated short about the overwhelming absurdity of having a crush.
 ```
 
-</details>
-
 - **Author:** [@imhealmachine](https://x.com/imhealmachine) · **Specs:** 45s / `1118x624` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 45 · 👁️ 2,468 · [↑ Top](#top)
 
 ---
@@ -414,13 +406,11 @@ The final result should feel like an extraordinarily imaginative handmade animat
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134586680753713246.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2134586680753713246.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134586680753713246.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/itxabdullaa/status/2134586680753713246"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (16 cuts · 3,919 chars — or open <a href="../prompts/2134586680753713246.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 45-second anime fight, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, glassy eyes, detailed hair, painted backgrounds, volumetric light, film grain. Muted teal-grey winter with vivid green lightning and orange fire.
@@ -482,8 +472,6 @@ No music or dialogue. Winter wind, creaking floorboards, electric crackles, roar
 Consistent faces, hairstyles, proportions, outfits and bar layout. Environmental damage accumulates without resetting. Clear choreography, believable momentum, accurate contact and natural reactions. Pure hand-drawn 2D anime. No 3D, morphing, excessive camera shake, text, logos or watermarks
 ```
 
-</details>
-
 - **Author:** [@itxabdullaa](https://x.com/itxabdullaa) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 32 · 👁️ 1,077 · [↑ Top](#top)
 
 ---
@@ -505,15 +493,13 @@ Consistent faces, hairstyles, proportions, outfits and bar layout. Environmental
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2132963372715188392.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132963372715188392.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/itsPixieVerse/status/2132963372715188392"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (55s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132963372715188392-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (12 cuts · 3,473 chars — or open <a href="../prompts/2132963372715188392.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Painterly anime action film: flat colour blocks, loose rough brushwork on the edges, hard-edged shadow shapes, muted green-grey palette, dynamic sakuga animation with speed lines, smear frames, fluid hair, skirt and coat, flying embers and leaves. Animate from the start frame to the end frame and keep both characters, the ancient forest and the art style exactly as in the frames. Elowen is the auburn-haired forest druid; Ashur is the cinder sorcerer with ember-tipped braids.
@@ -533,8 +519,6 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 [34-38s] Cut to a medium shot. Twisting young trunks wrap around Ashur and lift him high off the ground as his flames snuff out in hissing steam. ACTING: his face goes from rage to stunned disbelief. SFX: steam hiss, creaking wood.
 [38-45s] Cut to a low wide shot that pushes in slowly and settles on the end frame: smoke drifting through gold shafts of dawn, Ashur held high and bound in twisting trunks, Elowen standing on a root facing him, hair blowing. ACTING: she looks up at him with a small serene smile. Elowen, gently: "Thank you for the fire." SFX: birds returning, a soft breeze, embers fading.
 ```
-
-</details>
 
 - **Author:** [@itsPixieVerse](https://x.com/itsPixieVerse) · **Specs:** 45s / `1118x624` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 20 · 👁️ 794 · [↑ Top](#top)
 
@@ -557,13 +541,11 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133087312791982447.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
-  <a href="../prompts/2133087312791982447.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133087312791982447.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Stellakjbk/status/2133087312791982447"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 759 chars — or open <a href="../prompts/2133087312791982447.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 全局设定： 画面风格为细腻日系手绘水彩动画，透明水彩叠色与钢笔线稿，带有柔和纸张纹理与树叶斑驳碎光，空气中漂浮着发光微尘。 角色特征保持一致：少女米娅（深色卷发高髻系朱红发带，面带雀斑，身穿青绿刺绣外套与奶白衣袖）、白猫（戴橙色领巾）、小乌云（靛蓝色棉絮形态，尾部有V形缺口，两枚白色发光圆眼）。 全片无文字、无字幕、无水印，动作与运镜平滑流畅。 
@@ -576,8 +558,6 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 【15-20秒】飞越云海与团聚 广角镜头快速拉远并俯仰升高，形成宏大的黄昏全景。小乌云身后飘曳着朱红飘带，欢快地穿透金色云海，奔向远方迎面而来的两朵巨大浅蓝母云怀抱。夕阳洒下万道金光，在弥散的水雾中折射出一道柔和的彩虹。工坊露台上，少女与白猫背对镜头并肩伫立，花朵在木栏旁静静绽放，定格在宁静治愈的云端晚景之中。
 ```
-
-</details>
 
 - **Author:** [@Stellakjbk](https://x.com/Stellakjbk) · **Specs:** 45s / `892x504` / 60fps · **Published (UTC):** 2026-12-16 · ❤️ 10 · 👁️ 703 · [↑ Top](#top)
 
@@ -600,13 +580,11 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133571254758396269.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133571254758396269.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133571254758396269.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/jemachristian/status/2133571254758396269"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (12 cuts · 2,814 chars — or open <a href="../prompts/2133571254758396269.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 30-second anime fight film, 16:9, 24fps. Semi-realistic painterly 2D anime: fine linework, detailed glassy eyes, strand-by-strand hair, painted backgrounds, soft volumetric light, light film grain. Muted teal-grey winter afternoon where only the green lightning and orange fire are vivid. Multi-shot with hard cuts.
@@ -645,8 +623,6 @@ No music, no dialogue. Glass rattle, crackling lightning, roaring fire, heavy bo
 Faces, outfits and bar never change. Pure 2D anime, no 3D look. No text, logos or watermark.
 ```
 
-</details>
-
 - **Author:** [@jemachristian](https://x.com/jemachristian) · **Specs:** 31s / `1282x728` / 30fps · **Published (UTC):** 2026-12-17 · ❤️ 6 · 👁️ 616 · [↑ Top](#top)
 
 ---
@@ -668,13 +644,11 @@ Faces, outfits and bar never change. Pure 2D anime, no 3D look. No text, logos o
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135155442867446131.mp4"><b>▶️ MP4 Preview (1.3 MB)</b></a> ·
-  <a href="../prompts/2135155442867446131.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135155442867446131.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/N1n3VASthR33H/status/2135155442867446131"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 3,142 chars — or open <a href="../prompts/2135155442867446131.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Use the reference image and precisely preserve the character design, facial features, outfit, and art style. Stylized 2D Japanese anime painterly animation with delicate dark ink outlines, soft textured watercolor and gouache brushwork, cool diffused lighting, crisp glossy highlights, and exquisite hand-drawn animation.
@@ -693,8 +667,6 @@ Use the reference image and precisely preserve the character design, facial feat
 
 ​Fluid snappy choreography, crisp clean finger articulation, expressive eye acting, natural sheer fabric physics, bouncy hair motion, seamless transitions, consistent anatomy and accurate five-finger hand structure. Upbeat dream-pop electronic TikTok dance beat with crisp percussion. No deformed or extra fingers, no dialogue, text, watermarks, CGI, or character duplication.
 ```
-
-</details>
 
 - **Author:** [@N1n3VASthR33H](https://x.com/N1n3VASthR33H) · **Specs:** 15s / `560x704` / 24fps · **Published (UTC):** 2026-12-21 · ❤️ 8 · 👁️ 497 · [↑ Top](#top)
 
@@ -717,13 +689,11 @@ Use the reference image and precisely preserve the character design, facial feat
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133147380900102155.mp4"><b>▶️ MP4 Preview (4.9 MB)</b></a> ·
-  <a href="../prompts/2133147380900102155.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133147380900102155.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133147380900102155"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (10 cuts · 8,262 chars — or open <a href="../prompts/2133147380900102155.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 SCENE CONTEXT
@@ -797,8 +767,6 @@ POSITIVE CONSTRAINTS
 The first two seconds are a complete hook: the opening blow is already landing in the very first frame. The drawing style described in STYLE is held in every single frame, from the first to the last: the same line, the same paint handling, the same palette, the same face design, the look of one illustrator's hand. Every frame is asymmetric: the subject sits on a third and the action line runs on a diagonal. Attacker and target share the frame on every blow, and both sides land blows. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in English. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 1,186 · [↑ Top](#top)
 
 ---
@@ -820,13 +788,11 @@ The first two seconds are a complete hook: the opening blow is already landing i
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133447213359767863.mp4"><b>▶️ MP4 Preview (4.5 MB)</b></a> ·
-  <a href="../prompts/2133447213359767863.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133447213359767863.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133447213359767863"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (9 cuts · 4,447 chars — or open <a href="../prompts/2133447213359767863.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 25-second hand-painted urban animated film. The start image is the first frame: continue from it with the same character, brushwork, light, tilted horizon and extreme wide-angle close-ups.
@@ -868,8 +834,6 @@ SOUND. Natural only: running water, one drop, palm on wet glass, soft click of t
 AVOID. Photorealism, 3D look, digital motion blur, looping walk cycle, drone shot, static framing, extra people nearby, changing face, extra fingers on held poses, readable text, subtitles, logos.
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 25s / `1716x732` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 0 · 👁️ 205 · [↑ Top](#top)
 
 ---
@@ -891,13 +855,11 @@ AVOID. Photorealism, 3D look, digital motion blur, looping walk cycle, drone sho
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134805663708860892.mp4"><b>▶️ MP4 Preview (4.9 MB)</b></a> ·
-  <a href="../prompts/2134805663708860892.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134805663708860892.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134805663708860892"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 4,284 chars — or open <a href="../prompts/2134805663708860892.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 THE HIGH WHISTLE | 45 seconds | 16:9 | Audio on
@@ -933,8 +895,6 @@ Exactly the same framing, now filled by the black-eared ewe's face. She gives a 
 Sound follows distance. Close pawbeats, wool brushing wood, sheep bells and Highland wind. Strip the night scene down to breathing and one low bowed drone. Keep the alarm cries and whistle clear. Save the sole slow-motion beat for the flared wings and talon glint. No aftermath shot between the ink frame and the chewing ewe.
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-21 · ❤️ 0 · 👁️ 95 · [↑ Top](#top)
 
 ---
@@ -956,13 +916,11 @@ Sound follows distance. Close pawbeats, wool brushing wood, sheep bells and High
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133969427590987921.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2133969427590987921.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133969427590987921.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133969427590987921"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 2,156 chars — or open <a href="../prompts/2133969427590987921.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Continue seamlessly from the supplied image.
@@ -1026,8 +984,6 @@ A single delicate piano note answers it.
 No dialogue. No narration.
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 10s / `1888x1072` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 0 · 👁️ 66 · [↑ Top](#top)
 
 ---
@@ -1049,19 +1005,15 @@ No dialogue. No narration.
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135527719760965766.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2135527719760965766.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135527719760965766.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2135527719760965766"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (1,228 chars — or open <a href="../prompts/2135527719760965766.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 One breathless sweeping crane shot, kinetic painterly animated feature. Twilit aqueduct @图片 1 high above medieval stone city. Dark bruised blue shadows, hints of oil bristle texture in the steel, wind and street mist, plane changes defined with light not outlines. Warm skin and acting of @图片 5. From a low angle looking UP from the viaduct wall we rise above the parapet. Freckled green cloaked mage @图片 3 in a dead run smashes a flying chunk of stone with a flick of amber lightning. The little brown falcon @图片 2 springs from his RIGHT gauntlet and folds its wings for a steep dive from the bridge. Follow the falcon in tight aerial formation BELOW the arches, past fluttering scrolls to the wooden passenger gondola @图片 4 suspended and STUCK under the bridge. An animated empty suit of heavy plate @图片 6 is climbing through a window. A split-second glimpse of frightened passengers through glass. Bank fast through the air with the falcon's talons RIPPING the last armored glove from the sill. The whole knight falls away into the abyss. The bird wheels up with a powerful wingbeat and we rocket past the hanging cables toward the rooftop again. Plunging parallax, legible action, crisp silhouettes, no dialogue or captions.
 ```
-
-</details>
 
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 9s / `2196x940` / 24fps · **Published (UTC):** 2026-12-23 · ❤️ 0 · 👁️ 37 · [↑ Top](#top)
 
@@ -1084,13 +1036,11 @@ One breathless sweeping crane shot, kinetic painterly animated feature. Twilit a
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134778157484105782.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2134778157484105782.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134778157484105782.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134778157484105782"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (7 cuts · 1,870 chars — or open <a href="../prompts/2134778157484105782.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized sound effects. No dialogue, voiceover, lettering, captions, titles, logos or watermarks. Preserve the shot order, screen direction, prop count and final hold.
@@ -1111,8 +1061,6 @@ A Japanese winter folktale in layered woodblock prints, warm amber interiors, sn
 
 39–45s From their doorway see the six little stone backs recede through falling snow. Five hats and one unmistakable white towel. The elderly couple bow deeply in thanks. Hold in silence except for fading footsteps.
 ```
-
-</details>
 
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 0 · 👁️ 40 · [↑ Top](#top)
 
@@ -1135,13 +1083,11 @@ A Japanese winter folktale in layered woodblock prints, warm amber interiors, sn
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134752054178648205.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
-  <a href="../prompts/2134752054178648205.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134752054178648205.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134752054178648205"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (7 cuts · 2,268 chars — or open <a href="../prompts/2134752054178648205.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Create one standalone 45-second 16:9 hand-animated short. Original character designs and score. Tell the story entirely through images and synchronized sound effects. No dialogue, voiceover, lettering, captions, titles, logos or watermarks. Preserve the shot order, screen direction, prop count and final hold.
@@ -1162,8 +1108,6 @@ Japanese illustrated picture scroll brought to life with delicate vermilion cont
 
 38–45s She shuts the door and lifts the lid. From outside the translucent paper screen, enormous horned demon shadows erupt from the basket and engulf her silhouette. The lamp goes out. Hold on the deserted room and overturned basket in moonlight, her empty check robe on the floor. Imply her demise without graphic imagery.
 ```
-
-</details>
 
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 0 · 👁️ 46 · [↑ Top](#top)
 
@@ -1186,19 +1130,15 @@ Japanese illustrated picture scroll brought to life with delicate vermilion cont
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133978196332933293.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2133978196332933293.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133978196332933293.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133978196332933293"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (3 cuts · 956 chars — or open <a href="../prompts/2133978196332933293.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Create a complete original 45-second widescreen 16:9 hand-painted anime short called The Other Side of the Domino. Wholesome all-ages original visual storytelling. 0–3 seconds: A giant wooden domino tile tips sideways and opens a doorway instead of knocking the next tile. 3–34 seconds: In a spacious orange exhibition hall, two adult craftspeople follow a geometric chain of tilting doorways, orbits and overhead shots showing the corridors line up. When the expanding chain reaches a stack of chairs, they rotate just one tile ninety degrees so the wave loops back into the hall. 34–45 seconds: The last tile returns upright and reveals the two craftspeople looking at each other through square doorways across the entire room. Fast purposeful changes of viewpoint, around 26 distinct shots, clearly readable action, pay off with a quiet hold. Native sound effects, no lyrics or recognizable song, no on-screen titles, no brands or other media reference.
 ```
-
-</details>
 
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 0 · 👁️ 45 · [↑ Top](#top)
 

@@ -18,11 +18,11 @@
 
 ### 🧭 Quick Index
 
-| # | Title | Lang | Duration | Mode | Raw |
+| # | Title | Lang | Duration | Mode | Length |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 1 | [Steve vs Madara](#p-2134636938007285801) | `EN` | 44s | T2V | [.txt](../prompts/2134636938007285801.txt) |
-| 2 | [Doomspire Brickbattle](#p-2133715266555003382) | `EN` | 15s | T2V | [.txt](../prompts/2133715266555003382.txt) |
-| 3 | [Dark King and Knight of Light](#p-2133027400565039483) | `EN` | 30s | T2V | [.txt](../prompts/2133027400565039483.txt) |
+| 1 | [Steve vs Madara](#p-2134636938007285801) | `EN` | 44s | T2V | 413 chars |
+| 2 | [Doomspire Brickbattle](#p-2133715266555003382) | `EN` | 15s | T2V | 107 chars |
+| 3 | [Dark King and Knight of Light](#p-2133027400565039483) | `EN` | 30s | T2V | 2,599 chars |
 
 ---
 
@@ -43,10 +43,11 @@
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134636938007285801.mp4"><b>▶️ MP4 Preview (4.5 MB)</b></a> ·
-  <a href="../prompts/2134636938007285801.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134636938007285801.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/solyatic/status/2134636938007285801"><b>🐦 Original Post</b></a>
 </p>
+
+#### 📝 Prompt
 
 ```text
 Create a cinematic fight between Minecraft Steve and Madara Uchiha. Steve using all his features and appears with a glowing purple sword and overpowers Madara using fire, explosions, and blue energy effects. Madara’s Rinnegan is shown in a close-up looking defeated. Ends with Steve floating high in the sky above a dusty battlefield. Anime-style animation mixed with Minecraft aesthetics, dramatic and meme-like.
@@ -73,10 +74,11 @@ Create a cinematic fight between Minecraft Steve and Madara Uchiha. Steve using 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133715266555003382.mp4"><b>▶️ MP4 Preview (0.6 MB)</b></a> ·
-  <a href="../prompts/2133715266555003382.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133715266555003382.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/hairytinkl2929/status/2133715266555003382"><b>🐦 Original Post</b></a>
 </p>
+
+#### 📝 Prompt
 
 ```text
 Make me an animation of Alex Minecraft fighting the best Doomspire Brickbattle player ever, Hairytinkle2929
@@ -103,15 +105,13 @@ Make me an animation of Alex Minecraft fighting the best Doomspire Brickbattle p
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133027400565039483.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133027400565039483.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133027400565039483.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/tanabe_fragm/status/2133027400565039483"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (20s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133027400565039483-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 2,599 chars — or open <a href="../prompts/2133027400565039483.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 A single continuous 30-second shot, widescreen 16:9, original 3D voxel animation: a world built entirely of cube blocks, chunky stylized cube characters, clean cinematic lighting. An epic duel between a towering Dark King and a Knight of Light, ending at sunrise.
@@ -126,8 +126,6 @@ Characters (keep identical for the whole video):
 25–30s: The light engulfs the Dark King. His armor breaks apart cube by cube, each cube dissolving into purple particles that drift up into the sky; no fiery explosion. The knight lands. The sun rises on the horizon, and a wave of green grass blocks spreads across the black ground, turning the land green in the warm golden morning light.
 Overall: one unbroken take, no cuts; the camera moves smoothly to follow the action. Everything in the world is made of cube blocks, including terrain, clouds, sparks and particles. Original character designs only. Color story: black and purple night → purple vs gold clash → white light → golden sunrise and green grass. Dark King always clearly larger than the knight. No text, no subtitles, no logos, no UI, no watermark.
 ```
-
-</details>
 
 - **Author:** [@tanabe_fragm](https://x.com/tanabe_fragm) · **Specs:** 30s / `1358x770` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 5 · 👁️ 644 · [↑ Top](#top)
 

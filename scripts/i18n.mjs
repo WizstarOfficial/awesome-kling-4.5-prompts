@@ -90,6 +90,7 @@ export const I18N = {
       ],
     },
     card: {
+      promptHeading: '📝 Prompt',
       rawPrompt: '📄 Full Prompt (.txt)',
       inGallery: '📂 In Style Gallery',
       watchMp4: '▶️ MP4 Preview',
@@ -218,6 +219,7 @@ export const I18N = {
       ],
     },
     card: {
+      promptHeading: '📝 完整 Prompt（点击右上角一键复制）',
       rawPrompt: '📄 完整 Prompt (.txt)',
       inGallery: '📂 分卷定位',
       watchMp4: '▶️ MP4 预览',
@@ -346,6 +348,7 @@ export const I18N = {
       ],
     },
     card: {
+      promptHeading: '📝 プロンプト（右上でコピー）',
       rawPrompt: '📄 原文 (.txt)',
       inGallery: '📂 スタイル頁へ',
       watchMp4: '▶️ MP4 プレビュー',
@@ -474,6 +477,7 @@ export const I18N = {
       ],
     },
     card: {
+      promptHeading: '📝 프롬프트 (우측 상단 복사)',
       rawPrompt: '📄 원문 (.txt)',
       inGallery: '📂 스타일 페이지',
       watchMp4: '▶️ MP4 미리보기',

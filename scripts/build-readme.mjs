@@ -170,13 +170,14 @@ function generateCategoryPages() {
 
       // Top Quick-Jump Index Table (eliminates blind scrolling!)
       md += `### 🧭 Quick Index\n\n`;
-      md += `| # | Title | Lang | Duration | Mode | Raw |\n`;
+      md += `| # | Title | Lang | Duration | Mode | Length |\n`;
       md += `| :---: | :--- | :---: | :---: | :--- | :---: |\n`;
       for (const entry of chunk) {
         const p = entry.item;
         const dur = p.generation.durationSec ? `${p.generation.durationSec}s` : '—';
         const mode = p.generation.mode === 'image-to-video' ? 'I2V' : 'T2V';
-        md += `| ${entry.globalIdx + 1} | [${p.title}](#p-${p.id}) | \`${p.lang.toUpperCase()}\` | ${dur} | ${mode} | [.txt](../prompts/${p.id}.txt) |\n`;
+        const len = `${p.features.promptChars.toLocaleString('en-US')} chars`;
+        md += `| ${entry.globalIdx + 1} | [${p.title}](#p-${p.id}) | \`${p.lang.toUpperCase()}\` | ${dur} | ${mode} | ${len} |\n`;
       }
       md += `\n---\n\n`;
 
@@ -241,8 +242,7 @@ function renderCategoryCard(prompt, globalIdx, t) {
 
   md += `<p align="center">\n`;
   md += `  <a href="${prompt.media.videoCdnUrl}"><b>${mp4Label}</b></a> ·\n`;
-  md += `  <a href="../prompts/${prompt.id}.txt"><b>${t.card.rawPrompt}</b></a> ·\n`;
-  md += `  <a href="../data/prompts/${prompt.id}.json"><b>🧩 JSON</b></a> ·\n`;
+  md += `  <a href="${SITE_CONFIG.workbenchUrl}"><b>${t.card.openStudio}</b></a> ·\n`;
   md += `  <a href="${prompt.sourceUrl}"><b>${t.card.originalPost}</b></a>\n`;
   md += `</p>\n\n`;
 
@@ -255,17 +255,8 @@ function renderCategoryCard(prompt, globalIdx, t) {
 
   const fence = getFence(prompt.prompt);
   const langHint = prompt.features.isJsonPrompt ? 'json' : 'text';
-  if (prompt.prompt.length > SITE_CONFIG.collapsePromptOverChars) {
-    const metaBits = [];
-    if (prompt.features.cutCount >= 2) metaBits.push(`${prompt.features.cutCount} cuts`);
-    metaBits.push(`${prompt.features.promptChars.toLocaleString('en-US')} chars`);
-    md += `<details>\n`;
-    md += `<summary>📝 <b>Expand Full Prompt</b> (${metaBits.join(' · ')} — or open <a href="../prompts/${prompt.id}.txt">plain .txt</a> for wrapped reading)</summary>\n\n`;
-    md += `${fence}${langHint}\n${prompt.prompt}\n${fence}\n\n`;
-    md += `</details>\n\n`;
-  } else {
-    md += `${fence}${langHint}\n${prompt.prompt}\n${fence}\n\n`;
-  }
+  md += `#### ${t.card.promptHeading}\n\n`;
+  md += `${fence}${langHint}\n${prompt.prompt}\n${fence}\n\n`;
 
   const specBits = [
     prompt.generation.durationSec ? `${prompt.generation.durationSec}s` : null,
@@ -376,10 +367,15 @@ function renderFeaturedCardInReadme(prompt, index, locale, anchorById) {
     md += `</div>\n\n`;
   }
 
+  const fence = getFence(prompt.prompt);
+  const langHint = prompt.features.isJsonPrompt ? 'json' : 'text';
+  md += `#### ${t.card.promptHeading}\n\n`;
+  md += `${fence}${langHint}\n${prompt.prompt}\n${fence}\n\n`;
+
   md += `<p align="center">\n`;
-  md += `  <a href="prompts/${prompt.id}.txt"><b>${t.card.rawPrompt}</b></a> ·\n`;
-  md += `  <a href="${galleryLink}"><b>${t.card.inGallery}</b></a> ·\n`;
   md += `  <a href="${prompt.media.videoCdnUrl}"><b>${mp4Label}</b></a> ·\n`;
+  md += `  <a href="${SITE_CONFIG.workbenchUrl}"><b>${t.card.openStudio}</b></a> ·\n`;
+  md += `  <a href="${galleryLink}"><b>${t.card.inGallery}</b></a> ·\n`;
   md += `  <a href="${prompt.sourceUrl}"><b>${t.card.originalPost}</b></a>\n`;
   md += `</p>\n\n`;
 

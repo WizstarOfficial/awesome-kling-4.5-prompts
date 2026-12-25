@@ -18,14 +18,14 @@
 
 ### 🧭 Quick Index
 
-| # | Title | Lang | Duration | Mode | Raw |
+| # | Title | Lang | Duration | Mode | Length |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 1 | [The Yellow Jacket and the Bat](#p-2132268398503772345) | `EN` | 45s | T2V | [.txt](../prompts/2132268398503772345.txt) |
-| 2 | [A Christmas Greeting in Motion](#p-2133679882261479835) | `EN` | 15s | I2V | [.txt](../prompts/2133679882261479835.txt) |
-| 3 | [The Paper Frog](#p-2133951528029639024) | `ZH` | 15s | T2V | [.txt](../prompts/2133951528029639024.txt) |
-| 4 | [A Boxing Match with a Pug](#p-2134796129053397277) | `ZH` | 30s | T2V | [.txt](../prompts/2134796129053397277.txt) |
-| 5 | [The Jazz Train](#p-2132988638179029061) | `EN` | 20s | I2V | [.txt](../prompts/2132988638179029061.txt) |
-| 6 | [Skateboard on the Wharf](#p-2132900304123494466) | `EN` | 15s | T2V | [.txt](../prompts/2132900304123494466.txt) |
+| 1 | [The Yellow Jacket and the Bat](#p-2132268398503772345) | `EN` | 45s | T2V | 8,420 chars |
+| 2 | [A Christmas Greeting in Motion](#p-2133679882261479835) | `EN` | 15s | I2V | 3,556 chars |
+| 3 | [The Paper Frog](#p-2133951528029639024) | `ZH` | 15s | T2V | 2,414 chars |
+| 4 | [A Boxing Match with a Pug](#p-2134796129053397277) | `ZH` | 30s | T2V | 5,590 chars |
+| 5 | [The Jazz Train](#p-2132988638179029061) | `EN` | 20s | I2V | 8,981 chars |
+| 6 | [Skateboard on the Wharf](#p-2132900304123494466) | `EN` | 15s | T2V | 3,013 chars |
 
 ---
 
@@ -46,13 +46,11 @@
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132268398503772345.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2132268398503772345.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132268398503772345.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/IamEmily2050/status/2132268398503772345"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (17 cuts · 8,420 chars — or open <a href="../prompts/2132268398503772345.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```json
 {
@@ -183,8 +181,6 @@
 }
 ```
 
-</details>
-
 - **Author:** [@IamEmily2050](https://x.com/IamEmily2050) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-14 · ❤️ 457 · 👁️ 28.7K · [↑ Top](#top)
 
 ---
@@ -206,15 +202,13 @@
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133679882261479835.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133679882261479835.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/AibeginnerR8/status/2133679882261479835"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (15s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133679882261479835-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (3,556 chars — or open <a href="../prompts/2133679882261479835.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Animate the supplied image from its very first frame. A playful Christmas greeting performed straight to ONE viewer, in wildly exaggerated hand-drawn 2D cartoon motion. Keep the same pink-haired girl, her berry eyes, burgundy bow, cable knit and the soft cel-painted linework.
@@ -233,8 +227,6 @@ Explosive hand-drawn timing. Compress down tight, traverse most of the distance 
 
 One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the quoted words spoken once in order, precise mouth shapes. Playful question, gleeful reveal, startled hush, joyful greeting. Soft quick swishes punctuate the fastest moves. Keep the two kinds of bells audible. No music, other voices, text or subtitles.
 ```
-
-</details>
 
 - **Author:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **Specs:** 15s / `1888x1072` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 8 · 👁️ 438 · [↑ Top](#top)
 
@@ -257,13 +249,11 @@ One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the qu
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133951528029639024.mp4"><b>▶️ MP4 Preview (1.0 MB)</b></a> ·
-  <a href="../prompts/2133951528029639024.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133951528029639024.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Bert45492176/status/2133951528029639024"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 2,414 chars — or open <a href="../prompts/2133951528029639024.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 生成一段15秒的高品质二维手绘荒诞喜剧动画，主题为《奶蛙瘦了》，16:9横屏，24fps。
@@ -439,8 +429,6 @@ One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the qu
 奶蛙的变瘦过程采用夸张的卡通物理规律，最终变成纸片，滑稽、荒诞而富有讽刺意味，避免恐怖和病态写实效果。
 ```
 
-</details>
-
 - **Author:** [@Bert45492176](https://x.com/Bert45492176) · **Specs:** 15s / `854x480` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 2 · 👁️ 625 · [↑ Top](#top)
 
 ---
@@ -462,13 +450,11 @@ One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the qu
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134796129053397277.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2134796129053397277.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134796129053397277.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134796129053397277"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5,590 chars — or open <a href="../prompts/2134796129053397277.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 嚴格以提供的圖片作為動畫第一幀與唯一角色造型參考，30秒，16:9橫幅，15個連續動態鏡頭。高爆發力的二維手繪格鬥動畫，融合荒誕肢體喜劇、極端卡通物理、誇張魚眼透視、瘋狂彈性形變與高速近身格鬥。
@@ -722,8 +708,6 @@ Extreme Foreshortening, Forced Perspective, Extreme Squash and Stretch, Smear Fr
 無對白，無旁白，無字幕，無文字，無慢動作濫用，無血液，無傷口，全程荒誕卡通格鬥喜劇。
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `1358x770` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 0 · 👁️ 321 · [↑ Top](#top)
 
 ---
@@ -745,13 +729,11 @@ Extreme Foreshortening, Forced Perspective, Extreme Squash and Stretch, Smear Fr
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132988638179029061.mp4"><b>▶️ MP4 Preview (2.3 MB)</b></a> ·
-  <a href="../prompts/2132988638179029061.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132988638179029061.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132988638179029061"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (16 cuts · 8,981 chars — or open <a href="../prompts/2132988638179029061.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 TRAIN is the location of every shot: a small steam freight train running from screen-left to screen-right across a flat desert of cactus and telegraph poles under a white sky. The train is alive: the locomotive at its front has two round eyes in its headlamps and puffs smoke rings; its wheels stretch into ovals as they roll; the three boxcars behind it hump up and down one after another like a caterpillar. Far ahead on screen-right stands a flat-topped rock with a small black tunnel mouth.
@@ -793,8 +775,6 @@ SOUND: a fast hot-jazz dance band of 1930 — clarinet, muted trumpet, banjo, tu
 KEEP: black-and-white rubber-hose cartoon look in every shot, no colour, no 3D; everything bobs in time, two bounces per second; GOAT the same in every shot: white, striped cap, one-button overalls, white gloves, pie-cut eyes; exactly three WOLVES until 6.0 s, two until 10.0 s, one until 17.0 s, none after; GOAT is flat from 13.0 s to 18.5 s and round again after; the train always runs toward screen-right; GOAT on the right, WOLVES on the left; one IMPACT FRAME only, at 10.0 s; no centred compositions; 9 shots, 8 hard cuts, and no other shots; no subtitles, no title cards, no text on screen, no readable lettering.
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 20s / `950x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 309 · [↑ Top](#top)
 
 ---
@@ -816,13 +796,11 @@ KEEP: black-and-white rubber-hose cartoon look in every shot, no colour, no 3D; 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132900304123494466.mp4"><b>▶️ MP4 Preview (2.8 MB)</b></a> ·
-  <a href="../prompts/2132900304123494466.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132900304123494466.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132900304123494466"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 3,013 chars — or open <a href="../prompts/2132900304123494466.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 A 15-second flat 2D cartoon in lineless shape animation, 16:9, five shots. A downhill skateboard chase through a steep seaside town. Wordless, extremely fast, rubbery and funny. Not 3D, no outlines, no gradients, no shading, no texture.
@@ -841,8 +819,6 @@ Where. A very steep street of flat pastel houses dropping to a harbour; market s
 
 No text, subtitles, logos or watermarks. Sound: fast surf-rock guitar and drums, rattling wheels, whooshes on each smear, boings, crowd cheers, a tram bell, one big splash, then seagulls. No voices.
 ```
-
-</details>
 
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 97 · [↑ Top](#top)
 

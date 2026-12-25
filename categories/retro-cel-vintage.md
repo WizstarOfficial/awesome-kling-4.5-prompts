@@ -18,18 +18,18 @@
 
 ### 🧭 Quick Index
 
-| # | Title | Lang | Duration | Mode | Raw |
+| # | Title | Lang | Duration | Mode | Length |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 1 | [Kangal at Dusk](#p-2135766597512151057) | `EN` | 60s | T2V | [.txt](../prompts/2135766597512151057.txt) |
-| 2 | [Nineties Science Fiction](#p-2133219945525727666) | `JA` | 45s | T2V | [.txt](../prompts/2133219945525727666.txt) |
-| 3 | [Space Opera Dogfight](#p-2133886894555779500) | `EN` | 45s | I2V | [.txt](../prompts/2133886894555779500.txt) |
-| 4 | [An Alien Goes to School](#p-2133897607651242323) | `EN` | 45s | I2V | [.txt](../prompts/2133897607651242323.txt) |
-| 5 | [Megacity Chase](#p-2132824611330961606) | `EN` | 25s | T2V | [.txt](../prompts/2132824611330961606.txt) |
-| 6 | [Piano Keys to Guitar Strings](#p-2132971121226236309) | `EN` | 10s | T2V | [.txt](../prompts/2132971121226236309.txt) |
-| 7 | [Last Car Down](#p-2133835626000576978) | `EN` | 15s | T2V | [.txt](../prompts/2133835626000576978.txt) |
-| 8 | [A Kiss in the Kitchen](#p-2133191250685939835) | `EN` | 30s | T2V | [.txt](../prompts/2133191250685939835.txt) |
-| 9 | [The Classroom Falls Silent](#p-2133077163582878005) | `EN` | 15s | T2V | [.txt](../prompts/2133077163582878005.txt) |
-| 10 | [Rearview Mirror Pursuit](#p-2132882778773770691) | `EN` | 15s | T2V | [.txt](../prompts/2132882778773770691.txt) |
+| 1 | [Kangal at Dusk](#p-2135766597512151057) | `EN` | 60s | T2V | 12,261 chars |
+| 2 | [Nineties Science Fiction](#p-2133219945525727666) | `JA` | 45s | T2V | 10 chars |
+| 3 | [Space Opera Dogfight](#p-2133886894555779500) | `EN` | 45s | I2V | 5,601 chars |
+| 4 | [An Alien Goes to School](#p-2133897607651242323) | `EN` | 45s | I2V | 6,746 chars |
+| 5 | [Megacity Chase](#p-2132824611330961606) | `EN` | 25s | T2V | 3,371 chars |
+| 6 | [Piano Keys to Guitar Strings](#p-2132971121226236309) | `EN` | 10s | T2V | 8,406 chars |
+| 7 | [Last Car Down](#p-2133835626000576978) | `EN` | 15s | T2V | 2,741 chars |
+| 8 | [A Kiss in the Kitchen](#p-2133191250685939835) | `EN` | 30s | T2V | 4,427 chars |
+| 9 | [The Classroom Falls Silent](#p-2133077163582878005) | `EN` | 15s | T2V | 3,365 chars |
+| 10 | [Rearview Mirror Pursuit](#p-2132882778773770691) | `EN` | 15s | T2V | 2,985 chars |
 
 ---
 
@@ -50,15 +50,13 @@
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135766597512151057.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2135766597512151057.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135766597512151057.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/abulu8/status/2135766597512151057"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (36s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135766597512151057-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (14 cuts · 12,261 chars — or open <a href="../prompts/2135766597512151057.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 **KANGAL: The Lane at Dusk**
@@ -168,8 +166,6 @@ Hand-drawn 2D late-2000s TV anime. Thin clean outlines, flat muted colours, simp
 No music, no score, no BGM. Ambience: crickets, distant crows, a faint sodium-lamp buzz that ticks on, and a far-off temple street murmur. Effects: chalk hiss, bangle clinks, bicycle freewheel and chain, tiffin carrier knocks, rubber chappals on damp earth, a coin clink, jasmine rustles and one brass bell ring. Close and intimate on the hands and faces, distant on the lane and the crows. There are no voices.
 ```
 
-</details>
-
 - **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 60s / `922x518` / 1803000000fps · **Published (UTC):** 2026-12-23 · ❤️ 51 · 👁️ 2,123 · [↑ Top](#top)
 
 ---
@@ -191,10 +187,11 @@ No music, no score, no BGM. Ambience: crickets, distant crows, a faint sodium-la
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133219945525727666.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133219945525727666.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133219945525727666.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/studio_oneroom/status/2133219945525727666"><b>🐦 Original Post</b></a>
 </p>
+
+#### 📝 Prompt
 
 ```text
 90年代のSFアニメ
@@ -221,13 +218,11 @@ No music, no score, no BGM. Ambience: crickets, distant crows, a faint sodium-la
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133886894555779500.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133886894555779500.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133886894555779500.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/TopviewAIhq/status/2133886894555779500"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 5,601 chars — or open <a href="../prompts/2133886894555779500.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 A 45-second widescreen original hand-drawn animation: a space-opera fleet dogfight. From the very first frame, pursuing cannon fire streaks across the cockpit, setting up a closing payoff planted in the opening second. No subtitles, no title cards, no dialogue. Keep the sense of speed and spatial clarity razor-sharp—strictly hand-drawn 2D animation, zero 3D game rendering or photorealistic CGI.
@@ -255,8 +250,6 @@ The sole protagonist is an adult female pilot with short, curly black hair, wear
 Audio: a tight, driving string score, close-up cockpit resonance, metallic cable strands snapping under tension, and crystalline ice shattering—dropping to dead silence for half a beat as they shoot through the tunnel, ending on nothing but her quiet breathing.
 ```
 
-</details>
-
 - **Author:** [@TopviewAIhq](https://x.com/TopviewAIhq) · **Specs:** 45s / `1060x602` / 30fps · **Published (UTC):** 2026-12-18 · ❤️ 17 · 👁️ 1,181 · [↑ Top](#top)
 
 ---
@@ -278,13 +271,11 @@ Audio: a tight, driving string score, close-up cockpit resonance, metallic cable
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133897607651242323.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2133897607651242323.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133897607651242323.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/craftian_keskin/status/2133897607651242323"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (7 cuts · 6,746 chars — or open <a href="../prompts/2133897607651242323.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 heartwarming, humorous 2D animated short film about a young boy and his gigantic, adorable alien creature attending school together. Start with the exact attached reference image as the opening frame.
@@ -424,8 +415,6 @@ No spoken dialogue, no narration, no subtitles, no logos or watermarks.
 The emotional progression should be urgency, surprise, fear, comedy, acceptance, friendship and happiness. Make every scene visually engaging, adorable and expressive, with no unnecessary pauses. Maintain the exact hand-drawn 2D animation aesthetic of the reference image throughout the entire 45-second film.
 ```
 
-</details>
-
 - **Author:** [@craftian_keskin](https://x.com/craftian_keskin) · **Specs:** 45s / `728x960` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 10 · 👁️ 1,805 · [↑ Top](#top)
 
 ---
@@ -447,13 +436,11 @@ The emotional progression should be urgency, surprise, fear, comedy, acceptance,
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132824611330961606.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2132824611330961606.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132824611330961606.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/ZanyToTheMax/status/2132824611330961606"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 3,371 chars — or open <a href="../prompts/2132824611330961606.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 25-second cinematic dystopian chase sequence in the visual style of Katsuhiro Otomo's late-1980s animation, set in a Blade Runner-like megacity.
@@ -479,8 +466,6 @@ SOUND: Roaring hover-engine whine, the pulse of spotlights, rain hammering on me
 NEGATIVE: No dialogue, no subtitles, no CGI, no modern digital anime aesthetic, no photorealism, no existing film or anime characters, no existing franchise vehicles or logos.
 ```
 
-</details>
-
 - **Author:** [@ZanyToTheMax](https://x.com/ZanyToTheMax) · **Specs:** 25s / `1070x1070` / 30fps · **Published (UTC):** 2026-12-15 · ❤️ 3 · 👁️ 2,047 · [↑ Top](#top)
 
 ---
@@ -502,13 +487,11 @@ NEGATIVE: No dialogue, no subtitles, no CGI, no modern digital anime aesthetic, 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132971121226236309.mp4"><b>▶️ MP4 Preview (2.4 MB)</b></a> ·
-  <a href="../prompts/2132971121226236309.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132971121226236309.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132971121226236309"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (8,406 chars — or open <a href="../prompts/2132971121226236309.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 A ten-second music video in early-2000s Japanese anime style, drawn entirely in 2D. Four sharply edited shots: keyboard performance, a bedroom phone call, an explosive guitar jump and a shopping-cart ride.
@@ -578,8 +561,6 @@ Strong Panavision-style anamorphic rendering in the composite: conspicuous uneve
 Maintain consistent character construction, deliberate line weight and coherent optical behavior. No glossy 3D surfaces, photorealistic skin or airbrushed character rendering.
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 10s / `1268x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 326 · [↑ Top](#top)
 
 ---
@@ -601,13 +582,11 @@ Maintain consistent character construction, deliberate line weight and coherent 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133835626000576978.mp4"><b>▶️ MP4 Preview (1.5 MB)</b></a> ·
-  <a href="../prompts/2133835626000576978.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133835626000576978.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/maell55/status/2133835626000576978"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 2,741 chars — or open <a href="../prompts/2133835626000576978.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Highly detailed 1990s martial arts anime with fluid hand-drawn kung fu choreography, sharp cel shading, dramatic impact frames, and rich hand-painted backgrounds. One continuous cinematic shot at a snowy dusk lit by warm Christmas lights and a glowing orange-gold horizon.
@@ -623,8 +602,6 @@ Highly detailed 1990s martial arts anime with fluid hand-drawn kung fu choreogra
 The camera settles into a low-angle hero shot, Santa’s white hair and fur-trimmed jacket moving against the brilliant Christmas-lit sunset.
 **Audio:** Funky 1990s kung fu soundtrack with electric bass, crisp drum breaks, and subtle sleigh bells and jingle accents woven through the rhythm. Light wind and falling snow, sharp impact whooshes, and the soft mechanical hum of the cable car as it starts its descent.
 ```
-
-</details>
 
 - **Author:** [@maell55](https://x.com/maell55) · **Specs:** 15s / `848x480` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 0 · 👁️ 228 · [↑ Top](#top)
 
@@ -647,13 +624,11 @@ The camera settles into a low-angle hero shot, Santa’s white hair and fur-trim
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133191250685939835.mp4"><b>▶️ MP4 Preview (2.9 MB)</b></a> ·
-  <a href="../prompts/2133191250685939835.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133191250685939835.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133191250685939835"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4,427 chars — or open <a href="../prompts/2133191250685939835.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive sakuga: characters go deliberately off-model in motion, rubbery limbs, smear frames, hair moving as one big mass, hands and fists ballooning toward the lens in extreme foreshortening. Handheld wide-angle camera, fully animated rotating backgrounds, 2-frame motion-blur whips across the ceiling tube lights. Dim restaurant kitchen lit only by the bright overexposed heat lamps of the pass window, characters mostly backlit with soft rim light, steam and flour dust in the air. Palette: dark teal-grey room, brushed steel tables, orange-white lamp glare, white chef jackets. 16:9. No text, no subtitles.
@@ -689,8 +664,6 @@ GEOGRAPHY: A attacks from screen right, B stands screen left near the pass windo
 AUDIO: no music. Steel tables scraping, a stool falling, trays crashing, pans clanging on their hooks, cloth grabbing, ragged breathing, two short yells, then silence, and one metal bowl spinning to a stop.
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 142 · [↑ Top](#top)
 
 ---
@@ -712,13 +685,11 @@ AUDIO: no music. Steel tables scraping, a stool falling, trays crashing, pans cl
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133077163582878005.mp4"><b>▶️ MP4 Preview (2.6 MB)</b></a> ·
-  <a href="../prompts/2133077163582878005.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133077163582878005.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133077163582878005"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (3,365 chars — or open <a href="../prompts/2133077163582878005.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 STYLE: late-2000s TV anime, hand-drawn 2D, thin clean lines, flat muted colors, simple two-tone shading, no gradients, no 3D look. Loose expressive sakuga: characters go deliberately off-model in motion, rubbery limbs, smear frames, hair moving as one big mass, hands and fists ballooning toward the lens in extreme foreshortening. Handheld wide-angle camera, fully animated rotating backgrounds, 2-frame motion-blur whips across the ceiling lights. Dim classroom lit only by bright overexposed windows, characters mostly backlit with soft rim light, dust in the air. Palette: dark olive-brown room, pale wood desks, white-blue window glare, navy blazers. 16:9. No text, no subtitles.
@@ -752,8 +723,6 @@ GEOGRAPHY: A attacks from screen right, B stands screen left near the windows.
 AUDIO: no music. Desks scraping, chairs falling, cloth grabbing, ragged breathing, two short yells, then silence and one sob.
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 149 · [↑ Top](#top)
 
 ---
@@ -775,13 +744,11 @@ AUDIO: no music. Desks scraping, chairs falling, cloth grabbing, ragged breathin
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132882778773770691.mp4"><b>▶️ MP4 Preview (3.8 MB)</b></a> ·
-  <a href="../prompts/2132882778773770691.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132882778773770691.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132882778773770691"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 2,985 chars — or open <a href="../prompts/2132882778773770691.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 15-second cinematic Japanese cyberpunk anime sequence in the visual style of Katsuhiro Otomo's late-1980s animation.
@@ -846,8 +813,6 @@ Powerful motorcycle engine, distorted electronic percussion, industrial metallic
 
 No dialogue, no subtitles, no CGI, no modern digital anime aesthetic, no photorealism, no existing anime characters.
 ```
-
-</details>
 
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 138 · [↑ Top](#top)
 

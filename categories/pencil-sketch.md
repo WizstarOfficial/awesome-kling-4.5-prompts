@@ -18,16 +18,16 @@
 
 ### 🧭 Quick Index
 
-| # | Title | Lang | Duration | Mode | Raw |
+| # | Title | Lang | Duration | Mode | Length |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 1 | [Fast Break](#p-2132508645753803132) | `EN` | 50s | T2V | [.txt](../prompts/2132508645753803132.txt) |
-| 2 | [The Last Crumb](#p-2133382421525532695) | `ZH` | 45s | I2V | [.txt](../prompts/2133382421525532695.txt) |
-| 3 | [The Battle at Ichijoji](#p-2133834658768929130) | `EN` | 30s | I2V | [.txt](../prompts/2133834658768929130.txt) |
-| 4 | [Jump Serve](#p-2133174882724978810) | `EN` | 9s | T2V | [.txt](../prompts/2133174882724978810.txt) |
-| 5 | [The Noodle Cart](#p-2133113043861348408) | `EN` | 45s | I2V | [.txt](../prompts/2133113043861348408.txt) |
-| 6 | [Frame 24](#p-2134760821158985988) | `ZH` | 45s | T2V | [.txt](../prompts/2134760821158985988.txt) |
-| 7 | [A Portrait in the Wind](#p-2132877236353278294) | `EN` | 16s | I2V | [.txt](../prompts/2132877236353278294.txt) |
-| 8 | [The Unfinished Fighter](#p-2133122085967024282) | `EN` | 30s | T2V | [.txt](../prompts/2133122085967024282.txt) |
+| 1 | [Fast Break](#p-2132508645753803132) | `EN` | 50s | T2V | 3,702 chars |
+| 2 | [The Last Crumb](#p-2133382421525532695) | `ZH` | 45s | I2V | 5,739 chars |
+| 3 | [The Battle at Ichijoji](#p-2133834658768929130) | `EN` | 30s | I2V | 9,127 chars |
+| 4 | [Jump Serve](#p-2133174882724978810) | `EN` | 9s | T2V | 8,874 chars |
+| 5 | [The Noodle Cart](#p-2133113043861348408) | `EN` | 45s | I2V | 7,852 chars |
+| 6 | [Frame 24](#p-2134760821158985988) | `ZH` | 45s | T2V | 3,553 chars |
+| 7 | [A Portrait in the Wind](#p-2132877236353278294) | `EN` | 16s | I2V | 4,152 chars |
+| 8 | [The Unfinished Fighter](#p-2133122085967024282) | `EN` | 30s | T2V | 2,721 chars |
 
 ---
 
@@ -48,13 +48,11 @@
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132508645753803132.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2132508645753803132.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132508645753803132.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/TechTalkNAVI/status/2132508645753803132"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (3,702 chars — or open <a href="../prompts/2132508645753803132.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 A cinematic Japanese high school basketball anime, hand-drawn entirely with graphite pencils and colored pencils on textured white paper. Beautifully imperfect pencil strokes, visible construction lines, delicate cross-hatching, rough graphite shading, expressive hand-drawn anatomy, dynamic manga speed lines and explosive impact frames. Limited color palette: graphite black, pale blue, white, vivid orange basketball and red sneakers. Two rival Japanese high school boys. Black #7: athletic build, black two-block undercut hairstyle, black basketball uniform with white trim, red basketball shoes, black wristband. White #4: athletic build, short spiky silver hair, white basketball uniform with blue trim, white basketball shoes. Maintain identical character designs, hairstyles, jersey numbers and uniforms throughout every shot. Extremely dynamic Japanese 2D sports animation, realistic basketball physics, explosive acceleration, convincing body mechanics, dramatic foreshortening, cinematic camera movement. No 3D rendering, no photorealism, no glossy digital coloring, no subtitles, no titles, no narration.
@@ -118,8 +116,6 @@ Perfect swish. The ball passes cleanly through the center of the net.
 End on the violently moving net and scattered graphite pencil strokes.
 ```
 
-</details>
-
 - **Author:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **Specs:** 50s / `1058x594` / 24fps · **Published (UTC):** 2026-12-14 · ❤️ 148 · 👁️ 84.2K · [↑ Top](#top)
 
 ---
@@ -141,13 +137,11 @@ End on the violently moving net and scattered graphite pencil strokes.
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133382421525532695.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133382421525532695.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133382421525532695.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/caravfxaigc/status/2133382421525532695"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5,739 chars — or open <a href="../prompts/2133382421525532695.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```json
 {{Image 1}} 为视频第一帧，创作一部45秒、32镜、16:9横屏的纯二维手绘动作喜剧短片《就剩一粒》。家里的阿比西尼亚猫和哈士奇为最后一粒小零食大打出手，从客厅一路扭打出窗，横跨太平洋和北美大陆，打到纽约。正要打出世界末日般的最后一击，忽然听到家门开锁，两只瞬间收手，原路狂飙回家，并排坐得端端正正，等主人开门喂饭。此时，开场被它们弹起来的那一粒零食才刚刚落地。
@@ -282,8 +276,6 @@ End on the violently moving net and scattered graphite pencil strokes.
 保持二维手绘绘本质感，所有城市、海水、尘云和冲击波使用与角色一致的干刷和彩铅笔触。不要三维塑料毛发、写实航拍、发光能量球、地图箭头、地名文字、字幕、分屏、边框、签名或水印。
 ```
 
-</details>
-
 - **Author:** [@caravfxaigc](https://x.com/caravfxaigc) · **Specs:** 45s / `1066x600` / 30fps · **Published (UTC):** 2026-12-17 · ❤️ 17 · 👁️ 1,973 · [↑ Top](#top)
 
 ---
@@ -305,13 +297,11 @@ End on the violently moving net and scattered graphite pencil strokes.
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133834658768929130.mp4"><b>▶️ MP4 Preview (4.9 MB)</b></a> ·
-  <a href="../prompts/2133834658768929130.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133834658768929130.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/AIC_Hugo/status/2133834658768929130"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (11 cuts · 9,127 chars — or open <a href="../prompts/2133834658768929130.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 SCENE CONTEXT
@@ -366,8 +356,6 @@ POSITIVE CONSTRAINTS
 The first two seconds are a complete hook: the opening attack is already at its peak in the very first frame. Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground of grass, mud or water gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. No magic, no energy effects, no glowing blades. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-</details>
-
 - **Author:** [@AIC_Hugo](https://x.com/AIC_Hugo) · **Specs:** 30s / `1364x768` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 12 · 👁️ 806 · [↑ Top](#top)
 
 ---
@@ -389,13 +377,11 @@ The first two seconds are a complete hook: the opening attack is already at its 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133174882724978810.mp4"><b>▶️ MP4 Preview (1.8 MB)</b></a> ·
-  <a href="../prompts/2133174882724978810.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133174882724978810.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133174882724978810"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (8,874 chars — or open <a href="../prompts/2133174882724978810.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 A highly dynamic hand-drawn volleyball cartoon built around one spectacular jump serve. Exaggerated perspective, expressive faces, elastic movement, carefully staged slow motion and sudden bursts of speed. Every shot belongs to the same continuous play, from the player holding the ball to its impact on the opposite court.
@@ -503,8 +489,6 @@ Strong Panavision-style anamorphic rendering in the composite: conspicuous uneve
 No music. No speech.
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 9s / `1268x720` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 652 · [↑ Top](#top)
 
 ---
@@ -526,13 +510,11 @@ No music. No speech.
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133113043861348408.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133113043861348408.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133113043861348408.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133113043861348408"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (10 cuts · 7,852 chars — or open <a href="../prompts/2133113043861348408.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 SCENE CONTEXT
@@ -606,8 +588,6 @@ POSITIVE CONSTRAINTS
 The first two seconds are a complete hook: the opening blow is already landing in the very first frame. The drawing style described in STYLE is held in every single frame, from the first to the last: the same line, the same paint handling, the same palette, the same face design, the look of one illustrator's hand. Every frame is asymmetric: the subject sits on a third and the action line runs on a diagonal. Attacker and target share the frame on every blow, and both sides land blows. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in English. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 513 · [↑ Top](#top)
 
 ---
@@ -629,13 +609,11 @@ The first two seconds are a complete hook: the opening blow is already landing i
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134760821158985988.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2134760821158985988.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134760821158985988.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134760821158985988"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (17 cuts · 3,553 chars — or open <a href="../prompts/2134760821158985988.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 生成以下原创动画短片：
@@ -709,8 +687,6 @@ The first two seconds are a complete hook: the opening blow is already landing i
 不要3D渲染、照片写实、塑料皮肤、光滑矢量卡通、现代商业萌系脸、复杂服装、赛博朋克城市、霓虹灯、彩色光污染、其他高饱和色、渐变能量、激光、魔法粒子、过曝闪光、夸张镜头光晕、无意义镜头抖动、随机镜头跳切、运动糊成一团、角色换脸、发型变化、衣服变色、突然穿鞋、错误蜡笔位置、多余肢体、手指畸形、无关人物、血腥伤口、文字乱码、随机英文标记、品牌标志、自带水印或自动字幕。禁止将白色虚空表现为爆炸、雾气或真实怪兽；禁止为循环段落增添不同动作。
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 0 · 👁️ 309 · [↑ Top](#top)
 
 ---
@@ -732,13 +708,11 @@ The first two seconds are a complete hook: the opening blow is already landing i
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132877236353278294.mp4"><b>▶️ MP4 Preview (2.6 MB)</b></a> ·
-  <a href="../prompts/2132877236353278294.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132877236353278294.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132877236353278294"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 4,152 chars — or open <a href="../prompts/2132877236353278294.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 SCENE CONTEXT
@@ -798,8 +772,6 @@ POSITIVE CONSTRAINTS
 Every frame is asymmetric: the subject sits on a third, the action line runs on a diagonal, and a blurred foreground object gives depth in every shot outside macro range. Each character keeps exactly the described look in every shot. All signs, screens and labels show abstract colour blocks and simple pictograms. Every spoken line is in Japanese. Shots are joined by hard cuts unless a move is described as continuous.
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 16s / `1268x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 195 · [↑ Top](#top)
 
 ---
@@ -821,13 +793,11 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133122085967024282.mp4"><b>▶️ MP4 Preview (3.0 MB)</b></a> ·
-  <a href="../prompts/2133122085967024282.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133122085967024282.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133122085967024282"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (11 cuts · 2,721 chars — or open <a href="../prompts/2133122085967024282.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Create a groundbreaking 30-second experimental Japanese anime fight in which the entire animation production process becomes part of the physical world and combat choreography.
@@ -874,8 +844,6 @@ AUDIO
 
 Pencil scratches, paper flipping, mechanical animation desk sounds, rhythmic electronic music and overwhelming final impact.
 ```
-
-</details>
 
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 95 · [↑ Top](#top)
 

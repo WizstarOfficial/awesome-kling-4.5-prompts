@@ -18,16 +18,16 @@
 
 ### 🧭 Quick Index
 
-| # | Title | Lang | Duration | Mode | Raw |
+| # | Title | Lang | Duration | Mode | Length |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 1 | [Twilight Exorcist Kunoichi](#p-2131720079981310390) | `EN` | 45s | I2V | [.txt](../prompts/2131720079981310390.txt) |
-| 2 | [Moonlight at Lanruo Temple](#p-2135194109706994092) | `ZH` | 45s | T2V | [.txt](../prompts/2135194109706994092.txt) |
-| 3 | [Painted Knife Fight](#p-2134287326411161969) | `EN` | 15s | T2V | [.txt](../prompts/2134287326411161969.txt) |
-| 4 | [Five Styles of Wuxia](#p-2133156069723541762) | `ZH` | 45s | I2V | [.txt](../prompts/2133156069723541762.txt) |
-| 5 | [The Clan Leader and the Fan](#p-2134562368688734439) | `EN` | 45s | I2V | [.txt](../prompts/2134562368688734439.txt) |
-| 6 | [A Corridor of Changing Styles](#p-2132944486389133557) | `EN` | 14s | T2V | [.txt](../prompts/2132944486389133557.txt) |
-| 7 | [The Conductor Appears](#p-2132962137832321255) | `EN` | 15s | T2V | [.txt](../prompts/2132962137832321255.txt) |
-| 8 | [From Manga to the Soccer Field](#p-2133103559634026663) | `EN` | 15s | I2V | [.txt](../prompts/2133103559634026663.txt) |
+| 1 | [Twilight Exorcist Kunoichi](#p-2131720079981310390) | `EN` | 45s | I2V | 6,378 chars |
+| 2 | [Moonlight at Lanruo Temple](#p-2135194109706994092) | `ZH` | 45s | T2V | 574 chars |
+| 3 | [Painted Knife Fight](#p-2134287326411161969) | `EN` | 15s | T2V | 3,570 chars |
+| 4 | [Five Styles of Wuxia](#p-2133156069723541762) | `ZH` | 45s | I2V | 4,799 chars |
+| 5 | [The Clan Leader and the Fan](#p-2134562368688734439) | `EN` | 45s | I2V | 31,980 chars |
+| 6 | [A Corridor of Changing Styles](#p-2132944486389133557) | `EN` | 14s | T2V | 3,047 chars |
+| 7 | [The Conductor Appears](#p-2132962137832321255) | `EN` | 15s | T2V | 4,430 chars |
+| 8 | [From Manga to the Soccer Field](#p-2133103559634026663) | `EN` | 15s | I2V | 7,592 chars |
 
 ---
 
@@ -48,13 +48,11 @@
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2131720079981310390.mp4"><b>▶️ MP4 Preview (4.9 MB)</b></a> ·
-  <a href="../prompts/2131720079981310390.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2131720079981310390.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/towya_aillust/status/2131720079981310390"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (37 cuts · 6,378 chars — or open <a href="../prompts/2131720079981310390.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Title: 宵闇の祓い忍 (Twilight Exorcist Kunoichi)
@@ -178,8 +176,6 @@ VFX: drifting embers and fading smoke; city lights return to calm; wind in her h
 Audio: wind, rapid footsteps, cloth snaps, metal clashes, dense rapid impacts, inhuman growls, one clear bell-like tone on the talisman, then only wind.
 ```
 
-</details>
-
 - **Author:** [@towya_aillust](https://x.com/towya_aillust) · **Specs:** 45s / `1128x640` / 24fps · **Published (UTC):** 2026-12-12 · ❤️ 249 · 👁️ 10.9K · [↑ Top](#top)
 
 ---
@@ -201,13 +197,11 @@ Audio: wind, rapid footsteps, cloth snaps, metal clashes, dense rapid impacts, i
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135194109706994092.mp4"><b>▶️ MP4 Preview (3.0 MB)</b></a> ·
-  <a href="../prompts/2135194109706994092.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135194109706994092.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Jackie1101081/status/2135194109706994092"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (3 cuts · 574 chars — or open <a href="../prompts/2135194109706994092.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 【全局画风与音频基调】
@@ -222,8 +216,6 @@ Audio: wind, rapid footsteps, cloth snaps, metal clashes, dense rapid impacts, i
 【30-45秒：风起魅影（伏笔收尾）】
 镜头缓缓拉远并环绕两人。一阵阴风突然吹过，亭中白色纱幔剧烈飞舞，几片枯叶卷入空中，树影化作张牙舞爪的鬼魅轮廓在月光下晃动。聂小倩神色微变，抬袖轻挥挡住扑面而来的落叶，发丝随风飘散，目光深邃地望向书生。音效：古琴弦音骤然紧绷，阴风呼啸声渐起，画面在纱幔遮挡中渐暗。
 ```
-
-</details>
 
 - **Author:** [@Jackie1101081](https://x.com/Jackie1101081) · **Specs:** 45s / `848x480` / 24fps · **Published (UTC):** 2026-12-22 · ❤️ 32 · 👁️ 2,207 · [↑ Top](#top)
 
@@ -246,13 +238,11 @@ Audio: wind, rapid footsteps, cloth snaps, metal clashes, dense rapid impacts, i
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134287326411161969.mp4"><b>▶️ MP4 Preview (1.9 MB)</b></a> ·
-  <a href="../prompts/2134287326411161969.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134287326411161969.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Andikur_x/status/2134287326411161969"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 3,570 chars — or open <a href="../prompts/2134287326411161969.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 15-second intense, gritty close-quarters knife fight animation in a stylized 2.5D lineless digital painting aesthetic inspired by unfinished concept art: cartoon-stylized anatomy with angular planes, rough visible brushstrokes for shading, 2.5D cel-shaded lighting, and zero dark outlines along the edges. Raw, grounded physical martial arts action only—no supernatural powers, no glowing effects, no magic sparks.
@@ -273,8 +263,6 @@ ACTION PACING (15s):
 - 9–13s: The struggle slams toward the camera—one fighter is shoved into a corrugated steel container with a metallic thud, violently jolting the camera lens as if struck by the impact. They immediately break apart and clash again in a tight orbital shot.
 - 13–15s: A breathless, explosive exchange of three rapid slashes and a sweeping leg feint. Both fighters lock blades inches from each other's chests, panting, eyes locked, while the handheld camera keeps circling tightly through drifting dust.
 ```
-
-</details>
 
 - **Author:** [@Andikur_x](https://x.com/Andikur_x) · **Specs:** 15s / `848x480` / 24fps · **Published (UTC):** 2026-12-19 · ❤️ 13 · 👁️ 800 · [↑ Top](#top)
 
@@ -297,13 +285,11 @@ ACTION PACING (15s):
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133156069723541762.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
-  <a href="../prompts/2133156069723541762.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133156069723541762.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/yanchuanlab/status/2133156069723541762"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 4,799 chars — or open <a href="../prompts/2133156069723541762.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 一、全局提示词（每段生成时都带上）
@@ -631,8 +617,6 @@ ACTION PACING (15s):
 无歌词，无台词，电影级音效设计，极强的动态对比，支持无缝循环。
 ```
 
-</details>
-
 - **Author:** [@yanchuanlab](https://x.com/yanchuanlab) · **Specs:** 45s / `1132x644` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 9 · 👁️ 1,785 · [↑ Top](#top)
 
 ---
@@ -654,13 +638,11 @@ ACTION PACING (15s):
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134562368688734439.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2134562368688734439.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134562368688734439.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Nicuks_/status/2134562368688734439"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (104 cuts · 31,980 chars — or open <a href="../prompts/2134562368688734439.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 A 45-second 2.5D Japanese anime martial-arts story: 36 shots joined by hard cuts. An adult woman, the head of an old and powerful clan, is alone in her office at night when a rival clan's men break in; she outfights them all with a black iron war fan and wins. Clean, stylized action, like a martial-arts dance.
@@ -892,8 +874,6 @@ MOVE: continuous pull-back through the smoke she blows at the lens, revealing he
 0:44-0:45 | ACT: the smoke thins around her silhouette in the middle of the wrecked room > the fallen Men lie around her feet > the ember glows at her side > smoke keeps drifting across the frame | FACE: her eyes glint through the haze > lips close > the smirk settles into calm > a slow blink | BODY: she turns away toward her desk > ponytail swings > the fan's red tassel swings at her side > she walks into the haze
 ```
 
-</details>
-
 - **Author:** [@Nicuks_](https://x.com/Nicuks_) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 6 · 👁️ 0 · [↑ Top](#top)
 
 ---
@@ -915,13 +895,11 @@ MOVE: continuous pull-back through the smoke she blows at the lens, revealing he
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132944486389133557.mp4"><b>▶️ MP4 Preview (3.8 MB)</b></a> ·
-  <a href="../prompts/2132944486389133557.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132944486389133557.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132944486389133557"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (3,047 chars — or open <a href="../prompts/2132944486389133557.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Hyper-kinetic Spider-Verse drum-montage style animation in 2.39:1 widescreen starting from @图片 1, driven by raw energetic handheld camera work following the slim East Asian teenage boy with messy black hair striding left along an infinite bustling school hallway. Aggressive live handheld camera shake, heavy footsteps bounce, whip-tilts, sudden Dutch-angle rolls, and punchy snap-zooms on every comedic beat. Extreme rapid-fire stroboscopic multiverse style cycling—flashing through three distinct animation styles, lighting moods, color palettes, and outfits on every single stride in rapid multi-frame bursts without ever breaking his forward momentum.
@@ -938,8 +916,6 @@ Violent handheld camera shake and speed-ramped whip-tracking as styles strobe re
 
 High-tempo rhythmic snare-and-cymbal drum-roll foley driving every rapid frame-flash, layered with lively hallway chatter, sneaker screeches, fluttering paper, slapstick kick thud, kiss pop, roaring football stampede, and skateboard clatter.
 ```
-
-</details>
 
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 14s / `1268x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 2 · 👁️ 370 · [↑ Top](#top)
 
@@ -962,13 +938,11 @@ High-tempo rhythmic snare-and-cymbal drum-roll foley driving every rapid frame-f
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132962137832321255.mp4"><b>▶️ MP4 Preview (2.9 MB)</b></a> ·
-  <a href="../prompts/2132962137832321255.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132962137832321255.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132962137832321255"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (10 cuts · 4,430 chars — or open <a href="../prompts/2132962137832321255.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 STYLE: painterly hybrid 2D/3D animation. 3D characters with realistic proportions and heavy physical motion, rendered as flat hand-painted colour shapes with no outlines. Light falls in hard-edged brush patches instead of smooth gradients, shadows are solid graphic shapes, faces are simplified into a few painted planes. Characters move on twos, 12 poses per second, while the camera moves smoothly at 24 frames per second. Painted bokeh discs, fine film grain, a thin colour fringe on bright edges. Night, strong rim light.
@@ -1004,8 +978,6 @@ BLOOD: all blood is glossy ink-black liquid with a thin white highlight.
 0:14–0:15, PLATFORM, now a crater open to the night sky, camera locked 0.3 m above the floor, tilted up, 84° diagonal field of view, slow and steady, the untouched moss-green bench blurred in the foreground. Toma stands small on the left third and crushes the empty can. One whistle blast, violet light rises behind him. He sighs: "Overtime."
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 859 · [↑ Top](#top)
 
 ---
@@ -1027,13 +999,11 @@ BLOOD: all blood is glossy ink-black liquid with a thin white highlight.
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133103559634026663.mp4"><b>▶️ MP4 Preview (3.6 MB)</b></a> ·
-  <a href="../prompts/2133103559634026663.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133103559634026663.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133103559634026663"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 7,592 chars — or open <a href="../prompts/2133103559634026663.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 15-second continuous 2D anime sports action sequence, 16:9, 24 fps. A one-on-one street football duel that never stops while the world is destroyed around it, switching between HYPER-SATURATED colour anime and a LIVING BLACK-AND-WHITE MANGA PAGE. In colour, the city collapses around the court: buildings fall, cars and a bus drop from the sky, the ground splits. On the manga page, a giant ink monster tears through the panels, chasing the players and flooding the page with black. The two players ignore it all and keep playing; every strike of the ball makes the destruction bigger. It opens cold on a flash-forward hook of the climax. Every switch between colour and manga is a seamless camera transition: pulling back until the colour frame becomes a manga panel, diving into a panel until it floods with colour, a page turn, or a push through the ball. Never a plain cut. Something epic is happening in every single shot. GEOGRAPHY LOCK: the striker always attacks LEFT TO RIGHT, the goal is always on the right, the ink monster always comes from the left.
@@ -1070,8 +1040,6 @@ TIMELINE
 
 AUDIO: opens instantly with a massive sonic boom on the hook, then a sharp pen-scratch as the page draws itself. In the manga: paper tearing and snapping, wet ink splashes, the monster's distorted roar; in colour: buildings groaning and crashing, glass shattering, metal slamming, ball thuds on concrete. Every transition is a deep reverse-whoosh or a page-turn rustle. Fast taiko, strings and trap drums building nonstop, a hard silence on the slow-motion wind-up, a huge bass drop on the bicycle kick, then the net's rattle as the final hit. No dialogue, no narration, no crowd.
 ```
-
-</details>
 
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 568 · [↑ Top](#top)
 

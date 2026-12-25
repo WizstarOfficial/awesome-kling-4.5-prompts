@@ -6,7 +6,7 @@ import { SITE_CONFIG } from './site.config.mjs';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.resolve(__dirname, '..');
 
-const MAX_README_BYTES = 80_000; // Keep main README lean, fast, and scannable!
+const MAX_README_BYTES = 180_000; // Main README with 8 inline copyable prompts (~110 KB, well under GitHub's 512 KB cap)
 const MAX_CATEGORY_BYTES = 480_000; // Strictly under GitHub's 512 KB truncation limit
 const MAX_INDEX_BYTES = 120_000; // Lightweight Agent index strictly under 120 KB!
 
@@ -120,13 +120,17 @@ function checkMarkdownFile(relPath, maxBytes) {
   }
 }
 
-// 4. Verify all 4 READMEs (must be lean < 80 KB and have <= 12 shields.io images total!)
+// 4. Verify all 4 READMEs (inline 8 copyable prompts, well under 512 KB cap, <= 12 shields.io images total!)
 for (const lang of SITE_CONFIG.languages) {
   checkMarkdownFile(lang.fileName, MAX_README_BYTES);
   const content = fs.readFileSync(path.join(repoRoot, lang.fileName), 'utf8');
   const shieldCount = (content.match(/img\.shields\.io/g) || []).length;
   if (shieldCount > 12) {
     errors.push(`Too many shields.io images (${shieldCount} > 12) in ${lang.fileName}`);
+  }
+  const inlinePromptBlocks = (content.match(/^```(?:text|json)\n/gm) || []).length;
+  if (inlinePromptBlocks < SITE_CONFIG.maxFeaturedInReadme) {
+    errors.push(`Expected at least ${SITE_CONFIG.maxFeaturedInReadme} inline prompt blocks in ${lang.fileName}, got ${inlinePromptBlocks}`);
   }
   if (!content.includes('channel_id=S_neo_GitHub')) {
     errors.push(`Missing channel_id=S_neo_GitHub in ${lang.fileName}`);

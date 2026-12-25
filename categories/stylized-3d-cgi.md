@@ -18,30 +18,30 @@
 
 ### 🧭 Quick Index
 
-| # | Title | Lang | Duration | Mode | Raw |
+| # | Title | Lang | Duration | Mode | Length |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 1 | [Duchess Fang Races the Sunrise](#p-2133161774132101134) | `EN` | 45s | I2V | [.txt](../prompts/2133161774132101134.txt) |
-| 2 | [The Sit-Up Challenge](#p-2135802226702463153) | `EN` | 30s | I2V | [.txt](../prompts/2135802226702463153.txt) |
-| 3 | [Skateboard Run](#p-2132907645254426916) | `EN` | 45s | T2V | [.txt](../prompts/2132907645254426916.txt) |
-| 4 | [Ragnarok at the Cape](#p-2133220695408812157) | `EN` | 45s | T2V | [.txt](../prompts/2133220695408812157.txt) |
-| 5 | [Greenhouse Duel](#p-2133277641755205638) | `EN` | 45s | T2V | [.txt](../prompts/2133277641755205638.txt) |
-| 6 | [Car Park Chase](#p-2132531508749746358) | `EN` | 27s | T2V | [.txt](../prompts/2132531508749746358.txt) |
-| 7 | [The War of the Immortals](#p-2132774632201847127) | `ZH` | 42s | I2V | [.txt](../prompts/2132774632201847127.txt) |
-| 8 | [Battle in the Stratosphere](#p-2133180615801590269) | `ZH` | 45s | T2V | [.txt](../prompts/2133180615801590269.txt) |
-| 9 | [Wrong Girl to Save](#p-2134283196586168785) | `ZH` | 31s | T2V | [.txt](../prompts/2134283196586168785.txt) |
-| 10 | [Quicksilver vs the Monolith King](#p-2133457171400540623) | `EN` | 15s | T2V | [.txt](../prompts/2133457171400540623.txt) |
-| 11 | [The Lost Wind Chime](#p-2134624236287492391) | `EN` | 15s | I2V | [.txt](../prompts/2134624236287492391.txt) |
-| 12 | [The Pear Tree Miracle](#p-2131312225348723151) | `ZH` | 45s | T2V | [.txt](../prompts/2131312225348723151.txt) |
-| 13 | [Paper Plane over Cairo](#p-2133241992637288671) | `EN` | 45s | I2V | [.txt](../prompts/2133241992637288671.txt) |
-| 14 | [The Piece of Bread](#p-2133537108744901109) | `EN` | 30s | I2V | [.txt](../prompts/2133537108744901109.txt) |
-| 15 | [Mecha in the Bamboo Forest](#p-2134120762781085945) | `ZH` | 40s | I2V | [.txt](../prompts/2134120762781085945.txt) |
-| 16 | [Boss Fight at Karnak](#p-2133295176286101537) | `EN` | 45s | I2V | [.txt](../prompts/2133295176286101537.txt) |
-| 17 | [Glowing Sword and Blazing Fists](#p-2134123391477264676) | `ZH` | 42s | I2V | [.txt](../prompts/2134123391477264676.txt) |
-| 18 | [Mecha Assault](#p-2134119701265662123) | `ZH` | 45s | I2V | [.txt](../prompts/2134119701265662123.txt) |
-| 19 | [White Robe Sword Cultivator](#p-2135025358126866864) | `ZH` | 15s | I2V | [.txt](../prompts/2135025358126866864.txt) |
-| 20 | [The Last Tenth of a Second](#p-2133210165436621275) | `EN` | 45s | T2V | [.txt](../prompts/2133210165436621275.txt) |
-| 21 | [The Flying School Bus](#p-2132935891509493864) | `EN` | 15s | T2V | [.txt](../prompts/2132935891509493864.txt) |
-| 22 | [Xianxia Domain Clash](#p-2134670170757136751) | `EN` | 20s | T2V | [.txt](../prompts/2134670170757136751.txt) |
+| 1 | [Duchess Fang Races the Sunrise](#p-2133161774132101134) | `EN` | 45s | I2V | 11,746 chars |
+| 2 | [The Sit-Up Challenge](#p-2135802226702463153) | `EN` | 30s | I2V | 11,863 chars |
+| 3 | [Skateboard Run](#p-2132907645254426916) | `EN` | 45s | T2V | 2,148 chars |
+| 4 | [Ragnarok at the Cape](#p-2133220695408812157) | `EN` | 45s | T2V | 6,550 chars |
+| 5 | [Greenhouse Duel](#p-2133277641755205638) | `EN` | 45s | T2V | 2,024 chars |
+| 6 | [Car Park Chase](#p-2132531508749746358) | `EN` | 27s | T2V | 2,814 chars |
+| 7 | [The War of the Immortals](#p-2132774632201847127) | `ZH` | 42s | I2V | 2,805 chars |
+| 8 | [Battle in the Stratosphere](#p-2133180615801590269) | `ZH` | 45s | T2V | 1,654 chars |
+| 9 | [Wrong Girl to Save](#p-2134283196586168785) | `ZH` | 31s | T2V | 2,857 chars |
+| 10 | [Quicksilver vs the Monolith King](#p-2133457171400540623) | `EN` | 15s | T2V | 15,511 chars |
+| 11 | [The Lost Wind Chime](#p-2134624236287492391) | `EN` | 15s | I2V | 6,325 chars |
+| 12 | [The Pear Tree Miracle](#p-2131312225348723151) | `ZH` | 45s | T2V | 106 chars |
+| 13 | [Paper Plane over Cairo](#p-2133241992637288671) | `EN` | 45s | I2V | 3,737 chars |
+| 14 | [The Piece of Bread](#p-2133537108744901109) | `EN` | 30s | I2V | 2,539 chars |
+| 15 | [Mecha in the Bamboo Forest](#p-2134120762781085945) | `ZH` | 40s | I2V | 7,099 chars |
+| 16 | [Boss Fight at Karnak](#p-2133295176286101537) | `EN` | 45s | I2V | 5,450 chars |
+| 17 | [Glowing Sword and Blazing Fists](#p-2134123391477264676) | `ZH` | 42s | I2V | 6,549 chars |
+| 18 | [Mecha Assault](#p-2134119701265662123) | `ZH` | 45s | I2V | 5,186 chars |
+| 19 | [White Robe Sword Cultivator](#p-2135025358126866864) | `ZH` | 15s | I2V | 515 chars |
+| 20 | [The Last Tenth of a Second](#p-2133210165436621275) | `EN` | 45s | T2V | 7,352 chars |
+| 21 | [The Flying School Bus](#p-2132935891509493864) | `EN` | 15s | T2V | 4,480 chars |
+| 22 | [Xianxia Domain Clash](#p-2134670170757136751) | `EN` | 20s | T2V | 5,241 chars |
 
 ---
 
@@ -62,13 +62,11 @@
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133161774132101134.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133161774132101134.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133161774132101134.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/maxescu/status/2133161774132101134"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (51 cuts · 11,746 chars — or open <a href="../prompts/2133161774132101134.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 [Generation Goal]
@@ -141,8 +139,6 @@ Hard cuts only, on the exact times given. Lines are spoken in the scene in Engli
 One Duchess Fang, one footman, two beetles. In side views she always travels from right to left, and the sun line always comes from behind her, from the right of frame, and is nearer in every shot until the doors shut in shot 42. Her wings are folded down her back like a cape in every shot except shots 36 to 39, where they are open. She wears two shoes until shot 31, one shoe from shot 31 to shot 47, two again from shot 48; the footman carries the missing shoe from shot 33. Her gown, collar, brooch and bow are the same in every shot. The ink print happens once, in shot 39 only; every other shot is full 3D. Nobody is hurt: sunlight on her makes smoke and a hiss and nothing more. The picture is never fully dark: the hall is deep blue, then candlelit. Scene sound and the spoken lines only. Do not add narration, subtitles, on-screen text, lettering, crests with symbols or extra characters.
 ```
 
-</details>
-
 - **Author:** [@maxescu](https://x.com/maxescu) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 133 · 👁️ 6,236 · [↑ Top](#top)
 
 ---
@@ -164,15 +160,13 @@ One Duchess Fang, one footman, two beetles. In side views she always travels fro
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135802226702463153.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2135802226702463153.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135802226702463153.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/SerJArt7trp/status/2135802226702463153"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (15s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135802226702463153-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (11,863 chars — or open <a href="../prompts/2135802226702463153.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Create a playful romantic sports comedy for Instagram Reels in expressive Pixar-style 3D feature animation. Use the same original adult couple as in the previous sports shorts. The title is for production only. Start in motion. No dialogue, narration, captions, logos, score overlays or end card. The whole joke must work with the sound off.
@@ -280,8 +274,6 @@ CONTINUITY AND EXCLUSIONS
 Preserve realistic joint movement, stable proportions, correct finger placement and clean physical contact. Sit-ups hinge through the hips and spine. During push-ups her shoulders, hips and ankles move together. His body remains still beneath her. Her palms never press on his chest. No pressure on his face, no intersecting limbs. Lips meet briefly with a slight head tilt. Noses and faces remain distinct. Avoid rubbery torsos, detached limbs, extra fingers, sliding palms, floating feet, distorted mouths, shifting clothes, duplicated props, random digits, mirrored numbers, sudden position changes, time reversal, split screens, subtitles, watermarks and graphics.
 ```
 
-</details>
-
 - **Author:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **Specs:** 30s / `768x1364` / 24fps · **Published (UTC):** 2026-12-23 · ❤️ 29 · 👁️ 37.4K · [↑ Top](#top)
 
 ---
@@ -303,15 +295,13 @@ Preserve realistic joint movement, stable proportions, correct finger placement 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132907645254426916.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2132907645254426916.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132907645254426916.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Goodmanprotocol/status/2132907645254426916"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (45s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132907645254426916-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 2,148 chars — or open <a href="../prompts/2132907645254426916.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Create a stunning, high-quality stylized 3D anime animation featuring a young boy with dark hair, wearing a vibrant red hoodie, headphones, dark trousers, and skateboarding shoes.
@@ -337,8 +327,6 @@ AUDIO: Energetic upbeat hip-hop music, realistic skateboard wheels, pavement sou
 FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels like a scene from a premium animated movie.
 ```
 
-</details>
-
 - **Author:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 44 · 👁️ 2,792 · [↑ Top](#top)
 
 ---
@@ -360,15 +348,13 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133220695408812157.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2133220695408812157.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133220695408812157.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/sairin_hamumu/status/2133220695408812157"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (45s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133220695408812157-2.mp4) · [Clip 3 (67s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133220695408812157-3.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (6,550 chars — or open <a href="../prompts/2133220695408812157.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Photoreal cinematic 3D imagery with the scale of full-size industrial machinery. Define edges through narrow bevel highlights, recessed seams and contact shadows. Broad satin-painted panels carry subtle roughness variation and sparse edge wear. Exposed dark metal catches small sharp reflections. Keep large surfaces quiet and concentrate fine detail at joints. Use deep, cool neutral shadows, localized warm reflections and a luminous white core for intense light. Let that light tint nearby surfaces, with a soft halo in suspended haze. Preserve crisp detail at the focal plane, softer foreground occlusion and progressively lower contrast with distance. Full-frame widescreen composition without captions or overlays.
@@ -399,8 +385,6 @@ Camera language for the whole film: a real camera operator inside the battle. Ha
 Sound: no music, no BGM, no score. Only the battle itself: impacts, wings, roars, spells, explosions and wind.
 ```
 
-</details>
-
 - **Author:** [@sairin_hamumu](https://x.com/sairin_hamumu) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 35 · 👁️ 1,534 · [↑ Top](#top)
 
 ---
@@ -422,13 +406,11 @@ Sound: no music, no BGM, no score. Only the battle itself: impacts, wings, roars
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133277641755205638.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2133277641755205638.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133277641755205638.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Goodmanprotocol/status/2133277641755205638"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 2,024 chars — or open <a href="../prompts/2133277641755205638.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Create a spectacular 3D anime-inspired action sequence inside a breathtaking abandoned greenhouse, filled with towering tropical plants, hanging vines, glass ceilings, and sunlight reflecting across a water-covered metal walkway.
@@ -449,8 +431,6 @@ Camera Direction: Seamless tracking shots, dramatic low angles, rotating camera 
 
 Make the entire sequence feel like a high-budget animated action film.**
 ```
-
-</details>
 
 - **Author:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 32 · 👁️ 2,523 · [↑ Top](#top)
 
@@ -473,13 +453,11 @@ Make the entire sequence feel like a high-budget animated action film.**
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132531508749746358.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2132531508749746358.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132531508749746358.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Aygramm_/status/2132531508749746358"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 2,814 chars — or open <a href="../prompts/2132531508749746358.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 One continuous 30-second stylized 3D animated creature chase, feature-film animation quality. Chunky, slightly exaggerated character proportions, soft sculpted shapes, painterly textures, expressive faces, rich cinematic lighting. Night, heavy rain, an empty multi-storey car park lit by flickering warm orange lights and cold blue shadows. Glossy wet concrete, puddles, parked cars with rounded stylized shapes, a spiral exit ramp.
@@ -499,8 +477,6 @@ CAMERA: dynamic animated-film camera. Fast tracking, whip pans, low angles, a li
 
 SOUND: rain echoing in concrete, screams, panting breaths, splashing footsteps, the creature's deep rumble and wet jaw snaps, crunching metal, an alarm, punchy impact hits. No music, no speech, no subtitles.
 ```
-
-</details>
 
 - **Author:** [@Aygramm_](https://x.com/Aygramm_) · **Specs:** 27s / `1420x806` / 2015232fps · **Published (UTC):** 2026-12-14 · ❤️ 29 · 👁️ 1,838 · [↑ Top](#top)
 
@@ -523,13 +499,11 @@ SOUND: rain echoing in concrete, screams, panting breaths, splashing footsteps, 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132774632201847127.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2132774632201847127.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132774632201847127.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/MANISH1027512/status/2132774632201847127"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (11 cuts · 2,805 chars — or open <a href="../prompts/2132774632201847127.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 45秒，9:16竖屏，顶级中国神话动画电影的终极高燃决战段落。请严格按下面时间码直接剪出完整、极速、凌厉的多机位动作戏，第一帧零前戏即刻炸开开打。极高速、凶猛、精准、干净利落，全程高能无拖沓。
@@ -558,8 +532,6 @@ SOUND: rain echoing in concrete, screams, panting breaths, splashing footsteps, 
 声音只保留极具爆发力和空间感的现场非音乐音效：鞭梢破音障锐响、古篆法阵高频电鸣、太极星阵低频重压轰鸣、高速瞬移切风、通天石柱与瀑布山脊延迟崩裂、麒麟清越长啸、远古应龙震天咆哮、39.2至40.0秒绝对真空静默与一声脆响、终极雷火对撞惊天爆响。全程零背景音乐、无人声对白。Diegetic sound effects only. No background music, no soundtrack, no dialogue.
 ```
 
-</details>
-
 - **Author:** [@MANISH1027512](https://x.com/MANISH1027512) · **Specs:** 42s / `646x1148` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 20 · 👁️ 4,192 · [↑ Top](#top)
 
 ---
@@ -581,15 +553,13 @@ SOUND: rain echoing in concrete, screams, panting breaths, splashing footsteps, 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133180615801590269.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133180615801590269.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133180615801590269.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/liyue_ai/status/2133180615801590269"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (67s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133180615801590269-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 1,654 chars — or open <a href="../prompts/2133180615801590269.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 【核心风格与画质规格】
@@ -618,8 +588,6 @@ SOUND: rain echoing in concrete, screams, panting breaths, splashing footsteps, 
 极致展现超音速飞行速度感、百米巨物透视反差与机械飞刃合体的精密酷炫感。原生声音对标顶级科幻院线大片：低频次声波般的巨兽震啸、等离子护盾剧烈过载嗡鸣、合金飞刃高频破空的凌厉金属尖啸、飞刃半空合体清脆精密的机械锁扣声、超音速突破音障的沉重“轰——！”音爆巨响、核心洞穿瞬间的震撼真空停顿与能量爆发轰鸣，搭配史诗级电子合成器铜管、重型低音贝斯与激昂弦乐配乐，高燃踩点。
 ```
 
-</details>
-
 - **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 45s / `1060x600` / 30fps · **Published (UTC):** 2026-12-16 · ❤️ 17 · 👁️ 5,205 · [↑ Top](#top)
 
 ---
@@ -641,15 +609,13 @@ SOUND: rain echoing in concrete, screams, panting breaths, splashing footsteps, 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134283196586168785.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2134283196586168785.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134283196586168785.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/hxhxhx0916/status/2134283196586168785"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (31s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134283196586168785-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (13 cuts · 2,857 chars — or open <a href="../prompts/2134283196586168785.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 【核心制作要求】
@@ -854,8 +820,6 @@ SHOT 13｜00:27至00:30｜英雄彻底怀疑人生
 画面切黑，伴随简短的爵士铜管喜剧尾奏结束。
 ```
 
-</details>
-
 - **Author:** [@hxhxhx0916](https://x.com/hxhxhx0916) · **Specs:** 31s / `1278x724` / 30fps · **Published (UTC):** 2026-12-19 · ❤️ 15 · 👁️ 2,289 · [↑ Top](#top)
 
 ---
@@ -877,13 +841,11 @@ SHOT 13｜00:27至00:30｜英雄彻底怀疑人生
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133457171400540623.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133457171400540623.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133457171400540623.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/iamzvai/status/2133457171400540623"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (10 cuts · 15,511 chars — or open <a href="../prompts/2133457171400540623.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Strictly use the provided image as Frame 1 of the video and as the sole reference for character designs, cold-weapon forms, art style, futuristic metropolitan environment, lighting and color palette, and high-end 3D semi-realistic CG materiality. Launch directly into motion from 00.01s on Frame 1—strictly NEVER hard-cut to unrelated imagery.
@@ -901,8 +863,6 @@ Shot 09 (12.0–13.6s | 0.15s Vacuum Silence · Circular Glass Diversion Gallery
 Shot 10 (13.6–15.0s | Recoil Braking Through Glass Rain · Storm-Diversion Tower Ruins Staggered Standoff): Threading smoothly through pouring shattered glass rain, swirling liquid-mercury mist, and billowing white steam, the camera settles steadily to catch both deities braking from opposite recoil trajectories. Down on the wet black basalt plaza on the lower left beside a half-buried broken obsidian obelisk jutting diagonally from the rock, Quicksilver Faceless skips both silver boots across floodwater plowing two deep-violet wakes to a firm halt, its 2.3-meter double-edged heavy naginata angled down dripping silver beads as its liquid-silver armor flows smoothly back into a mirror polish; high on the upper right atop the surviving bent tip of a titanium-steel diversion arch girder, the Ochre Monolith King lands firmly on one knee cracking the steel beam, bracing its 2.4-meter broad-spined giant greatsword diagonally against the metal as damaged obsidian mini-steles slow to a halt around its shoulders and molten-gold armor cracks dim gently. Staggered across distinct heights and facing squarely toward each other weapons ready in stark silence, storm rain and gale winds howl through the colossal titanium-steel storm-diversion tower—concluding precisely at 15.00 seconds. SFX: Heavy touchdown impacts of boots plowing water and greatsword bracing steel → lingering live ambience of howling storm winds and driving rain rushing through the giant titanium-steel diversion tower (100% ZERO BGM, orchestral music, percussion, vocals, or subtitles throughout).
 Strictly NO subtitles generated on screen.
 ```
-
-</details>
 
 - **Author:** [@iamzvai](https://x.com/iamzvai) · **Specs:** 15s / `1554x866` / 60fps · **Published (UTC):** 2026-12-17 · ❤️ 12 · 👁️ 1,476 · [↑ Top](#top)
 
@@ -925,19 +885,15 @@ Strictly NO subtitles generated on screen.
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134624236287492391.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
-  <a href="../prompts/2134624236287492391.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134624236287492391.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/HeyAbhishek/status/2134624236287492391"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 6,325 chars — or open <a href="../prompts/2134624236287492391.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Create a 15-second horizontal landscape 16:9 video. TITLE: The Lost Wind Chime. REFERENCE: Begin directly from the uploaded first frame and preserve its exact visual identity throughout the entire sequence. Maintain consistent character designs, facial features, body proportions, clothing, kitten markings, wind chime design, architectural details and environmental geography across every shot. Create a continuous emotional story using multiple cinematic camera angles and natural cuts. SUBJECTS: The Girl: A cheerful 10-year-old girl with warm brown eyes, soft rounded cheeks, subtle freckles and black hair tied into a messy ponytail. She wears a pastel yellow summer dress, a small brown crossbody satchel, white ankle socks, brown shoes and a sunflower hair clip. Her facial expressions should feel spontaneous and believable. Include subtle eye movements, natural blinking, gentle breathing, small changes in posture and expressive eyebrows. The Kitten: A tiny fluffy gray-and-white kitten with expressive green eyes, a small pink nose, delicate whiskers, white paws and a gray tail with a white tip. Its movements should accurately capture natural kitten behavior. Include independent ear movements, subtle tail flicks, curious head tilts, cautious little steps and realistic paw movements. The kitten gradually becomes comfortable around the girl. The Wind Chime: A transparent Japanese glass wind chime with painted blue flowers, an internal clapper and a pale blue paper strip hanging underneath. The paper strip responds naturally to wind and physical contact. The glass produces delicate reflections and realistic refraction. ENVIRONMENT: A peaceful Japanese countryside during summer. An old wooden porch overlooking green fields, distant hills, sunflowers, tall grass and a clear blue sky. A gentle breeze moves the grass, flowers, loose strands of hair, fabric and the hanging paper strip. VISUAL STYLE: Premium cinematic 3D animated feature film quality. Beautifully stylized characters with believable physical movement. Detailed skin shading, soft subsurface scattering, individually groomed fur, realistic fabric simulation, physically accurate glass materials, detailed wooden surfaces and subtle environmental imperfections. Warm global illumination, soft contact shadows, golden rim lighting, volumetric sunlight, natural color grading and cinematic depth of field. Expressive character animation with realistic weight, balance, anticipation and follow-through. Every movement should feel intentionally animated. CAMERA: Professional cinematic animation cinematography. Natural lens perspective. Smooth camera tracking. Gentle dolly movements. Controlled focus transitions. Intimate close-ups. Low-angle shots from the kitten's perspective. One emotional wide ending shot. AUDIO: No background music. No dialogue or narration. Only natural environmental sounds, soft character sounds and synchronized sound effects. TIMELINE: 0:00-0:02 Opening discovery. Begin directly from the uploaded first frame. A warm summer breeze moves through the countryside. The glass wind chime sways gently as the camera slowly pushes toward the girl. Sunlight passing through the glass creates small moving patterns across her cheeks. She looks up and smiles. Sound: Summer breeze, distant cicadas and delicate glass ringing. 0:02-0:04 The unexpected visitor. Cut to a low-angle close-up through the sunflowers. A tiny fluffy kitten pushes its head through the leaves. Its ears twitch toward the ringing sound. It tilts its head and takes a cautious step forward. The girl notices it. Sound: Rustling leaves, a tiny meow and soft footsteps. 0:04-0:06 The magical detail. Extreme close-up of the glass wind chime. The camera follows the pale blue paper strip as it swings gently through warm sunlight. Shift focus from the glass to the kitten's curious eyes in the background. Its pupils follow the moving strip. Sound: A delicate glass chime and soft wind. 0:06-0:08 The first interaction. Medium side shot. The girl carefully lifts the wind chime from its hook and kneels beside the kitten. She lowers the hanging paper strip within its reach. The kitten leans forward, hesitates briefly and slowly raises its right paw. Sound: Soft fabric movement, wooden floor creaking and faint ringing. 0:08-0:10 The playful moment. Cut to an intimate low-angle close-up. The kitten taps the paper strip with its paw. The strip swings away and returns naturally. The kitten attempts to catch it again, loses its balance slightly and settles onto its hind legs. The girl breaks into a genuine little laugh. The kitten looks up at her. Sound: Paper flutter, delicate glass ringing, playful kitten sounds and natural laughter. 0:10-0:12 The emotional connection. Close-up of the kitten climbing into the girl's lap. She gently supports it with both hands. The kitten presses its forehead against her fingers, slowly closes its eyes and begins purring. The girl's expression changes from excitement to a quiet, affectionate smile. Warm sunlight illuminates the fine edges of the kitten's fur. Sound: Soft purring, gentle breathing and distant birds. 0:12-0:14 A quiet summer memory. A gentle cinematic cut to later in the afternoon. The wind chime is hanging from the porch again. The girl sits with her legs resting over the wooden edge while the kitten sleeps peacefully in her lap. She gently strokes its fur and looks toward the countryside. Sound: Soft wind, quiet purring and distant cicadas. 0:14-0:15 The final shot. Cut to a beautifully composed wide shot. The glass wind chime hangs in the foreground while the girl and sleeping kitten sit together overlooking glowing countryside hills. Golden sunlight fills the sky. The paper strip moves gently, producing one final delicate ring. Hold the final composition long enough for the emotional moment to register. FINAL REQUIREMENTS: Maintain consistent character identity throughout. Natural animal anatomy and believable physical contact. Smooth facial animation and subtle emotional acting. Realistic hair, fur, fabric and wind simulation. Clean cinematic transitions. Preserve the original 3D art direction from the first frame. No extra characters, subtitles, logos, watermarks or text overlays. The final animation should feel like a small childhood memory brought to life.
 ```
-
-</details>
 
 - **Author:** [@HeyAbhishek](https://x.com/HeyAbhishek) · **Specs:** 15s / `1916x1080` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 3 · 👁️ 1,003 · [↑ Top](#top)
 
@@ -960,10 +916,11 @@ Create a 15-second horizontal landscape 16:9 video. TITLE: The Lost Wind Chime. 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2131312225348723151.mp4"><b>▶️ MP4 Preview (3.3 MB)</b></a> ·
-  <a href="../prompts/2131312225348723151.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2131312225348723151.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/derek_wall90176/status/2131312225348723151"><b>🐦 Original Post</b></a>
 </p>
+
+#### 📝 Prompt
 
 ```text
 用富有特色的中式梦核3D动画风格，根据你的创意演绎这个故事：“卖梨人不肯施舍。一位路人买梨送给道士，道士吃完把核种下，一浇水，街心就长出一棵挂满梨的大树。他把梨分给围观的人。卖梨人回头一看，自己那车梨一颗不剩。”
@@ -990,13 +947,11 @@ Create a 15-second horizontal landscape 16:9 video. TITLE: The Lost Wind Chime. 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133241992637288671.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133241992637288671.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133241992637288671.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/BasetaTube/status/2133241992637288671"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (3,737 chars — or open <a href="../prompts/2133241992637288671.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 45-second seamless, unbroken single-take continuous floating tracking shot in modern Pixar 3D CGI animation style (Luca and Soul visual quality), following a crisp white folded paper airplane gliding effortlessly on a magical journey across Cairo, Egypt in warm golden afternoon sunlight. Ultra-detailed 3D stylized textures, lush global illumination, volumetric sunbeams, sparkling water reflections, rich cinematic depth of field, playful aerodynamic motion, strictly zero cuts, zero dialogue, zero on-screen text.
@@ -1008,8 +963,6 @@ Keep the exact white folded paper airplane with subtle paper texture locked to t
 33.5-45.0s (Palm Corniche & Pyramids Panorama Finale): Lifting effortlessly through the golden sunlit leaves of riverside palm trees along the Nile Corniche, the paper airplane climbs smoothly high into the vast radiant blue-and-gold sky filled with glowing clouds. The camera eases slightly behind the gliding paper airplane, revealing a breathtaking sweeping Pixar panorama of the entire city below—the sparkling winding Nile, Cairo Tower, and the Great Pyramids of Giza glowing majestically on the distant golden horizon as the airplane sails serenely into the warm sunset light.
 AUDIO & MUSIC: Heartwarming, uplifting Pixar-style cinematic orchestral score—soaring lush strings, delicate twinkling piano, and gentle warm Egyptian acoustic oud and ney flute melodies swelling naturally with the paper airplane's flight. Layered with soft, crisp ambient Foley: the gentle flutter and whoosh of the gliding paper airplane, soft fluttering pigeon wings, cheerful distant Khan el-Khalili chimes and warm bazaar ambience, soft Nile water ripples, and a gentle warm breeze. Strictly NO dialogue, NO spoken words, NO voices, NO subtitles or on-screen text.
 ```
-
-</details>
 
 - **Author:** [@BasetaTube](https://x.com/BasetaTube) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 3 · 👁️ 174 · [↑ Top](#top)
 
@@ -1032,13 +985,11 @@ AUDIO & MUSIC: Heartwarming, uplifting Pixar-style cinematic orchestral score—
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133537108744901109.mp4"><b>▶️ MP4 Preview (3.7 MB)</b></a> ·
-  <a href="../prompts/2133537108744901109.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133537108744901109.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/HeyAbhishek/status/2133537108744901109"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (15 cuts · 2,539 chars — or open <a href="../prompts/2133537108744901109.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Create a 30-second horizontal 16:9 cinematic 3D animated short film titled “The Piece of Bread”.
@@ -1068,8 +1019,6 @@ No music, dialogue, narration, text, logos, extra characters, distorted anatomy,
 Keep the storytelling tender, restrained and deeply emotional.
 ```
 
-</details>
-
 - **Author:** [@HeyAbhishek](https://x.com/HeyAbhishek) · **Specs:** 30s / `1268x720` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 3 · 👁️ 570 · [↑ Top](#top)
 
 ---
@@ -1091,13 +1040,11 @@ Keep the storytelling tender, restrained and deeply emotional.
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134120762781085945.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2134120762781085945.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134120762781085945.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/HongLei9204/status/2134120762781085945"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (7,099 chars — or open <a href="../prompts/2134120762781085945.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 UE5写实光追3D游戏CG动作大片质感，暴雨阴冷翠绿深幽竹林，高对比湿面PBR金属与泥水动态镜面反射，45度窄快门逐帧锐利，面部、躯干与高耸竹干、湿岩壁全程清晰不融化，仅高速刃锋带极短定向拉丝，全程1.5倍实速爆发推进与零死气高强对抗。全片严格仅有首帧中的三方角色，绝无任何路人或第四单位入镜：黑袍长发剑客（黑色战袍披风、高髻长发、右手紧握古铜护手冷钢古剑）、白色机甲（9米冷白敏捷科幻机甲、橙色独眼传感器、持炽焰机械巨刀）、黑金巨型武士机甲（18米暗黑鎏金双角大铠武士巨甲、持15米暗金熔火野太刀与肩部导弹巢）。全程保留高耸竹海树冠与远方雾中山脊作空间尺度参照物锁定巨甲庞大体量。严格双主色阵营光效编码（严禁彩虹杂色）：黑袍长发剑客全技能为苍青同色系三层光效（纯白电芯+高饱和苍青雷光+深黑闪电锁边）；双机甲全武器与炮火为熔橙猩红同色系三层光效（白橘灼核+炽橙猩红焰光+浓黑硝烟锁边）；单镜仅设1个核心主特效配最多2个物理辅效，光效沿武器轨迹与碰撞点奔涌照亮湿甲与积水，严禁光雾遮挡剑客面部与躯干核心发力线，高速挥斩以苍青半透明环形剑光遮护手腕。
@@ -1150,8 +1097,6 @@ UE5写实光追3D游戏CG动作大片质感，暴雨阴冷翠绿深幽竹林，�
 精准负面约束：严禁任何背景音乐或旋律声轨、严禁2D手绘赛璐璐画风、严禁人物变脸或多余第四角色入镜、严禁360度连续大环绕运镜、严禁武器变弯融化或自持剑尖指向自己面部、严禁超过0.6秒的纯无接触呆滞跑路、严禁红黄蓝绿紫彩虹杂色光效与大面积全屏白光过曝糊脸、严禁无故慢动作拖沓、严禁人物口型张合。
 ```
 
-</details>
-
 - **Author:** [@HongLei9204](https://x.com/HongLei9204) · **Specs:** 40s / `1138x634` / 30fps · **Published (UTC):** 2026-12-19 · ❤️ 2 · 👁️ 328 · [↑ Top](#top)
 
 ---
@@ -1173,13 +1118,11 @@ UE5写实光追3D游戏CG动作大片质感，暴雨阴冷翠绿深幽竹林，�
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133295176286101537.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133295176286101537.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133295176286101537.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/BasetaTube/status/2133295176286101537"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5,450 chars — or open <a href="../prompts/2133295176286101537.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 45-second blistering, ultra-high-budget modern Pixar 3D CGI animated action boss battle (The Incredibles 2 and Coco cinematic animation quality) set in the sunlit Great Hypostyle Hall of Karnak Temple in Luxor, Egypt. Lush stylized 3D character animation, tactile sandstone and fabric textures, vivid midday blue sky with glowing volumetric clouds, hyper-dynamic 3D camera tracking, explosive 3D rubble and shattering hieroglyphic column physics, billowing golden desert dust, radiant volumetric cyan-blue and crimson-red energy VFX, crisp cinematic motion blur, zero gore. Dynamic multi-shot cuts with exact timecodes, native stereo sound and precise Egyptian Arabic lip-synced dialogue.
@@ -1209,8 +1152,6 @@ Keep the elderly Egyptian man's exact Pixar 3D face, bald crown, grey side hair,
 AUDIO & SPEECH: Native stereo sound design—seismic collapsing stone temple columns, heavy snapping granite armor clanks, crackling high-voltage red lightning, roaring sand tornado wind, supersonic whooshes, and a deafening volumetric shockwave boom. Speak ONLY the four scripted Egyptian Arabic lines exactly as written with natural Egyptian voices and tight lip-sync; no other voices, no background music, no subtitles or on-screen text.
 ```
 
-</details>
-
 - **Author:** [@BasetaTube](https://x.com/BasetaTube) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 2 · 👁️ 247 · [↑ Top](#top)
 
 ---
@@ -1232,13 +1173,11 @@ AUDIO & SPEECH: Native stereo sound design—seismic collapsing stone temple col
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134123391477264676.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2134123391477264676.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134123391477264676.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/HongLei9204/status/2134123391477264676"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (6,549 chars — or open <a href="../prompts/2134123391477264676.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 3D虚幻引擎顶级写实暗黑东方动作游戏CG大片质感，45度窄快门逐帧锐利，1.5倍实拍极速电光石火节奏，零死气零慢镜拖沓。全程严格1v1双人对决，全片无路人无观众。锁定唯一角色锚点：左侧为银发黑衣剑客（银白短发、黑色立领皮甲风衣、黑皮手套、右手握超长细身银白唐横刀），右侧为白发红衣拳女（极长飘逸银白长发、绯红金纹战裙、金臂环、双拳裸手格斗）。全片执行双主色阵营编码（严禁彩虹杂色）：银发黑衣剑客专属苍蓝高压冰雷系（刺目纯白电芯+高饱和冰青苍蓝锯齿雷弧与刀气+暗蓝寒烟锁边）；白发红衣拳女专属烈焰赤金熔火系（炽白鎏金火芯+高饱和赤红橙金烈焰火浪+焦黑滚烟与重力抛物线火星锁边）。每镜严控1个视觉主特效与最多2个物理辅效，人物面部与躯干发力线保留30%净空区绝不被光雾遮挡，所有动态蓝金光效实时在湿雪石阶、拉丝黑皮甲、红绸与残瓦上投射清晰PBR镜面反光。
@@ -1292,8 +1231,6 @@ AUDIO & SPEECH: Native stereo sound design—seismic collapsing stone temple col
 负面约束：严禁慢动作拖沓与匀速滑行，严禁任何超过0.6秒的无接触纯跑路追逐，严禁360度连续环绕运镜，严禁彩虹杂色光污染或全屏泛白糊死人物面部与动作线条，严禁武器穿模折断变形、多指畸变、角色越轴瞬移或无关路人乱入，严禁出现字幕水印与2D扁平化漂移。
 ```
 
-</details>
-
 - **Author:** [@HongLei9204](https://x.com/HongLei9204) · **Specs:** 42s / `1100x614` / 30fps · **Published (UTC):** 2026-12-19 · ❤️ 1 · 👁️ 479 · [↑ Top](#top)
 
 ---
@@ -1315,13 +1252,11 @@ AUDIO & SPEECH: Native stereo sound design—seismic collapsing stone temple col
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134119701265662123.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2134119701265662123.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134119701265662123.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/HongLei9204/status/2134119701265662123"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5,186 chars — or open <a href="../prompts/2134119701265662123.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 顶级 UE5 写实 3D 游戏过场 CG 科幻机甲动作大片，19 镜 1.5 倍实拍极速高压快剪。严格延续首帧的暗青冷调废墟火海、PBR 湿润焦黑金属战甲质感、暖橙火光与高纯度翡翠绿光刃的三色高反差打光，以及主角战损机甲武士（蓝白红战损重甲、暗金面罩、破损猩红披风、背负喷气推进背包）。战损机甲武士全程右臂专属翡翠色高频光刃、左手专属腰侧战术重型手枪，所有武器刃尖与枪口永远背离自身指向敌人。采用 45 度窄快门逐帧锐利成像，装甲划痕与刚性混凝土废墟建筑全程清晰不融化，仅允许高速光刃尖端与蓝色喷气尾焰产生极短定向动态拉丝。全程 1.5 倍实速暴走推进，零呆滞站桩、零多余慢动作、严禁 360 度连续大环绕；所有能量特效严格遵守暗场孤立光源与锋利几何边界，实时在战甲与巨兽湿焦黑钢表面投射动态 PBR 镜面反射，绝不白屏泛光糊脸。
@@ -1368,8 +1303,6 @@ AUDIO & SPEECH: Native stereo sound design—seismic collapsing stone temple col
 约束：严格延续首帧写实 3D PBR 暗青废墟火海画质与战损机甲武士外观（蓝白红战甲、暗金面罩、猩红披风、右臂翡翠光刃、左手战术手枪），武器尖端与枪口永远背离持械者指向敌人，巨兽保持庞大体量不缩水，翡翠雷域与主炮光束保持锋利几何边界与暗场对比绝不白屏糊脸，严禁 360 度连续大环绕，无路人，全程无背景音乐、无配乐、无对白、无字幕、无水印。
 ```
 
-</details>
-
 - **Author:** [@HongLei9204](https://x.com/HongLei9204) · **Specs:** 45s / `1070x596` / 30fps · **Published (UTC):** 2026-12-19 · ❤️ 1 · 👁️ 375 · [↑ Top](#top)
 
 ---
@@ -1391,13 +1324,11 @@ AUDIO & SPEECH: Native stereo sound design—seismic collapsing stone temple col
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135025358126866864.mp4"><b>▶️ MP4 Preview (1.7 MB)</b></a> ·
-  <a href="../prompts/2135025358126866864.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135025358126866864.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/TheMeng123/status/2135025358126866864"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 515 chars — or open <a href="../prompts/2135025358126866864.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 首帧为角色、兵器及场景参考图，立即硬切进入正片。
@@ -1426,8 +1357,6 @@ AUDIO & SPEECH: Native stereo sound design—seismic collapsing stone temple col
 动作快慢交替，发力前有蓄势，击中后有明确的受力反馈。保留兵器碰撞、衣袍破风、碎石落地和雨声。无对白，无字幕，无背景音乐。
 ```
 
-</details>
-
 - **Author:** [@TheMeng123](https://x.com/TheMeng123) · **Specs:** 15s / `848x480` / 24fps · **Published (UTC):** 2026-12-21 · ❤️ 1 · 👁️ 190 · [↑ Top](#top)
 
 ---
@@ -1449,13 +1378,11 @@ AUDIO & SPEECH: Native stereo sound design—seismic collapsing stone temple col
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133210165436621275.mp4"><b>▶️ MP4 Preview (4.5 MB)</b></a> ·
-  <a href="../prompts/2133210165436621275.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133210165436621275.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133210165436621275"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (11 cuts · 7,352 chars — or open <a href="../prompts/2133210165436621275.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 STYLE: Photorealistic high-end 3D CGI sports action animation, path-traced wet court reflections, Houdini rigid-body tempered glass backboard shattering, finite-element steel stanchion bending, realistic rubber sneaker deformation, sweat and rain fluid simulation, cloth physics.
@@ -1489,8 +1416,6 @@ Colour: about three quarters of the frame is deep blue-grey wet concrete, dark s
 0:41–0:45, rainy night skyscraper rooftop basketball cage, camera low at 0.35 m above wet concrete, 84° diagonal FOV, the dented plastic water bottle flipping once and landing upright on the lower left third. The 2.25 m defender rises and chest-passes a fresh spare basketball diagonally to the grinning playmaker on the right third, who slaps the wet leather and says, "Check ball."
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1266x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 0 · 👁️ 318 · [↑ Top](#top)
 
 ---
@@ -1512,13 +1437,11 @@ Colour: about three quarters of the frame is deep blue-grey wet concrete, dark s
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132935891509493864.mp4"><b>▶️ MP4 Preview (3.8 MB)</b></a> ·
-  <a href="../prompts/2132935891509493864.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132935891509493864.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2132935891509493864"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (7 cuts · 4,480 chars — or open <a href="../prompts/2132935891509493864.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 15-second continuous cinematic action sequence, 16:9, 24 fps. A teenage girl with telekinetic powers duels a rival telekinetic boy in the middle of a sunny small-town American street, tearing the whole street apart. Every cut is hidden by an object passing the lens or a hard impact frame. GEOGRAPHY LOCK: the girl always screen-left facing right, the boy always screen-right facing left.
@@ -1550,8 +1473,6 @@ TIMELINE
 AUDIO: deep sub-bass rumble, grinding metal, car alarms, shattering glass, creaking power lines, whooshes on every transition, heavy orchestral hits with hybrid trailer percussion, a sudden vacuum silence before the clash, then a huge boom. No dialogue, no narration.
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 0 · 👁️ 220 · [↑ Top](#top)
 
 ---
@@ -1573,13 +1494,11 @@ AUDIO: deep sub-bass rumble, grinding metal, car alarms, shattering glass, creak
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134670170757136751.mp4"><b>▶️ MP4 Preview (3.0 MB)</b></a> ·
-  <a href="../prompts/2134670170757136751.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134670170757136751.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/ai4869gn/status/2134670170757136751"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 5,241 chars — or open <a href="../prompts/2134670170757136751.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 [Style & Atmosphere]
@@ -1601,8 +1520,6 @@ Roaring defiantly from the canyon floor, the sovereign wrenches both gauntleted 
 [Audio]
 A delicate crystalline chime as her fingertip touches the snowflake exploding instantaneously into the resonant metallic chorus of ten thousand spirit swords unfolding across the gorge; a seismic stone-cracking staff slam ripping into wet splashing ink surges, roaring canyon winds, and deep booming Chinese war drums as the molten-gold ink pillars erupt; a sheer airy silk-sleeve sweep igniting an exhilarating high-speed cascading waterfall roar of whistling spirit blades; abrupt 0.5-second breathless sound drop at 0:16 leaving only crisp high-altitude wind and one pure ringing blade harmonic; detonating at 0:17 into a thunderous twin-elemental domain collision, soaring Chinese orchestral brass and suona swell, and seismic sub-bass cutting crisply on peak impact.
 ```
-
-</details>
 
 - **Author:** [@ai4869gn](https://x.com/ai4869gn) · **Specs:** 20s / `848x480` / 28860fps · **Published (UTC):** 2026-12-20 · ❤️ 0 · 👁️ 59 · [↑ Top](#top)
 

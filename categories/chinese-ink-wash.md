@@ -18,15 +18,15 @@
 
 ### 🧭 Quick Index
 
-| # | Title | Lang | Duration | Mode | Raw |
+| # | Title | Lang | Duration | Mode | Length |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 1 | [Living Song Dynasty Landscape](#p-2133357152974844198) | `EN` | 45s | T2V | [.txt](../prompts/2133357152974844198.txt) |
-| 2 | [The Ink Dragon](#p-2132846705657971043) | `ZH` | 45s | T2V | [.txt](../prompts/2132846705657971043.txt) |
-| 3 | [Phantom Blade](#p-2134872249501188405) | `ZH` | 45s | T2V | [.txt](../prompts/2134872249501188405.txt) |
-| 4 | [Broken Umbrella in the Storm](#p-2133118215920464217) | `ZH` | 45s | T2V | [.txt](../prompts/2133118215920464217.txt) |
-| 5 | [Ink Blades in the Bamboo Grove](#p-2135379989914951799) | `ZH` | 21s | I2V | [.txt](../prompts/2135379989914951799.txt) |
-| 6 | [Martial Arts in Splashed Ink](#p-2133001613572964843) | `ZH` | 45s | I2V | [.txt](../prompts/2133001613572964843.txt) |
-| 7 | [Goose on the Lake](#p-2133156348649247097) | `EN` | 30s | I2V | [.txt](../prompts/2133156348649247097.txt) |
+| 1 | [Living Song Dynasty Landscape](#p-2133357152974844198) | `EN` | 45s | T2V | 3,485 chars |
+| 2 | [The Ink Dragon](#p-2132846705657971043) | `ZH` | 45s | T2V | 1,947 chars |
+| 3 | [Phantom Blade](#p-2134872249501188405) | `ZH` | 45s | T2V | 8,877 chars |
+| 4 | [Broken Umbrella in the Storm](#p-2133118215920464217) | `ZH` | 45s | T2V | 3,900 chars |
+| 5 | [Ink Blades in the Bamboo Grove](#p-2135379989914951799) | `ZH` | 21s | I2V | 16,316 chars |
+| 6 | [Martial Arts in Splashed Ink](#p-2133001613572964843) | `ZH` | 45s | I2V | 463 chars |
+| 7 | [Goose on the Lake](#p-2133156348649247097) | `EN` | 30s | I2V | 7,907 chars |
 
 ---
 
@@ -47,13 +47,11 @@
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133357152974844198.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133357152974844198.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133357152974844198.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/vastxie/status/2133357152974844198"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 3,485 chars — or open <a href="../prompts/2133357152974844198.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 A single unbroken 30-second continuous surrealist Chinese ink-wash (shuimohua) animated film, shot with museum-grade Song Dynasty landscape aesthetics. Strictly monochrome jet-black, charcoal, and misty gray sumi ink floating inside an expanse of pristine, crisp, unbleached off-white raw Xuan rice paper negative space (liubai). Strictly ONE isolated color accent in the entire film: a deep cinnabar vermilion red oiled-paper umbrella. Authentic fibrous ink-on-paper texture, dry-brush feibai strokes, and wet ink bleed — strictly NO yellow-sepia filter, NO neon colors, NO glossy 3D CGI plastic rendering, NO Westernized kung-fu clichés.
@@ -63,8 +61,6 @@ A single unbroken 30-second continuous surrealist Chinese ink-wash (shuimohua) a
 [0:22–0:30] The camera sweeps 180 degrees behind the umbrella-holding figure and pulls smoothly far back and upward in one unbroken motion — revealing that the entire floating ink mountain, arched bridge, waterfall, and miniature red-umbrella walker are suspended just inches above the dark wet pool of a black stone inkstone resting on a minimalist wooden scholar's desk. The wolf-hair brush and the stained Xuan paper corner from the opening second remain untouched beside the inkstone in quiet daylight.
 Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:06] Near-silence, one crisp soft wet drop hitting dry paper and faint paper-fiber rustle. [0:06–0:13] Soft hollow wind through open void and gentle liquid ink trickle. [0:13–0:22] Delicate quiet footsteps on stone, soft rustle of silk sleeves, tiny crisp pat-pat taps of ink droplets striking the taut oiled-paper umbrella, followed by ONE single, clear, resonant guqin harmonic note echoing into stillness. [0:22–0:30] Sound softly recedes into calm quiet room tone. Strictly NO orchestral music, NO electronic synth, NO narration.
 ```
-
-</details>
 
 - **Author:** [@vastxie](https://x.com/vastxie) · **Specs:** 45s / `786x888` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 428 · 👁️ 58.5K · [↑ Top](#top)
 
@@ -87,15 +83,13 @@ Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:0
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132846705657971043.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
-  <a href="../prompts/2132846705657971043.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132846705657971043.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/liyue_ai/status/2132846705657971043"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (45s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132846705657971043-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 1,947 chars — or open <a href="../prompts/2132846705657971043.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 【核心风格与画风死锁】
@@ -127,8 +121,6 @@ Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:0
 严守快慢极度反差的武侠动作节奏：高频快打干脆利落、大招蓄力短暂停顿、撞击瞬间爆发黑白水墨冲击帧与全屏泼墨张力。原生声音极度燃爆且富有东方韵味：急促暴烈的中国大鼓、激昂凌厉的唢呐与电吉他/琵琶国风燃曲配乐，叠加密如骤雨的金铁长枪碰撞声、空气爆鸣、呼啸烈焰轰鸣、刺耳青雷炸响、百米山体崩裂坍塌的沉重低频巨响，以及结尾万籁俱寂时山风吹拂衣袂与火星噼啪轻响，声画完美踩点。
 ```
 
-</details>
-
 - **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 45s / `1060x602` / 30fps · **Published (UTC):** 2026-12-15 · ❤️ 57 · 👁️ 11.8K · [↑ Top](#top)
 
 ---
@@ -150,13 +142,11 @@ Native Diegetic Audio (minimalist, spacious, zero background music): [0:00–0:0
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134872249501188405.mp4"><b>▶️ MP4 Preview (4.1 MB)</b></a> ·
-  <a href="../prompts/2134872249501188405.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134872249501188405.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/hxhxhx0916/status/2134872249501188405"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (8,877 chars — or open <a href="../prompts/2134872249501188405.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 【核心制作任务】
@@ -754,8 +744,6 @@ ARRI Alexa 35电影摄影光影质感，结合高级数字绘画艺术表现。
 整部影片充满东方哲学意境、电影级视觉冲击力、史诗般的悲壮感与令人难以忘怀的梦幻艺术美感。
 ```
 
-</details>
-
 - **Author:** [@hxhxhx0916](https://x.com/hxhxhx0916) · **Specs:** 45s / `848x480` / 24fps · **Published (UTC):** 2026-12-21 · ❤️ 27 · 👁️ 2,405 · [↑ Top](#top)
 
 ---
@@ -777,13 +765,11 @@ ARRI Alexa 35电影摄影光影质感，结合高级数字绘画艺术表现。
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133118215920464217.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133118215920464217.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133118215920464217.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/VoxcatAI/status/2133118215920464217"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 3,900 chars — or open <a href="../prompts/2133118215920464217.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 # 《折伞破潮》——45秒纯手绘2D东方志怪作画短片
@@ -874,8 +860,6 @@ ZeroBlood协议：禁写实血液与断肢；打击感以手绘火星、黑白�
 禁文字、字幕、水印、UI、LOGO、拟声字；禁3D CGI、真人实拍、塑料反光、光滑矢量；禁主角换脸、分身、兵器变剑或弓、第18秒撕破或第32秒碎纸后伞面复原；禁墨傀摘面具露人脸或瓷面复原；禁断桥与卡死水车复原；禁站桩对打、光束对顶、无支点漂浮与瞬移；禁除30.0–30.5秒外慢放、卡顿与尾帧冻结；禁血腥断肢。
 ```
 
-</details>
-
 - **Author:** [@VoxcatAI](https://x.com/VoxcatAI) · **Specs:** 45s / `628x1112` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 14 · 👁️ 2,240 · [↑ Top](#top)
 
 ---
@@ -897,13 +881,11 @@ ZeroBlood协议：禁写实血液与断肢；打击感以手绘火星、黑白�
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135379989914951799.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2135379989914951799.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135379989914951799.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/TanLuAI/status/2135379989914951799"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (25 cuts · 16,316 chars — or open <a href="../prompts/2135379989914951799.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 严格采用首尾帧生成模式，第一张真人斗笠女子图片作为绝对首帧，第二张黑白水墨群战图片作为绝对尾帧。
@@ -1700,8 +1682,6 @@ ZeroBlood协议：禁写实血液与断肢；打击感以手绘火星、黑白�
 全片核心视觉逻辑：以水墨群战开场，踏竹追杀，踏墨而行，一刀斩龙，旋身破界。让最后一刀成为连接水墨世界与现实世界的桥梁。刀锋划过之处，宣纸化天地，浓墨化暴雨，画中人重新成为真人。
 ```
 
-</details>
-
 - **Author:** [@TanLuAI](https://x.com/TanLuAI) · **Specs:** 21s / `1022x1362` / 30fps · **Published (UTC):** 2026-12-22 · ❤️ 2 · 👁️ 1,773 · [↑ Top](#top)
 
 ---
@@ -1723,12 +1703,13 @@ ZeroBlood协议：禁写实血液与断肢；打击感以手绘火星、黑白�
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133001613572964843.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133001613572964843.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/samdychan/status/2133001613572964843"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (67s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133001613572964843-2.mp4)</sub></p>
+
+#### 📝 Prompt
 
 ```text
 【视频规格与全局视觉风格】
@@ -1765,13 +1746,11 @@ ZeroBlood协议：禁写实血液与断肢；打击感以手绘火星、黑白�
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133156348649247097.mp4"><b>▶️ MP4 Preview (3.1 MB)</b></a> ·
-  <a href="../prompts/2133156348649247097.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133156348649247097.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133156348649247097"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (2 cuts · 7,907 chars — or open <a href="../prompts/2133156348649247097.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 STYLE: Chinese hand-drawn 2D donghua with ink-wash landscape painting. Brush-like umber-black outlines that taper at the ends, flat cel colours with one crisp shadow tone. Backgrounds like shan-shui scrolls: jade and teal mountains in soft watercolour, bands of white mist, turquoise water planes edged with gold-ochre rim lines, vermilion maples. Hand-animated elements: water as translucent turquoise with white highlight lines; fire as orange-yellow flame tongues with red-orange outlines curling into spirals; steam as cream puffs with thin brown outlines. Every hit gets black ink speed strokes and ink splatter; the strongest hits get inverted black-and-white impact frames. Sakuga on twos at 12 drawings per second, ones on the fastest strikes, smears, a held pose before each strike. Flowing continuous action: long fluid shots, every cut lands on a movement and carries it into the next shot. Palette: turquoise, jade, gold ochre, cream, vermilion. 16:9, wide compositions with lots of sky.
@@ -1838,8 +1817,6 @@ QUALITY: 4K, crisp lines, stable designs: the goose keeps its vertical scar on t
 
 POSITIVE CONSTRAINTS: Asymmetric thirds and diagonal lines of action. Natural animal anatomy. The animals speak only through sounds: honks, hisses, roars. The picture holds only the painted scene and the two animals. Cuts land on action.
 ```
-
-</details>
 
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 1 · 👁️ 456 · [↑ Top](#top)
 

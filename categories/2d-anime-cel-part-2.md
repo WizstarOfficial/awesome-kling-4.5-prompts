@@ -14,142 +14,48 @@
 >
 > 高燃作画打斗、剧场版二维动画质感与传统手绘赛璐璐分镜。
 
-**Total:** `103` prompts · **Showing:** `#35–#70` · **Style Slug:** `2d-anime-cel`
+**Total:** `103` prompts · **Showing:** `#37–#70` · **Style Slug:** `2d-anime-cel`
 
 > 📑 **Pages (103 total):** [Part 1](2d-anime-cel.md) · **Part 2** · [Part 3](2d-anime-cel-part-3.md)
 
 ### 🧭 Quick Index
 
-| # | Title | Lang | Duration | Mode | Raw |
+| # | Title | Lang | Duration | Mode | Length |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 35 | [The Bronze Giant](#p-2132829918279159961) | `EN` | 45s | I2V | [.txt](../prompts/2132829918279159961.txt) |
-| 36 | [Naruto vs Ichigo on the Rooftop](#p-2133391146415989115) | `EN` | 10s | I2V | [.txt](../prompts/2133391146415989115.txt) |
-| 37 | [Shonen Anime Opening](#p-2133121244732285409) | `JA` | 45s | T2V | [.txt](../prompts/2133121244732285409.txt) |
-| 38 | [Makima vs Gojo](#p-2135498502587486261) | `EN` | 30s | T2V | [.txt](../prompts/2135498502587486261.txt) |
-| 39 | [The Catch at the Fence](#p-2133935162119561501) | `EN` | 18s | I2V | [.txt](../prompts/2133935162119561501.txt) |
-| 40 | [Ash-Greninja vs Mega Lucario](#p-2133874438185828515) | `EN` | 45s | I2V | [.txt](../prompts/2133874438185828515.txt) |
-| 41 | [The Bamboo Bridge Swordswoman](#p-2135152081980027153) | `ZH` | 45s | I2V | [.txt](../prompts/2135152081980027153.txt) |
-| 42 | [Lantern Duel on the Edo Road](#p-2133128052402233847) | `EN` | 45s | I2V | [.txt](../prompts/2133128052402233847.txt) |
-| 43 | [Silver Hair in Close-Up](#p-2135022518264369295) | `ZH` | 30s | T2V | [.txt](../prompts/2135022518264369295.txt) |
-| 44 | [Moonlit Bedroom Wrestling](#p-2135341067650343118) | `EN` | 42s | I2V | [.txt](../prompts/2135341067650343118.txt) |
-| 45 | [Supernatural Duel at Dusk](#p-2133154022102323655) | `EN` | 35s | T2V | [.txt](../prompts/2133154022102323655.txt) |
-| 46 | [Magic Duel at the Flooded Temple](#p-2132638873675354459) | `EN` | 45s | T2V | [.txt](../prompts/2132638873675354459.txt) |
-| 47 | [Cross-Slash Impact](#p-2134822409815330989) | `EN` | 30s | T2V | [.txt](../prompts/2134822409815330989.txt) |
-| 48 | [A Miniature Warrior](#p-2133484432484888945) | `ZH` | 45s | T2V | [.txt](../prompts/2133484432484888945.txt) |
-| 49 | [Sunset at the Crater](#p-2134284515883483352) | `ZH` | 30s | T2V | [.txt](../prompts/2134284515883483352.txt) |
-| 50 | [Agent Moe in Action](#p-2133328822951170546) | `JA` | 45s | T2V | [.txt](../prompts/2133328822951170546.txt) |
-| 51 | [Shadow Eclipse: The Last Sun](#p-2133584593240621210) | `EN` | 45s | T2V | [.txt](../prompts/2133584593240621210.txt) |
-| 52 | [Neon Alley Gunfight](#p-2135162726959956009) | `JA` | 10s | T2V | [.txt](../prompts/2135162726959956009.txt) |
-| 53 | [Moonlit Roof Jump and Blade Dance](#p-2132741513516089743) | `ZH` | 20s | I2V | [.txt](../prompts/2132741513516089743.txt) |
-| 54 | [Lines in Motion](#p-2132500884760486032) | `ZH` | 45s | I2V | [.txt](../prompts/2132500884760486032.txt) |
-| 55 | [Doraemon vs Kaguya](#p-2133842640332616105) | `ZH` | 45s | T2V | [.txt](../prompts/2133842640332616105.txt) |
-| 56 | [A Rescue at Shibuya Station](#p-2135776625014821195) | `EN` | 40s | T2V | [.txt](../prompts/2135776625014821195.txt) |
-| 57 | [Bamboo Forest in Jade](#p-2132833585975669019) | `EN` | 30s | I2V | [.txt](../prompts/2132833585975669019.txt) |
-| 58 | [Clash of Wolves](#p-2133423441613337021) | `ZH` | 45s | T2V | [.txt](../prompts/2133423441613337021.txt) |
-| 59 | [Santa Fights Back](#p-2135401229341564928) | `EN` | 45s | T2V | [.txt](../prompts/2135401229341564928.txt) |
-| 60 | [Runaway Fish](#p-2132826368547451054) | `EN` | 28s | T2V | [.txt](../prompts/2132826368547451054.txt) |
-| 61 | [Refuge in the Forked Tree](#p-2133458685871759796) | `JA` | 45s | T2V | [.txt](../prompts/2133458685871759796.txt) |
-| 62 | [The Still Master](#p-2132965524934128016) | `EN` | 30s | T2V | [.txt](../prompts/2132965524934128016.txt) |
-| 63 | [Radio Studio Glitch](#p-2134182809262829827) | `EN` | 30s | I2V | [.txt](../prompts/2134182809262829827.txt) |
-| 64 | [Shrine at Midnight](#p-2133224033013596546) | `ZH` | 30s | I2V | [.txt](../prompts/2133224033013596546.txt) |
-| 65 | [Duel at the End of the Shogunate](#p-2134587750842237260) | `ZH` | 45s | T2V | [.txt](../prompts/2134587750842237260.txt) |
-| 66 | [Blades at the Flooded Torii](#p-2133971421349237104) | `EN` | 45s | I2V | [.txt](../prompts/2133971421349237104.txt) |
-| 67 | [Shrine and the Water Goldfish](#p-2131687577413714171) | `JA` | 45s | T2V | [.txt](../prompts/2131687577413714171.txt) |
-| 68 | [The Floating Stone Arena](#p-2132860033197322737) | `ZH` | 45s | I2V | [.txt](../prompts/2132860033197322737.txt) |
-| 69 | [The Twelfth Player](#p-2133161628590133659) | `ZH` | 45s | I2V | [.txt](../prompts/2133161628590133659.txt) |
-| 70 | [Fantasy Gunfight](#p-2132838572491452649) | `EN` | 149s | I2V | [.txt](../prompts/2132838572491452649.txt) |
-
----
-
-<a id="p-2132829918279159961"></a>
-### 35. The Bronze Giant
-
-`EN` · `2D Anime / Cel Animation` · `45s` · `16:9` · `12 cuts` · `I2V Start Frame` · `3,575 chars`
-
-> 2D hand-drawn Japanese anime feature-film fight sequence. Flat cel shading with clean, confident ink lines of varying weight; painterly gouache backgrou…
->
-> 45s 二维动画 / 赛璐璐 Kling 4.5 脚本 · 12 段分镜。
-
-<div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132829918279159961.mp4">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132829918279159961.webp" width="600" alt="The Bronze Giant — 2D hand-drawn Japanese anime feature-film fight sequence. Flat cel shading with clean, confident ink lines of varying weight; painterly gouache backgrou…" />
-  </a>
-</div>
-
-<p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132829918279159961.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2132829918279159961.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132829918279159961.json"><b>🧩 JSON</b></a> ·
-  <a href="https://x.com/Mayz1169/status/2132829918279159961"><b>🐦 Original Post</b></a>
-</p>
-
-<p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (42s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132829918279159961-2.mp4)</sub></p>
-
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (12 cuts · 3,575 chars — or open <a href="../prompts/2132829918279159961.txt">plain .txt</a> for wrapped reading)</summary>
-
-```text
-2D hand-drawn Japanese anime feature-film fight sequence. Flat cel shading with clean, confident ink lines of varying weight; painterly gouache backgrounds of a vast grassland with bright lime yellow-green grass and drifting cloud shadows. Cinematic TV-anime action editing: hard cuts every 1-2 seconds during the fighting, but deliberate stillness before the big moments. Smear frames, speed lines, flying grass blades and dirt chunks. All effects are drawn as flat 2D animation: the swordswoman's power is razor-thin golden sword light; the giant's power is glowing molten-orange cracks.
-
-[CHARACTERS - keep exactly the designs from the first frame in every shot]
-SWORDSWOMAN: slender young woman about twenty, very long snow-white hair in a high ponytail, amber-gold eyes, short deep-navy kimono jacket, pale grey sash, white hakama trousers, black arm guards, straw sandals; a very long thin katana in a black scabbard at her hip. She is tiny next to the giant.
-GIANT: an ancient colossal bronze guardian statue six metres tall, green patina and moss on its shoulders, faceless helmet with one narrow glowing orange slit, a huge bronze halberd. It moves slowly and with enormous weight.
-
-[SEQUENCE - 45 seconds]
-0-3s: Absolute stillness. The wind dies, the grass stops moving; only her white ponytail drifts. The storm wall creeps closer on the horizon.
-3-6s: Extreme close-up: her thumb pushes the sword guard and an inch of bright steel slides out of the scabbard. Cut: the orange slit in the giant's helmet flares bright.
-6-10s: The giant sweeps the halberd horizontally; she drops low and the blade passes millimetres above her head in slow motion, slicing off a few strands of white hair; behind her a whole sheet of turf is ripped into the air.
-10-15s: She counterattacks and slashes the giant's leg: only sparks, no damage. The giant backhands her: she is launched across the meadow, tumbles through the grass and skids, carving a long dirt furrow.
-15-19s: She rises on one knee and wipes dirt from her cheek, her face turning cold and serious. The storm clouds roll over the meadow and the whole scene darkens. Glowing molten-orange cracks spread across the giant's bronze body.
-19-25s: The giant slams the halberd into the ground: the earth splits in a long fissure racing toward her. She sprints head-on along the fissure toward the giant, leaps onto the halberd shaft and runs up the giant's arm.
-25-31s: On the giant's shoulder she trades rapid close-range slashes with it, sparks everywhere. The giant grabs her and closes its huge fist around her; golden light bursts out between its fingers and she slices the fingers apart and breaks free.
-31-35s: She falls from high in the air. Everything slows almost to a stop, sound drops away; she closes her eyes, slides the katana back into its scabbard and takes a drawing stance in mid-air.
-35-38s: A flash of pure white. One razor-thin golden line crosses the entire frame.
-38-42s: Extreme wide shot of the dark meadow: the giant stands perfectly still for a beat. Then a clean diagonal line appears across its body and the upper half slowly slides off. Behind it the storm clouds split open along the same diagonal line and bright sunlight pours down through the gap onto the meadow.
-42-45s: She lands on one knee, then stands; her ponytail settles; sunlight falls on her. Close-up of her amber-gold eyes and a small confident smile.
-
-[CONSTRAINTS]
-No text, no subtitles, no logos, no watermark. Keep both character designs and colors consistent in every shot. The giant is bronze and stone: no blood, no gore.
-```
-
-</details>
-
-- **Author:** [@Mayz1169](https://x.com/Mayz1169) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 35 · 👁️ 2,804 · [↑ Top](#top)
-
----
-
-<a id="p-2133391146415989115"></a>
-### 36. Naruto vs Ichigo on the Rooftop
-
-`EN` · `2D Anime / Cel Animation` · `10s` · `16:9` · `I2V Start Frame` · `964 chars`
-
-> Anime fight, high-budget cinematic animation, continuing from the first frame. Night rooftop, full moon, heavy rain, neon city skyline behind. Naruto on…
->
-> 10s 二维动画 / 赛璐璐 Kling 4.5 脚本。
-
-<div align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133391146415989115.mp4">
-    <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133391146415989115.webp" width="600" alt="Naruto vs Ichigo on the Rooftop — Anime fight, high-budget cinematic animation, continuing from the first frame. Night rooftop, full moon, heavy rain, neon city skyline behind. Naruto on…" />
-  </a>
-</div>
-
-<p align="center">
-  <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133391146415989115.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133391146415989115.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133391146415989115.json"><b>🧩 JSON</b></a> ·
-  <a href="https://x.com/0xForce_/status/2133391146415989115"><b>🐦 Original Post</b></a>
-</p>
-
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (964 chars — or open <a href="../prompts/2133391146415989115.txt">plain .txt</a> for wrapped reading)</summary>
-
-```text
-Anime fight, high-budget cinematic animation, continuing from the first frame. Night rooftop, full moon, heavy rain, neon city skyline behind. Naruto on the left wreathed in blue chakra, Ichigo on the right with red-black reiatsu, Zangetsu on his shoulder. Their energy surges and the falling rain slows to a near stop around them. Both vanish in a burst of speed. Shockwave rings crack the wet concrete as they collide mid-air, Zangetsu against kunai, sparks and slow-motion water spray. Ichigo slices a shadow clone in half and it poofs into smoke. The real Naruto drops from above with a spinning blue Rasengan while Ichigo swings a black-red Getsuga crescent. The two attacks collide in a blue-black explosion that vaporizes the rain in a circle, the camera shaking hard. Smoke clears, both skid back bruised and grinning, locking eyes. Fast camera movement, dynamic angles, consistent character designs and outfits, smooth fluid motion, no text, no subtitles.
-```
-
-</details>
-
-- **Author:** [@0xForce_](https://x.com/0xForce_) · **Specs:** 10s / `1904x1080` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 32 · 👁️ 3,145 · [↑ Top](#top)
+| 37 | [Shonen Anime Opening](#p-2133121244732285409) | `JA` | 45s | T2V | 58 chars |
+| 38 | [Makima vs Gojo](#p-2135498502587486261) | `EN` | 30s | T2V | 339 chars |
+| 39 | [The Catch at the Fence](#p-2133935162119561501) | `EN` | 18s | I2V | 1,723 chars |
+| 40 | [Ash-Greninja vs Mega Lucario](#p-2133874438185828515) | `EN` | 45s | I2V | 16,032 chars |
+| 41 | [The Bamboo Bridge Swordswoman](#p-2135152081980027153) | `ZH` | 45s | I2V | 2,994 chars |
+| 42 | [Lantern Duel on the Edo Road](#p-2133128052402233847) | `EN` | 45s | I2V | 13,089 chars |
+| 43 | [Silver Hair in Close-Up](#p-2135022518264369295) | `ZH` | 30s | T2V | 8,463 chars |
+| 44 | [Moonlit Bedroom Wrestling](#p-2135341067650343118) | `EN` | 42s | I2V | 24,576 chars |
+| 45 | [Supernatural Duel at Dusk](#p-2133154022102323655) | `EN` | 35s | T2V | 4,102 chars |
+| 46 | [Magic Duel at the Flooded Temple](#p-2132638873675354459) | `EN` | 45s | T2V | 1,375 chars |
+| 47 | [Cross-Slash Impact](#p-2134822409815330989) | `EN` | 30s | T2V | 5,526 chars |
+| 48 | [A Miniature Warrior](#p-2133484432484888945) | `ZH` | 45s | T2V | 2,103 chars |
+| 49 | [Sunset at the Crater](#p-2134284515883483352) | `ZH` | 30s | T2V | 1,317 chars |
+| 50 | [Agent Moe in Action](#p-2133328822951170546) | `JA` | 45s | T2V | 4,541 chars |
+| 51 | [Shadow Eclipse: The Last Sun](#p-2133584593240621210) | `EN` | 45s | T2V | 9,468 chars |
+| 52 | [Neon Alley Gunfight](#p-2135162726959956009) | `JA` | 10s | T2V | 2,647 chars |
+| 53 | [Moonlit Roof Jump and Blade Dance](#p-2132741513516089743) | `ZH` | 20s | I2V | 572 chars |
+| 54 | [Lines in Motion](#p-2132500884760486032) | `ZH` | 45s | I2V | 6,034 chars |
+| 55 | [Doraemon vs Kaguya](#p-2133842640332616105) | `ZH` | 45s | T2V | 1,856 chars |
+| 56 | [A Rescue at Shibuya Station](#p-2135776625014821195) | `EN` | 40s | T2V | 331 chars |
+| 57 | [Bamboo Forest in Jade](#p-2132833585975669019) | `EN` | 30s | I2V | 3,724 chars |
+| 58 | [Clash of Wolves](#p-2133423441613337021) | `ZH` | 45s | T2V | 7,642 chars |
+| 59 | [Santa Fights Back](#p-2135401229341564928) | `EN` | 45s | T2V | 19,083 chars |
+| 60 | [Runaway Fish](#p-2132826368547451054) | `EN` | 28s | T2V | 2,048 chars |
+| 61 | [Refuge in the Forked Tree](#p-2133458685871759796) | `JA` | 45s | T2V | 2,216 chars |
+| 62 | [The Still Master](#p-2132965524934128016) | `EN` | 30s | T2V | 2,020 chars |
+| 63 | [Radio Studio Glitch](#p-2134182809262829827) | `EN` | 30s | I2V | 3,863 chars |
+| 64 | [Shrine at Midnight](#p-2133224033013596546) | `ZH` | 30s | I2V | 401 chars |
+| 65 | [Duel at the End of the Shogunate](#p-2134587750842237260) | `ZH` | 45s | T2V | 7,454 chars |
+| 66 | [Blades at the Flooded Torii](#p-2133971421349237104) | `EN` | 45s | I2V | 19,122 chars |
+| 67 | [Shrine and the Water Goldfish](#p-2131687577413714171) | `JA` | 45s | T2V | 2,193 chars |
+| 68 | [The Floating Stone Arena](#p-2132860033197322737) | `ZH` | 45s | I2V | 650 chars |
+| 69 | [The Twelfth Player](#p-2133161628590133659) | `ZH` | 45s | I2V | 1,098 chars |
+| 70 | [Fantasy Gunfight](#p-2132838572491452649) | `EN` | 149s | I2V | 14,134 chars |
 
 ---
 
@@ -170,10 +76,11 @@ Anime fight, high-budget cinematic animation, continuing from the first frame. N
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133121244732285409.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133121244732285409.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133121244732285409.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/pochire_ai5/status/2133121244732285409"><b>🐦 Original Post</b></a>
 </p>
+
+#### 📝 Prompt
 
 ```text
 日本のアニメ、高速なカット割り、作画枚数多め、24FPS、総制作費500億円、少年アニメOP、日本のフルカラーアニメ
@@ -200,10 +107,11 @@ Anime fight, high-budget cinematic animation, continuing from the first frame. N
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135498502587486261.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2135498502587486261.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135498502587486261.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/miso_bits/status/2135498502587486261"><b>🐦 Original Post</b></a>
 </p>
+
+#### 📝 Prompt
 
 ```text
 Makima fires her finger gun at Gojo, shattering the street behind him. Infinity stops her attack. Gojo counters with Blue, pulling debris into a vortex. Makima commands him to submit. He smirks, unleashes Red, then activates Unlimited Void. Cinematic anime choreography, dynamic camera angles, detailed impact frames and fluid 2D animation
@@ -230,13 +138,11 @@ Makima fires her finger gun at Gojo, shattering the street behind him. Infinity 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133935162119561501.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133935162119561501.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133935162119561501.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/itsPolloAI/status/2133935162119561501"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (7 cuts · 1,723 chars — or open <a href="../prompts/2133935162119561501.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Original hand-drawn 2D Japanese sports animation, loose scratchy ink contours, flat graphic cel shadows, textured painted backgrounds, bold color blocking. Animate from frame one. No opening establishing shot, no titles or dialogue. Use extreme wide-angle foreshortening, brief hand-drawn smear poses at peak speed and crisp readable silhouettes. Hard cuts on movement. No 3D rendering, text, logos or slow intro.
@@ -255,8 +161,6 @@ Original hand-drawn 2D Japanese sports animation, loose scratchy ink contours, f
 
 15–18s: He tumbles back onto the field in a cloud of red dirt, rolls onto his back and thrusts his closed glove up. Reveal the ball nestled inside. Crowd explodes. One continuous play, one baseball.
 ```
-
-</details>
 
 - **Author:** [@itsPolloAI](https://x.com/itsPolloAI) · **Specs:** 18s / `1080x1440` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 22 · 👁️ 4,617 · [↑ Top](#top)
 
@@ -279,15 +183,13 @@ Original hand-drawn 2D Japanese sports animation, loose scratchy ink contours, f
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133874438185828515.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2133874438185828515.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133874438185828515.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Mayz1169/status/2133874438185828515"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (45s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133874438185828515-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (16,032 chars — or open <a href="../prompts/2133874438185828515.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 The first shot must carry the existing action forward immediately. Ash-Greninja is already airborne on the left, while Mega Lucario is bracing against the ground on the right, gathering power. The cyan arc behind them is a rapidly spinning Water Shuriken. Rain, loose stones, and red maple leaves are already moving at high speed from the very first frame. No opening titles, introductory poses, subtitles, black bars, or changes in aspect ratio.
@@ -395,8 +297,6 @@ No human voices, dialogue, narration, or background music.
 All chapter titles, shot numbers, and timestamps are strictly production instructions and must never appear on screen.
 ```
 
-</details>
-
 - **Author:** [@Mayz1169](https://x.com/Mayz1169) · **Specs:** 45s / `848x480` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 24 · 👁️ 2,259 · [↑ Top](#top)
 
 ---
@@ -418,13 +318,11 @@ All chapter titles, shot numbers, and timestamps are strictly production instruc
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135152081980027153.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2135152081980027153.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135152081980027153.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/liyue_ai/status/2135152081980027153"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 2,994 chars — or open <a href="../prompts/2135152081980027153.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 【核心画风与高清晰规格】
@@ -464,8 +362,6 @@ All chapter titles, shot numbers, and timestamps are strictly production instruc
 声画极具夏日的清脆感与空气穿透力：前11秒是极度干爽通透的盛夏山谷鸣蝉声、微风吹拂竹林的清脆沙沙声、竹桥轻微木响，以及第8秒极其清越冷冽的一声金属“叮！”推镡轻响；11-23秒切入轻快利落的木桥踏步、衣袂与红带凌空甩动的清脆破风声、连续三记锐利挥剑的“唰、唰、唰！”银刃破空声；23-28秒进入子弹时间刹那，所有蝉鸣、风声与配乐瞬间抽离进入极度安静的真空状态，只剩一声清晰有力的心跳“咚——”；第28秒骤然爆发极具金属共鸣的极速拔刀长啸“锵——！！”，在0.4秒黑白冲击帧处顿音再轰然爆出如清冽飓风撕裂晴空与劈开溪水的磅礴风啸；35-45秒狂风化作无数竹叶盘旋的沙沙细响，第40秒响起一声极其治愈干脆的“咔哒”利落归鞘声，随后盛夏清朗的蝉鸣与山风温柔回归。配乐采用清爽又极度高燃的夏日和风摇滚混搭——清脆跳跃的疾速三味线、明朗失真电吉他扫弦、灵动钢琴高音与利落鼓点在11秒处瞬间点燃，25秒子弹时间骤然静音，28秒一刀斩夏瞬间轰然炸开宏大明朗的弦乐与摇滚高潮，最后3.5秒在清澈灵动的吉他泛音与夏日微风中定格余韵。
 ```
 
-</details>
-
 - **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 45s / `1060x600` / 30fps · **Published (UTC):** 2026-12-21 · ❤️ 17 · 👁️ 4,003 · [↑ Top](#top)
 
 ---
@@ -487,13 +383,11 @@ All chapter titles, shot numbers, and timestamps are strictly production instruc
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133128052402233847.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133128052402233847.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133128052402233847.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Genzoh1/status/2133128052402233847"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (29 cuts · 13,089 chars — or open <a href="../prompts/2133128052402233847.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 45-second hand-drawn 2D anime sword fight, 28 shots, theatrical sakuga animation, dreamlike but savage, tense and serious from start to end.
@@ -842,8 +736,6 @@ Fade to black.
 Hand-drawn 2D cel animation from start to end, expressive ink lines, dynamic perspective, extreme foreshortening, beautiful rim lighting, seamless action continuity, the same protagonist in every shot.
 ```
 
-</details>
-
 - **Author:** [@Genzoh1](https://x.com/Genzoh1) · **Specs:** 45s / `1118x624` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 22 · 👁️ 2,512 · [↑ Top](#top)
 
 ---
@@ -865,13 +757,11 @@ Hand-drawn 2D cel animation from start to end, expressive ink lines, dynamic per
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135022518264369295.mp4"><b>▶️ MP4 Preview (1.3 MB)</b></a> ·
-  <a href="../prompts/2135022518264369295.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135022518264369295.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/johnAGI168/status/2135022518264369295"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (8,463 chars — or open <a href="../prompts/2135022518264369295.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Duration: 30秒
@@ -1138,8 +1028,6 @@ Negative:
 字幕，屏幕文字，水印，品牌标志，解说旁白，额外对白
 ```
 
-</details>
-
 - **Author:** [@johnAGI168](https://x.com/johnAGI168) · **Specs:** 30s / `720x544` / 24fps · **Published (UTC):** 2026-12-21 · ❤️ 23 · 👁️ 2,323 · [↑ Top](#top)
 
 ---
@@ -1161,13 +1049,11 @@ Negative:
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135341067650343118.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2135341067650343118.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135341067650343118.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/ai_am_furufuru/status/2135341067650343118"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (13 cuts · 24,576 chars — or open <a href="../prompts/2135341067650343118.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 SCENE CONTEXT
@@ -1372,8 +1258,6 @@ Extreme perspective foreshortening, multiple afterimages, white crescent slash t
 Animated primarily on twos at 12 unique drawings per second, switching to ones at 24 unique drawings per second during the first punch, the transformation, the slashes, the wrestling moves and critical impacts.
 ```
 
-</details>
-
 - **Author:** [@ai_am_furufuru](https://x.com/ai_am_furufuru) · **Specs:** 42s / `622x1108` / 30fps · **Published (UTC):** 2026-12-22 · ❤️ 20 · 👁️ 2,931 · [↑ Top](#top)
 
 ---
@@ -1395,15 +1279,13 @@ Animated primarily on twos at 12 unique drawings per second, switching to ones a
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133154022102323655.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133154022102323655.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133154022102323655.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Mayz1169/status/2133154022102323655"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (35s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133154022102323655-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (10 cuts · 4,102 chars — or open <a href="../prompts/2133154022102323655.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 A 35-second original 2D anime action short, modern dark supernatural shonen TV-anime look: thick ink linework with variable line weight, cel shading, muted desaturated palette, cool blue dusk light with hard warm rim light, deep high-contrast shadows, smear frames, speed lines, brief black-and-white inverted impact frames on big hits, flying debris and dust. Dynamic hand-drawn camera: low angles, fast tracking, Dutch tilts. One continuous fight, no text, no subtitles, no logos, no watermark.
@@ -1437,8 +1319,6 @@ AVOID
 No blood, no gore, no injuries shown, no text on screen, no logos, no watermark, no extra characters.
 ```
 
-</details>
-
 - **Author:** [@Mayz1169](https://x.com/Mayz1169) · **Specs:** 35s / `1264x710` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 20 · 👁️ 1,575 · [↑ Top](#top)
 
 ---
@@ -1460,13 +1340,11 @@ No blood, no gore, no injuries shown, no text on screen, no logos, no watermark,
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132638873675354459.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2132638873675354459.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132638873675354459.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/openart_ai/status/2132638873675354459"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 1,375 chars — or open <a href="../prompts/2132638873675354459.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Transform the manga reference into a cinematic, full-color Japanese action anime with expressive frame-by-frame animation, dynamic camera movements, detailed cel shading, dramatic lighting and physically convincing water effects.
@@ -1478,8 +1356,6 @@ Maintain identical characters throughout. Deep indigo nighttime atmosphere, warm
 36–45s: She gently touches the bell's reflection in the water. A circular ripple expands. Match cut to the real bell vibrating before he can reach it. He falls to his knees in disbelief. She raises one wet finger and smiles.
 Cinematic sound effects, rain, electricity, rushing water and one deep temple bell. No dialogue, music, subtitles or text.
 ```
-
-</details>
 
 - **Author:** [@openart_ai](https://x.com/openart_ai) · **Specs:** 45s / `626x1114` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 15 · 👁️ 2,715 · [↑ Top](#top)
 
@@ -1502,13 +1378,11 @@ Cinematic sound effects, rain, electricity, rushing water and one deep temple be
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134822409815330989.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2134822409815330989.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134822409815330989.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/CrazyKaomei/status/2134822409815330989"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5,526 chars — or open <a href="../prompts/2134822409815330989.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Pure 2D hand-drawn Japanese theatrical action anime cel animation. Thick tapered black ink lineart with dynamic pressure, crisp two-step matte cel shading, expressive smear frames, fine hair and fur strand rendering, solid angular rock shards and earth clods rotating in perspective. Strictly zero 3D CGI, zero split-screen, zero comic borders, zero text, letters, numbers, speech bubbles, subtitles, logos or watermarks.
@@ -1536,8 +1410,6 @@ Audio & Music:
 Native stereo. Strictly zero spoken dialogue, zero vocals or narration. High-tempo theatrical anime orchestral strings, urgent brass and taiko percussion. Crisp pressurized gas jets (PSSHT), taut cable locks (KLANK), metallic blade rings, and deep beast roars. At 12.0s cut all music and ambience to an instant 1.8s acoustic vacuum—only one dry metallic KLANK. At 13.8s razor blade snap followed 0.35s later by a massive shock-boom as strings surge back. Heavy earth-shattering sub-bass crash at 23.0s. At 25.5s drop music to wind, hissing steam and one clean steel blade ring through 30.0s.
 ```
 
-</details>
-
 - **Author:** [@CrazyKaomei](https://x.com/CrazyKaomei) · **Specs:** 30s / `916x1144` / 24fps · **Published (UTC):** 2026-12-21 · ❤️ 16 · 👁️ 1,944 · [↑ Top](#top)
 
 ---
@@ -1559,13 +1431,11 @@ Native stereo. Strictly zero spoken dialogue, zero vocals or narration. High-tem
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133484432484888945.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2133484432484888945.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133484432484888945.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/liyue_ai/status/2133484432484888945"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 2,103 chars — or open <a href="../prompts/2133484432484888945.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 【核心风格与作画规格】
@@ -1600,8 +1470,6 @@ Native stereo. Strictly zero spoken dialogue, zero vocals or narration. High-tem
 中文台词清晰干脆、情绪反差拉满：小武士热血激昂的中文配音“大胆巨兽，休碰吾之宝剑！”与“秘技——疾风挠痒流！”，搭配黑猫呆萌清脆的“喵？”以及极具喜剧爆发力的“阿——嚏！！！”。原生音效层次鲜明：桌面震动的低频巨响、机械键盘清脆连串的咔嗒敲击声、铅笔滚动与塑料尺子“嗡——”的弹射颤音、热血高速破风声、毛笔轻扫鼻尖搞笑的“沙沙”微响，以及结尾纸张漫天飘落的沙沙声；配乐前段为极具史诗压迫感的日式太鼓与三味线摇滚，在猫叫和喷嚏瞬间戛然而止制造喜剧留白，结尾转为豪迈又略带搞笑的英雄凯旋弦乐。
 ```
 
-</details>
-
 - **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 45s / `1060x602` / 30fps · **Published (UTC):** 2026-12-17 · ❤️ 13 · 👁️ 4,142 · [↑ Top](#top)
 
 ---
@@ -1623,19 +1491,15 @@ Native stereo. Strictly zero spoken dialogue, zero vocals or narration. High-tem
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134284515883483352.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2134284515883483352.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134284515883483352.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/zhurichmond/status/2134284515883483352"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (13 cuts · 1,317 chars — or open <a href="../prompts/2134284515883483352.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 30秒，16:9横屏，24fps，13镜，无对白、旁白、字幕和水印。沿用参考图的二维手绘动画质感，深色压感墨线、两阶硬边阴影、水粉废墟背景，夕阳从灰蓝云层下缘透出，给人物勾出窄金边。取下方对峙场景铺满全屏，保留画左伸入上栏的完整金发头部和飘带，上栏其余区域延展为连续天空。上排从左到右仅供核对红衣少年、黑袍男子、卷轴与黑棒及双眼细节、环形深坑地形，设定格和边框不入镜。红衣少年保持金色横瞳、橙色眼影、红色黑焰纹披风和背后横绑的卷轴。黑袍男子保持橙色短发、淡紫色同心圆双眼、面部金属饰件和黑底红云长袍。全程保持少年在左、男子在右的交战轴线，远处岩壁头像和近处断梁交代方位。0–2秒，沿初始全景缓推。少年背对镜头，脸朝左，一粒碎石从他垂下的拳头旁向上飘。他松开手指，回头望向右侧高岩上的男子，肩膀随后转正，披风被风吹向画右。只听布料翻动。2–4秒，贴地侧拍。少年右脚猛蹬，脚下岩面裂开，身体压低向右掠过断梁，披风被速度甩向身后。镜头追到高岩边缘突然停住，让他冲进男子掌前。4–7秒，男子右手从胸前翻向外，五指张开。空气像弧形玻璃一样扭曲，瓦片从右向左依次翻起。少年交叉双臂，袖口先被压紧，接着双脚离地，整个人向左倒飞。低频闷响晚于第一片瓦翻起。7–10秒，侧向跟拍。少年撞断木墙，空中收腹翻身，右掌撑地，双脚落下犁出两条沟。镜头跟着他一起刹停，披风越过肩头又落下。10–12秒，近景对焦高岩边缘。男子放下右手，悬石落地，清脆地弹了两下。焦点移到前景少年的金色眼睛，他盯住那只落下的手，嘴角微扬。12–15秒，少年在胸前交叠双手，白烟短促散开，身旁仅出现一个相同的分身。分身踩弯斜梁借力跃起，本体贴地从梁下穿过。两道红影上下分离，男子抬眼追向高处，太鼓从这一拍进入。15–17秒，仰拍分身翻身劈腿。男子右手抽出黑棒横架，棒身接住小腿，手腕向外一拨，分身在半空散成白烟。镜头顺着男子下移的视线俯冲，露出岩沿下方的本体，此后场中只剩两人。17–19秒，少年左脚踏上岩沿，转髋送肩，右拳自下向前打出。男子向后仰头，拳峰擦着脸前的空气掠过。镜头转到双人侧面，拳与脸之间露出一线亮天空。19–21秒，全片唯一一次慢镜。机位稳住，拳峰与脸颊始终隔着约一掌宽。男子眼神刚放松，空隙里三粒沙尘突然向右弹射，紧接着脸颊被无形压力压出浅凹，橙发向右掀起。他睁大双眼。撤去音乐和风声，只留两声心跳。21–23秒，第二声心跳落下立刻恢复全速。两帧黑白剪影保留拳脸间的亮缝，重音落在男子头部被推向右侧的瞬间。肩、腰、双脚依次被带离岩面，黑棒从右手脱落，向左上方翻飞。少年拳势走完，左脚仍钉在岩沿。23–26秒，向右急甩追上男子。他擦过绿瓦屋顶，瓦片成排掀起，后背撞上岩壁。裂纹先从落点扩散，大块岩石随后翻落，尘浪最后才遮住黑袍。鼓声随落石骤停。26–28秒，切回少年背后的全景。远处缺了一角的绿瓦屋顶与开裂岩壁仍在。少年缓缓松拳，黑棒翻落，斜插进脚边松土，细长的金属颤音逐渐减弱。28–30秒，贴地特写。黑棒刚刚停稳，旁边一粒碎石却逆着落尘缓缓升起。焦点从石子移向远处岩壁裂口，尘幕后露出一只睁开的淡紫色同心圆眼睛。开场的低频风压声再次响起，画面切黑，声音同时截断。
 ```
-
-</details>
 
 - **Author:** [@zhurichmond](https://x.com/zhurichmond) · **Specs:** 30s / `1092x618` / 60fps · **Published (UTC):** 2026-12-19 · ❤️ 14 · 👁️ 1,996 · [↑ Top](#top)
 
@@ -1658,15 +1522,13 @@ Native stereo. Strictly zero spoken dialogue, zero vocals or narration. High-tem
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133328822951170546.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133328822951170546.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133328822951170546.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/eggkyunio/status/2133328822951170546"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (36s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133328822951170546-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4,541 chars — or open <a href="../prompts/2133328822951170546.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 【映像形式・品質】
@@ -1944,8 +1806,6 @@ Native stereo. Strictly zero spoken dialogue, zero vocals or narration. High-tem
 実写風、3DCG風、ゲーム映像風、低予算アニメ風、紙芝居のような動き、単調なアクションの繰り返し、敵の棒立ち、長時間の静止ポーズ、キャラクターの顔や衣装の変化、不自然な身体の変形、スカート内の露出、流血、グロテスクな描写、字幕、テロップ、ロゴ、透かしを禁止する。
 ```
 
-</details>
-
 - **Author:** [@eggkyunio](https://x.com/eggkyunio) · **Specs:** 45s / `1062x602` / 30fps · **Published (UTC):** 2026-12-16 · ❤️ 15 · 👁️ 437 · [↑ Top](#top)
 
 ---
@@ -1967,13 +1827,11 @@ Native stereo. Strictly zero spoken dialogue, zero vocals or narration. High-tem
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133584593240621210.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133584593240621210.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133584593240621210.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Kangaikroto/status/2133584593240621210"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (9,468 chars — or open <a href="../prompts/2133584593240621210.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 SHADOW ECLIPSE — THE LAST SUN — 45 seconds, 16:9, 1080p, hand-drawn Japanese 2D theatrical anime supernatural martial arts battle.
@@ -2038,8 +1896,6 @@ NEGATIVE PROMPT
 slow pacing, slow motion outside 21.0s and 40.0s, long charging, stationary posing, running or shouting without combat, repeated attack loops, floating weightless bodies, heavy shake hiding contact, photorealism, live action, 3D plastic render, existing franchise characters, known costumes or symbols, copied attacks, gore, blood, logo, watermark, subtitles, on-screen text, narration, face change, outfit change, extra limbs, distorted hands
 ```
 
-</details>
-
 - **Author:** [@Kangaikroto](https://x.com/Kangaikroto) · **Specs:** 45s / `692x922` / 30fps · **Published (UTC):** 2026-12-17 · ❤️ 7 · 👁️ 1,593 · [↑ Top](#top)
 
 ---
@@ -2061,13 +1917,11 @@ slow pacing, slow motion outside 21.0s and 40.0s, long charging, stationary posi
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135162726959956009.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
-  <a href="../prompts/2135162726959956009.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135162726959956009.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/eNMnRmKFsf37746/status/2135162726959956009"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 2,647 chars — or open <a href="../prompts/2135162726959956009.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 絵柄：呪術廻戦のようなダーク少年TVアニメ風。荒さのある手描き2Dアニメーション、太さの変わるシャープな線、粗いハッチングの影、ネオンに照らされた彩度低めの色味、爆発的な作画の動き、スピード線、ヒットごとに白黒のインパクトフレーム。シエルは参照画像のまま厳密に維持：白い長髪、無表情で冷たい顔、黒×ピンクのオーバーサイズジャケット、安全ピンの髪留め、ピンクのフープピアス。顔の変化なし、衣装の変化なし。
@@ -2104,8 +1958,6 @@ slow pacing, slow motion outside 21.0s and 40.0s, long charging, stationary posi
 音：最後の銃声1発、水たまりに落ちるライフルの音、その後は雨音と足音だけ。セリフなし、音楽なし、字幕なし、画面上の文字なし。
 ```
 
-</details>
-
 - **Author:** [@eNMnRmKFsf37746](https://x.com/eNMnRmKFsf37746) · **Specs:** 10s / `1920x1080` / 24fps · **Published (UTC):** 2026-12-21 · ❤️ 16 · 👁️ 571 · [↑ Top](#top)
 
 ---
@@ -2127,15 +1979,13 @@ slow pacing, slow motion outside 21.0s and 40.0s, long charging, stationary posi
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132741513516089743.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2132741513516089743.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132741513516089743.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/CrazyKaomei/status/2132741513516089743"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (67s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132741513516089743-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (4 cuts · 572 chars — or open <a href="../prompts/2132741513516089743.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 日本剧场版高燃 2D 手绘作画动作番质感（ufotable 与 MAPPA 级别凌厉线条、高对比银白月光边缘光、流体刀光特效与细腻赛璐珞光影，严禁变成 3D 塑料建模，全程无任何字幕、文字或水印）。严格锁定首帧主角五官与穿搭一致性。开启层次分明的原生同步音频：高燃疾奏的现代和风摇滚弦乐鼓点 + 疾风呼啸声、踏瓦疾跑声、清脆金属拔刀出鞘与收刀咔哒声 + 结尾角色清脆帅气的中文台词。严格按四段镜头顺序拍摄：
@@ -2145,8 +1995,6 @@ slow pacing, slow motion outside 21.0s and 40.0s, long charging, stationary posi
 • 00:11–00:16｜镜头3（高空大俯冲追拍落地 → 飞檐滑行急刹）：顺剑光大角度高空俯冲追随落向对面古楼屋顶（脚下展开灯火古城纵深全景），单手撑瓦滑行擦出青蓝微光稳稳刹停； 
 • 00:16–00:20｜镜头4（推近半身特写收刀入鞘 + 回眸台词）：推近半身特写，手腕一翻将长刀推回刀鞘“咔哒”锁合，回眸直视镜头微笑说：“镜头跟紧点，好戏才刚开始。”
 ```
-
-</details>
 
 - **Author:** [@CrazyKaomei](https://x.com/CrazyKaomei) · **Specs:** 20s / `1670x940` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 13 · 👁️ 1,800 · [↑ Top](#top)
 
@@ -2169,15 +2017,13 @@ slow pacing, slow motion outside 21.0s and 40.0s, long charging, stationary posi
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132500884760486032.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2132500884760486032.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132500884760486032.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/KEETY2591756/status/2132500884760486032"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (180s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132500884760486032-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (15 cuts · 6,034 chars — or open <a href="../prompts/2132500884760486032.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 添付画像から2Dアニメスタイルで動画化。内容は下記で絵のスタイルは手書き風で荒々しく。輪郭線が走り出すような印象に。カメラアングルは下記の他に、極端なローアングル、極端なハイアングルを繰り返して飽きさせないように。
@@ -2428,8 +2274,6 @@ VR眼镜始终完整遮挡双眼，绝对不能摘下。
 每一秒都具有令人惊讶的视觉变化，每一个关键动作都可以成为一张具有艺术表现力的动画原画。
 ```
 
-</details>
-
 - **Author:** [@KEETY2591756](https://x.com/KEETY2591756) · **Specs:** 45s / `848x480` / 24fps · **Published (UTC):** 2026-12-14 · ❤️ 13 · 👁️ 873 · [↑ Top](#top)
 
 ---
@@ -2451,13 +2295,11 @@ VR眼镜始终完整遮挡双眼，绝对不能摘下。
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133842640332616105.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
-  <a href="../prompts/2133842640332616105.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133842640332616105.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/pound75423/status/2133842640332616105"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (1,856 chars — or open <a href="../prompts/2133842640332616105.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 【主體】
@@ -2504,8 +2346,6 @@ BGM：開場用輕快管弦樂加日式鼓點，中段轉成滑稽，追逐時�
 6. 不要血、字幕、浮水印。
 ```
 
-</details>
-
 - **Author:** [@pound75423](https://x.com/pound75423) · **Specs:** 45s / `1060x600` / 30fps · **Published (UTC):** 2026-12-18 · ❤️ 9 · 👁️ 812 · [↑ Top](#top)
 
 ---
@@ -2527,10 +2367,11 @@ BGM：開場用輕快管弦樂加日式鼓點，中段轉成滑稽，追逐時�
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135776625014821195.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2135776625014821195.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135776625014821195.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/miso_bits/status/2135776625014821195"><b>🐦 Original Post</b></a>
 </p>
+
+#### 📝 Prompt
 
 ```text
 Super Saiyan 4 Goku appears in Shibuya station seconds before Mahito kills Nanami. He catches Mahito’s hand, effortlessly counters his attacks and teleports Nanami to a tropical beach in Malaysia. Goku gives him a Senzu Bean, healing his wounds. Cinematic anime choreography, fluid combat, emotional close-ups and a peaceful ending
@@ -2557,15 +2398,13 @@ Super Saiyan 4 Goku appears in Shibuya station seconds before Mahito kills Nanam
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132833585975669019.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2132833585975669019.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132833585975669019.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Mayz1169/status/2132833585975669019"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (45s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132833585975669019-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (10 cuts · 3,724 chars — or open <a href="../prompts/2132833585975669019.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 2D hand-drawn Japanese anime feature-film style. Characters drawn with fine sketchy graphite-like hatching inside cloth folds and hair (many thin parallel pencil strokes, slightly rough, visible construction lines), soft blush on cheeks, flat cel colours. Backgrounds are hyper-detailed painterly gouache: dense bamboo leaves, ferns and moss rendered stroke by stroke, almost tactile. Saturated jade and emerald greens dominate, drifting white mist is the second colour, the only accent is vermilion orange (#E64B22). During the fastest motion, frames break into smear frames where the figure and the bamboo dissolve into flat painted leaf-shaped brush patches; speed-line motion blur streaks. The heaviest hits become a full-frame black-and-white manga ink-splash impact frame with radial speed lines. Shallow depth-of-field close-ups with soft bokeh. Rapid editing: about 35 cuts in the first 20 seconds (0.4-1.2s each): extreme close-ups of blades, sandals and gripping hands, low shots skimming the ground, high overhead wides with the hero tiny. Then pacing slows to long held close-ups and slow push-ins, and the light drains from bright noon to deep teal darkness.
@@ -2591,8 +2430,6 @@ BOSS: a colossal ink serpent hidden in the bamboo sea; only its eye is ever seen
 Same character designs in every shot. No gore, no blood (enemies burst into ink only). No text, no subtitles, no logo, no watermark.
 ```
 
-</details>
-
 - **Author:** [@Mayz1169](https://x.com/Mayz1169) · **Specs:** 30s / `1364x768` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 9 · 👁️ 1,425 · [↑ Top](#top)
 
 ---
@@ -2614,13 +2451,11 @@ Same character designs in every shot. No gore, no blood (enemies burst into ink 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133423441613337021.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133423441613337021.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133423441613337021.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/caravfxaigc/status/2133423441613337021"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (23 cuts · 7,642 chars — or open <a href="../prompts/2133423441613337021.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 一段极高制作预算的现代日本二维手绘动画院线电影最终决战片段，顶级剧场版动画作画水准，极致精细的二维赛璐璐动画，极高的原画密度，令人震撼的动作设计，细腻复杂的人物表演，华丽而具有丰富空间层次的手绘特效动画，电影级动画摄影与合成。
@@ -3158,8 +2993,6 @@ Same character designs in every shot. No gore, no blood (enemies burst into ink 
 无文字，无字幕，无水印，无血腥特写。
 ```
 
-</details>
-
 - **Author:** [@caravfxaigc](https://x.com/caravfxaigc) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 8 · 👁️ 2,130 · [↑ Top](#top)
 
 ---
@@ -3181,13 +3014,11 @@ Same character designs in every shot. No gore, no blood (enemies burst into ink 
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2135401229341564928.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2135401229341564928.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2135401229341564928.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/AIReelofficial/status/2135401229341564928"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (9 cuts · 19,083 chars — or open <a href="../prompts/2135401229341564928.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 High-quality, 2D, action-packed, "shonen" (youth-oriented) anime-style animation, reminiscent of a Japanese theatrical feature. Features intricate character designs, fluid and dynamic hand-drawn action lines, a blend of cel-shaded flat coloring and multi-layered shadows, crisp black outlines, and vivid, saturated colors. Characters possess natural, fluid proportions, expressive facial features, and dynamic poses that—while exaggerated—adhere to the principles of animation and motion.
@@ -3471,8 +3302,6 @@ Sound effects: The sound of a soda tab being pulled, the sound of someone taking
 11. At the 45-second mark, the sequence must freeze on the image of Santa flying away in his sleigh; there should be no fade to black, no dissolves, and no text or watermarks of any kind.
 ```
 
-</details>
-
 - **Author:** [@AIReelofficial](https://x.com/AIReelofficial) · **Specs:** 45s / `1064x598` / 30fps · **Published (UTC):** 2026-12-22 · ❤️ 5 · 👁️ 1,277 · [↑ Top](#top)
 
 ---
@@ -3494,15 +3323,13 @@ Sound effects: The sound of a soda tab being pulled, the sound of someone taking
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132826368547451054.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2132826368547451054.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132826368547451054.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Mayz1169/status/2132826368547451054"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (67s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132826368547451054-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (2 cuts · 2,048 chars — or open <a href="../prompts/2132826368547451054.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 2D hand-drawn Japanese TV-anime cel animation, flat cel shading with one hard shadow tone, clean thin linework, painted watercolor-gouache backgrounds with paper texture. Late-morning Mediterranean light after rain: whitewashed walls, cobalt-blue doors and shutters, wet glossy stone steps reflecting the sky, terracotta pots, bougainvillea pink, turquoise sea. Ultra-wide fisheye lens with strong barrel distortion, paws and whiskers foreshortened into the lens. Smooth full animation.
@@ -3518,8 +3345,6 @@ A chubby ginger tabby cat with a white chest and a bent left ear. A small silver
 [CONSTRAINTS]
 Same cat design in every shot. No humans' faces. No text, no subtitles, no logo, no watermark.
 ```
-
-</details>
 
 - **Author:** [@Mayz1169](https://x.com/Mayz1169) · **Specs:** 28s / `1426x802` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 7 · 👁️ 1,072 · [↑ Top](#top)
 
@@ -3542,19 +3367,15 @@ Same cat design in every shot. No humans' faces. No text, no subtitles, no logo,
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133458685871759796.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133458685871759796.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133458685871759796.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/araimonokaiy/status/2133458685871759796"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 2,216 chars — or open <a href="../prompts/2133458685871759796.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 オリジナルの日本の手描き2Dファンタジーアニメ。横16:9、45秒。分割のない一枚の画面を使う。細く強弱のある輪郭、影は明快な二段のセル塗り、奥は絵具で描いた美術。静止と加速に差をつけ、予備動作、速い一筆の動き、結果が読める決めの姿勢をつなぐ。顔と身体の比率、衣装、線幅を保つ。カットごとに画角をはっきり切り替える。 舞台は朝の巨木の森。苔、湿った根、青緑の奥行き、右上から金の木漏れ日。エルフは長い尖り耳。ミオは6歳、蜂蜜色のボブと緑の目、黄のケープ、生成りのズボン、赤茶の靴。母セラは金髪の長い一本三つ編み、青緑の外套、金の葉留め。脇役には青の外套の母と幼児、緑のマントに青銅色の鎧の屈強な戦士たちがいる。 旅の途中で駆けつける人間の勇者ナギは16歳。あどけない輪郭と鋭い琥珀の瞳、丸い耳、顎までの濃紺ボブ、本人の左こめかみに金の四芒星の髪留め一つ。生成りの短い上着、濃紺の長ズボン、革手袋、茶のブーツ、小さな斜め掛け鞄、長い朱赤のマフラー。魔法は青白く、空の足場は細い環と四芒星。輪は触れた時だけ沈み、蹴った後に消える。 追っ手は緑の小柄なゴブリン、牙のある赤褐色のオークたち、苔を肩に載せた巨岩のような灰色のトロル。逃走は左から右へ。救出時の魔法は母娘を避けて左の怪物にのみ作用する。 竜は一頭。夜紺の巨体、後ろに反る白角二本、四肢、橙の翼膜の両翼、一本の長い尾。勇者は竜よりずっと小さい。雲海の上は群青の空に金縁の白雲。墜落地点は避難した巨木から尾根を隔てた無人の森。 順番を守る。前半は逃走と追っ手の交互編集。9秒台で救いの光が先に走り、11秒で初めて勇者の姿を見せる。竜の全身は21秒以降。最後の5秒は着地、母娘の手、勇者の笑顔、空を仰ぐ横顔のために残す。時間は映像の進行指定で、画面に表示しない。 [00–04s] 地面すれすれ、ミオの赤茶の靴が水たまりの金の葉を跳ね上げる。マッチカット。同じ葉がまだ浮いているうちに緑のゴブリンの足が同じ水面を踏む。走るミオの顔、目が左をうかがう。横の大引きで右へ走る隊列。戦士たち、幼児を抱く母、子供の手を引く女性たち。セラはミオと手をつないで走る。 [04–08.25s] 追っ手の挿入。低く走るゴブリン、枝を弾くオーク、その上にトロルの苔の肩。靴のアップに切り、木の根に爪先が掛かる。手がすっぽ抜け、ミオは苔に両手をつく。セラだけが右から引き返し、膝をついて娘を支える。 [08.25–11s] 左手前からオークの太い手。右の母娘まであと一掌。触れる前に時間が緩み、息が止まる。9.25秒、画面右上から青白い魔法。隙間で左へ折れ、先頭のオークだけを炎が包んで火の粉に焼き消す。 [11–15.25s] 火の粉が散ると、中央に赤いマフラーの少女ナギ。右後ろの母娘をかばい、左をにらむ低い構え。短く止めて琥珀の目に寄る。視線が枝に跳ぶ。右の幹にブーツを押し当て膝を畳み、左上へ鋭く蹴り出す。 [15.25–21s] 俯瞰。ナギが木立を縫い、地面を走る蒼い弧がゴブリンを光にほどく。前景の幹で一度遮り、別のオークとすれ違うと背後で炎の環が閉じて敵が消える。あおりでトロルの肩を越し、掌から衝撃の輪を落として巨体を倒す。枝に着地。巨大な影に木漏れ日が消え、顔を上げる。 [21–24s] 樹冠の裂け目を真下から。白い二本角の夜紺の巨大竜が橙の両翼を広げる。横の大引きに切って一度の羽ばたきで巨体が浮き、梢が風圧で外へ倒れる。 [24–29s] 枝の先でナギが掌から空中に四芒星の魔法陣を水平に置く。茶のブーツが踏み込むアップ。輪が沈んで弾き返す瞬間に極端な引きへ。赤いマフラーの小さなナギが巨竜を追って樹冠を抜ける。二者が順番に雲の穴へ突入。 [29–32.75s] 雲海をＶ字に切り裂いて竜が右上へ。左下のナギが二枚目の環を蹴る。竜が急旋回し橙の翼が頭上をかすめる。気流に弾かれたナギが背中から急降下。下からの引き。マフラーは上、竜は遠い上空。 [32.75–36s] 落ちながら掌で斜めの環を置く。ブーツが触れてぴたりと止まる。一気に反転し竜の横を下から上へ追い越す。二者が見える引き。ナギが掌を閉じ四芒星の光が片翼の風を奪う。橙の翼は内へ折り畳まれて揚力を失う。 [36–40s] 水平線を静止させ、竜だけが頭から落ちる。追い俯瞰で雲の下を抜け、遠い無人の谷の森に墜落。対岸からの大遠景で巨大な金橙の爆発が一度、丸い煙が膨らむ。手前に金の葉が舞う。 [40–45s] 二股の巨木に避難した一団。左にナギが静かに降り、右でミオが母の手を握り直す。42.25秒、ナギは右下の子供と目を合わせ、眉がほどけ、ふっと息を吐いてにこっと笑う。43.5秒、金の葉を追い、目から先に左上の青空を仰ぐ。微笑む横顔を最後まで残し、終わりの半秒は毛先と葉だけが動く。 撮影と音。手前の幹は速く、遠景はゆっくり動かす。顔の芝居ではカメラを止める。音は足、衣擦れ、風、環の澄んだ二音。台詞、歌、ナレーション、字幕、文字、ロゴは入れない。流血や接触による負傷、実写調、立体CG調への変化、全画面の明滅、分割画面は避ける。 音楽はオリジナル。冒頭は低弦の短い刻み。母が戻ると引き、救出で高い一音。枝上で低音を止め、雲上で弦を広げる。ナギの落下で一度無伴奏。反転で戻し、遠い爆発の後は自然音と魔法の二音だけ。
 ```
-
-</details>
 
 - **Author:** [@araimonokaiy](https://x.com/araimonokaiy) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 7 · 👁️ 933 · [↑ Top](#top)
 
@@ -3577,21 +3398,17 @@ Same cat design in every shot. No humans' faces. No text, no subtitles, no logo,
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132965524934128016.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2132965524934128016.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132965524934128016.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/leayaana/status/2132965524934128016"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (45s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132965524934128016-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (16 cuts · 2,020 chars — or open <a href="../prompts/2132965524934128016.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 High-end 2D anime film, 30 seconds, 16:9, cinematic lighting, painterly backgrounds, rich detail, smooth fluid animation, the same two characters in every shot. Characters: a young swordswoman with a silver-white bob haircut and pale silver eyes under a wide woven straw hat, a long flowing white haori with gold embroidery over black hakama, a katana in her hand; an old sword master with long silver hair tied back, a short grey beard, deep wrinkles and calm golden eyes, a plain dark brown kimono, a katana held low. Setting: a wet stone temple courtyard at sunset, crimson walls, red maple trees, leaves drifting in warm backlight, puddles reflecting the light. Shot 1 (0-4s): wide shot, she walks forward slowly, the tip of her katana scraping the wet stones and throwing small sparks, her white robes flowing in the wind. Shot 2 (4-7s): extreme close up under the hat brim, light slicing across her face, silver eyes, a faint confident smile. Shot 3 (7-11s): she bursts forward, golden energy explodes around her, maple leaves and stone fragments blasted into the air, speed lines and motion blur. Shot 4 (11-14s): medium shot of the master standing perfectly still, a maple leaf falling past his face, he barely blinks. Shot 5 (14-18s): tight two-shot, their faces inches apart, golden sparks crackling between them, her eyes widen as she realizes he read her move. Shot 6 (18-23s): she attacks again and again, glowing golden arcs from her blade, teeth clenched, golden lightning around her eyes, the master deflects each strike with small calm movements. Shot 7 (23-26s): one final clash, a ring-shaped shockwave tears across the courtyard, sparks and leaves everywhere, she is thrown back. Shot 8 (26-30s): she lands on her knees on the wet stones, white robes spreading around her, the hat tilted, the master stands at a distance with his sword lowered, red maple leaves falling slowly, he gives a small nod. Sound: wind, steel scraping stone, crackling energy, a deep impact, then silence and falling leaves.
 ```
-
-</details>
 
 - **Author:** [@leayaana](https://x.com/leayaana) · **Specs:** 30s / `1276x718` / 24fps · **Published (UTC):** 2026-12-15 · ❤️ 9 · 👁️ 872 · [↑ Top](#top)
 
@@ -3614,13 +3431,11 @@ High-end 2D anime film, 30 seconds, 16:9, cinematic lighting, painterly backgrou
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134182809262829827.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2134182809262829827.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134182809262829827.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/MrDasCreates/status/2134182809262829827"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (5 cuts · 3,863 chars — or open <a href="../prompts/2134182809262829827.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 30-second hand-drawn 2D anime sequence set in a rainy neon megacity at night. A tired late-night radio host trapped in her high-rise studio must fight a swarm of living static entities that are trying to erase the city through radio waves. The sequence shifts from grounded tension, into chaotic glitch sakuga, then into soft analog-film beauty. Tone: lonely, electric, and strangely intimate.
@@ -3663,8 +3478,6 @@ Low radio hum and distant city rain at the start. Sharp electronic distortion an
 Exactly one human character. Static swarm remains faceless and non-human. Studio remains the primary space. No dialogue subtitles. End on her reflection in the window. Preserve hand-drawn aesthetic with intentional glitch only during the fight. No logos or camera-facing stares.
 ```
 
-</details>
-
 - **Author:** [@MrDasCreates](https://x.com/MrDasCreates) · **Specs:** 30s / `1358x770` / 24fps · **Published (UTC):** 2026-12-19 · ❤️ 9 · 👁️ 367 · [↑ Top](#top)
 
 ---
@@ -3686,12 +3499,13 @@ Exactly one human character. Static swarm remains faceless and non-human. Studio
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133224033013596546.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2133224033013596546.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133224033013596546.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/xueyu1125/status/2133224033013596546"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (30s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133224033013596546-2.mp4)</sub></p>
+
+#### 📝 Prompt
 
 ```text
 日式二维赛璐璐动画，冷蓝雨夜神社，黑紫墨焰与金色火星，快慢交替，保持脸型、服饰和太刀轮廓一致。无对白、字幕、配乐，保留雨声与战斗音效。以 「参考图」为首帧，武士黑发红带白羽织，巨兽银鬃黑甲双角。
@@ -3724,15 +3538,13 @@ Exactly one human character. Static swarm remains faceless and non-human. Studio
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134587750842237260.mp4"><b>▶️ MP4 Preview (4.6 MB)</b></a> ·
-  <a href="../prompts/2134587750842237260.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134587750842237260.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/caravfxaigc/status/2134587750842237260"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (30s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134587750842237260-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 7,454 chars — or open <a href="../prompts/2134587750842237260.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 生成一段45秒的日本幕末剑客题材二维动画电影终极决战片段。16:9宽银幕构图，24fps，现代日本顶级院线动画电影制作规格，纯二维手绘赛璐璐动画，极高精度人物作画，极具表现力的原画张力，复杂精细的二维手绘特效，具有史诗感、悲壮感、宿命感的成人向剑戟动作动画。
@@ -4199,8 +4011,6 @@ Exactly one human character. Static swarm remains faceless and non-human. Studio
 无字幕，无文字，无角色名字，无标题，无旁白解说，无水印，无Logo。
 ```
 
-</details>
-
 - **Author:** [@caravfxaigc](https://x.com/caravfxaigc) · **Specs:** 45s / `1110x630` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 7 · 👁️ 1,061 · [↑ Top](#top)
 
 ---
@@ -4222,13 +4032,11 @@ Exactly one human character. Static swarm remains faceless and non-human. Studio
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133971421349237104.mp4"><b>▶️ MP4 Preview (4.8 MB)</b></a> ·
-  <a href="../prompts/2133971421349237104.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133971421349237104.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/charltontechie/status/2133971421349237104"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (13 cuts · 19,122 chars — or open <a href="../prompts/2133971421349237104.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 SCENE CONTEXT
@@ -4292,8 +4100,6 @@ KEEP
 Exact Start Frame continuity from 0.0 s; NAGI keeps her exact design in every shot: short black hair and single braid, faded sea-green coat, ivory sleeves, charcoal trousers, rust-red waist cord, one katana worn at her left hip and carried in her right hand once drawn. The BELL KEEPER keeps his shaven head, white ceramic mask, rust-orange mantle, and one iron polearm until he loses it in shot 11. His bronze bell hangs from two straps through shot 4, one through shot 9, and breaks free in shot 10. Exactly two fighters in the entire clip; ocean stays screen left when looking down the approach; the second gate breaks and the nearest gate survives; single low golden-amber light from screen left contrasting cool blue-gray shadow; fine black ink 2D anime aesthetic matching the Start Frame throughout; all spoken dialogue strictly in Japanese—cool human female voice for Nagi and eerie bronze-resonant voice for the Bell Keeper; 13 shots, 12 hard cuts, and no other shots; no background music, no subtitles, no text, no watermarks.
 ```
 
-</details>
-
 - **Author:** [@charltontechie](https://x.com/charltontechie) · **Specs:** 45s / `1114x626` / 24fps · **Published (UTC):** 2026-12-18 · ❤️ 4 · 👁️ 1,545 · [↑ Top](#top)
 
 ---
@@ -4315,15 +4121,13 @@ Exact Start Frame continuity from 0.0 s; NAGI keeps her exact design in every sh
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2131687577413714171.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2131687577413714171.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2131687577413714171.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/neco1751662/status/2131687577413714171"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (45s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2131687577413714171-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (2,193 chars — or open <a href="../prompts/2131687577413714171.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 劇場版ハイクオリティ日本アニメーション。2D手描き作画、繊細でシャープな輪郭線、セルルック、圧倒的な作画枚数による滑らかな高速アクション。大胆なパース、ダイナミックなカメラワーク、緩急のある映画的なカット割り。16:9。
@@ -4386,8 +4190,6 @@ Exact Start Frame continuity from 0.0 s; NAGI keeps her exact design in every sh
 セリフ、ナレーションなし。
 ```
 
-</details>
-
 - **Author:** [@neco1751662](https://x.com/neco1751662) · **Specs:** 45s / `1108x630` / 24fps · **Published (UTC):** 2026-12-12 · ❤️ 4 · 👁️ 1,098 · [↑ Top](#top)
 
 ---
@@ -4409,13 +4211,11 @@ Exact Start Frame continuity from 0.0 s; NAGI keeps her exact design in every sh
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132860033197322737.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2132860033197322737.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132860033197322737.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Adam38363368936/status/2132860033197322737"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (6 cuts · 650 chars — or open <a href="../prompts/2132860033197322737.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 45秒，16:9横屏，1080p，单次生成完整原创非写实动画。第一帧直接进入动作，按下列事件顺序自然切镜。角色造型、服饰、道具和空间方向保持连贯。右上角留简洁背景供后期加水印。无对白、旁白、歌词、文字、字幕、片名、品牌或内嵌水印。角色、场景及声音独立原创。
@@ -4430,8 +4230,6 @@ Exact Start Frame continuity from 0.0 s; NAGI keeps her exact design in every sh
 39–45秒，青衣伸臂保持平衡，脚下只差半寸。云垫里突然弹回一颗笑眯眯的脑袋，吓得他赶紧蹲下抱住石板。两人隔着板沿相视大笑。
 原创皮鼓与短笛，石板脱离声逐层远去，翻板时突出低沉轴响和两声很近的鞋底摩擦。
 ```
-
-</details>
 
 - **Author:** [@Adam38363368936](https://x.com/Adam38363368936) · **Specs:** 45s / `1060x602` / 30fps · **Published (UTC):** 2026-12-15 · ❤️ 4 · 👁️ 781 · [↑ Top](#top)
 
@@ -4454,15 +4252,13 @@ Exact Start Frame continuity from 0.0 s; NAGI keeps her exact design in every sh
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133161628590133659.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2133161628590133659.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133161628590133659.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/sereinworld/status/2133161628590133659"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (67s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133161628590133659-2.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (7 cuts · 1,098 chars — or open <a href="../prompts/2133161628590133659.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 45秒，16:9横屏，全彩日系足球动画电影，手绘赛璐璐、干净墨线、蓝天金云、翠绿草场、夕阳逆光。始终保持首帧成年女球员的脸、雀斑、白绒发箍、飘动黑长发、深蓝红边白条纹07号球衣、红短裤、白长袜、黑白球鞋。全片一颗足球，同一球场，进攻方向从左向右。人物真实跑动、转髋、触球、重心转移，前后景有明显视差。仅两次短暂全彩斜切三格，其余全屏动态动画。绝不切黑白。第一人称搭档只露球鞋和手。
@@ -4483,8 +4279,6 @@ Exact Start Frame continuity from 0.0 s; NAGI keeps her exact design in every sh
 
 只有上述四句自然美式英语女声，口型同步。保留风声、呼吸、脚步、球鞋擦草、击球、破纸、球网与看台声。无旁白、配乐、字幕、对白框、片名、标志、水印。
 ```
-
-</details>
 
 - **Author:** [@sereinworld](https://x.com/sereinworld) · **Specs:** 45s / `1064x598` / 30fps · **Published (UTC):** 2026-12-16 · ❤️ 5 · 👁️ 865 · [↑ Top](#top)
 
@@ -4507,15 +4301,13 @@ Exact Start Frame continuity from 0.0 s; NAGI keeps her exact design in every sh
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132838572491452649.mp4"><b>▶️ MP4 Preview (4.7 MB)</b></a> ·
-  <a href="../prompts/2132838572491452649.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2132838572491452649.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/shiyou27700/status/2132838572491452649"><b>🐦 Original Post</b></a>
 </p>
 
 <p align="center"><sub>🎞️ Additional clips in original post: [Clip 2 (33s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132838572491452649-2.mp4) · [Clip 3 (33s)](https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132838572491452649-3.mp4)</sub></p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (8 cuts · 14,134 chars — or open <a href="../prompts/2132838572491452649.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Create a 45-second high-end Japanese hand-drawn 2D anime fantasy gunfight sequence, 24fps, 16:9 widescreen.
@@ -4819,8 +4611,6 @@ NEGATIVE PROMPT
 ━━━━━━━━━━━━━━━━━━━━
 3D CGI, photorealism, realistic video game graphics, plastic skin, excessive gradients, thick outlines, artificial frame interpolation, motion capture appearance, stiff animation, robotic movement, floating characters, static image warping, slow repetitive motion, excessive slow motion, constant camera shaking, random camera rotation, excessive motion blur, incoherent spatial continuity, changing faces, changing hairstyles, changing costumes, duplicated characters, additional characters, duplicated objects, deformed hands, extra fingers, distorted anatomy, morphing weapons, incorrect colors, excessive magical effects, decorative magic circles, blood, gore, visible injuries, body impacts, subtitles, text, logos, watermarks.
 ```
-
-</details>
 
 - **Author:** [@shiyou27700](https://x.com/shiyou27700) · **Specs:** 149s / `730x410` / 28504fps · **Published (UTC):** 2026-12-15 · ❤️ 4 · 👁️ 1,101 · [↑ Top](#top)
 

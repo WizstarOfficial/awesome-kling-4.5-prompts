@@ -18,11 +18,11 @@
 
 ### 🧭 Quick Index
 
-| # | Title | Lang | Duration | Mode | Raw |
+| # | Title | Lang | Duration | Mode | Length |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 1 | [Reality.exe](#p-2133277732591264110) | `EN` | 15s | T2V | [.txt](../prompts/2133277732591264110.txt) |
-| 2 | [Six Styles in Six Seconds](#p-2133677263569007074) | `EN` | 6s | I2V | [.txt](../prompts/2133677263569007074.txt) |
-| 3 | [A Koi Becomes a Paper Bird](#p-2134768782078091641) | `EN` | 4s | T2V | [.txt](../prompts/2134768782078091641.txt) |
+| 1 | [Reality.exe](#p-2133277732591264110) | `EN` | 15s | T2V | 6,336 chars |
+| 2 | [Six Styles in Six Seconds](#p-2133677263569007074) | `EN` | 6s | I2V | 1,846 chars |
+| 3 | [A Koi Becomes a Paper Bird](#p-2134768782078091641) | `EN` | 4s | T2V | 1,318 chars |
 
 ---
 
@@ -43,13 +43,11 @@
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133277732591264110.mp4"><b>▶️ MP4 Preview (2.7 MB)</b></a> ·
-  <a href="../prompts/2133277732591264110.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133277732591264110.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/Gdgtify/status/2133277732591264110"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (6,336 chars — or open <a href="../prompts/2133277732591264110.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 REALITY.EXE — 15s experimental motion design film.
@@ -243,8 +241,6 @@ camera drift, interpolation artifacts, temporal flickering,
 inconsistent perspective or premature ending.
 ```
 
-</details>
-
 - **Author:** [@Gdgtify](https://x.com/Gdgtify) · **Specs:** 15s / `848x480` / 24fps · **Published (UTC):** 2026-12-16 · ❤️ 1 · 👁️ 0 · [↑ Top](#top)
 
 ---
@@ -266,13 +262,11 @@ inconsistent perspective or premature ending.
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133677263569007074.mp4"><b>▶️ MP4 Preview (4.2 MB)</b></a> ·
-  <a href="../prompts/2133677263569007074.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2133677263569007074.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2133677263569007074"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (1,846 chars — or open <a href="../prompts/2133677263569007074.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 FORMAT
@@ -308,8 +302,6 @@ No cut, no other people, no scenery, no text, no logos, no flags, no captions, n
 6 seconds / 1 shot / 16:9
 ```
 
-</details>
-
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 6s / `1888x1072` / 24fps · **Published (UTC):** 2026-12-17 · ❤️ 0 · 👁️ 71 · [↑ Top](#top)
 
 ---
@@ -331,19 +323,15 @@ No cut, no other people, no scenery, no text, no logos, no flags, no captions, n
 
 <p align="center">
   <a href="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134768782078091641.mp4"><b>▶️ MP4 Preview (0.6 MB)</b></a> ·
-  <a href="../prompts/2134768782078091641.txt"><b>📄 Full Prompt (.txt)</b></a> ·
-  <a href="../data/prompts/2134768782078091641.json"><b>🧩 JSON</b></a> ·
+  <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>⚡ Open in Wizstar Studio</b></a> ·
   <a href="https://x.com/chigua8888ai/status/2134768782078091641"><b>🐦 Original Post</b></a>
 </p>
 
-<details>
-<summary>📝 <b>Expand Full Prompt</b> (1,318 chars — or open <a href="../prompts/2134768782078091641.txt">plain .txt</a> for wrapped reading)</summary>
+#### 📝 Prompt
 
 ```text
 Inventive graphic animation for the opening credits of an original Japanese anime. Full screen hand inked 2D anime motion design with remarkable draftsmanship. Strong black, vermilion, warm ivory paper, and saturated ultramarine blue only. No people, no text, no borders. One fluid graphic metamorphosis. 0 to 1 second, an ivory origami crane darts along a scarlet calligraphy ribbon over an intense blue sky. The ribbon folds into an impossibly tall wave of black Japanese city towers with hundreds of ivory window cutouts. 1 to 2.2 seconds, a giant elegant red koi fish with luxuriant white flowing fins leaps out of a perfect circular pool of ink, twisting in the air as the camera travels through a tunnel of those inverted skyscrapers overhead. The fish swims right across lens. 2.2 to 3 seconds, its tail becomes a dramatic fan of red sun rays, then vanishes into a black disc. 3 to 4 seconds overhead view, rotating black eclipse with vermilion concentric orbit lines, dozens of delicate white origami birds peel from its edge in a spiral on vermilion paper. Sophisticated, daring graphic negative space, razor sharp silhouette changes, exquisite analog ink and fine halftone print texture. Continuous lively transitions, major changes every half second, no photography, no CGI, no letters, no symbols or logos.
 ```
-
-</details>
 
 - **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 4s / `848x480` / 24fps · **Published (UTC):** 2026-12-20 · ❤️ 0 · 👁️ 48 · [↑ Top](#top)
 
