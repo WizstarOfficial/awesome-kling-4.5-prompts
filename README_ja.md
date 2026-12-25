@@ -1,9 +1,5 @@
 <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-banner-dark.jpg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-banner-light.jpg" />
-    <img src="assets/hero-banner-dark.jpg" alt="Awesome Kling 4.5 プロンプト集" width="100%" />
-  </picture>
+  <img src="assets/hero-banner.jpg" alt="Awesome Kling 4.5 プロンプト集" width="100%" />
 </a>
 
 > 💡 🎬 **Wizstar 公式リポジトリ** — 気になるプロンプトをコピーして [**Wizstar AI動画スタジオ**](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub) で45秒アニメを生成 · 📖 [**プロンプト作成ガイド**](docs/KLING_4_5_PROMPTING_GUIDE.md)
@@ -157,29 +153,31 @@
     </td>
   </tr>
   <tr>
-<td align="center" width="33%" valign="top">
+    <td colspan="3" align="center" valign="top">
       <a href="categories/semi-realistic.md">
         <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134278855183790531.webp" width="260" alt="セミリアリスティック" />
       </a><br />
       <a href="categories/semi-realistic.md"><b>🎞️ セミリアリスティック</b></a><br />
       <sub><b>2</b> 件 · <a href="categories/semi-realistic.md">すべて見る →</a></sub>
     </td>
-<td align="center" width="33%" valign="middle">
-      <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub">
-        <b>⚡ Wizstar Kling 4.5 Studio</b>
-      </a><br /><br />
-      <sub>開始画像から45秒アニメをワンクリック生成</sub><br /><br />
-      <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>Wizstar で試す →</b></a>
-    </td>
-<td align="center" width="33%" valign="middle">
-      <a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=submit-prompt.yml">
-        <b>🎬 作品を投稿する</b>
-      </a><br /><br />
-      <sub>検証済みの Kling 4.5 脚本を共有してクレジット掲載</sub><br /><br />
-      <a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=submit-prompt.yml"><b>GitHub Issue →</b></a>
-    </td>
   </tr>
 </table>
+
+<div align="center">
+
+### ⚡ 今すぐ生成する・作品を投稿する
+
+<a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub">
+  <img src="https://img.shields.io/badge/%E2%9A%A1%20Wizstar%20%E3%81%A7%20Kling%204.5%20%E3%82%92%E8%A9%A6%E3%81%99-7c3aed?style=for-the-badge" alt="⚡ Wizstar で Kling 4.5 を試す" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=submit-prompt.yml">
+  <img src="https://img.shields.io/badge/%F0%9F%8E%AC%20%E3%83%97%E3%83%AD%E3%83%B3%E3%83%97%E3%83%88%E3%82%92%E6%8A%95%E7%A8%BF%E3%81%99%E3%82%8B-0f172a?style=for-the-badge" alt="🎬 プロンプトを投稿する" />
+</a>
+
+<sub>Wizstar で開始フレームから45秒アニメをワンクリック生成 · または GitHub Issue から検証済み脚本をクレジット付きで共有</sub>
+
+</div>
 
 ---
 
@@ -332,7 +330,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **作者:** [@Skyebrows](https://x.com/Skyebrows) · **仕様:** 48s / `1104x620` / 24fps · **公開日:** 2026年12月16日 · **反応:** ❤️ 3,347 · 👁️ 343.4K
+- **作者:** [@Skyebrows](https://x.com/Skyebrows) · **仕様:** 48s / `1104x620` / 24fps · **公開日:** 2026年12月17日 · **反応:** ❤️ 3,347 · 👁️ 343.4K
 
 ---
 
@@ -500,7 +498,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **作者:** [@craftcapitallab](https://x.com/craftcapitallab) · **仕様:** 45s / `788x886` / 24fps · **公開日:** 2026年12月15日 · **反応:** ❤️ 2,292 · 👁️ 120.8K
+- **作者:** [@craftcapitallab](https://x.com/craftcapitallab) · **仕様:** 45s / `788x886` / 24fps · **公開日:** 2026年12月16日 · **反応:** ❤️ 2,292 · 👁️ 120.8K
 
 ---
 
@@ -975,7 +973,7 @@ No music. Ambience: constant low server hum, dripping water, faint electrical cr
 
 </details>
 
-- **作者:** [@abulu8](https://x.com/abulu8) · **仕様:** 48s / `1032x580` / 479000000fps · **公開日:** 2026年12月18日 · **反応:** ❤️ 178 · 👁️ 20.2K
+- **作者:** [@abulu8](https://x.com/abulu8) · **仕様:** 48s / `1032x580` / 479000000fps · **公開日:** 2026年12月19日 · **反応:** ❤️ 178 · 👁️ 20.2K
 
 ---
 
@@ -1064,7 +1062,7 @@ End on the violently moving net and scattered graphite pencil strokes.
 
 </details>
 
-- **作者:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **仕様:** 50s / `1058x594` / 24fps · **公開日:** 2026年12月14日 · **反応:** ❤️ 148 · 👁️ 84.2K
+- **作者:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **仕様:** 50s / `1058x594` / 24fps · **公開日:** 2026年12月15日 · **反応:** ❤️ 148 · 👁️ 84.2K
 
 ---
 
@@ -1415,7 +1413,7 @@ Preserve realistic joint movement, stable proportions, correct finger placement 
 
 </details>
 
-- **作者:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **仕様:** 30s / `768x1364` / 24fps · **公開日:** 2026年12月23日 · **反応:** ❤️ 29 · 👁️ 37.4K
+- **作者:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **仕様:** 30s / `768x1364` / 24fps · **公開日:** 2026年12月24日 · **反応:** ❤️ 29 · 👁️ 37.4K
 
 ---
 
@@ -1468,7 +1466,7 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 
 </details>
 
-- **作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **仕様:** 45s / `1108x630` / 24fps · **公開日:** 2026年12月15日 · **反応:** ❤️ 44 · 👁️ 2,792
+- **作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **仕様:** 45s / `1108x630` / 24fps · **公開日:** 2026年12月16日 · **反応:** ❤️ 44 · 👁️ 2,792
 
 ---
 
@@ -3114,7 +3112,7 @@ One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the qu
 
 </details>
 
-- **作者:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **仕様:** 15s / `1888x1072` / 24fps · **公開日:** 2026年12月17日 · **反応:** ❤️ 8 · 👁️ 438
+- **作者:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **仕様:** 15s / `1888x1072` / 24fps · **公開日:** 2026年12月18日 · **反応:** ❤️ 8 · 👁️ 438
 
 ---
 
@@ -3805,7 +3803,7 @@ inconsistent perspective or premature ending.
 
 </details>
 
-- **作者:** [@Gdgtify](https://x.com/Gdgtify) · **仕様:** 15s / `848x480` / 24fps · **公開日:** 2026年12月16日 · **反応:** ❤️ 1 · 👁️ 0
+- **作者:** [@Gdgtify](https://x.com/Gdgtify) · **仕様:** 15s / `848x480` / 24fps · **公開日:** 2026年12月17日 · **反応:** ❤️ 1 · 👁️ 0
 
 ---
 
@@ -3866,7 +3864,7 @@ No cut, no other people, no scenery, no text, no logos, no flags, no captions, n
 
 </details>
 
-- **作者:** [@chigua8888ai](https://x.com/chigua8888ai) · **仕様:** 6s / `1888x1072` / 24fps · **公開日:** 2026年12月17日 · **反応:** ❤️ 0 · 👁️ 71
+- **作者:** [@chigua8888ai](https://x.com/chigua8888ai) · **仕様:** 6s / `1888x1072` / 24fps · **公開日:** 2026年12月18日 · **反応:** ❤️ 0 · 👁️ 71
 
 ---
 

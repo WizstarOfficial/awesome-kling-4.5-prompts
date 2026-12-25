@@ -1,9 +1,5 @@
 <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-banner-dark.jpg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-banner-light.jpg" />
-    <img src="assets/hero-banner-dark.jpg" alt="Awesome Kling 4.5 提示词画廊" width="100%" />
-  </picture>
+  <img src="assets/hero-banner.jpg" alt="Awesome Kling 4.5 提示词画廊" width="100%" />
 </a>
 
 > 💡 🎬 **Wizstar 官方开源仓库** — 复制下方任意提示词，直达 [**Wizstar AI 视频工作台**](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub) 上传首帧即可生成 45 秒多镜头动画 · 📖 阅读 [**Kling 4.5 提示词写作指南**](docs/KLING_4_5_PROMPTING_GUIDE.md)
@@ -157,29 +153,31 @@
     </td>
   </tr>
   <tr>
-<td align="center" width="33%" valign="top">
+    <td colspan="3" align="center" valign="top">
       <a href="categories/semi-realistic.md">
         <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134278855183790531.webp" width="260" alt="半写实电影动画" />
       </a><br />
       <a href="categories/semi-realistic.md"><b>🎞️ 半写实电影动画</b></a><br />
       <sub><b>2</b> 条作品 · <a href="categories/semi-realistic.md">查看全部 →</a></sub>
     </td>
-<td align="center" width="33%" valign="middle">
-      <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub">
-        <b>⚡ Wizstar Kling 4.5 Studio</b>
-      </a><br /><br />
-      <sub>上传首帧，一键生成 45 秒多镜头动画</sub><br /><br />
-      <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>去 Wizstar 生成 →</b></a>
-    </td>
-<td align="center" width="33%" valign="middle">
-      <a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=submit-prompt.yml">
-        <b>🎬 投稿你的作品</b>
-      </a><br /><br />
-      <sub>分享你的实测 Kling 4.5 分镜脚本，署名收录入库</sub><br /><br />
-      <a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=submit-prompt.yml"><b>GitHub Issue →</b></a>
-    </td>
   </tr>
 </table>
+
+<div align="center">
+
+### ⚡ 立即上手创作或投稿作品
+
+<a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub">
+  <img src="https://img.shields.io/badge/%E2%9A%A1%20%E5%8E%BB%20Wizstar%20%E5%B7%A5%E4%BD%9C%E5%8F%B0%E4%B8%80%E9%94%AE%E7%94%9F%E6%88%90-7c3aed?style=for-the-badge" alt="⚡ 去 Wizstar 工作台一键生成" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=submit-prompt.yml">
+  <img src="https://img.shields.io/badge/%F0%9F%8E%AC%20%E6%8F%90%E4%BA%A4%E4%BD%A0%E7%9A%84%20Kling%204.5%20%E6%8F%90%E7%A4%BA%E8%AF%8D-0f172a?style=for-the-badge" alt="🎬 提交你的 Kling 4.5 提示词" />
+</a>
+
+<sub>前往 Wizstar 上传首帧直出 45 秒多镜头动画 · 或通过 GitHub Issue 分享你的实测脚本（保留完整原作者署名）</sub>
+
+</div>
 
 ---
 
@@ -332,7 +330,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **原作者:** [@Skyebrows](https://x.com/Skyebrows) · **视频规格:** 48s / `1104x620` / 24fps · **发布时间:** 2026年12月16日 · **原帖互动:** ❤️ 3,347 · 👁️ 343.4K
+- **原作者:** [@Skyebrows](https://x.com/Skyebrows) · **视频规格:** 48s / `1104x620` / 24fps · **发布时间:** 2026年12月17日 · **原帖互动:** ❤️ 3,347 · 👁️ 343.4K
 
 ---
 
@@ -500,7 +498,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **原作者:** [@craftcapitallab](https://x.com/craftcapitallab) · **视频规格:** 45s / `788x886` / 24fps · **发布时间:** 2026年12月15日 · **原帖互动:** ❤️ 2,292 · 👁️ 120.8K
+- **原作者:** [@craftcapitallab](https://x.com/craftcapitallab) · **视频规格:** 45s / `788x886` / 24fps · **发布时间:** 2026年12月16日 · **原帖互动:** ❤️ 2,292 · 👁️ 120.8K
 
 ---
 
@@ -975,7 +973,7 @@ No music. Ambience: constant low server hum, dripping water, faint electrical cr
 
 </details>
 
-- **原作者:** [@abulu8](https://x.com/abulu8) · **视频规格:** 48s / `1032x580` / 479000000fps · **发布时间:** 2026年12月18日 · **原帖互动:** ❤️ 178 · 👁️ 20.2K
+- **原作者:** [@abulu8](https://x.com/abulu8) · **视频规格:** 48s / `1032x580` / 479000000fps · **发布时间:** 2026年12月19日 · **原帖互动:** ❤️ 178 · 👁️ 20.2K
 
 ---
 
@@ -1064,7 +1062,7 @@ End on the violently moving net and scattered graphite pencil strokes.
 
 </details>
 
-- **原作者:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **视频规格:** 50s / `1058x594` / 24fps · **发布时间:** 2026年12月14日 · **原帖互动:** ❤️ 148 · 👁️ 84.2K
+- **原作者:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **视频规格:** 50s / `1058x594` / 24fps · **发布时间:** 2026年12月15日 · **原帖互动:** ❤️ 148 · 👁️ 84.2K
 
 ---
 
@@ -1415,7 +1413,7 @@ Preserve realistic joint movement, stable proportions, correct finger placement 
 
 </details>
 
-- **原作者:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **视频规格:** 30s / `768x1364` / 24fps · **发布时间:** 2026年12月23日 · **原帖互动:** ❤️ 29 · 👁️ 37.4K
+- **原作者:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **视频规格:** 30s / `768x1364` / 24fps · **发布时间:** 2026年12月24日 · **原帖互动:** ❤️ 29 · 👁️ 37.4K
 
 ---
 
@@ -1468,7 +1466,7 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 
 </details>
 
-- **原作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **视频规格:** 45s / `1108x630` / 24fps · **发布时间:** 2026年12月15日 · **原帖互动:** ❤️ 44 · 👁️ 2,792
+- **原作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **视频规格:** 45s / `1108x630` / 24fps · **发布时间:** 2026年12月16日 · **原帖互动:** ❤️ 44 · 👁️ 2,792
 
 ---
 
@@ -3114,7 +3112,7 @@ One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the qu
 
 </details>
 
-- **原作者:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **视频规格:** 15s / `1888x1072` / 24fps · **发布时间:** 2026年12月17日 · **原帖互动:** ❤️ 8 · 👁️ 438
+- **原作者:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **视频规格:** 15s / `1888x1072` / 24fps · **发布时间:** 2026年12月18日 · **原帖互动:** ❤️ 8 · 👁️ 438
 
 ---
 
@@ -3805,7 +3803,7 @@ inconsistent perspective or premature ending.
 
 </details>
 
-- **原作者:** [@Gdgtify](https://x.com/Gdgtify) · **视频规格:** 15s / `848x480` / 24fps · **发布时间:** 2026年12月16日 · **原帖互动:** ❤️ 1 · 👁️ 0
+- **原作者:** [@Gdgtify](https://x.com/Gdgtify) · **视频规格:** 15s / `848x480` / 24fps · **发布时间:** 2026年12月17日 · **原帖互动:** ❤️ 1 · 👁️ 0
 
 ---
 
@@ -3866,7 +3864,7 @@ No cut, no other people, no scenery, no text, no logos, no flags, no captions, n
 
 </details>
 
-- **原作者:** [@chigua8888ai](https://x.com/chigua8888ai) · **视频规格:** 6s / `1888x1072` / 24fps · **发布时间:** 2026年12月17日 · **原帖互动:** ❤️ 0 · 👁️ 71
+- **原作者:** [@chigua8888ai](https://x.com/chigua8888ai) · **视频规格:** 6s / `1888x1072` / 24fps · **发布时间:** 2026年12月18日 · **原帖互动:** ❤️ 0 · 👁️ 71
 
 ---
 

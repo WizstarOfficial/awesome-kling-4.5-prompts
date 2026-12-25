@@ -101,7 +101,7 @@ Anime fight, high-budget cinematic animation, continuing from the first frame. N
 Makima fires her finger gun at Gojo, shattering the street behind him. Infinity stops her attack. Gojo counters with Blue, pulling debris into a vortex. Makima commands him to submit. He smirks, unleashes Red, then activates Unlimited Void. Cinematic anime choreography, dynamic camera angles, detailed impact frames and fluid 2D animation
 ```
 
-- **Author:** [@miso_bits](https://x.com/miso_bits) · **Specs:** 30s / `1280x720` / 30fps · **Published:** Dec 22, 2026 · **Original Post:** ❤️ 34 · 👁️ 1,345
+- **Author:** [@miso_bits](https://x.com/miso_bits) · **Specs:** 30s / `1280x720` / 30fps · **Published:** Dec 23, 2026 · **Original Post:** ❤️ 34 · 👁️ 1,345
 
 ---
 
@@ -346,7 +346,7 @@ All chapter titles, shot numbers, and timestamps are strictly production instruc
 
 </details>
 
-- **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 45s / `1060x600` / 30fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 17 · 👁️ 4,003
+- **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 45s / `1060x600` / 30fps · **Published:** Dec 22, 2026 · **Original Post:** ❤️ 17 · 👁️ 4,003
 
 ---
 
@@ -1790,7 +1790,7 @@ Native stereo. Strictly zero spoken dialogue, zero vocals or narration. High-tem
 
 </details>
 
-- **Author:** [@eggkyunio](https://x.com/eggkyunio) · **Specs:** 45s / `1062x602` / 30fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 15 · 👁️ 437
+- **Author:** [@eggkyunio](https://x.com/eggkyunio) · **Specs:** 45s / `1062x602` / 30fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 15 · 👁️ 437
 
 ---
 
@@ -1942,7 +1942,7 @@ slow pacing, slow motion outside 21.0s and 40.0s, long charging, stationary posi
 
 </details>
 
-- **Author:** [@eNMnRmKFsf37746](https://x.com/eNMnRmKFsf37746) · **Specs:** 10s / `1920x1080` / 24fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 16 · 👁️ 571
+- **Author:** [@eNMnRmKFsf37746](https://x.com/eNMnRmKFsf37746) · **Specs:** 10s / `1920x1080` / 24fps · **Published:** Dec 22, 2026 · **Original Post:** ❤️ 16 · 👁️ 571
 
 ---
 
@@ -2358,7 +2358,7 @@ BGM：開場用輕快管弦樂加日式鼓點，中段轉成滑稽，追逐時�
 Super Saiyan 4 Goku appears in Shibuya station seconds before Mahito kills Nanami. He catches Mahito’s hand, effortlessly counters his attacks and teleports Nanami to a tropical beach in Malaysia. Goku gives him a Senzu Bean, healing his wounds. Cinematic anime choreography, fluid combat, emotional close-ups and a peaceful ending
 ```
 
-- **Author:** [@miso_bits](https://x.com/miso_bits) · **Specs:** 40s / `1124x632` / 30fps · **Published:** Dec 23, 2026 · **Original Post:** ❤️ 12 · 👁️ 910
+- **Author:** [@miso_bits](https://x.com/miso_bits) · **Specs:** 40s / `1124x632` / 30fps · **Published:** Dec 24, 2026 · **Original Post:** ❤️ 12 · 👁️ 910
 
 ---
 
@@ -3391,7 +3391,7 @@ High-end 2D anime film, 30 seconds, 16:9, cinematic lighting, painterly backgrou
 
 </details>
 
-- **Author:** [@leayaana](https://x.com/leayaana) · **Specs:** 30s / `1276x718` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 9 · 👁️ 872
+- **Author:** [@leayaana](https://x.com/leayaana) · **Specs:** 30s / `1276x718` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 9 · 👁️ 872
 
 ---
 
@@ -4078,7 +4078,7 @@ Exact Start Frame continuity from 0.0 s; NAGI keeps her exact design in every sh
 
 </details>
 
-- **Author:** [@charltontechie](https://x.com/charltontechie) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 4 · 👁️ 1,545
+- **Author:** [@charltontechie](https://x.com/charltontechie) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 19, 2026 · **Original Post:** ❤️ 4 · 👁️ 1,545
 
 ---
 

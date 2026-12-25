@@ -231,7 +231,7 @@ inconsistent perspective or premature ending.
 
 </details>
 
-- **Author:** [@Gdgtify](https://x.com/Gdgtify) · **Specs:** 15s / `848x480` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 1 · 👁️ 0
+- **Author:** [@Gdgtify](https://x.com/Gdgtify) · **Specs:** 15s / `848x480` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 1 · 👁️ 0
 
 ---
 
@@ -292,7 +292,7 @@ No cut, no other people, no scenery, no text, no logos, no flags, no captions, n
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 6s / `1888x1072` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 0 · 👁️ 71
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 6s / `1888x1072` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 0 · 👁️ 71
 
 ---
 
@@ -323,7 +323,7 @@ Inventive graphic animation for the opening credits of an original Japanese anim
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 4s / `848x480` / 24fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 0 · 👁️ 48
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 4s / `848x480` / 24fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 0 · 👁️ 48
 
 ---
 

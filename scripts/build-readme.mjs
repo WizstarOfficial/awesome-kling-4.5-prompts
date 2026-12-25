@@ -222,29 +222,41 @@ function renderStyleGrid(locale) {
     </td>`;
   });
 
-  // Pad the 13-item grid cleanly to 15 cells (5x3) with 2 high-value action cards
-  const submitUrl = `${SITE_CONFIG.repoUrl}/issues/new?template=submit-prompt.yml`;
-  cells.push(`<td align="center" width="33%" valign="middle">
-      <a href="${SITE_CONFIG.workbenchUrl}">
-        <b>⚡ Wizstar Kling 4.5 Studio</b>
-      </a><br /><br />
-      <sub>${locale === 'zh' ? '上传首帧，一键生成 45 秒多镜头动画' : locale === 'ja' ? '開始画像から45秒アニメをワンクリック生成' : locale === 'ko' ? '첫 프레임으로 45초 애니메이션 원클릭 생성' : 'Upload a start frame & render 45s multi-shot animations'}</sub><br /><br />
-      <a href="${SITE_CONFIG.workbenchUrl}"><b>${t.directory.tryStyle} →</b></a>
-    </td>`);
-
-  cells.push(`<td align="center" width="33%" valign="middle">
-      <a href="${submitUrl}">
-        <b>🎬 ${locale === 'zh' ? '投稿你的作品' : locale === 'ja' ? '作品を投稿する' : locale === 'ko' ? '프롬프트 제보하기' : 'Submit Your Prompt'}</b>
-      </a><br /><br />
-      <sub>${locale === 'zh' ? '分享你的实测 Kling 4.5 分镜脚本，署名收录入库' : locale === 'ja' ? '検証済みの Kling 4.5 脚本を共有してクレジット掲載' : locale === 'ko' ? '검증된 Kling 4.5 스크립트를 공유하고 크레딧 등록' : 'Share verified Kling 4.5 scripts with full creator credit'}</sub><br /><br />
-      <a href="${submitUrl}"><b>GitHub Issue →</b></a>
-    </td>`);
-
+  // Render purely visual style cards (3 columns per row; trailing single card centered cleanly across 3 cols)
   let html = `<table>\n`;
   for (let i = 0; i < cells.length; i += 3) {
-    html += `  <tr>\n${cells.slice(i, i + 3).join('\n')}\n  </tr>\n`;
+    const rowCells = cells.slice(i, i + 3);
+    if (rowCells.length === 1) {
+      const cat = categories[i];
+      const url = getCategoryUrl(cat);
+      const label = cat.names[locale] || cat.names.en;
+      html += `  <tr>\n    <td colspan="3" align="center" valign="top">
+      <a href="${url}">
+        <img src="${cat.coverCdnUrl}" width="260" alt="${escHtml(label)}" />
+      </a><br />
+      <a href="${url}"><b>${cat.emoji} ${escHtml(label)}</b></a><br />
+      <sub><b>${cat.count}</b> ${t.styles.promptsUnit} · <a href="${url}">${t.styles.viewCollection}</a></sub>
+    </td>\n  </tr>\n`;
+    } else {
+      html += `  <tr>\n${rowCells.join('\n')}\n  </tr>\n`;
+    }
   }
   html += `</table>\n\n`;
+
+  // Standalone Action CTA module (cleanly separated from the visual style grid!)
+  const submitUrl = `${SITE_CONFIG.repoUrl}/issues/new?template=submit-prompt.yml`;
+  html += `<div align="center">\n\n`;
+  html += `### ${t.styles.ctaTitle}\n\n`;
+  html += `<a href="${SITE_CONFIG.workbenchUrl}">\n`;
+  html += `  <img src="https://img.shields.io/badge/${escBadge(t.styles.ctaStudioBadge)}-7c3aed?style=for-the-badge" alt="${escHtml(t.styles.ctaStudioBadge)}" />\n`;
+  html += `</a>\n`;
+  html += `&nbsp;&nbsp;\n`;
+  html += `<a href="${submitUrl}">\n`;
+  html += `  <img src="https://img.shields.io/badge/${escBadge(t.styles.ctaSubmitBadge)}-0f172a?style=for-the-badge" alt="${escHtml(t.styles.ctaSubmitBadge)}" />\n`;
+  html += `</a>\n\n`;
+  html += `<sub>${t.styles.ctaSubtext}</sub>\n\n`;
+  html += `</div>\n\n`;
+
   return html;
 }
 
@@ -265,13 +277,9 @@ function generateMainReadme(langConfig) {
 
   let md = '';
 
-  // 1. Adaptive Dark/Light Hero Banner -> Wizstar Workbench CTA
+  // 1. Bold High-Contrast Hero Banner (YouMind-style) -> Wizstar Workbench CTA
   md += `<a href="${SITE_CONFIG.workbenchUrl}">\n`;
-  md += `  <picture>\n`;
-  md += `    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-banner-dark.jpg" />\n`;
-  md += `    <source media="(prefers-color-scheme: light)" srcset="assets/hero-banner-light.jpg" />\n`;
-  md += `    <img src="assets/hero-banner-dark.jpg" alt="${escHtml(t.title)}" width="100%" />\n`;
-  md += `  </picture>\n`;
+  md += `  <img src="assets/hero-banner.jpg" alt="${escHtml(t.title)}" width="100%" />\n`;
   md += `</a>\n\n`;
 
   // 2. Promo bar

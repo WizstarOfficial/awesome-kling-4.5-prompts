@@ -541,7 +541,7 @@ Maintain consistent character construction, deliberate line weight and coherent 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 10s / `1268x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 326
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 10s / `1268x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 326
 
 ---
 
@@ -794,7 +794,7 @@ No dialogue, no subtitles, no CGI, no modern digital anime aesthetic, no photore
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 138
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 138
 
 ---
 

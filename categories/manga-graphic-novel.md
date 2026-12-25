@@ -175,7 +175,7 @@ Keep the entire film in hand-drawn 2D anime. No live action, 3D rendering, print
 
 </details>
 
-- **Author:** [@openart_ai](https://x.com/openart_ai) · **Specs:** 30s / `1358x770` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 26 · 👁️ 3,106
+- **Author:** [@openart_ai](https://x.com/openart_ai) · **Specs:** 30s / `1358x770` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 26 · 👁️ 3,106
 
 ---
 

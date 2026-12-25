@@ -48,6 +48,11 @@ export const I18N = {
         'All **200 verified animation prompts** are organized across **13 visual styles**. Click any style card below to browse every full prompt and video preview in that collection.',
       promptsUnit: 'prompts',
       viewCollection: 'Browse collection →',
+      ctaTitle: '⚡ Ready to Create or Contribute?',
+      ctaStudioBadge: '⚡ Try Kling 4.5 on Wizstar Studio',
+      ctaSubmitBadge: '🎬 Submit Your Prompt',
+      ctaSubtext:
+        'Upload a start frame to render 45s multi-shot animations on Wizstar · Or share your verified Kling 4.5 script with full creator credit via GitHub Issue',
     },
     whatIs: {
       intro:
@@ -198,6 +203,11 @@ export const I18N = {
         '全部 **200 条完整核验动画提示词** 已按 **13 大画风分类** 整理完毕。点击下方任意画风卡片，即可进入对应分卷浏览该画风的全部 Prompt 与视频预览。',
       promptsUnit: '条作品',
       viewCollection: '查看全部 →',
+      ctaTitle: '⚡ 立即上手创作或投稿作品',
+      ctaStudioBadge: '⚡ 去 Wizstar 工作台一键生成',
+      ctaSubmitBadge: '🎬 提交你的 Kling 4.5 提示词',
+      ctaSubtext:
+        '前往 Wizstar 上传首帧直出 45 秒多镜头动画 · 或通过 GitHub Issue 分享你的实测脚本（保留完整原作者署名）',
     },
     whatIs: {
       intro:
@@ -348,6 +358,11 @@ export const I18N = {
         '検証済み **200件のアニメーション動画プロンプト** を **13スタイル** に分類。カードをクリックすると各スタイルの全作品ページへ移動します。',
       promptsUnit: '件',
       viewCollection: 'すべて見る →',
+      ctaTitle: '⚡ 今すぐ生成する・作品を投稿する',
+      ctaStudioBadge: '⚡ Wizstar で Kling 4.5 を試す',
+      ctaSubmitBadge: '🎬 プロンプトを投稿する',
+      ctaSubtext:
+        'Wizstar で開始フレームから45秒アニメをワンクリック生成 · または GitHub Issue から検証済み脚本をクレジット付きで共有',
     },
     whatIs: {
       intro:
@@ -494,6 +509,11 @@ export const I18N = {
         '검증된 **200개의 애니메이션 프롬프트**를 **13가지 스타일**로 정리했습니다. 스타일 카드를 클릭하면 해당 스타일의 전체 프롬프트와 영상을 볼 수 있습니다.',
       promptsUnit: '개',
       viewCollection: '전체 보기 →',
+      ctaTitle: '⚡ 바로 생성하거나 작품을 제보해 보세요',
+      ctaStudioBadge: '⚡ Wizstar 스튜디오에서 실행',
+      ctaSubmitBadge: '🎬 Kling 4.5 프롬프트 제보',
+      ctaSubtext:
+        'Wizstar에서 첫 프레임으로 45초 멀티샷 애니메이션 원클릭 생성 · 또는 GitHub Issue로 검증된 스크립트 공유',
     },
     whatIs: {
       intro:

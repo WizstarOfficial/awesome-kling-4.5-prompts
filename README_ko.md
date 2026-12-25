@@ -1,9 +1,5 @@
 <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-banner-dark.jpg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-banner-light.jpg" />
-    <img src="assets/hero-banner-dark.jpg" alt="Awesome Kling 4.5 프롬프트 갤러리" width="100%" />
-  </picture>
+  <img src="assets/hero-banner.jpg" alt="Awesome Kling 4.5 프롬프트 갤러리" width="100%" />
 </a>
 
 > 💡 🎬 **Wizstar 공식 저장소** — 아래 프롬프트를 복사해 [**Wizstar AI 비디오 스튜디오**](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)에서 첫 프레임과 함께 45초 애니메이션을 생성해 보세요 · 📖 [**프롬프팅 가이드**](docs/KLING_4_5_PROMPTING_GUIDE.md)
@@ -157,29 +153,31 @@
     </td>
   </tr>
   <tr>
-<td align="center" width="33%" valign="top">
+    <td colspan="3" align="center" valign="top">
       <a href="categories/semi-realistic.md">
         <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134278855183790531.webp" width="260" alt="세미 리얼리스틱 애니메이션" />
       </a><br />
       <a href="categories/semi-realistic.md"><b>🎞️ 세미 리얼리스틱 애니메이션</b></a><br />
       <sub><b>2</b> 개 · <a href="categories/semi-realistic.md">전체 보기 →</a></sub>
     </td>
-<td align="center" width="33%" valign="middle">
-      <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub">
-        <b>⚡ Wizstar Kling 4.5 Studio</b>
-      </a><br /><br />
-      <sub>첫 프레임으로 45초 애니메이션 원클릭 생성</sub><br /><br />
-      <a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub"><b>Wizstar에서 실행 →</b></a>
-    </td>
-<td align="center" width="33%" valign="middle">
-      <a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=submit-prompt.yml">
-        <b>🎬 프롬프트 제보하기</b>
-      </a><br /><br />
-      <sub>검증된 Kling 4.5 스크립트를 공유하고 크레딧 등록</sub><br /><br />
-      <a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=submit-prompt.yml"><b>GitHub Issue →</b></a>
-    </td>
   </tr>
 </table>
+
+<div align="center">
+
+### ⚡ 바로 생성하거나 작품을 제보해 보세요
+
+<a href="https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub">
+  <img src="https://img.shields.io/badge/%E2%9A%A1%20Wizstar%20%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EC%97%90%EC%84%9C%20%EC%8B%A4%ED%96%89-7c3aed?style=for-the-badge" alt="⚡ Wizstar 스튜디오에서 실행" />
+</a>
+&nbsp;&nbsp;
+<a href="https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=submit-prompt.yml">
+  <img src="https://img.shields.io/badge/%F0%9F%8E%AC%20Kling%204.5%20%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8%20%EC%A0%9C%EB%B3%B4-0f172a?style=for-the-badge" alt="🎬 Kling 4.5 프롬프트 제보" />
+</a>
+
+<sub>Wizstar에서 첫 프레임으로 45초 멀티샷 애니메이션 원클릭 생성 · 또는 GitHub Issue로 검증된 스크립트 공유</sub>
+
+</div>
 
 ---
 
@@ -332,7 +330,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **원작자:** [@Skyebrows](https://x.com/Skyebrows) · **사양:** 48s / `1104x620` / 24fps · **게시일:** 2026년 12월 16일 · **반응:** ❤️ 3,347 · 👁️ 343.4K
+- **원작자:** [@Skyebrows](https://x.com/Skyebrows) · **사양:** 48s / `1104x620` / 24fps · **게시일:** 2026년 12월 17일 · **반응:** ❤️ 3,347 · 👁️ 343.4K
 
 ---
 
@@ -500,7 +498,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **원작자:** [@craftcapitallab](https://x.com/craftcapitallab) · **사양:** 45s / `788x886` / 24fps · **게시일:** 2026년 12월 15일 · **반응:** ❤️ 2,292 · 👁️ 120.8K
+- **원작자:** [@craftcapitallab](https://x.com/craftcapitallab) · **사양:** 45s / `788x886` / 24fps · **게시일:** 2026년 12월 16일 · **반응:** ❤️ 2,292 · 👁️ 120.8K
 
 ---
 
@@ -975,7 +973,7 @@ No music. Ambience: constant low server hum, dripping water, faint electrical cr
 
 </details>
 
-- **원작자:** [@abulu8](https://x.com/abulu8) · **사양:** 48s / `1032x580` / 479000000fps · **게시일:** 2026년 12월 18일 · **반응:** ❤️ 178 · 👁️ 20.2K
+- **원작자:** [@abulu8](https://x.com/abulu8) · **사양:** 48s / `1032x580` / 479000000fps · **게시일:** 2026년 12월 19일 · **반응:** ❤️ 178 · 👁️ 20.2K
 
 ---
 
@@ -1064,7 +1062,7 @@ End on the violently moving net and scattered graphite pencil strokes.
 
 </details>
 
-- **원작자:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **사양:** 50s / `1058x594` / 24fps · **게시일:** 2026년 12월 14일 · **반응:** ❤️ 148 · 👁️ 84.2K
+- **원작자:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **사양:** 50s / `1058x594` / 24fps · **게시일:** 2026년 12월 15일 · **반응:** ❤️ 148 · 👁️ 84.2K
 
 ---
 
@@ -1415,7 +1413,7 @@ Preserve realistic joint movement, stable proportions, correct finger placement 
 
 </details>
 
-- **원작자:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **사양:** 30s / `768x1364` / 24fps · **게시일:** 2026년 12월 23일 · **반응:** ❤️ 29 · 👁️ 37.4K
+- **원작자:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **사양:** 30s / `768x1364` / 24fps · **게시일:** 2026년 12월 24일 · **반응:** ❤️ 29 · 👁️ 37.4K
 
 ---
 
@@ -1468,7 +1466,7 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 
 </details>
 
-- **원작자:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **사양:** 45s / `1108x630` / 24fps · **게시일:** 2026년 12월 15일 · **반응:** ❤️ 44 · 👁️ 2,792
+- **원작자:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **사양:** 45s / `1108x630` / 24fps · **게시일:** 2026년 12월 16일 · **반응:** ❤️ 44 · 👁️ 2,792
 
 ---
 
@@ -3114,7 +3112,7 @@ One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the qu
 
 </details>
 
-- **원작자:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **사양:** 15s / `1888x1072` / 24fps · **게시일:** 2026년 12월 17일 · **반응:** ❤️ 8 · 👁️ 438
+- **원작자:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **사양:** 15s / `1888x1072` / 24fps · **게시일:** 2026년 12월 18일 · **반응:** ❤️ 8 · 👁️ 438
 
 ---
 
@@ -3805,7 +3803,7 @@ inconsistent perspective or premature ending.
 
 </details>
 
-- **원작자:** [@Gdgtify](https://x.com/Gdgtify) · **사양:** 15s / `848x480` / 24fps · **게시일:** 2026년 12월 16일 · **반응:** ❤️ 1 · 👁️ 0
+- **원작자:** [@Gdgtify](https://x.com/Gdgtify) · **사양:** 15s / `848x480` / 24fps · **게시일:** 2026년 12월 17일 · **반응:** ❤️ 1 · 👁️ 0
 
 ---
 
@@ -3866,7 +3864,7 @@ No cut, no other people, no scenery, no text, no logos, no flags, no captions, n
 
 </details>
 
-- **원작자:** [@chigua8888ai](https://x.com/chigua8888ai) · **사양:** 6s / `1888x1072` / 24fps · **게시일:** 2026년 12월 17일 · **반응:** ❤️ 0 · 👁️ 71
+- **원작자:** [@chigua8888ai](https://x.com/chigua8888ai) · **사양:** 6s / `1888x1072` / 24fps · **게시일:** 2026년 12월 18일 · **반응:** ❤️ 0 · 👁️ 71
 
 ---
 

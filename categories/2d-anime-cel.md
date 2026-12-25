@@ -95,7 +95,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **Author:** [@Skyebrows](https://x.com/Skyebrows) · **Specs:** 48s / `1104x620` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 3,347 · 👁️ 343.4K
+- **Author:** [@Skyebrows](https://x.com/Skyebrows) · **Specs:** 48s / `1104x620` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 3,347 · 👁️ 343.4K
 
 ---
 
@@ -1164,7 +1164,7 @@ Sound is intimate synchronized location effects only, the entire track at half-s
 
 </details>
 
-- **Author:** [@IamEmily2050](https://x.com/IamEmily2050) · **Specs:** 45s / `1138x640` / 24fps · **Published:** Dec 13, 2026 · **Original Post:** ❤️ 381 · 👁️ 18.6K
+- **Author:** [@IamEmily2050](https://x.com/IamEmily2050) · **Specs:** 45s / `1138x640` / 24fps · **Published:** Dec 14, 2026 · **Original Post:** ❤️ 381 · 👁️ 18.6K
 
 ---
 
@@ -1860,7 +1860,7 @@ REFERENCE SHEET. The first frame is not part of the film: it is a reference shee
 
 </details>
 
-- **Author:** [@Ukiyo_il](https://x.com/Ukiyo_il) · **Specs:** 42s / `834x938` / 24fps · **Published:** Dec 19, 2026 · **Original Post:** ❤️ 109 · 👁️ 3,740
+- **Author:** [@Ukiyo_il](https://x.com/Ukiyo_il) · **Specs:** 42s / `834x938` / 24fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 109 · 👁️ 3,740
 
 ---
 
@@ -1900,7 +1900,7 @@ Leave out: subtitles, on-screen text, slow motion, fades other than the last cut
 
 </details>
 
-- **Author:** [@NigelWatsonTFTC](https://x.com/NigelWatsonTFTC) · **Specs:** 45s / `1132x644` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 86 · 👁️ 4,435
+- **Author:** [@NigelWatsonTFTC](https://x.com/NigelWatsonTFTC) · **Specs:** 45s / `1132x644` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 86 · 👁️ 4,435
 
 ---
 
@@ -1988,7 +1988,7 @@ Exactly two fighters, consistent identities and screen positions. Asymmetric rul
 
 </details>
 
-- **Author:** [@zioaxie](https://x.com/zioaxie) · **Specs:** 27s / `1610x688` / 30fps · **Published:** Dec 14, 2026 · **Original Post:** ❤️ 57 · 👁️ 4,392
+- **Author:** [@zioaxie](https://x.com/zioaxie) · **Specs:** 27s / `1610x688` / 30fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 57 · 👁️ 4,392
 
 ---
 
@@ -2929,7 +2929,7 @@ No music, no soundtrack, no musical accompaniment. Only immersive environmental 
 
 </details>
 
-- **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 44s / `1070x606` / 30fps · **Published:** Dec 22, 2026 · **Original Post:** ❤️ 40 · 👁️ 5,557
+- **Author:** [@liyue_ai](https://x.com/liyue_ai) · **Specs:** 44s / `1070x606` / 30fps · **Published:** Dec 23, 2026 · **Original Post:** ❤️ 40 · 👁️ 5,557
 
 ---
 
