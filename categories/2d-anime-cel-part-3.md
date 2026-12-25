@@ -2229,7 +2229,7 @@ No dialogue, no subtitles, no realistic physics restrictions during surreal tran
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 1 · 👁️ 231
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 1 · 👁️ 231
 
 ---
 
@@ -2599,7 +2599,7 @@ AUDIO: no music, no dialogue. Rod slams, bushing squeaks, sharp ball clacks, bre
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 274
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 274
 
 ---
 
@@ -2630,7 +2630,7 @@ An original 2D anime action scene, hand-drawn cel animation look like a high-bud
 
 </details>
 
-- **Author:** [@PixelDojoAI](https://x.com/PixelDojoAI) · **Specs:** 16s / `1858x1056` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 0 · 👁️ 184
+- **Author:** [@PixelDojoAI](https://x.com/PixelDojoAI) · **Specs:** 16s / `1858x1056` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 0 · 👁️ 184
 
 ---
 
@@ -2822,7 +2822,7 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 182
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `952x540` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 182
 
 ---
 
@@ -2905,7 +2905,7 @@ AUDIO: no music, no dialogue. Ball thwacks, sliding clay, grunts, breathing, cic
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 165
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `952x540` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 165
 
 ---
 
@@ -3013,7 +3013,7 @@ AUDIO: no music, no dialogue. Ball thwacks, sliding clay, grunts, breathing, cic
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 19, 2026 · **Original Post:** ❤️ 0 · 👁️ 88
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 0 · 👁️ 88
 
 ---
 
@@ -3141,7 +3141,7 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 25s / `1488x844` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 0 · 👁️ 146
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 25s / `1488x844` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 146
 
 ---
 
@@ -3499,7 +3499,7 @@ No dialogue, no subtitles, no glossy modern anime aesthetic, no CGI, no photorea
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 129
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 129
 
 ---
 
@@ -3588,7 +3588,7 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 25s / `952x540` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 129
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 25s / `952x540` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 129
 
 ---
 
@@ -3643,7 +3643,7 @@ In the Tarot, the Hermit is solitude, reflection and inner light. Some answers c
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `848x480` / 24fps · **Published:** Dec 24, 2026 · **Original Post:** ❤️ 0 · 👁️ 30
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `848x480` / 24fps · **Published:** Dec 23, 2026 · **Original Post:** ❤️ 0 · 👁️ 30
 
 ---
 

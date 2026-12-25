@@ -902,7 +902,7 @@ High-tempo rhythmic snare-and-cymbal drum-roll foley driving every rapid frame-f
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 14s / `1268x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 2 · 👁️ 370
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 14s / `1268x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 2 · 👁️ 370
 
 ---
 
@@ -963,7 +963,7 @@ BLOOD: all blood is glossy ink-black liquid with a thin white highlight.
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 859
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1688x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 859
 
 ---
 

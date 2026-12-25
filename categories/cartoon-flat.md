@@ -215,7 +215,7 @@ One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the qu
 
 </details>
 
-- **Author:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **Specs:** 15s / `1888x1072` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 8 · 👁️ 438
+- **Author:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **Specs:** 15s / `1888x1072` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 8 · 👁️ 438
 
 ---
 
@@ -695,7 +695,7 @@ Extreme Foreshortening, Forced Perspective, Extreme Squash and Stretch, Smear Fr
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `1358x770` / 24fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 0 · 👁️ 321
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 30s / `1358x770` / 24fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 0 · 👁️ 321
 
 ---
 
@@ -762,7 +762,7 @@ KEEP: black-and-white rubber-hose cartoon look in every shot, no colour, no 3D; 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 20s / `950x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 309
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 20s / `950x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 309
 
 ---
 
@@ -807,7 +807,7 @@ No text, subtitles, logos or watermarks. Sound: fast surf-rock guitar and drums,
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 97
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 97
 
 ---
 

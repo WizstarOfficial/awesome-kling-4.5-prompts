@@ -330,7 +330,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **原作者:** [@Skyebrows](https://x.com/Skyebrows) · **视频规格:** 48s / `1104x620` / 24fps · **发布时间:** 2026年12月17日 · **原帖互动:** ❤️ 3,347 · 👁️ 343.4K
+- **原作者:** [@Skyebrows](https://x.com/Skyebrows) · **视频规格:** 48s / `1104x620` / 24fps · **发布时间:** 2026年12月16日 · **原帖互动:** ❤️ 3,347 · 👁️ 343.4K
 
 ---
 
@@ -498,7 +498,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **原作者:** [@craftcapitallab](https://x.com/craftcapitallab) · **视频规格:** 45s / `788x886` / 24fps · **发布时间:** 2026年12月16日 · **原帖互动:** ❤️ 2,292 · 👁️ 120.8K
+- **原作者:** [@craftcapitallab](https://x.com/craftcapitallab) · **视频规格:** 45s / `788x886` / 24fps · **发布时间:** 2026年12月15日 · **原帖互动:** ❤️ 2,292 · 👁️ 120.8K
 
 ---
 
@@ -973,7 +973,7 @@ No music. Ambience: constant low server hum, dripping water, faint electrical cr
 
 </details>
 
-- **原作者:** [@abulu8](https://x.com/abulu8) · **视频规格:** 48s / `1032x580` / 479000000fps · **发布时间:** 2026年12月19日 · **原帖互动:** ❤️ 178 · 👁️ 20.2K
+- **原作者:** [@abulu8](https://x.com/abulu8) · **视频规格:** 48s / `1032x580` / 479000000fps · **发布时间:** 2026年12月18日 · **原帖互动:** ❤️ 178 · 👁️ 20.2K
 
 ---
 
@@ -1062,7 +1062,7 @@ End on the violently moving net and scattered graphite pencil strokes.
 
 </details>
 
-- **原作者:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **视频规格:** 50s / `1058x594` / 24fps · **发布时间:** 2026年12月15日 · **原帖互动:** ❤️ 148 · 👁️ 84.2K
+- **原作者:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **视频规格:** 50s / `1058x594` / 24fps · **发布时间:** 2026年12月14日 · **原帖互动:** ❤️ 148 · 👁️ 84.2K
 
 ---
 
@@ -1413,7 +1413,7 @@ Preserve realistic joint movement, stable proportions, correct finger placement 
 
 </details>
 
-- **原作者:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **视频规格:** 30s / `768x1364` / 24fps · **发布时间:** 2026年12月24日 · **原帖互动:** ❤️ 29 · 👁️ 37.4K
+- **原作者:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **视频规格:** 30s / `768x1364` / 24fps · **发布时间:** 2026年12月23日 · **原帖互动:** ❤️ 29 · 👁️ 37.4K
 
 ---
 
@@ -1466,7 +1466,7 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 
 </details>
 
-- **原作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **视频规格:** 45s / `1108x630` / 24fps · **发布时间:** 2026年12月16日 · **原帖互动:** ❤️ 44 · 👁️ 2,792
+- **原作者:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **视频规格:** 45s / `1108x630` / 24fps · **发布时间:** 2026年12月15日 · **原帖互动:** ❤️ 44 · 👁️ 2,792
 
 ---
 
@@ -3112,7 +3112,7 @@ One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the qu
 
 </details>
 
-- **原作者:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **视频规格:** 15s / `1888x1072` / 24fps · **发布时间:** 2026年12月18日 · **原帖互动:** ❤️ 8 · 👁️ 438
+- **原作者:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **视频规格:** 15s / `1888x1072` / 24fps · **发布时间:** 2026年12月17日 · **原帖互动:** ❤️ 8 · 👁️ 438
 
 ---
 
@@ -3803,7 +3803,7 @@ inconsistent perspective or premature ending.
 
 </details>
 
-- **原作者:** [@Gdgtify](https://x.com/Gdgtify) · **视频规格:** 15s / `848x480` / 24fps · **发布时间:** 2026年12月17日 · **原帖互动:** ❤️ 1 · 👁️ 0
+- **原作者:** [@Gdgtify](https://x.com/Gdgtify) · **视频规格:** 15s / `848x480` / 24fps · **发布时间:** 2026年12月16日 · **原帖互动:** ❤️ 1 · 👁️ 0
 
 ---
 
@@ -3864,7 +3864,7 @@ No cut, no other people, no scenery, no text, no logos, no flags, no captions, n
 
 </details>
 
-- **原作者:** [@chigua8888ai](https://x.com/chigua8888ai) · **视频规格:** 6s / `1888x1072` / 24fps · **发布时间:** 2026年12月18日 · **原帖互动:** ❤️ 0 · 👁️ 71
+- **原作者:** [@chigua8888ai](https://x.com/chigua8888ai) · **视频规格:** 6s / `1888x1072` / 24fps · **发布时间:** 2026年12月17日 · **原帖互动:** ❤️ 0 · 👁️ 71
 
 ---
 

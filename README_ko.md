@@ -330,7 +330,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **원작자:** [@Skyebrows](https://x.com/Skyebrows) · **사양:** 48s / `1104x620` / 24fps · **게시일:** 2026년 12월 17일 · **반응:** ❤️ 3,347 · 👁️ 343.4K
+- **원작자:** [@Skyebrows](https://x.com/Skyebrows) · **사양:** 48s / `1104x620` / 24fps · **게시일:** 2026년 12월 16일 · **반응:** ❤️ 3,347 · 👁️ 343.4K
 
 ---
 
@@ -498,7 +498,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **원작자:** [@craftcapitallab](https://x.com/craftcapitallab) · **사양:** 45s / `788x886` / 24fps · **게시일:** 2026년 12월 16일 · **반응:** ❤️ 2,292 · 👁️ 120.8K
+- **원작자:** [@craftcapitallab](https://x.com/craftcapitallab) · **사양:** 45s / `788x886` / 24fps · **게시일:** 2026년 12월 15일 · **반응:** ❤️ 2,292 · 👁️ 120.8K
 
 ---
 
@@ -973,7 +973,7 @@ No music. Ambience: constant low server hum, dripping water, faint electrical cr
 
 </details>
 
-- **원작자:** [@abulu8](https://x.com/abulu8) · **사양:** 48s / `1032x580` / 479000000fps · **게시일:** 2026년 12월 19일 · **반응:** ❤️ 178 · 👁️ 20.2K
+- **원작자:** [@abulu8](https://x.com/abulu8) · **사양:** 48s / `1032x580` / 479000000fps · **게시일:** 2026년 12월 18일 · **반응:** ❤️ 178 · 👁️ 20.2K
 
 ---
 
@@ -1062,7 +1062,7 @@ End on the violently moving net and scattered graphite pencil strokes.
 
 </details>
 
-- **원작자:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **사양:** 50s / `1058x594` / 24fps · **게시일:** 2026년 12월 15일 · **반응:** ❤️ 148 · 👁️ 84.2K
+- **원작자:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **사양:** 50s / `1058x594` / 24fps · **게시일:** 2026년 12월 14일 · **반응:** ❤️ 148 · 👁️ 84.2K
 
 ---
 
@@ -1413,7 +1413,7 @@ Preserve realistic joint movement, stable proportions, correct finger placement 
 
 </details>
 
-- **원작자:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **사양:** 30s / `768x1364` / 24fps · **게시일:** 2026년 12월 24일 · **반응:** ❤️ 29 · 👁️ 37.4K
+- **원작자:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **사양:** 30s / `768x1364` / 24fps · **게시일:** 2026년 12월 23일 · **반응:** ❤️ 29 · 👁️ 37.4K
 
 ---
 
@@ -1466,7 +1466,7 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 
 </details>
 
-- **원작자:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **사양:** 45s / `1108x630` / 24fps · **게시일:** 2026년 12월 16일 · **반응:** ❤️ 44 · 👁️ 2,792
+- **원작자:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **사양:** 45s / `1108x630` / 24fps · **게시일:** 2026년 12월 15일 · **반응:** ❤️ 44 · 👁️ 2,792
 
 ---
 
@@ -3112,7 +3112,7 @@ One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the qu
 
 </details>
 
-- **원작자:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **사양:** 15s / `1888x1072` / 24fps · **게시일:** 2026년 12월 18일 · **반응:** ❤️ 8 · 👁️ 438
+- **원작자:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **사양:** 15s / `1888x1072` / 24fps · **게시일:** 2026년 12월 17일 · **반응:** ❤️ 8 · 👁️ 438
 
 ---
 
@@ -3803,7 +3803,7 @@ inconsistent perspective or premature ending.
 
 </details>
 
-- **원작자:** [@Gdgtify](https://x.com/Gdgtify) · **사양:** 15s / `848x480` / 24fps · **게시일:** 2026년 12월 17일 · **반응:** ❤️ 1 · 👁️ 0
+- **원작자:** [@Gdgtify](https://x.com/Gdgtify) · **사양:** 15s / `848x480` / 24fps · **게시일:** 2026년 12월 16일 · **반응:** ❤️ 1 · 👁️ 0
 
 ---
 
@@ -3864,7 +3864,7 @@ No cut, no other people, no scenery, no text, no logos, no flags, no captions, n
 
 </details>
 
-- **원작자:** [@chigua8888ai](https://x.com/chigua8888ai) · **사양:** 6s / `1888x1072` / 24fps · **게시일:** 2026년 12월 18일 · **반응:** ❤️ 0 · 👁️ 71
+- **원작자:** [@chigua8888ai](https://x.com/chigua8888ai) · **사양:** 6s / `1888x1072` / 24fps · **게시일:** 2026년 12월 17일 · **반응:** ❤️ 0 · 👁️ 71
 
 ---
 

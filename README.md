@@ -330,7 +330,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **Author:** [@Skyebrows](https://x.com/Skyebrows) · **Specs:** 48s / `1104x620` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 3,347 · 👁️ 343.4K
+- **Author:** [@Skyebrows](https://x.com/Skyebrows) · **Specs:** 48s / `1104x620` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 3,347 · 👁️ 343.4K
 
 ---
 
@@ -498,7 +498,7 @@ Tremendous spatial depth and dynamic range. Zero music, zero score, zero musical
 
 </details>
 
-- **Author:** [@craftcapitallab](https://x.com/craftcapitallab) · **Specs:** 45s / `788x886` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 2,292 · 👁️ 120.8K
+- **Author:** [@craftcapitallab](https://x.com/craftcapitallab) · **Specs:** 45s / `788x886` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 2,292 · 👁️ 120.8K
 
 ---
 
@@ -973,7 +973,7 @@ No music. Ambience: constant low server hum, dripping water, faint electrical cr
 
 </details>
 
-- **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 48s / `1032x580` / 479000000fps · **Published:** Dec 19, 2026 · **Original Post:** ❤️ 178 · 👁️ 20.2K
+- **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 48s / `1032x580` / 479000000fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 178 · 👁️ 20.2K
 
 ---
 
@@ -1062,7 +1062,7 @@ End on the violently moving net and scattered graphite pencil strokes.
 
 </details>
 
-- **Author:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **Specs:** 50s / `1058x594` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 148 · 👁️ 84.2K
+- **Author:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **Specs:** 50s / `1058x594` / 24fps · **Published:** Dec 14, 2026 · **Original Post:** ❤️ 148 · 👁️ 84.2K
 
 ---
 
@@ -1413,7 +1413,7 @@ Preserve realistic joint movement, stable proportions, correct finger placement 
 
 </details>
 
-- **Author:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **Specs:** 30s / `768x1364` / 24fps · **Published:** Dec 24, 2026 · **Original Post:** ❤️ 29 · 👁️ 37.4K
+- **Author:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **Specs:** 30s / `768x1364` / 24fps · **Published:** Dec 23, 2026 · **Original Post:** ❤️ 29 · 👁️ 37.4K
 
 ---
 
@@ -1466,7 +1466,7 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 
 </details>
 
-- **Author:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 44 · 👁️ 2,792
+- **Author:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 44 · 👁️ 2,792
 
 ---
 
@@ -3112,7 +3112,7 @@ One bright, expressive Japanese anime voice, natural Tokyo Japanese, only the qu
 
 </details>
 
-- **Author:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **Specs:** 15s / `1888x1072` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 8 · 👁️ 438
+- **Author:** [@AibeginnerR8](https://x.com/AibeginnerR8) · **Specs:** 15s / `1888x1072` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 8 · 👁️ 438
 
 ---
 
@@ -3803,7 +3803,7 @@ inconsistent perspective or premature ending.
 
 </details>
 
-- **Author:** [@Gdgtify](https://x.com/Gdgtify) · **Specs:** 15s / `848x480` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 1 · 👁️ 0
+- **Author:** [@Gdgtify](https://x.com/Gdgtify) · **Specs:** 15s / `848x480` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 1 · 👁️ 0
 
 ---
 
@@ -3864,7 +3864,7 @@ No cut, no other people, no scenery, no text, no logos, no flags, no captions, n
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 6s / `1888x1072` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 0 · 👁️ 71
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 6s / `1888x1072` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 0 · 👁️ 71
 
 ---
 
