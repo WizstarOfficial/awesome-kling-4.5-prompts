@@ -146,7 +146,7 @@ No music. Ambience: constant low server hum, dripping water, faint electrical cr
 
 </details>
 
-- **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 48s / `1032x580` / 479000000fps · **Published:** Dec 19, 2026 · **Original Post:** ❤️ 178 · 👁️ 20.2K
+- **Author:** [@abulu8](https://x.com/abulu8) · **Specs:** 48s / `1032x580` / 479000000fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 178 · 👁️ 20.2K
 
 ---
 
@@ -481,7 +481,7 @@ OUTPUT: Exactly 45 seconds, 4K, vertical 9:16, premium theatrical stop-motion qu
 
 </details>
 
-- **Author:** [@Diplomeme](https://x.com/Diplomeme) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 21 · 👁️ 1,822
+- **Author:** [@Diplomeme](https://x.com/Diplomeme) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 14, 2026 · **Original Post:** ❤️ 21 · 👁️ 1,822
 
 ---
 

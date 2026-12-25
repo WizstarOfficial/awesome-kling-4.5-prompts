@@ -245,7 +245,7 @@ Preserve realistic joint movement, stable proportions, correct finger placement 
 
 </details>
 
-- **Author:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **Specs:** 30s / `768x1364` / 24fps · **Published:** Dec 24, 2026 · **Original Post:** ❤️ 29 · 👁️ 37.4K
+- **Author:** [@SerJArt7trp](https://x.com/SerJArt7trp) · **Specs:** 30s / `768x1364` / 24fps · **Published:** Dec 23, 2026 · **Original Post:** ❤️ 29 · 👁️ 37.4K
 
 ---
 
@@ -298,7 +298,7 @@ FINAL IMPRESSION: A visually spectacular anime skateboarding sequence that feels
 
 </details>
 
-- **Author:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 44 · 👁️ 2,792
+- **Author:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 44 · 👁️ 2,792
 
 ---
 
@@ -403,7 +403,7 @@ Make the entire sequence feel like a high-budget animated action film.**
 
 </details>
 
-- **Author:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 32 · 👁️ 2,523
+- **Author:** [@Goodmanprotocol](https://x.com/Goodmanprotocol) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 32 · 👁️ 2,523
 
 ---
 
@@ -449,7 +449,7 @@ SOUND: rain echoing in concrete, screams, panting breaths, splashing footsteps, 
 
 </details>
 
-- **Author:** [@Aygramm_](https://x.com/Aygramm_) · **Specs:** 27s / `1420x806` / 2015232fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 29 · 👁️ 1,838
+- **Author:** [@Aygramm_](https://x.com/Aygramm_) · **Specs:** 27s / `1420x806` / 2015232fps · **Published:** Dec 14, 2026 · **Original Post:** ❤️ 29 · 👁️ 1,838
 
 ---
 
@@ -932,7 +932,7 @@ AUDIO & MUSIC: Heartwarming, uplifting Pixar-style cinematic orchestral score—
 
 </details>
 
-- **Author:** [@BasetaTube](https://x.com/BasetaTube) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 3 · 👁️ 174
+- **Author:** [@BasetaTube](https://x.com/BasetaTube) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 3 · 👁️ 174
 
 ---
 
@@ -1120,7 +1120,7 @@ AUDIO & SPEECH: Native stereo sound design—seismic collapsing stone temple col
 
 </details>
 
-- **Author:** [@BasetaTube](https://x.com/BasetaTube) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 17, 2026 · **Original Post:** ❤️ 2 · 👁️ 247
+- **Author:** [@BasetaTube](https://x.com/BasetaTube) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 2 · 👁️ 247
 
 ---
 
@@ -1441,7 +1441,7 @@ AUDIO: deep sub-bass rumble, grinding metal, car alarms, shattering glass, creak
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 220
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 15s / `1268x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 220
 
 ---
 

@@ -180,7 +180,7 @@
 
 </details>
 
-- **Author:** [@craftcapitallab](https://x.com/craftcapitallab) · **Specs:** 45s / `788x886` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 2,292 · 👁️ 120.8K
+- **Author:** [@craftcapitallab](https://x.com/craftcapitallab) · **Specs:** 45s / `788x886` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 2,292 · 👁️ 120.8K
 
 ---
 
@@ -498,7 +498,7 @@ SOUND BED, whole piece: crackling fire, wind in the canopy, creaking wood, birds
 
 </details>
 
-- **Author:** [@itsPixieVerse](https://x.com/itsPixieVerse) · **Specs:** 45s / `1118x624` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 20 · 👁️ 794
+- **Author:** [@itsPixieVerse](https://x.com/itsPixieVerse) · **Specs:** 45s / `1118x624` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 20 · 👁️ 794
 
 ---
 
@@ -646,7 +646,7 @@ Use the reference image and precisely preserve the character design, facial feat
 
 </details>
 
-- **Author:** [@N1n3VASthR33H](https://x.com/N1n3VASthR33H) · **Specs:** 15s / `560x704` / 24fps · **Published:** Dec 22, 2026 · **Original Post:** ❤️ 8 · 👁️ 497
+- **Author:** [@N1n3VASthR33H](https://x.com/N1n3VASthR33H) · **Specs:** 15s / `560x704` / 24fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 8 · 👁️ 497
 
 ---
 
@@ -962,7 +962,7 @@ No dialogue. No narration.
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 10s / `1888x1072` / 24fps · **Published:** Dec 19, 2026 · **Original Post:** ❤️ 0 · 👁️ 66
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 10s / `1888x1072` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 0 · 👁️ 66
 
 ---
 
@@ -1040,7 +1040,7 @@ A Japanese winter folktale in layered woodblock prints, warm amber interiors, sn
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 0 · 👁️ 40
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 0 · 👁️ 40
 
 ---
 
@@ -1087,7 +1087,7 @@ Japanese illustrated picture scroll brought to life with delicate vermilion cont
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 0 · 👁️ 46
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 0 · 👁️ 46
 
 ---
 
@@ -1118,7 +1118,7 @@ Create a complete original 45-second widescreen 16:9 hand-painted anime short ca
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 19, 2026 · **Original Post:** ❤️ 0 · 👁️ 45
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1108x630` / 24fps · **Published:** Dec 18, 2026 · **Original Post:** ❤️ 0 · 👁️ 45
 
 ---
 

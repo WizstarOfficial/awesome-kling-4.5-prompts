@@ -101,7 +101,7 @@ End on the violently moving net and scattered graphite pencil strokes.
 
 </details>
 
-- **Author:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **Specs:** 50s / `1058x594` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 148 · 👁️ 84.2K
+- **Author:** [@TechTalkNAVI](https://x.com/TechTalkNAVI) · **Specs:** 50s / `1058x594` / 24fps · **Published:** Dec 14, 2026 · **Original Post:** ❤️ 148 · 👁️ 84.2K
 
 ---
 
@@ -672,7 +672,7 @@ The first two seconds are a complete hook: the opening blow is already landing i
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 21, 2026 · **Original Post:** ❤️ 0 · 👁️ 309
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 45s / `1114x626` / 24fps · **Published:** Dec 20, 2026 · **Original Post:** ❤️ 0 · 👁️ 309
 
 ---
 
@@ -757,7 +757,7 @@ Every frame is asymmetric: the subject sits on a third, the action line runs on 
 
 </details>
 
-- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 16s / `1268x720` / 24fps · **Published:** Dec 16, 2026 · **Original Post:** ❤️ 0 · 👁️ 195
+- **Author:** [@chigua8888ai](https://x.com/chigua8888ai) · **Specs:** 16s / `1268x720` / 24fps · **Published:** Dec 15, 2026 · **Original Post:** ❤️ 0 · 👁️ 195
 
 ---
 
