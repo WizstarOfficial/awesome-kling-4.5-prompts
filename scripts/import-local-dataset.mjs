@@ -568,10 +568,23 @@ function main() {
     return String(b.publishedAt).localeCompare(String(a.publishedAt));
   });
 
+  // Curated uniform 16:9 highlight covers for the 4x3 README style grid
+  // (avoids black/blank fade-in frame 0, vertical 9:16, split-screen, and 3rd-party watermarks)
+  const STYLE_COVER_OVERRIDES = {
+    'painterly-illustrated': '2132751070543925684', // A Crayon Crush (16:9)
+    'pencil-sketch': '2133382421525532695', // The Last Crumb (16:9)
+    'chinese-ink-wash': '2132846705657971043', // The Ink Dragon (16:9)
+    'manga-graphic-novel': '2133342568356433974', // Out of Ink (16:9)
+    'stop-motion-puppets': '2134273613725667623', // Brickstreet Burn (16:9)
+    'motion-graphics': '2133677263569007074', // Six Styles in Six Seconds (16:9)
+    'pixel-voxel': '2133027400565039483', // Dark King and Knight of Light (16:9)
+  };
+
   const categories = Object.entries(CATEGORY_META)
     .map(([style, meta]) => {
       const items = prompts.filter((p) => p.style === style);
-      const topItem = items[0];
+      const overrideId = STYLE_COVER_OVERRIDES[meta.slug];
+      const coverItem = (overrideId && items.find((p) => p.id === overrideId)) || items[0];
       return {
         style,
         slug: meta.slug,
@@ -579,8 +592,8 @@ function main() {
         count: items.length,
         names: meta.names,
         descriptions: meta.descriptions,
-        coverCdnUrl: topItem?.media.coverCdnUrl || '',
-        coverTitle: topItem?.title || style,
+        coverCdnUrl: coverItem?.media.coverCdnUrl || '',
+        coverTitle: coverItem?.title || style,
         sampleIds: items.slice(0, 3).map((p) => p.id),
       };
     })

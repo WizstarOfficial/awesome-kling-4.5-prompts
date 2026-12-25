@@ -45,7 +45,7 @@ Wizstar 官方开源的 200 条原帖核验 Kling 4.5（可灵 4.5）动画视�
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/painterly-illustrated.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132943787391615367.webp" width="210" alt="水彩与绘本动画" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132751070543925684.webp" width="210" alt="水彩与绘本动画" />
       </a><br />
       <a href="categories/painterly-illustrated.md"><b>🎨 水彩与绘本动画</b></a><br />
       <sub><b>15</b> 条</sub>
@@ -68,21 +68,21 @@ Wizstar 官方开源的 200 条原帖核验 Kling 4.5（可灵 4.5）动画视�
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/pencil-sketch.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132508645753803132.webp" width="210" alt="铅笔与手绘草稿" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133382421525532695.webp" width="210" alt="铅笔与手绘草稿" />
       </a><br />
       <a href="categories/pencil-sketch.md"><b>✏️ 铅笔与手绘草稿</b></a><br />
       <sub><b>8</b> 条</sub>
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/chinese-ink-wash.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133357152974844198.webp" width="210" alt="国风水墨动画" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132846705657971043.webp" width="210" alt="国风水墨动画" />
       </a><br />
       <a href="categories/chinese-ink-wash.md"><b>🖌️ 国风水墨动画</b></a><br />
       <sub><b>7</b> 条</sub>
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/manga-graphic-novel.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132761462506663976.webp" width="210" alt="漫画与木刻版画" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133342568356433974.webp" width="210" alt="漫画与木刻版画" />
       </a><br />
       <a href="categories/manga-graphic-novel.md"><b>📖 漫画与木刻版画</b></a><br />
       <sub><b>7</b> 条</sub>
@@ -98,21 +98,21 @@ Wizstar 官方开源的 200 条原帖核验 Kling 4.5（可灵 4.5）动画视�
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/stop-motion-puppets.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134064397677219878.webp" width="210" alt="定格与玩偶动画" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134273613725667623.webp" width="210" alt="定格与玩偶动画" />
       </a><br />
       <a href="categories/stop-motion-puppets.md"><b>🧱 定格与玩偶动画</b></a><br />
       <sub><b>6</b> 条</sub>
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/motion-graphics.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133277732591264110.webp" width="210" alt="动态图形设计" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133677263569007074.webp" width="210" alt="动态图形设计" />
       </a><br />
       <a href="categories/motion-graphics.md"><b>🔷 动态图形设计</b></a><br />
       <sub><b>3</b> 条</sub>
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/pixel-voxel.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134636938007285801.webp" width="210" alt="像素与体素方块" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133027400565039483.webp" width="210" alt="像素与体素方块" />
       </a><br />
       <a href="categories/pixel-voxel.md"><b>👾 像素与体素方块</b></a><br />
       <sub><b>3</b> 条</sub>

@@ -45,7 +45,7 @@ Wizstar 公式オープンソースの Kling 4.5 アニメーション動画プ�
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/painterly-illustrated.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132943787391615367.webp" width="210" alt="絵画調・絵本スタイル" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132751070543925684.webp" width="210" alt="絵画調・絵本スタイル" />
       </a><br />
       <a href="categories/painterly-illustrated.md"><b>🎨 絵画調・絵本スタイル</b></a><br />
       <sub><b>15</b> 件</sub>
@@ -68,21 +68,21 @@ Wizstar 公式オープンソースの Kling 4.5 アニメーション動画プ�
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/pencil-sketch.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132508645753803132.webp" width="210" alt="鉛筆・スケッチ作画" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133382421525532695.webp" width="210" alt="鉛筆・スケッチ作画" />
       </a><br />
       <a href="categories/pencil-sketch.md"><b>✏️ 鉛筆・スケッチ作画</b></a><br />
       <sub><b>8</b> 件</sub>
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/chinese-ink-wash.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133357152974844198.webp" width="210" alt="中国水墨画アニメ" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132846705657971043.webp" width="210" alt="中国水墨画アニメ" />
       </a><br />
       <a href="categories/chinese-ink-wash.md"><b>🖌️ 中国水墨画アニメ</b></a><br />
       <sub><b>7</b> 件</sub>
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/manga-graphic-novel.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2132761462506663976.webp" width="210" alt="漫画・グラフィックノベル" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133342568356433974.webp" width="210" alt="漫画・グラフィックノベル" />
       </a><br />
       <a href="categories/manga-graphic-novel.md"><b>📖 漫画・グラフィックノベル</b></a><br />
       <sub><b>7</b> 件</sub>
@@ -98,21 +98,21 @@ Wizstar 公式オープンソースの Kling 4.5 アニメーション動画プ�
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/stop-motion-puppets.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134064397677219878.webp" width="210" alt="ストップモーション・人形劇" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134273613725667623.webp" width="210" alt="ストップモーション・人形劇" />
       </a><br />
       <a href="categories/stop-motion-puppets.md"><b>🧱 ストップモーション・人形劇</b></a><br />
       <sub><b>6</b> 件</sub>
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/motion-graphics.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133277732591264110.webp" width="210" alt="モーショングラフィックス" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133677263569007074.webp" width="210" alt="モーショングラフィックス" />
       </a><br />
       <a href="categories/motion-graphics.md"><b>🔷 モーショングラフィックス</b></a><br />
       <sub><b>3</b> 件</sub>
     </td>
     <td align="center" width="25%" valign="top">
       <a href="categories/pixel-voxel.md">
-        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2134636938007285801.webp" width="210" alt="ピクセル・ボクセルアート" />
+        <img src="https://d13xwf8k0c9y00.cloudfront.net/officialwebsite/prompts/Kling-4-5/2133027400565039483.webp" width="210" alt="ピクセル・ボクセルアート" />
       </a><br />
       <a href="categories/pixel-voxel.md"><b>👾 ピクセル・ボクセルアート</b></a><br />
       <sub><b>3</b> 件</sub>
