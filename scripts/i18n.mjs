@@ -3,6 +3,9 @@ export const I18N = {
     title: 'Awesome Kling 4.5 Prompts',
     subtitle:
       'Official Wizstar open-source collection of 200 source-verified Kling 4.5 animation video prompts across 13 art styles — built for human creators and AI agents.',
+    starCallout:
+      '⭐ **Find this gallery useful?** Please give this repo a [**Star**]({repoUrl}) (top right) to bookmark all 200+ Kling 4.5 scripts and stay updated on new style drops!',
+    starFooter: '### ⭐ If this repo saved you hours of prompting, consider giving it a Star!',
     promoBar:
       '**Official Wizstar Open-Source Gallery** · [Open Kling 4.5 Studio]({workbenchUrl}) · [AI Agent Entry (`llms.txt`)](llms.txt) · [Prompting Guide](docs/KLING_4_5_PROMPTING_GUIDE.md)',
     copyright:
@@ -132,6 +135,9 @@ export const I18N = {
     title: 'Awesome Kling 4.5 提示词画廊',
     subtitle:
       'Wizstar 官方开源的 200 条原帖核验 Kling 4.5（可灵 4.5）动画视频提示词库，覆盖 13 种画风——同时面向人类创作者与 AI Agent 检索调用。',
+    starCallout:
+      '⭐ **如果这个提示词库对你有帮助**，欢迎顺手点亮右上角 [**Star**]({repoUrl}) 收藏全部 200+ 条 Kling 4.5 动画脚本，持续接收新画风更新！',
+    starFooter: '### ⭐ 觉得好用？欢迎点个 Star 支持开源维护！',
     promoBar:
       '**Wizstar 官方开源画廊** · [打开 Kling 4.5 工作台]({workbenchUrl}) · [AI Agent 入口 (`llms.txt`)](llms.txt) · [提示词写作指南](docs/KLING_4_5_PROMPTING_GUIDE.md)',
     copyright:
@@ -257,10 +263,145 @@ export const I18N = {
     },
   },
 
+  es: {
+    title: 'Awesome Kling 4.5 Prompts',
+    subtitle:
+      'Colección oficial de código abierto de Wizstar con 200 prompts de video animado para Kling 4.5 verificados desde sus publicaciones originales en 13 estilos visuales — diseñada tanto para creadores como para agentes de IA.',
+    starCallout:
+      '⭐ **¿Te resulta útil esta galería?** Dale una [**Star**]({repoUrl}) al repositorio (arriba a la derecha) para guardar los 200+ guiones de Kling 4.5 y enterarte de las próximas actualizaciones.',
+    starFooter: '### ⭐ Si este repositorio te ahorró horas de pruebas, ¡apóyalo con una Star!',
+    promoBar:
+      '**Galería Oficial Open-Source de Wizstar** · [Abrir Kling 4.5 Studio]({workbenchUrl}) · [Entrada AI Agent (`llms.txt`)](llms.txt) · [Guía de Prompting](docs/KLING_4_5_PROMPTING_GUIDE.md)',
+    copyright:
+      '**Atribución y Derechos**: Todos los prompts textuales y vistas previas de video provienen de publicaciones públicas en X (Twitter) con fines estrictamente educativos y de referencia; los creadores originales conservan todos sus derechos. Consulta [`DATA_LICENSE.md`](DATA_LICENSE.md) o envía una [**solicitud prioritaria de retiro / atribución**]({takedownUrl}).',
+    badges: {
+      officialLabel: 'Repo Oficial',
+      officialValue: 'Wizstar',
+      prompts: 'Prompts',
+      licenseLabel: 'Código / Docs',
+      licenseValue: 'MIT / CC BY 4.0',
+    },
+    tocItems: [
+      ['🎨 13 Estilos', '#styles'],
+      ['🔥 8 Destacados', '#featured'],
+      ['🤖 Para Agentes IA', '#agents'],
+      ['🌐 Wizstar Studio', '#studio'],
+      ['📊 Datos y Guía', '#stats'],
+      ['🤝 Contribuir', '#contribute'],
+      ['📄 Licencia', '#license'],
+    ],
+    sections: {
+      styles: 'Explorar por Estilo de Animación (200 Prompts)',
+      featured: 'Selección Destacada (8 Estilos)',
+      agents: 'Para Agentes de IA y Desarrolladores',
+      studio: 'Prueba Kling 4.5 en Wizstar Studio',
+      stats: 'Resumen del Dataset y Guía de Prompting',
+      contribute: 'Cómo Contribuir',
+      license: 'Licencias y Atribución',
+    },
+    styles: {
+      intro:
+        'Los **200 prompts de animación verificados** están organizados en **13 estilos visuales**. Haz clic en cualquier estilo para explorar todos los guiones completos, índice rápido y vistas previas en video.',
+      promptsUnit: 'prompts',
+      moreStyleLabel: 'También incluido:',
+      moreStyleHint: 'Abrir galería de estilo → (aportes bienvenidos)',
+      ctaStudio: '⚡ Abrir Kling 4.5 en Wizstar Studio',
+      ctaSubmit: '🎬 Enviar un Prompt Verificado',
+      ctaSubtext: 'Sube un fotograma inicial en Wizstar Studio para probar cualquier guion · O comparte un prompt verificado vía GitHub Issue',
+    },
+    featured: {
+      subtitle:
+        'Ocho ejemplos destacados en distintos estilos que muestran guiones multicorte de 45s, fidelidad de medio artístico y dirección de cámara en Kling 4.5. Los 4 primeros incluyen bucles WebP ligeros (<500 KB) con reproducción automática; haz clic en cualquier vista previa para abrir el MP4 completo.',
+    },
+    agents: {
+      intro:
+        'No cargues el archivo completo `data/prompts.json` (`1.9 MB`) directamente en la ventana de contexto de un LLM. Usa nuestro **protocolo de consulta en 2 pasos sin desbordamiento** pensado para Claude Code, Cursor, Codex, OpenClaw y pipelines RAG:',
+      colFile: 'Archivo de Entrada',
+      colSize: 'Tamaño',
+      colPurpose: 'Uso Recomendado',
+      rows: [
+        ['[`llms.txt`](llms.txt)', '~3 KB', 'Empieza aquí — mapa completo del repo, plantillas de URL Raw y protocolo de 2 pasos'],
+        ['[`SKILL.md`](SKILL.md)', '~2 KB', 'Agent Skill listo para montar en Claude Code / OpenClaw / Antigravity'],
+        ['[`data/index.json`](data/index.json)', '~{indexKB} KB', 'Paso 1: Filtra los 200 registros por estilo, idioma, modo I2V/T2V, etiquetas y resumen'],
+        ['[`prompts/{id}.txt`](prompts/)', '1–32 KB', 'Paso 2: Obtén el texto exacto del prompt por ID (`raw.githubusercontent.com`)'],
+        ['[`data/prompts/{id}.json`](data/prompts/)', '2–35 KB', 'Paso 2 (estructurado): JSON completo por entrada con parámetros `generation` y atribución'],
+        ['[`data/prompts.jsonl`](data/prompts.jsonl)', '~1.8 MB', 'NDJSON línea por línea ideal para `jq`, `grep` y flujos ETL'],
+        ['[`schema/prompt.schema.json`](schema/prompt.schema.json)', '~3 KB', 'JSON Schema (Draft 2020-12) para validación automática'],
+      ],
+      cliHeading: 'CLI Local Sin Dependencias (`Node >= 20`)',
+    },
+    studio: {
+      ctaLink: '👉 Abrir Kling 4.5 Imagen-a-Video en Wizstar Studio →',
+      bullets: [
+        '🖼️ **Anclaje por Fotograma Inicial (I2V)** — Sube una imagen clave para fijar el diseño del personaje, trazo y paleta antes de animar.',
+        '⚡ **Flujo Borrador 480p → Máster 1080p** — Valida ritmo y movimientos de cámara de forma rápida en 480p antes de renderizar en 1080p.',
+        '⏱️ **Hasta 45s en una sola pasada + Audio Nativo** — Ejecuta guiones multicorte con efectos de sonido y diálogos sincronizados.',
+        '🎬 **Espacio Creativo Multimodelo** — Alterna entre Kling 4.5, Wizstar R1 y otras herramientas de video y avatares en un solo lugar.',
+      ],
+    },
+    stats: {
+      colMetric: 'Métrica',
+      colValue: 'Valor',
+      totalPrompts: 'Prompts Verificados de Origen',
+      styles: 'Estilos de Animación',
+      videos: 'Clips de Vista Previa en CloudFront',
+      longForm: 'Clips Largos de 40–45s+',
+      medianLen: 'Longitud Mediana del Prompt',
+      languages: 'Idiomas Originales del Prompt',
+      capturedAt: 'Fecha de Recopilación (UTC)',
+      charsUnit: 'caracteres',
+      notes: [
+        '**Clips de vista previa**: Los 237 MP4 archivados están comprimidos por debajo de `5 MB` (sin audio) con portadas WebP `< 200 KB` para carga instantánea. Haz clic en **Post Original** en cualquier tarjeta para escuchar el audio original.',
+        '**Nota de duración**: Kling 4.5 admite hasta 45s en generación de una sola pasada; los {extendedCount} clips archivados que superan los 45s (p. ej., 48s–50s) corresponden a ediciones extendidas o combinadas por sus autores (`isExtendedOver45s: true` en JSON).',
+        '**Lectura avanzada**: Consulta la [**Guía de Prompting Kling 4.5**](docs/KLING_4_5_PROMPTING_GUIDE.md) (estructura de guion en 5 bloques y matriz de técnicas) y las [**Preguntas Frecuentes (FAQ)**](docs/FAQ.md).',
+      ],
+    },
+    card: {
+      promptHeading: '📝 Prompt (1 clic para copiar arriba a la derecha)',
+      rawPrompt: '📄 Prompt Completo (.txt)',
+      inGallery: '📂 Ver en Galería',
+      watchMp4: '▶️ Vista Previa MP4',
+      originalPost: '🐦 Post Original',
+      openStudio: '⚡ Abrir en Wizstar Studio',
+      author: 'Autor',
+      published: 'Publicado (UTC)',
+      engagement: 'Post Original',
+      cuts: 'cortes',
+      chars: 'caracteres',
+      modeI2V: 'I2V Fotograma Inicial',
+      modeT2V: 'Texto-a-Video',
+      jsonTag: 'Guion JSON',
+      extendedTag: 'extendido',
+    },
+    contribute: {
+      intro: 'Comparte prompts verificables de Kling 4.5 con atribución completa al creador mediante GitHub Issues:',
+      steps: [
+        'Abre [**🎬 Enviar un Prompt de Kling 4.5**]({submitUrl}) y pega el prompt textual completo junto con el enlace del video',
+        'Una vez revisado e integrado en `data/prompts.json`, GitHub Actions regenera automáticamente todos los README, `data/index.json`, archivos individuales `.txt/.json` y galerías de estilos',
+        '¿Necesitas corregir una atribución o solicitar retiro? Abre un [**🛡️ Issue prioritario de Derechos / Retiro**]({takedownUrl}) (exento de cierre automático por inactividad)',
+      ],
+      more: 'Consulta [**CONTRIBUTING.md**](docs/CONTRIBUTING.md) y la [**Guía de Modos de Vista Previa**](docs/ENABLE_NATIVE_VIDEO_PLAYER.md).',
+    },
+    license:
+      '- **Scripts y CLI del Repositorio**: [**Licencia MIT**](LICENSE)\n' +
+      '- **Metadatos, Resúmenes y Guías Originales**: **CC BY 4.0** (ver [**DATA_LICENSE.md**](DATA_LICENSE.md))\n' +
+      '- **Prompts y Videos de Terceros**: Los derechos de autor pertenecen exclusivamente a sus creadores originales; no se realiza ninguna relicencia.',
+    footer: {
+      studio: '⚡ Wizstar Kling 4.5 Studio',
+      llms: '🤖 llms.txt',
+      guide: '📖 Guía de Prompting',
+      submit: '🎬 Enviar Prompt',
+      takedown: '🛡️ Retiro / Derechos',
+    },
+  },
+
   ja: {
     title: 'Awesome Kling 4.5 プロンプト集',
     subtitle:
       'Wizstar 公式オープンソースの Kling 4.5 アニメーション動画プロンプト200選（13スタイル）—— クリエイターにも AI エージェントにも扱いやすい構造化ライブラリ。',
+    starCallout:
+      '⭐ **このギャラリーが役に立ったら**、右上の [**Star**]({repoUrl}) を押して200件以上の Kling 4.5 脚本をブックマーク＆最新更新をチェックしてください！',
+    starFooter: '### ⭐ プロンプト作成の時短に役立ったら、ぜひ Star で応援してください！',
     promoBar:
       '**Wizstar 公式オープンソース集** · [Kling 4.5 スタジオを開く]({workbenchUrl}) · [AI Agent 入口 (`llms.txt`)](llms.txt) · [プロンプト設計ガイド](docs/KLING_4_5_PROMPTING_GUIDE.md)',
     copyright:
@@ -390,6 +531,9 @@ export const I18N = {
     title: 'Awesome Kling 4.5 프롬프트 갤러리',
     subtitle:
       'Wizstar 공식 오픈소스 Kling 4.5 애니메이션 프롬프트 200선(13가지 스타일) — 크리에이터와 AI 에이전트 모두를 위한 구조화 라이브러리.',
+    starCallout:
+      '⭐ **이 갤러리가 유용하셨다면** 우측 상단의 [**Star**]({repoUrl})를 눌러 200+ Kling 4.5 스크립트를 북마크하고 신규 업데이트를 받아보세요!',
+    starFooter: '### ⭐ 프롬프트 작성 시간을 아껴주었다면 Star로 응원해 주세요!',
     promoBar:
       '**Wizstar 공식 오픈소스 갤러리** · [Kling 4.5 스튜디오 열기]({workbenchUrl}) · [AI Agent 진입점 (`llms.txt`)](llms.txt) · [프롬프팅 가이드](docs/KLING_4_5_PROMPTING_GUIDE.md)',
     copyright:

@@ -46,6 +46,7 @@
       "summaries": {
         "en": "Theatrical hand-drawn fight sakuga using a character reference sheet as frame one — zero music, pure SFX impact, elastic squash-and-stretch, and relentless aerial combat (48s extended cut).",
         "zh": "剧场版手绘打斗作画：直接用角色设定表作为首帧定调，零配乐纯音效冲击，极致挤压拉伸与高速追逐格斗（原帖成片 48s）。",
+        "es": "Combate sakuga cinematográfico dibujado a mano usando una hoja de personaje como primer fotograma: sin música, impacto puro de SFX y lucha aérea frenética (corte extendido de 48s).",
         "ja": "キャラクター設定表を第1フレームに使った劇場版手描きアクション作画。音楽なし・SEのみの打撃感と高速戦闘（48秒）。",
         "ko": "캐릭터 설정 시트를 첫 프레임으로 활용한 극장판 핸드드로운 사쿠가 배틀. 음악 없이 순수 SFX와 타격감 중심 연출(48초)."
       },
@@ -123,6 +124,7 @@
       "summaries": {
         "en": "45-second wordless winter storybook short animated strictly on threes (8 unique brush-painted frames/sec) with dry-brush gouache texture and dusk-to-midnight lighting shifts.",
         "zh": "45 秒无对白冬日绘本短片：严控“一拍三”手绘节奏（每秒 8 张独立笔触画），干笔厚涂肌理与黄昏到雪夜的细腻光影过渡。",
+        "es": "Corto invernal mudo de 45s animado estrictamente en treses (8 cuadros pintados/seg), con textura gouache a pincel seco y transición lumínica del atardecer a la medianoche.",
         "ja": "三コマ打ち（毎秒8枚の独立作画）を厳密に指定した45秒の無声・冬絵本アニメ。乾いた平筆の質感と夕暮れから雪夜への光の変化が秀逸。",
         "ko": "초당 8장의 독립 작화(3프레임 홀드)를 정밀하게 지정한 45초 무성 겨울 동화 애니메이션. 드라이 브러시 질감과 황혼에서 설야로의 빛 변화."
       },
@@ -210,6 +212,7 @@
       "summaries": {
         "en": "JSON-structured 45-second indie cartoon script pairing loose black ink outlines and 100% flat solid fills with extreme fisheye distortion and stark monochrome impact frames.",
         "zh": "JSON 结构化 45 秒独立卡通脚本：粗犷黑墨勾线 + 100% 纯色平涂，融合极端鱼眼透视畸变与黑白水墨冲击帧。",
+        "es": "Guion cartoon indie de 45s en formato JSON: líneas sueltas de tinta negra, rellenos 100% planos, distorsión extrema de ojo de pez y cuadros de impacto monocromos.",
         "ja": "JSON構造で記述された45秒インディーカートゥーン。ラフな黒線＋完全フラット塗り、極端な魚眼パースと白黒のインパクトフレーム。",
         "ko": "JSON 구조로 작성된 45초 인디 카툰 프롬프트. 거친 흑선과 100% 플랫 컬러, 극단적인 어안 렌즈 왜곡과 흑백 임팩트 프레임."
       },
@@ -283,6 +286,7 @@
       "summaries": {
         "en": "Song Dynasty Chinese ink-wash (shuimohua) continuous shot on raw Xuan paper — monochrome sumi ink and liubai negative space accented by a single cinnabar vermilion umbrella.",
         "zh": "宋画水墨一镜到底：严控生宣纸留白与黑白墨色层次，全片仅保留一抹朱砂红油纸伞作为视觉焦点，明确排除 3D 塑料感。",
+        "es": "Plano secuencia en tinta china (shuimohua) de la dinastía Song sobre papel Xuan: tinta monocroma y espacio negativo (liubai) realzados por un único paraguas bermellón.",
         "ja": "宋代山水画の美学を再現した水墨画ワンカット短編。生宣紙の余白と墨の濃淡のみで構成し、朱色の油紙傘一点だけを際立たせた構成。",
         "ko": "송대 산수화 미학을 구현한 수묵화 원테이크 단편. 선지 여백과 먹의 농담만으로 화면을 채우고 단 하나의 주홍색 기름종이 우산을 강조."
       },
@@ -361,6 +365,7 @@
       "summaries": {
         "en": "Structured 18-cut timecoded Kling 4.5 script (CUT01–CUT18 across 45s): 2.5D painterly rooftop kunoichi battle with match-on-action pacing, whip pans, spark VFX, and a giant yokai climax.",
         "zh": "18 镜精确时间轴脚本（CUT01–CUT18 覆盖 45 秒）：2.5D 夜幕天台女忍除魔战，动作接剪、甩镜运镜与巨型妖怪高潮一气呵成。",
+        "es": "Guion cronometrado de 18 cortes en Kling 4.5 (CUT01–CUT18 en 45s): duelo 2.5D de una kunoichi en tejados con paneos látigo, chispas VFX y un clímax contra un yokai gigante.",
         "ja": "CUT01〜CUT18まで秒単位で組まれた45秒タイムコード脚本。2.5D夜の屋上で繰り広げられるくノ一と巨大妖怪の高速バトル。",
         "ko": "CUT01~CUT18까지 초 단위로 정교하게 설계된 45초 타임코드 스크립트. 2.5D 밤 옥상에서 펼쳐지는 쿠노이치와 거대 요괴의 고속 액션."
       },
@@ -441,6 +446,7 @@
       "summaries": {
         "en": "Green-black graded brickfilm stop-motion horror-action (\"BRICK PROTOCOL\") locking glossy ABS plastic minifigure proportions, translucent red brick VFX, and mechanical stop-motion cadence (48s).",
         "zh": "绿黑色调积木定格恐怖动作短片（BRICK PROTOCOL）：死锁亮面 ABS 塑料人仔比例、半透红砖特效与逐帧定格机械感（原帖成片 48s）。",
+        "es": "Acción y terror en stop-motion brickfilm con etalonaje verde-negro (\"BRICK PROTOCOL\") que fija proporciones de minifiguras en plástico ABS brillante y VFX de bloques rojos translúcidos (48s).",
         "ja": "緑黒グレーディングで描く48秒ブロック・ストップモーション。ABS樹脂の光沢やミニフィグ比率まで厳密に固定。",
         "ko": "녹흑 색보정의 48초 브릭필름 스톱모션 액션. 유광 ABS 플라스틱 미니피규어 비율과 반투명 브릭 VFX를 정밀하게 고정."
       },
@@ -515,6 +521,7 @@
       "summaries": {
         "en": "Hand-drawn graphite & colored-pencil high school basketball clash on textured paper — visible construction lines, manga speed lines, and a strict 4-color accent palette (50s).",
         "zh": "纸面铅笔 + 彩铅高中篮球对决：保留手绘草稿结构线、漫画速度线与炭笔排线，仅用亮橙篮球与红球鞋点睛（原帖成片 50s）。",
+        "es": "Partido de baloncesto escolar en grafito y lápiz de color sobre papel texturizado: líneas de construcción visibles, líneas cinéticas manga y paleta limitada de 4 acentos de color (50s).",
         "ja": "紙の質感と鉛筆のラフ線を生かした50秒の高校バスケ作画。黒鉛の陰影にオレンジのボールと赤いバッシュだけが映える限定配色。",
         "ko": "종이 질감과 연필 스케치 선을 살린 50초 고교 농구 애니메이션. 흑연 음영 속에 선명한 오렌지 농구공과 붉은 농구화만 강조한 제한 팔레트."
       },
@@ -593,6 +600,7 @@
       "summaries": {
         "en": "50 hard cuts in 45 seconds: stylized 3D gothic comedy following a regal fluffy bat racing the sunrise back to her valley castle without ever looking hurried.",
         "zh": "45 秒切出 50 个硬切镜头：风格化 3D 哥特喜剧，毛绒绒的蝙蝠公爵夫人必须在日出前赶回山谷城堡，却还要全程保持从容优雅。",
+        "es": "50 cortes secos en 45 segundos: comedia gótica 3D estilizada sobre una aristocrática murciélago esponjosa que corre contra el amanecer rumbo a su castillo sin perder la compostura.",
         "ja": "45秒で50カットの高速モンタージュ。夜明け前に城へ戻らなければならないのに、決して急いで見えないように振る舞うモフモフ吸血コウモリ貴婦人の3Dコメディ。",
         "ko": "45초 안에 50개의 하드 컷. 해가 뜨기 전 성으로 돌아가야 하지만 절대 서두르는 티를 내지 않으려는 복슬복슬한 박쥐 공작부인의 3D 고딕 코미디."
       },

@@ -7,12 +7,14 @@
     "names": {
       "en": "2D Anime / Cel Animation",
       "zh": "二维动画 / 赛璐璐",
+      "es": "Anime 2D / Animación Cel",
       "ja": "2Dアニメ・セル作画",
       "ko": "2D 애니메이션 · 셀 작화"
     },
     "descriptions": {
       "en": "High-energy sakuga action, theatrical 2D scenes, and hand-drawn cel animation.",
       "zh": "高燃作画打斗、剧场版二维动画质感与传统手绘赛璐璐分镜。",
+      "es": "Acción sakuga de alto impacto, escenas 2D cinematográficas y animación cel dibujada a mano.",
       "ja": "激しい作画バトル、劇場版クオリティの2Dセルアニメ表現。",
       "ko": "역동적인 사쿠가 액션, 극장판 2D 셀 애니메이션 연출."
     },
@@ -32,12 +34,14 @@
     "names": {
       "en": "Stylized 3D / CGI",
       "zh": "风格化三维动画",
+      "es": "3D Estilizado / CGI",
       "ja": "スタイライズド3D・CGI",
       "ko": "스타일라이즈드 3D · CGI"
     },
     "descriptions": {
       "en": "Feature-style 3D animation, stylized shaders, and expressive character performance.",
       "zh": "动画电影级风格化 3D 渲染、角色表演与光影材质控制。",
+      "es": "Animación 3D de nivel cinematográfico, shaders estilizados y actuación expresiva de personajes.",
       "ja": "劇場版スタイライズド3D、豊かな質感とキャラクター演技。",
       "ko": "극장판 스타일라이즈드 3D 렌더링과 입체적인 캐릭터 연기."
     },
@@ -57,12 +61,14 @@
     "names": {
       "en": "Painterly / Illustrated",
       "zh": "水彩与绘本动画",
+      "es": "Pictórico / Ilustración",
       "ja": "絵画調・絵本スタイル",
       "ko": "수채화 · 일러스트 애니메이션"
     },
     "descriptions": {
       "en": "Gouache, watercolor, oil-brush, and storybook frame-by-frame painterly motion.",
       "zh": "水彩、厚涂、干笔飞白与治愈系绘本逐帧动画美学。",
+      "es": "Gouache, acuarela, pinceladas al óleo y animación pictórica cuadro a cuadro estilo cuento ilustrado.",
       "ja": "水彩・厚塗り・絵本のような筆致が息づくアニメーション。",
       "ko": "수채화·과슈·동화책 붓터치가 살아있는 회화풍 애니메이션."
     },
@@ -82,12 +88,14 @@
     "names": {
       "en": "Retro Cel / Vintage Anime",
       "zh": "复古赛璐璐动画",
+      "es": "Cel Retro / Anime Vintage",
       "ja": "レトロセル・90年代アニメ",
       "ko": "레트로 셀 · 빈티지 애니"
     },
     "descriptions": {
       "en": "80s/90s OVA cel halation, warm film grain, vintage space operas, and retro palettes.",
       "zh": "80/90 年代 OVA 胶片颗粒、赛璐璐晕光与复古科幻质感。",
+      "es": "Halación cel de OVAs de los 80/90, grano de película cálido, óperas espaciales y paletas vintage.",
       "ja": "80〜90年代OVAのセル質感、フィルム粒子と懐古的SF表現。",
       "ko": "80~90년대 OVA 셀 질감, 필름 그레인과 레트로 감성."
     },
@@ -107,12 +115,14 @@
     "names": {
       "en": "2.5D / Hybrid",
       "zh": "2.5D 与混合画风",
+      "es": "2.5D / Estilo Híbrido",
       "ja": "2.5D・ハイブリッド表現",
       "ko": "2.5D · 하이브리드 스타일"
     },
     "descriptions": {
       "en": "Painterly 3D backgrounds blended with crisp 2D character linework and hybrid animation.",
       "zh": "三维厚涂场景与二维手绘线条融合的混合画风与国漫质感。",
+      "es": "Fondos 3D pictóricos combinados con trazo nítido de personajes 2D y animación híbrida.",
       "ja": "3D背景と繊細な2Dキャラクター作画を融合したハイブリッド映像。",
       "ko": "3D 회화 배경과 2D 선화가 결합된 하이브리드 애니메이션."
     },
@@ -132,12 +142,14 @@
     "names": {
       "en": "Pencil / Sketch",
       "zh": "铅笔与手绘草稿",
+      "es": "Lápiz / Boceto Genga",
       "ja": "鉛筆・スケッチ作画",
       "ko": "연필 · 스케치 애니메이션"
     },
     "descriptions": {
       "en": "Raw graphite linework, genga key-animation roughs, cross-hatching, and colored-pencil motion.",
       "zh": "铅笔原画稿、炭笔排线、纸面肌理与限色手绘动态表现。",
+      "es": "Trazos crudos de grafito, bocetos clave genga, achurado y movimiento a lápiz de color sobre papel.",
       "ja": "生々しい鉛筆の原画タッチ、ハッチングと紙の質感を活かした表現。",
       "ko": "연필 원화 스케치, 크로스 해칭과 종이 질감의 핸드드로운 모션."
     },
@@ -157,12 +169,14 @@
     "names": {
       "en": "Chinese Ink Wash",
       "zh": "国风水墨动画",
+      "es": "Tinta China (Sumi-e / Shuimohua)",
       "ja": "中国水墨画アニメ",
       "ko": "동양 수묵화 애니메이션"
     },
     "descriptions": {
       "en": "Song Dynasty landscapes, raw Xuan paper negative space (liubai), flying-white brushwork, and ink dragons.",
       "zh": "宋画山水留白、生宣晕染、飞白笔触与东方水墨奇幻叙事。",
+      "es": "Paisajes de la dinastía Song, espacio negativo en papel Xuan (liubai), pincelada seca y dragones de tinta.",
       "ja": "宋代山水画の余白美、宣紙のにじみと躍動する水墨表現。",
       "ko": "송대 산수화의 여백미, 선지 번짐과 먹선의 동양적 미학."
     },
@@ -182,12 +196,14 @@
     "names": {
       "en": "Manga / Graphic Novel",
       "zh": "漫画与木刻版画",
+      "es": "Manga / Novela Gráfica",
       "ja": "漫画・グラフィックノベル",
       "ko": "만화 · 그래픽 노블"
     },
     "descriptions": {
       "en": "Black-and-white halftone screentones, woodblock ink duels, bold comic panels, and graphic shadows.",
       "zh": "黑白网点、木刻刀法、高反差硬派漫画分格与强烈视觉冲击。",
+      "es": "Tramas en blanco y negro, duelos en xilografía, viñetas de cómic audaces y alto contraste gráfico.",
       "ja": "モノクロトーン、版画調コントラスト、大胆な漫画的演出。",
       "ko": "흑백 스크린톤, 목판화 질감과 강렬한 코믹스 콘트라스트."
     },
@@ -207,12 +223,14 @@
     "names": {
       "en": "Cartoon / Flat Animation",
       "zh": "平面卡通动画",
+      "es": "Cartoon / Animación Plana",
       "ja": "カートゥーン・フラット作画",
       "ko": "카툰 · 플랫 애니메이션"
     },
     "descriptions": {
       "en": "Bold graphic shapes, squash-and-stretch comedy, flat solid fills, and expressive indie cartoon energy.",
       "zh": "纯色平涂、夸张挤压拉伸、鱼眼张力与独立短片卡通风格。",
+      "es": "Formas gráficas audaces, comedia squash-and-stretch, colores planos y energía de animación indie.",
       "ja": "フラットな色面、誇張された動きとキレのあるカートゥーン表現。",
       "ko": "단색 플랫 컬러, 과감한 스쿼시 앤 스트레치 인디 카툰."
     },
@@ -232,12 +250,14 @@
     "names": {
       "en": "Stop-Motion / Puppets",
       "zh": "定格与玩偶动画",
+      "es": "Stop-Motion / Marionetas",
       "ja": "ストップモーション・人形劇",
       "ko": "스톱모션 · 퍼펫 애니메이션"
     },
     "descriptions": {
       "en": "Tactile brickfilms, claymation textures, miniature diorama lighting, and handcrafted stop-motion cadence.",
       "zh": "积木定格、黏土质感、微缩布景布光与手工逐帧抽帧节奏。",
+      "es": "Brickfilms táctiles, texturas de plastilina, iluminación en miniatura y cadencia artesanal stop-motion.",
       "ja": "ブロック・クレイ・ミニチュア照明が際立つ立体ストップモーション。",
       "ko": "브릭필름·클레이·미니어처 조명이 돋보이는 스톱모션 질감."
     },
@@ -257,12 +277,14 @@
     "names": {
       "en": "Motion Graphics",
       "zh": "动态图形设计",
+      "es": "Motion Graphics",
       "ja": "モーショングラフィックス",
       "ko": "모션 그래픽스"
     },
     "descriptions": {
       "en": "Rapid style morphs, kinetic typography, glitch interfaces, and seamless shape-shifting transitions.",
       "zh": "多画风瞬切转场、故障美学界面与丝滑几何形变动态设计。",
+      "es": "Transformaciones rápidas de estilo, tipografía cinética, interfaces glitch y transiciones geométricas.",
       "ja": "高速スタイル遷移、キネティックな図形変化とデザイン映像。",
       "ko": "다중 스타일 트랜지션, 글리치 UI와 기하학적 모션 디자인."
     },
@@ -282,12 +304,14 @@
     "names": {
       "en": "Pixel / Voxel",
       "zh": "像素与体素方块",
+      "es": "Pixel Art / Voxel",
       "ja": "ピクセル・ボクセルアート",
       "ko": "픽셀 · 복셀 아트"
     },
     "descriptions": {
       "en": "Retro 16-bit sprite battles, blocky voxel worlds, and crisp pixel-art animation choreography.",
       "zh": "复古像素对决、体素方块世界与怀旧游戏级动作编排。",
+      "es": "Batallas retro de sprites de 16 bits, mundos voxel en bloques y coreografías nítidas en pixel art.",
       "ja": "レトロゲーム風ドット絵バトルやボクセル世界のダイナミック演出。",
       "ko": "레트로 16비트 픽셀 배틀과 복셀 월드의 역동적인 연출."
     },
@@ -307,12 +331,14 @@
     "names": {
       "en": "Semi-Realistic Animation",
       "zh": "半写实电影动画",
+      "es": "Animación Semirrealista",
       "ja": "セミリアリスティック",
       "ko": "세미 리얼리스틱 애니메이션"
     },
     "descriptions": {
       "en": "Neo-noir gun-fu, grounded lighting physics, and adult animated cinema sitting between CGI and painting.",
       "zh": "黑色电影枪斗术、写实光影物理与兼具油画肌理的半写实动画。",
+      "es": "Acción neo-noir, iluminación físicamente realista y cine animado adulto entre el CGI y la pintura.",
       "ja": "ネオノワールな銃撃戦や映画的ライティングの写実寄りアニメーション。",
       "ko": "네오 누아르 액션과 영화적 라이팅의 세미 리얼리스틱 연출."
     },

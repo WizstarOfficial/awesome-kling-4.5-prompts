@@ -10,11 +10,13 @@
 
 Wizstar 官方开源的 200 条原帖核验 Kling 4.5（可灵 4.5）动画视频提示词库，覆盖 13 种画风——同时面向人类创作者与 AI Agent 检索调用。
 
+⭐ **如果这个提示词库对你有帮助**，欢迎顺手点亮右上角 [**Star**](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts) 收藏全部 200+ 条 Kling 4.5 动画脚本，持续接收新画风更新！
+
 > 🛡️ **署名与版权说明**：本库所有 Prompt 原文及预览视频均摘录自 X（Twitter）公开帖文，仅作学习与研究参考，原作者保留全部版权。详见 [`DATA_LICENSE.md`](DATA_LICENSE.md)；如需修正署名或申请下架，请提交高优 [**版权/下架 Issue**](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=takedown.yml)。
 
 <div align="center">
 
-[![English](https://img.shields.io/badge/English-View-64748b?style=for-the-badge)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-22c55e?style=for-the-badge)](README_zh.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-View-64748b?style=for-the-badge)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-View-64748b?style=for-the-badge)](README_ko.md)
+[![English](https://img.shields.io/badge/English-View-64748b?style=for-the-badge)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-Current-22c55e?style=for-the-badge)](README_zh.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-View-64748b?style=for-the-badge)](README_es.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-View-64748b?style=for-the-badge)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-View-64748b?style=for-the-badge)](README_ko.md)
 
 [**🎨 13 大画风**](#styles) · [**🔥 精选 8 例**](#featured) · [**🤖 AI Agent 调用**](#agents) · [**🌐 Wizstar 工作台**](#studio) · [**📊 数据与指南**](#stats) · [**🤝 投稿**](#contribute) · [**📄 许可说明**](#license)
 
@@ -1140,6 +1142,8 @@ node scripts/search.mjs get 2131720079981310390 --raw
 ---
 
 <div align="center">
+
+### ⭐ 觉得好用？欢迎点个 Star 支持开源维护！
 
 **[⚡ Wizstar Kling 4.5 工作台](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)** •
 **[🤖 llms.txt](llms.txt)** •

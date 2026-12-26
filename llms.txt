@@ -6,10 +6,18 @@
 
 Do **NOT** fetch `data/prompts.json` (1.9 MB / ~500K tokens) directly into an LLM context window. Instead, always use the lightweight index first:
 
-1. **Step 1 — Search / Filter (`~75 KB`)**:
-   Fetch `data/index.json` to browse all 200 entries with `id`, `title`, `style`, `styleSlug`, `lang`, `durationSec`, `aspectRatio`, `mode`, `cuts`, `chars`, `tags`, `summary`, `author`, `sourceUrl`, `videoCdnUrl`, `coverCdnUrl`, `promptTxtPath`, `promptJsonPath`, and `categoryAnchor`.
-2. **Step 2 — Fetch Exact Prompt(s) On Demand (`1–15 KB` each)**:
+1. **Step 1 — Search / Filter (`~100 KB`)**:
+   Fetch `data/index.json` to browse all 200 entries with `id`, `title`, `styleSlug`, `lang`, `durationSec`, `aspectRatio`, `mode`, `cuts`, `chars`, `tags`, `summary`, `author`, and `categoryAnchor` (with top-level `urlTemplates` for raw `.txt`/`.json`/`.mp4`/`.webp`).
+2. **Step 2 — Fetch Exact Prompt(s) On Demand (`1–32 KB` each)**:
    Fetch only the matching ID(s) using `prompts/{id}.txt` (verbatim plain text) or `data/prompts/{id}.json` (full structured record with generation specs and attribution).
+
+## Multilingual Human READMEs
+
+- English: `README.md`
+- 简体中文: `README_zh.md`
+- Español: `README_es.md`
+- 日本語: `README_ja.md`
+- 한국어: `README_ko.md`
 
 ## Raw GitHub URL Templates
 

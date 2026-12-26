@@ -40,6 +40,7 @@ export const SITE_CONFIG = {
   languages: [
     { code: 'en', name: 'English', fileName: 'README.md', workbenchImage: 'assets/wizstar-studio-en.jpg' },
     { code: 'zh', name: '简体中文', fileName: 'README_zh.md', workbenchImage: 'assets/wizstar-studio-zh.jpg' },
+    { code: 'es', name: 'Español', fileName: 'README_es.md', workbenchImage: 'assets/wizstar-studio-en.jpg' },
     { code: 'ja', name: '日本語', fileName: 'README_ja.md', workbenchImage: 'assets/wizstar-studio-en.jpg' },
     { code: 'ko', name: '한국어', fileName: 'README_ko.md', workbenchImage: 'assets/wizstar-studio-en.jpg' },
   ],

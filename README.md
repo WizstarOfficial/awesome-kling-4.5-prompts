@@ -10,11 +10,13 @@
 
 Official Wizstar open-source collection of 200 source-verified Kling 4.5 animation video prompts across 13 art styles — built for human creators and AI agents.
 
+⭐ **Find this gallery useful?** Please give this repo a [**Star**](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts) (top right) to bookmark all 200+ Kling 4.5 scripts and stay updated on new style drops!
+
 > 🛡️ **Attribution & Rights**: All verbatim prompts and video previews are collected from public X (Twitter) posts strictly for educational reference; original creators retain copyright. See [`DATA_LICENSE.md`](DATA_LICENSE.md) or submit a priority [takedown / attribution request](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=takedown.yml).
 
 <div align="center">
 
-[![English](https://img.shields.io/badge/English-Current-22c55e?style=for-the-badge)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-View-64748b?style=for-the-badge)](README_zh.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-View-64748b?style=for-the-badge)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-View-64748b?style=for-the-badge)](README_ko.md)
+[![English](https://img.shields.io/badge/English-Current-22c55e?style=for-the-badge)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-View-64748b?style=for-the-badge)](README_zh.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-View-64748b?style=for-the-badge)](README_es.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-View-64748b?style=for-the-badge)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-View-64748b?style=for-the-badge)](README_ko.md)
 
 [**🎨 13 Styles**](#styles) · [**🔥 Featured 8**](#featured) · [**🤖 For AI Agents**](#agents) · [**🌐 Wizstar Studio**](#studio) · [**📊 Stats & Guide**](#stats) · [**🤝 Contribute**](#contribute) · [**📄 Licensing**](#license)
 
@@ -1140,6 +1142,8 @@ See [**CONTRIBUTING.md**](docs/CONTRIBUTING.md) and [**Preview Modes Guide**](do
 ---
 
 <div align="center">
+
+### ⭐ If this repo saved you hours of prompting, consider giving it a Star!
 
 **[⚡ Wizstar Kling 4.5 Studio](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)** •
 **[🤖 llms.txt](llms.txt)** •

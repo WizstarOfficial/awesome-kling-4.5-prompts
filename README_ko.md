@@ -10,11 +10,13 @@
 
 Wizstar 공식 오픈소스 Kling 4.5 애니메이션 프롬프트 200선(13가지 스타일) — 크리에이터와 AI 에이전트 모두를 위한 구조화 라이브러리.
 
+⭐ **이 갤러리가 유용하셨다면** 우측 상단의 [**Star**](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts)를 눌러 200+ Kling 4.5 스크립트를 북마크하고 신규 업데이트를 받아보세요!
+
 > 🛡️ **저작권 및 출처 안내**: 수록된 원문 프롬프트와 미리보기 영상은 교육·연구 목적으로 X(Twitter) 공개 게시물에서 수집했으며 저작권은 각 원작자에게 있습니다. 자세한 내용은 [`DATA_LICENSE.md`](DATA_LICENSE.md)를 확인하거나 우선 처리되는 [**저작권/삭제 요청 Issue**](https://github.com/WizstarOfficial/awesome-kling-4.5-prompts/issues/new?template=takedown.yml)를 이용해 주세요.
 
 <div align="center">
 
-[![English](https://img.shields.io/badge/English-View-64748b?style=for-the-badge)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-View-64748b?style=for-the-badge)](README_zh.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-View-64748b?style=for-the-badge)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-Current-22c55e?style=for-the-badge)](README_ko.md)
+[![English](https://img.shields.io/badge/English-View-64748b?style=for-the-badge)](README.md) [![简体中文](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-View-64748b?style=for-the-badge)](README_zh.md) [![Español](https://img.shields.io/badge/Espa%C3%B1ol-View-64748b?style=for-the-badge)](README_es.md) [![日本語](https://img.shields.io/badge/%E6%97%A5%E6%9C%AC%E8%AA%9E-View-64748b?style=for-the-badge)](README_ja.md) [![한국어](https://img.shields.io/badge/%ED%95%9C%EA%B5%AD%EC%96%B4-Current-22c55e?style=for-the-badge)](README_ko.md)
 
 [**🎨 13 스타일**](#styles) · [**🔥 대표 8선**](#featured) · [**🤖 AI Agent 호출**](#agents) · [**🌐 Wizstar 스튜디오**](#studio) · [**📊 통계 · 가이드**](#stats) · [**🤝 기여**](#contribute) · [**📄 라이선스**](#license)
 
@@ -1140,6 +1142,8 @@ node scripts/search.mjs get 2131720079981310390 --raw
 ---
 
 <div align="center">
+
+### ⭐ 프롬프트 작성 시간을 아껴주었다면 Star로 응원해 주세요!
 
 **[⚡ Wizstar Kling 4.5 스튜디오](https://wizstar.com/tools/ai-video-generator?tab=image2video&model=kling4.5&channel_id=S_neo_GitHub)** •
 **[🤖 llms.txt](llms.txt)** •

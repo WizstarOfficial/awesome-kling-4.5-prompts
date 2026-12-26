@@ -157,6 +157,7 @@ function generateCategoryPages() {
       md += `<p>\n`;
       md += `  <a href="../README.md"><b>← English README</b></a> ·\n`;
       md += `  <a href="../README_zh.md">简体中文</a> ·\n`;
+      md += `  <a href="../README_es.md">Español</a> ·\n`;
       md += `  <a href="../README_ja.md">日本語</a> ·\n`;
       md += `  <a href="../README_ko.md">한국어</a> ·\n`;
       md += `  <a href="../llms.txt">🤖 llms.txt</a> ·\n`;
@@ -190,7 +191,7 @@ function generateCategoryPages() {
       }
 
       md += `<div align="center">\n\n`;
-      md += `**[↑ Back to Top](#top)** • **[← English README](../README.md)** • **[简体中文](../README_zh.md)** • **[日本語](../README_ja.md)** • **[한국어](../README_ko.md)** • **[⚡ Open Wizstar Studio](${SITE_CONFIG.workbenchUrl})**\n\n`;
+      md += `**[↑ Back to Top](#top)** • **[← English README](../README.md)** • **[简体中文](../README_zh.md)** • **[Español](../README_es.md)** • **[日本語](../README_ja.md)** • **[한국어](../README_ko.md)** • **[⚡ Open Wizstar Studio](${SITE_CONFIG.workbenchUrl})**\n\n`;
       md += `</div>\n`;
 
       const outPath = path.join(categoriesDir, fileName);
@@ -472,6 +473,7 @@ function generateMainReadme(langConfig, anchorById, indexBytes) {
   md += `[![License](https://img.shields.io/badge/${escBadge(t.badges.licenseLabel)}-${escBadge(t.badges.licenseValue)}-475569)](DATA_LICENSE.md)\n\n`;
 
   md += `${t.subtitle}\n\n`;
+  md += `${fmtTpl(t.starCallout, { repoUrl: SITE_CONFIG.repoUrl })}\n\n`;
   md += `> 🛡️ ${fmtTpl(t.copyright, { takedownUrl })}\n\n`;
 
   // 4. Language Switcher + Compact Above-the-Fold TOC!
@@ -560,8 +562,9 @@ function generateMainReadme(langConfig, anchorById, indexBytes) {
   md += `## 📄 ${t.sections.license}\n\n`;
   md += `${t.license}\n\n---\n\n`;
 
-  // 12. Clean Footer
+  // 12. Clean Footer + Star CTA
   md += `<div align="center">\n\n`;
+  md += `${t.starFooter}\n\n`;
   md += `**[${t.footer.studio}](${SITE_CONFIG.workbenchUrl})** •\n`;
   md += `**[${t.footer.llms}](llms.txt)** •\n`;
   md += `**[${t.footer.guide}](docs/KLING_4_5_PROMPTING_GUIDE.md)** •\n`;
